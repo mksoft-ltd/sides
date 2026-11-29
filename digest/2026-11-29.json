@@ -1,0 +1,4184 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-29T15:22:24.178581Z",
+  "date": "2026-11-29",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.599374,
+    "outlets_polled": 29,
+    "articles_collected": 547,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "1 feed item(s) dropped at collect (link_off_domain=1)"
+    ],
+    "validation": {
+      "kept": 309,
+      "dropped_by_reason": {
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "e1cf493eb938",
+      "title": "Netanyahu and Eisenkot hold unity government talks that end without a deal",
+      "rank": 1,
+      "outlet_count": 17,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 4,
+          "right": 3
+        },
+        "bloc": {
+          "west": 11,
+          "east": 6
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "50460ea5fc26",
+          "outlet_id": "thehindu",
+          "headline": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+          "snippet": "This week, Gadi Eisenkot signed coalition deals with two left- and right-wing partners whose support could bring him closer to a majority",
+          "url": "https://www.thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
+          "published_at": "2026-11-28T18:01:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qbbuiu/article71755609.ece/alternates/LANDSCAPE_1200/2026-11-25T165209Z_706498775_RC24VOAQAWSW_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU-CORRUPTION.JPG"
+        },
+        {
+          "id": "12498cc8e870",
+          "outlet_id": "sky",
+          "headline": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
+          "snippet": "Israeli Prime Minister Benjamin Netanyahu has held talks with his rival Gadi Eisenkot after offering to temporarily relinquish power in a unity government.",
+          "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+          "published_at": "2026-11-28T18:11:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-benjamin-netanyahu_7419431.jpg?20261129121207"
+        },
+        {
+          "id": "368414ac756c",
+          "outlet_id": "thehindu",
+          "headline": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
+          "snippet": "Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party. Together, they have a combined total of 36 lawmakers — far short of the 61 needed…",
+          "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+          "published_at": "2026-11-28T22:14:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/46g20m/article71755764.ece/alternates/LANDSCAPE_1200/Netanyahu-and-EGEHGR6I7O.3.jpg.jpg"
+        },
+        {
+          "id": "5716b62014d8",
+          "outlet_id": "huffpost",
+          "headline": "At Risk Of Losing Power, Netanyahu Makes Unity Appeal To Rival Eisenkot",
+          "snippet": "This week, Eisenkot signed coalition deals with The Democrats — a left-wing party — and the right-wing Yisrael Beiteinu party, whose support could bring him closer to a majority.",
+          "url": "https://www.huffpost.com/entry/netanyahu-unity-appeal-eisenkot_n_6b0b51afe4b084fa2e1858ae",
+          "published_at": "2026-11-28T22:14:26Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fc9101dbf1f7",
+          "outlet_id": "cgtn",
+          "headline": "Israel's Eisenkot to assess Netanyahu's commitment to unity government",
+          "snippet": "Israeli opposition leader Gadi Eisenkot said on Saturday evening that he was prepared to assess within the next 24 hours whether Prime Minister Benjamin Netanyahu was serious about forming a…",
+          "url": "https://news.cgtn.com/news/2026-11-29/Israel-s-Eisenkot-to-assess-Netanyahu-s-commitment-to-unity-government-1SsxpTPjuKI/p.html",
+          "published_at": "2026-11-29T02:10:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-11-29/Israel-s-Eisenkot-to-assess-Netanyahu-s-commitment-to-unity-government-1SsxpTPjuKI/img/dcaa0b008afb47d3a4f3766f9a6816e7/dcaa0b008afb47d3a4f3766f9a6816e7-750.png"
+        },
+        {
+          "id": "e7f99650ab1a",
+          "outlet_id": "thenational",
+          "headline": "Netanyahu offers Eisenkot first turn as prime minister in proposed unity government",
+          "snippet": "Israel's caretaker Prime Minister Benjamin Netanyahu has offered opposition leader Gadi Eisenkot the chance to lead the government first in a proposed power-sharing and rotating leadership…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-proposed-unity-government/",
+          "published_at": "2026-11-29T04:58:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/5VGYBFYHHTQMQMDCGOE6RQX5KY.jpg?auth=b9c80c067442ab3f2f2cbed35dbdbd09189cef34b7a80ffb6a683477c27f1d3f&smart=true&width=8192&height=5464"
+        },
+        {
+          "id": "525c22cbe5b1",
+          "outlet_id": "fox",
+          "headline": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+          "snippet": "Benjamin Netanyahu offers to let rival Gadi Eisenkot lead first in a rotating unity government as the Likud leader fights for power amid coalition talks.",
+          "url": "https://www.foxnews.com/world/netanyahu-offers-power-sharing-unity-government-eisenkot",
+          "published_at": "2026-11-29T07:19:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/israeli-prime-minister-benjamin-netanyahu.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "5171405bc44f",
+          "outlet_id": "nbc",
+          "headline": "Israel’s Netanyahu and Eisenkot hold talks on a unity government as postelection deadlock continues",
+          "snippet": "Israeli political rivals Benjamin Netanyahu and Gadi Eisenkot held talks Sunday on the possibility of forming a national unity government in an effort to break a deadlock following last month’s…",
+          "url": "https://www.nbcnews.com/world/israel/israels-netanyahu-eisenkot-hold-talks-push-unity-government-break-dead-rcna611753",
+          "published_at": "2026-11-29T11:34:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261129-israel-nd-268e93.jpg"
+        },
+        {
+          "id": "4ef17af66276",
+          "outlet_id": "npr",
+          "headline": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+          "snippet": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "published_at": "2026-11-29T11:46:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1965aa282a35",
+          "outlet_id": "timesofisrael",
+          "headline": "Daily Briefing Nov. 29: Did Netanyahu leverage his legal woes to bolster his political brand?",
+          "snippet": "News editor Ben Sales on continued coalition talks following Netanyahu's offer to serve 2nd in a rotating premiership, and what the Bowen Yang controversy shows about anti-Israel rhetoric in the US",
+          "url": "https://www.timesofisrael.com/daily-briefing-nov-29-did-netanyahu-leverage-his-legal-woes-to-bolster-his-political-brand/",
+          "published_at": "2026-11-29T12:03:46Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2d302f099885",
+          "outlet_id": "france24",
+          "headline": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "snippet": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked…",
+          "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "published_at": "2026-11-29T12:27:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/cfabf1aa-ebef-11f1-976c-81bc2b1dcd65/w:1024/p:16x9/2026-11-23T132900Z-496643064-RC2PTOACXLRR-RTRMADP-3-ISRAEL-POLITICS-NETANYAHU.jpg"
+        },
+        {
+          "id": "03cf127fd337",
+          "outlet_id": "france24",
+          "headline": "Israel: Netanyahu-Einsenkot coalition talks have ended",
+          "snippet": "Noga Tarnopolsky is live from Jerusalem.",
+          "url": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
+          "published_at": "2026-11-29T12:30:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/5d3e532e-ebea-11f1-b8fe-f9cf020caef6/w:1024/p:16x9/EN-20261129-123620-124005-CS.jpg"
+        },
+        {
+          "id": "77f0a3ef5e85",
+          "outlet_id": "france24",
+          "headline": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
+          "snippet": "",
+          "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
+          "published_at": "2026-11-29T12:47:31Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f8d5b8611ec4",
+          "outlet_id": "timesofisrael",
+          "headline": "Netanyahu’s unity offer is a sham; Eisenkot must reject it",
+          "snippet": "In statement saying he'd take second turn as PM, incumbent incited wildly against Arab MKs, ignored raging Jewish terrorism. Partnering with him, Eisenkot would break his promises to voters, destroy…",
+          "url": "https://www.timesofisrael.com/netanyahus-unity-offer-is-a-trap-eisenkot-must-reject/",
+          "published_at": "2026-11-29T13:21:21Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6baa6105d932",
+          "outlet_id": "aljazeera",
+          "headline": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+          "snippet": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
+          "published_at": "2026-11-29T13:26:13Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6fee53c709d0",
+          "outlet_id": "nyt",
+          "headline": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "snippet": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "published_at": "2026-11-29T13:33:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "c1825e982749",
+          "outlet_id": "toi",
+          "headline": "No breakthrough in Netanyahu-Eisenkot meeting on Israel govt; further talks unlikely",
+          "snippet": "Israeli Prime Minister Benjamin Netanyahu's efforts to forge a national unity government alongside Gadi Eisenkot have fallen short. Their two-hour discussion ended without a consensus on crucial…",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/no-breakthrough-in-netanyahu-eisenkot-meeting-on-israel-unity-government-further-talks-unlikely/articleshow/136268605.cms",
+          "published_at": "2026-11-29T13:59:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136268871,imgsize-98616.cms"
+        },
+        {
+          "id": "16a7ab8bec53",
+          "outlet_id": "dailymail",
+          "headline": "Benjamin Netanyahu meets rival for power-sharing talks after offering to stand down as Israel's prime minister to stay in government",
+          "snippet": "Elections last month saw neither Benjamin Netanyahu, nor centrist party leader Gadi Eisenkot, win an overall majority.",
+          "url": "https://www.dailymail.com/news/article-16330437/Benjamin-Netanyahu-meet-rival-power-talks-Israels-prime-minister.html",
+          "published_at": "2026-11-29T14:08:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/11/29/09/112790715-0-image-m-14_1795943924623.jpg"
+        },
+        {
+          "id": "7412382dc7d5",
+          "outlet_id": "timesofisrael",
+          "headline": "Netanyahu-Eisenkot unity talks said to collapse, no further meetings planned",
+          "snippet": "Senior Likud officials assail Eisenkot after meeting; Yashar leader also huddles with Naftali Bennett as he looks to finalize a coalition agreement; ultra-Orthodox draft reported as main sticking…",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/",
+          "published_at": "2026-11-29T14:42:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f70f32f17aa8",
+          "outlet_id": "bbc",
+          "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "snippet": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+          "published_at": "2026-11-29T14:47:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+        },
+        {
+          "id": "426656cb06f2",
+          "outlet_id": "examiner",
+          "headline": "Netanyahu and Eisenkot hold unity government talks in hopes of breaking deadlock",
+          "snippet": "Israeli Prime Minister Benjamin Netanyahu and Yashar party leader Gadi Eisenkot held government unity talks in hopes of breaking the deadlock born from the split results of October’s elections…",
+          "url": "https://www.washingtonexaminer.com/news/world/4817076/netanyahu-eisenkot-unity-government-talks/",
+          "published_at": "2026-11-29T14:48:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26314586138425.jpg?w=1024"
+        },
+        {
+          "id": "bf00636e8e26",
+          "outlet_id": "guardian",
+          "headline": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+          "snippet": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+          "published_at": "2026-11-29T14:58:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=460&quality=85&auto=format&fit=max&s=7794e34ac02062fbdd07a50402a29a68"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Netanyahu offered Eisenkot the first turn as prime minister in a rotating unity government, with himself serving second.",
+          "sources": [
+            "12498cc8e870",
+            "e7f99650ab1a",
+            "525c22cbe5b1",
+            "6fee53c709d0",
+            "bf00636e8e26",
+            "16a7ab8bec53",
+            "1965aa282a35",
+            "368414ac756c"
+          ]
+        },
+        {
+          "text": "Netanyahu and Eisenkot met on Sunday to discuss forming a unity government.",
+          "sources": [
+            "5171405bc44f",
+            "4ef17af66276",
+            "2d302f099885",
+            "12498cc8e870",
+            "426656cb06f2",
+            "16a7ab8bec53",
+            "6baa6105d932"
+          ]
+        },
+        {
+          "text": "The October elections left neither side with a majority, producing a deadlock.",
+          "sources": [
+            "6baa6105d932",
+            "16a7ab8bec53",
+            "426656cb06f2",
+            "5171405bc44f"
+          ]
+        },
+        {
+          "text": "The talks ended without a deal or breakthrough.",
+          "sources": [
+            "77f0a3ef5e85",
+            "03cf127fd337",
+            "c1825e982749",
+            "7412382dc7d5",
+            "bf00636e8e26"
+          ]
+        },
+        {
+          "text": "Reports say no further talks are planned or that further talks are unlikely.",
+          "sources": [
+            "f70f32f17aa8",
+            "7412382dc7d5",
+            "c1825e982749"
+          ]
+        },
+        {
+          "text": "Eisenkot had signed coalition deals with The Democrats and Yisrael Beiteinu.",
+          "sources": [
+            "50460ea5fc26",
+            "368414ac756c",
+            "5716b62014d8"
+          ]
+        },
+        {
+          "text": "A joint statement said both sides sought to bridge the substantial differences between them.",
+          "sources": [
+            "4ef17af66276",
+            "f70f32f17aa8"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6fee53c709d0",
+              "quote": "Under Pressure",
+              "field": "headline"
+            },
+            {
+              "article_id": "5716b62014d8",
+              "quote": "At Risk Of Losing Power",
+              "field": "headline"
+            },
+            {
+              "article_id": "bf00636e8e26",
+              "quote": "who is fighting for political survival",
+              "field": "snippet"
+            },
+            {
+              "article_id": "bf00636e8e26",
+              "quote": "appears to reject",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's precarious hold on power as the context for his offer.",
+              "sources": [
+                "6fee53c709d0",
+                "5716b62014d8",
+                "bf00636e8e26"
+              ]
+            },
+            {
+              "text": "Notes Eisenkot's coalition deals with left- and right-wing parties bringing him closer to a majority.",
+              "sources": [
+                "5716b62014d8"
+              ]
+            },
+            {
+              "text": "Reports Eisenkot appearing to reject the unity push.",
+              "sources": [
+                "bf00636e8e26"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "12498cc8e870",
+              "quote": "offering to temporarily relinquish power in a unity government",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4ef17af66276",
+              "quote": "both sides seeking to bridge the substantial differences between them",
+              "field": "snippet"
+            },
+            {
+              "article_id": "77f0a3ef5e85",
+              "quote": "leaves door open for Likud to join govt",
+              "field": "headline"
+            },
+            {
+              "article_id": "f70f32f17aa8",
+              "quote": "no more talks planned, reports say",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the meeting itself and the parties' joint statement on substantial differences.",
+              "sources": [
+                "4ef17af66276",
+                "f70f32f17aa8",
+                "2d302f099885"
+              ]
+            },
+            {
+              "text": "Reports the talks ending without a deal while Eisenkot leaves the door open for Likud to join a government.",
+              "sources": [
+                "77f0a3ef5e85",
+                "03cf127fd337"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "525c22cbe5b1",
+              "quote": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+              "field": "headline"
+            },
+            {
+              "article_id": "525c22cbe5b1",
+              "quote": "as the Likud leader fights for power amid coalition talks",
+              "field": "snippet"
+            },
+            {
+              "article_id": "16a7ab8bec53",
+              "quote": "after offering to stand down as Israel's prime minister to stay in government",
+              "field": "headline"
+            },
+            {
+              "article_id": "426656cb06f2",
+              "quote": "in hopes of breaking deadlock",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's offer to step aside temporarily as prime minister.",
+              "sources": [
+                "525c22cbe5b1",
+                "16a7ab8bec53"
+              ]
+            },
+            {
+              "text": "Frames the talks as an effort to break the post-election deadlock.",
+              "sources": [
+                "426656cb06f2",
+                "16a7ab8bec53"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the talks ended without a deal.",
+          "sources": [
+            "77f0a3ef5e85",
+            "03cf127fd337",
+            "f70f32f17aa8",
+            "bf00636e8e26"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Eisenkot's coalition deals with The Democrats and Yisrael Beiteinu.",
+          "sources": [
+            "5716b62014d8"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Eisenkot's coalition deals with The Democrats and Yisrael Beiteinu.",
+          "sources": [
+            "5716b62014d8"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A Times of Israel opinion piece calls Netanyahu's unity offer a sham and says Eisenkot must reject it.",
+          "sources": [
+            "f8d5b8611ec4"
+          ]
+        },
+        {
+          "text": "A Times of Israel briefing by its news editor asks whether Netanyahu leveraged his legal woes to bolster his political brand.",
+          "sources": [
+            "1965aa282a35"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6fee53c709d0",
+              "quote": "Under Pressure",
+              "field": "headline"
+            },
+            {
+              "article_id": "12498cc8e870",
+              "quote": "offering to temporarily relinquish power in a unity government",
+              "field": "snippet"
+            },
+            {
+              "article_id": "77f0a3ef5e85",
+              "quote": "ends Netanyahu talks without deal",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's rotation offer and the pressure on him.",
+              "sources": [
+                "6fee53c709d0",
+                "525c22cbe5b1",
+                "12498cc8e870",
+                "5716b62014d8"
+              ]
+            },
+            {
+              "text": "Reports the meeting and its end without a deal.",
+              "sources": [
+                "77f0a3ef5e85",
+                "f70f32f17aa8",
+                "bf00636e8e26"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "50460ea5fc26",
+              "quote": "makes long-shot unity appeal",
+              "field": "headline"
+            },
+            {
+              "article_id": "368414ac756c",
+              "quote": "far short of the 61 needed",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7412382dc7d5",
+              "quote": "unity talks said to collapse, no further meetings planned",
+              "field": "headline"
+            },
+            {
+              "article_id": "f8d5b8611ec4",
+              "quote": "Netanyahu’s unity offer is a sham",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Details coalition arithmetic, noting Eisenkot's partners total 36 lawmakers against the 61 needed.",
+              "sources": [
+                "368414ac756c"
+              ]
+            },
+            {
+              "text": "Reports Eisenkot saying he would assess within 24 hours whether Netanyahu was serious.",
+              "sources": [
+                "fc9101dbf1f7"
+              ]
+            },
+            {
+              "text": "Reports Likud officials criticising Eisenkot after the meeting, his talks with Naftali Bennett, and the ultra-Orthodox draft as a sticking point.",
+              "sources": [
+                "7412382dc7d5"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israeli Prime Minister Benjamin Netanyahu offered rival Gadi Eisenkot the first turn as prime minister in a rotating unity government. The two held talks on Sunday after October elections left neither side with a majority. The talks ended without a deal, and reports say no further meetings are planned.",
+        "sources": [
+          "e7f99650ab1a",
+          "6fee53c709d0",
+          "12498cc8e870",
+          "5171405bc44f",
+          "6baa6105d932",
+          "77f0a3ef5e85",
+          "f70f32f17aa8",
+          "7412382dc7d5",
+          "c1825e982749"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Netanyahu's rotation offer and the Sunday talks with Eisenkot, which ended without a deal. Left outlets stress pressure on Netanyahu, right outlets his offer to step aside without reporting the outcome, centre outlets the talks' end. East-bloc coverage adds coalition arithmetic and an opinion piece calling the offer a sham.",
+        "sources": [
+          "6fee53c709d0",
+          "525c22cbe5b1",
+          "16a7ab8bec53",
+          "77f0a3ef5e85",
+          "f70f32f17aa8",
+          "368414ac756c",
+          "f8d5b8611ec4",
+          "c1825e982749"
+        ]
+      },
+      "validation": {
+        "kept": 45,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "1846d43d716f",
+      "title": "Spain holds snap general election as far right eyes gains",
+      "rank": 2,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 4,
+          "right": 2
+        },
+        "bloc": {
+          "west": 9,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "61ee7d4d56b3",
+          "outlet_id": "nyt",
+          "headline": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+          "snippet": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+          "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+          "published_at": "2026-11-28T05:01:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "8185851ef12d",
+          "outlet_id": "dw",
+          "headline": "As Spain votes, what could change for Europe?",
+          "snippet": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
+          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-11-28T11:24:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "acec264c14c4",
+          "outlet_id": "thehindu",
+          "headline": "Spain heads to polls with far right in sight of power",
+          "snippet": "Voting opens at 9 a.m. (0800 GMT) and closes at 8 p.m. (1900 GMT), when polls taken in the final week of the campaign ‌will be released; the first results are expected around an hour later",
+          "url": "https://www.thehindu.com/news/international/spain-heads-to-polls-with-far-right-in-sight-of-power/article71756792.ece",
+          "published_at": "2026-11-29T02:37:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9ipktf/article71756812.ece/alternates/LANDSCAPE_1200/2026-11-27T191208Z_1725009852_RC2JWOA2ZBK5_RTRMADP_3_SPAIN-ELECTION-SOCIALISTS.JPG"
+        },
+        {
+          "id": "42bbfb98e07d",
+          "outlet_id": "huffpost",
+          "headline": "Spain Heads To Polls With Far Right In Sight Of Power",
+          "snippet": "A possible defeat for Socialist Prime Minister Pedro Sanchez would reflect a broader rise of the far right across Europe amid concerns over immigration.",
+          "url": "https://www.huffpost.com/entry/spain-election_n_6b0b9d5de4b094408824ef7d",
+          "published_at": "2026-11-29T03:40:55Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c01c9214e841",
+          "outlet_id": "france24",
+          "headline": "🔴 Polls open in election that could see Spain's far right enter government",
+          "snippet": "",
+          "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+          "published_at": "2026-11-29T08:16:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e14eabd8a638",
+          "outlet_id": "bbc",
+          "headline": "Why Spain's election is so important",
+          "snippet": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+          "published_at": "2026-11-29T08:41:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "b73aec6d50ca",
+          "outlet_id": "nyt",
+          "headline": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+          "snippet": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+          "published_at": "2026-11-29T08:49:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "fc6a4a8e9d18",
+          "outlet_id": "timesofisrael",
+          "headline": "Spain votes in election gripped by housing concerns, potential rise of far right",
+          "snippet": "PM Sanchez, a vocal Israel critic, warns opponent would take country backwards; opposition may form coalition with Vox, marking first return to power for far right since 1975",
+          "url": "https://www.timesofisrael.com/spain-votes-in-election-gripped-by-housing-concerns-potential-rise-of-far-right/",
+          "published_at": "2026-11-29T08:58:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "13e3c8ad16ee",
+          "outlet_id": "japantimes",
+          "headline": "Spain kicks off a year of EU elections with far right advancing",
+          "snippet": "In Madrid, polls show the conservative People's Party is on track to oust the Socialist government of Pedro Sanchez.",
+          "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+          "published_at": "2026-11-29T09:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/29/thumbs/400x400/576550.jpg"
+        },
+        {
+          "id": "d268505dfb48",
+          "outlet_id": "npr",
+          "headline": "Spaniards vote in contentious election that could see far-right gains",
+          "snippet": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "published_at": "2026-11-29T09:38:16Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "677f2125ea0b",
+          "outlet_id": "aljazeera",
+          "headline": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
+          "snippet": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election",
+          "published_at": "2026-11-29T09:40:55Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0bd20a2a701e",
+          "outlet_id": "thehindu",
+          "headline": "Spain vote in an election dominated by housing issues and potential far-right gains",
+          "snippet": "The election is widely seen as a referendum on incumbent Prime Minister Pedro Sanchez",
+          "url": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
+          "published_at": "2026-11-29T10:13:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/3pddzm/article71757312.ece/alternates/LANDSCAPE_1200/2026-11-29T091602Z_1692081982_RC2KXOAJ52FD_RTRMADP_3_SPAIN-ELECTION.JPG"
+        },
+        {
+          "id": "3fee9dd88c44",
+          "outlet_id": "nyt",
+          "headline": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "snippet": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "published_at": "2026-11-29T10:30:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-wtk-1-cmfz/29int-spain-election-wtk-1-cmfz-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "18a359ee6924",
+          "outlet_id": "guardian",
+          "headline": "Spain voting in election that could put far right in power for first time since Franco",
+          "snippet": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+          "published_at": "2026-11-29T10:34:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=460&quality=85&auto=format&fit=max&s=c3c96aa86830593b0294a6fa435c7929"
+        },
+        {
+          "id": "10b9411e1518",
+          "outlet_id": "fox",
+          "headline": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+          "snippet": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark.",
+          "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+          "published_at": "2026-11-29T11:11:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/spanish-pm-sanchez.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "767ed30e42f9",
+          "outlet_id": "aljazeera",
+          "headline": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "snippet": "Spanish Prime Minister Pedro Sanches has cast his vote at a polling station in Madrid.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election",
+          "published_at": "2026-11-29T12:15:03Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "dc8a3cfbd0d3",
+          "outlet_id": "france24",
+          "headline": "Spain votes in snap election: PM Sanchez fights to stay in power",
+          "snippet": "Antonia Kerringan is live from Madrid.",
+          "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
+          "published_at": "2026-11-29T12:21:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e400c560-ebe8-11f1-8183-77d069279b82/w:1024/p:16x9/EN-20261129-100758-101212-CS.jpg"
+        },
+        {
+          "id": "54979368c0f5",
+          "outlet_id": "france24",
+          "headline": "Spain's PM Pedro Sanchez urges voter surge as right eyes power",
+          "snippet": "Sarah Morris, our correspondent in Madrid, has more.",
+          "url": "https://www.france24.com/en/spain-s-sanchez-urges-voter-surge-as-right-eyes-power",
+          "published_at": "2026-11-29T14:02:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/6f2a1084-ebf7-11f1-8408-174dac1c1bf0/w:1024/p:16x9/EN-20261129-140045-140504-CS.jpg"
+        },
+        {
+          "id": "2749fc5815f6",
+          "outlet_id": "france24",
+          "headline": "Spanish election dominated by housing issues and potential far-right gains",
+          "snippet": "Javier Martínez Cantó, political scientist working on comparative political institutions at the Institute of Public Goods and Policies in Madrid, is our guest.",
+          "url": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "published_at": "2026-11-29T14:10:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/03855906-ebf7-11f1-be06-81bc2b1dcd65/w:1024/p:16x9/EN-20261129-130522-131450-CS.jpg"
+        },
+        {
+          "id": "2be4cd8672e4",
+          "outlet_id": "france24",
+          "headline": "Spanish election dominated by concerns over housing affordability",
+          "snippet": "Millions of Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain’s…",
+          "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+          "published_at": "2026-11-29T14:20:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/65f13814-ebff-11f1-b76b-174dac1c1bf0/w:1024/p:16x9/EN-20261129-150128-150333-CS.jpg"
+        },
+        {
+          "id": "ae438137b42f",
+          "outlet_id": "dailymail",
+          "headline": "Millions of Spaniards go to the polls in election that could thrust far-right into power for first time since Franco as voters have their say on Socialist PM Pedro Sanchez",
+          "snippet": "Voters are deciding the fate of Socialist Prime Minister Pedro Sanchez, who is battling opinion polls predicting a victory for the country's conservatives.",
+          "url": "https://www.dailymail.com/news/article-16330467/Millions-Spaniards-polls-election-thrust-far-right-power-time-Franco-voters-say-Socialist-PM-Pedro-Sanchez.html",
+          "published_at": "2026-11-29T14:45:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/11/29/09/112790923-0-image-a-7_1795946094488.jpg"
+        },
+        {
+          "id": "343759b5bdf7",
+          "outlet_id": "aljazeera",
+          "headline": "Spanish far-right leader tells people to ‘vote without fear’",
+          "snippet": "The leader of Spain’s rising far-right Vox Party Santiago Abascal says he hopes voters head to the polls with ‘courage'.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without",
+          "published_at": "2026-11-29T14:57:25Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Spain is holding a national election on Sunday.",
+          "sources": [
+            "61ee7d4d56b3",
+            "8185851ef12d",
+            "b73aec6d50ca",
+            "3fee9dd88c44",
+            "2be4cd8672e4",
+            "acec264c14c4",
+            "677f2125ea0b",
+            "767ed30e42f9"
+          ]
+        },
+        {
+          "text": "The election could bring far-right gains or put the far right into government.",
+          "sources": [
+            "42bbfb98e07d",
+            "c01c9214e841",
+            "e14eabd8a638",
+            "d268505dfb48",
+            "3fee9dd88c44",
+            "18a359ee6924",
+            "2749fc5815f6",
+            "2be4cd8672e4",
+            "ae438137b42f",
+            "acec264c14c4",
+            "fc6a4a8e9d18",
+            "13e3c8ad16ee",
+            "677f2125ea0b",
+            "0bd20a2a701e"
+          ]
+        },
+        {
+          "text": "Prime Minister Pedro Sánchez risks losing power.",
+          "sources": [
+            "61ee7d4d56b3",
+            "8185851ef12d",
+            "42bbfb98e07d",
+            "d268505dfb48",
+            "dc8a3cfbd0d3",
+            "18a359ee6924",
+            "10b9411e1518",
+            "ae438137b42f",
+            "13e3c8ad16ee"
+          ]
+        },
+        {
+          "text": "Polls favour the conservatives, led by the People's Party.",
+          "sources": [
+            "b73aec6d50ca",
+            "10b9411e1518",
+            "ae438137b42f",
+            "13e3c8ad16ee"
+          ]
+        },
+        {
+          "text": "A far-right role in government would be the first since Franco or 1975.",
+          "sources": [
+            "18a359ee6924",
+            "ae438137b42f",
+            "fc6a4a8e9d18",
+            "2be4cd8672e4"
+          ]
+        },
+        {
+          "text": "Housing concerns dominate the election.",
+          "sources": [
+            "2749fc5815f6",
+            "2be4cd8672e4",
+            "fc6a4a8e9d18",
+            "0bd20a2a701e"
+          ]
+        },
+        {
+          "text": "Sánchez has been in power for eight years.",
+          "sources": [
+            "3fee9dd88c44",
+            "10b9411e1518"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "61ee7d4d56b3",
+              "quote": "a Left-Wing Hero Abroad",
+              "field": "headline"
+            },
+            {
+              "article_id": "42bbfb98e07d",
+              "quote": "a broader rise of the far right across Europe",
+              "field": "snippet"
+            },
+            {
+              "article_id": "18a359ee6924",
+              "quote": "Socialist PM Pedro Sánchez’s high-stakes gamble",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents Sánchez as a left-wing figure admired abroad and a critic of President Trump.",
+              "sources": [
+                "61ee7d4d56b3"
+              ]
+            },
+            {
+              "text": "Places a possible Sánchez defeat within a wider European far-right rise amid immigration concerns.",
+              "sources": [
+                "42bbfb98e07d"
+              ]
+            },
+            {
+              "text": "Profiles opposition leader Alberto Núñez Feijóo as a mainstream conservative and favourite to lead.",
+              "sources": [
+                "b73aec6d50ca"
+              ]
+            },
+            {
+              "text": "Describes the snap election as Sánchez's high-stakes gamble.",
+              "sources": [
+                "18a359ee6924"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8185851ef12d",
+              "quote": "what could change for Europe?",
+              "field": "headline"
+            },
+            {
+              "article_id": "d268505dfb48",
+              "quote": "fighting for his political survival",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2be4cd8672e4",
+              "quote": "concerns over housing affordability",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Looks at how a shift to the right could affect Spain's approach to migration, defence and the war in Gaza.",
+              "sources": [
+                "8185851ef12d"
+              ]
+            },
+            {
+              "text": "Leads with Sánchez fighting to stay in power and urging a voter surge.",
+              "sources": [
+                "d268505dfb48",
+                "dc8a3cfbd0d3",
+                "54979368c0f5"
+              ]
+            },
+            {
+              "text": "Foregrounds housing affordability as the dominant issue.",
+              "sources": [
+                "2749fc5815f6",
+                "2be4cd8672e4"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "10b9411e1518",
+              "quote": "nearing the 176-seat majority mark",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ae438137b42f",
+              "quote": "battling opinion polls predicting a victory for the country's conservatives",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the right's prospects of ending Sánchez's eight years of Socialist rule.",
+              "sources": [
+                "10b9411e1518"
+              ]
+            },
+            {
+              "text": "Cites polls showing the People's Party and Vox near a 176-seat majority.",
+              "sources": [
+                "10b9411e1518"
+              ]
+            },
+            {
+              "text": "Frames the vote as voters deciding Sánchez's fate.",
+              "sources": [
+                "ae438137b42f"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention housing as an election issue.",
+          "sources": [
+            "2749fc5815f6",
+            "2be4cd8672e4"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention housing as an election issue.",
+          "sources": [
+            "2749fc5815f6",
+            "2be4cd8672e4"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "e14eabd8a638",
+              "quote": "Why Spain's election is so important",
+              "field": "headline"
+            },
+            {
+              "article_id": "3fee9dd88c44",
+              "quote": "Spain’s Far Right Could Break Through",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on Sánchez's political survival and a possible right-wing government.",
+              "sources": [
+                "61ee7d4d56b3",
+                "d268505dfb48",
+                "18a359ee6924",
+                "10b9411e1518",
+                "ae438137b42f"
+              ]
+            },
+            {
+              "text": "Considers effects on Europe, including migration, defence and Gaza.",
+              "sources": [
+                "8185851ef12d",
+                "42bbfb98e07d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "fc6a4a8e9d18",
+              "quote": "PM Sanchez, a vocal Israel critic",
+              "field": "snippet"
+            },
+            {
+              "article_id": "343759b5bdf7",
+              "quote": "vote without fear",
+              "field": "headline"
+            },
+            {
+              "article_id": "0bd20a2a701e",
+              "quote": "a referendum on incumbent Prime Minister Pedro Sanchez",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Vox leader Santiago Abascal urging people to vote with courage.",
+              "sources": [
+                "343759b5bdf7"
+              ]
+            },
+            {
+              "text": "Notes Sánchez as an Israel critic warning his opponent would take the country backwards.",
+              "sources": [
+                "fc6a4a8e9d18"
+              ]
+            },
+            {
+              "text": "Frames Spain's vote as opening a year of EU elections and a referendum on Sánchez.",
+              "sources": [
+                "13e3c8ad16ee",
+                "0bd20a2a701e"
+              ]
+            },
+            {
+              "text": "Covers voting logistics, including polling hours and Sánchez casting his vote in Madrid.",
+              "sources": [
+                "acec264c14c4",
+                "767ed30e42f9"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Spaniards voted on Sunday in a snap general election in which Socialist Prime Minister Pedro Sánchez faces a right-wing challenge. Polls favour the conservative People's Party, and the far-right Vox could enter government for the first time since Franco.",
+        "sources": [
+          "18a359ee6924",
+          "ae438137b42f",
+          "13e3c8ad16ee",
+          "b73aec6d50ca",
+          "10b9411e1518",
+          "fc6a4a8e9d18",
+          "767ed30e42f9",
+          "2be4cd8672e4",
+          "d268505dfb48"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report a Sunday election in which Sánchez may lose and the far right could gain power. Left outlets stress Sánchez's profile and European far-right trends, centre outlets housing and EU effects, right outlets the right's path to a majority; East outlets add Vox's appeal and Sánchez's Israel stance. No claims are contested.",
+        "sources": [
+          "61ee7d4d56b3",
+          "42bbfb98e07d",
+          "8185851ef12d",
+          "2be4cd8672e4",
+          "10b9411e1518",
+          "343759b5bdf7",
+          "fc6a4a8e9d18",
+          "13e3c8ad16ee"
+        ]
+      },
+      "validation": {
+        "kept": 40,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "1922c885ec17",
+      "title": "Explosion near school in Afghanistan's Kunar province kills 10, injures over 100",
+      "rank": 3,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "5a9e2a246863",
+          "outlet_id": "cgtn",
+          "headline": "Explosion near school kills 10, injures over 110 in east Afghanistan",
+          "snippet": "At least 10 people were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar Province on Saturday, the Ministry of Interior Affairs announced.",
+          "url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/p.html",
+          "published_at": "2026-11-28T09:08:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-11-28/news-1SrowCkvlpm/img/c3251bff57644f0aa1850823c7fd3c8b/c3251bff57644f0aa1850823c7fd3c8b-750.png"
+        },
+        {
+          "id": "bd7647932833",
+          "outlet_id": "mirror",
+          "headline": "Blast rips through school killing at least 10 with dozens injured",
+          "snippet": "Nearly 100 people have been left injured and at least ten dead after an explosion near a school in eastern Afghanistan",
+          "url": "https://www.mirror.co.uk/news/world-news/blast-rips-through-school-killing-37924799",
+          "published_at": "2026-11-28T11:00:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37924802.ece/ALTERNATES/s615/0_Afghanistan-Kunar-Asadabad-School-Explosion-28-Nov-2026.jpg"
+        },
+        {
+          "id": "0dd1fd6b94a5",
+          "outlet_id": "bbc",
+          "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "snippet": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
+          "published_at": "2026-11-28T14:10:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
+        },
+        {
+          "id": "3b4b5c4d906e",
+          "outlet_id": "fox",
+          "headline": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+          "snippet": "The Taliban Interior Ministry says a school explosion in Kunar province killed 10 and injured 110, and showed children being rushed to hospitals.",
+          "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+          "published_at": "2026-11-28T15:25:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/kunar_blast.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "3e6954c43207",
+          "outlet_id": "guardian",
+          "headline": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "snippet": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan province of Kunar…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "published_at": "2026-11-28T20:40:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=c2cf9095842c3ffc9c675d37c57a3113"
+        },
+        {
+          "id": "1e3d8133c320",
+          "outlet_id": "thehindu",
+          "headline": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+          "snippet": "Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies, Kunar Culture and Information Director said",
+          "url": "https://www.thehindu.com/news/international/several-students-reportedly-killed-wounded-in-explosion-at-a-middle-school-in-eastern-afghanistan/article71753929.ece",
+          "published_at": "2026-11-28T22:08:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/b6wm6a/article71755720.ece/alternates/LANDSCAPE_1200/Afghanistan_School_Explosion_46386.jpg"
+        },
+        {
+          "id": "31cdc4a91f74",
+          "outlet_id": "koreaherald",
+          "headline": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
+          "snippet": "KABUL, Afghanistan (AP) — An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials…",
+          "url": "https://www.koreaherald.com/article/10952812",
+          "published_at": "2026-11-29T03:08:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261128.PAF20261128231601009_T1.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "At least 10 people were killed in an explosion at or near a school.",
+          "sources": [
+            "5a9e2a246863",
+            "bd7647932833",
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e",
+            "3e6954c43207",
+            "1e3d8133c320",
+            "31cdc4a91f74"
+          ]
+        },
+        {
+          "text": "More than 100 people were injured, with several outlets giving a figure of 110 or over 110.",
+          "sources": [
+            "5a9e2a246863",
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e",
+            "3e6954c43207",
+            "1e3d8133c320",
+            "31cdc4a91f74"
+          ]
+        },
+        {
+          "text": "The blast took place in Kunar province in eastern Afghanistan.",
+          "sources": [
+            "5a9e2a246863",
+            "3b4b5c4d906e",
+            "3e6954c43207",
+            "1e3d8133c320",
+            "31cdc4a91f74"
+          ]
+        },
+        {
+          "text": "Officials attributed the blast to negligence or carelessness at a nearby depot storing explosives.",
+          "sources": [
+            "0dd1fd6b94a5",
+            "3e6954c43207",
+            "1e3d8133c320"
+          ]
+        },
+        {
+          "text": "Most of the victims were children or students.",
+          "sources": [
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e",
+            "3e6954c43207",
+            "31cdc4a91f74"
+          ]
+        },
+        {
+          "text": "The Interior Ministry provided the casualty figures or the explanation of the cause.",
+          "sources": [
+            "5a9e2a246863",
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "bd7647932833",
+              "quote": "Blast rips through school killing at least 10 with dozens injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "3e6954c43207",
+              "quote": "Most victims children after blast outside Asadabad",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3e6954c43207",
+              "quote": "local official blames on negligence at nearby mining depot",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the force of the blast and the toll.",
+              "sources": [
+                "bd7647932833"
+              ]
+            },
+            {
+              "text": "Emphasises that most victims were children and attributes the cause to a local official blaming a mining depot.",
+              "sources": [
+                "3e6954c43207"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "0dd1fd6b94a5",
+              "quote": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "field": "headline"
+            },
+            {
+              "article_id": "0dd1fd6b94a5",
+              "quote": "the blast was caused by carelessness at an explosives depot nearby",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the dead as students and leads with the interior ministry spokesman's explanation of carelessness at an explosives depot.",
+              "sources": [
+                "0dd1fd6b94a5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3b4b5c4d906e",
+              "quote": "children rushed to hospital",
+              "field": "headline"
+            },
+            {
+              "article_id": "3b4b5c4d906e",
+              "quote": "The Taliban Interior Ministry says",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises children being rushed to hospitals and attributes the figures to the Taliban Interior Ministry by name.",
+              "sources": [
+                "3b4b5c4d906e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "The right-leaning coverage does not mention the attribution of the blast to negligence at a nearby explosives or mining depot.",
+          "sources": [
+            "0dd1fd6b94a5",
+            "3e6954c43207"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "The left-leaning coverage does not mention the Interior Ministry as the source of the figures or explanation.",
+          "sources": [
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "The centre coverage does not name Kunar province as the location.",
+          "sources": [
+            "3b4b5c4d906e",
+            "3e6954c43207"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The number injured was nearly 100, rather than more than 100 or 110.",
+          "asserted_by": [
+            "bd7647932833"
+          ],
+          "disputed_by": [
+            "5a9e2a246863",
+            "0dd1fd6b94a5",
+            "3b4b5c4d906e",
+            "3e6954c43207",
+            "1e3d8133c320",
+            "31cdc4a91f74"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "bd7647932833",
+              "quote": "Blast rips through school",
+              "field": "headline"
+            },
+            {
+              "article_id": "3b4b5c4d906e",
+              "quote": "children rushed to hospital",
+              "field": "headline"
+            },
+            {
+              "article_id": "0dd1fd6b94a5",
+              "quote": "caused by carelessness at an explosives depot nearby",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds child victims and, in one case, names the Taliban Interior Ministry as the source.",
+              "sources": [
+                "3b4b5c4d906e",
+                "3e6954c43207",
+                "0dd1fd6b94a5"
+              ]
+            },
+            {
+              "text": "Reports the official explanation of negligence at a nearby depot.",
+              "sources": [
+                "0dd1fd6b94a5",
+                "3e6954c43207"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5a9e2a246863",
+              "quote": "the Ministry of Interior Affairs announced",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1e3d8133c320",
+              "quote": "negligence at the depot storing explosives belonging to mining companies",
+              "field": "snippet"
+            },
+            {
+              "article_id": "31cdc4a91f74",
+              "quote": "most of them children",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes casualty figures to the Ministry of Interior Affairs.",
+              "sources": [
+                "5a9e2a246863"
+              ]
+            },
+            {
+              "text": "Reports the cause as negligence at a depot of explosives belonging to mining companies, citing a Kunar official.",
+              "sources": [
+                "1e3d8133c320"
+              ]
+            },
+            {
+              "text": "Notes that most victims were children.",
+              "sources": [
+                "31cdc4a91f74"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "An explosion near a school in Afghanistan's eastern Kunar province on Saturday killed at least 10 people and injured more than 100, most of them children. Officials attributed the blast to negligence at a nearby depot storing explosives.",
+        "sources": [
+          "5a9e2a246863",
+          "bd7647932833",
+          "0dd1fd6b94a5",
+          "3b4b5c4d906e",
+          "3e6954c43207",
+          "1e3d8133c320",
+          "31cdc4a91f74"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report at least 10 dead and a large number injured at a school in eastern Afghanistan, with several citing official blame on negligence at a nearby explosives depot. Framing differs mainly in emphasis on children and on naming the Taliban ministry. The one discrepancy is the injured count: nearly 100 in one report versus over 100 or 110 elsewhere.",
+        "sources": [
+          "5a9e2a246863",
+          "bd7647932833",
+          "0dd1fd6b94a5",
+          "3b4b5c4d906e",
+          "3e6954c43207",
+          "1e3d8133c320",
+          "31cdc4a91f74"
+        ]
+      },
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "b940e683d383",
+      "title": "Israeli strike on Gaza clinic kills two MSF staff",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "fcee1f2781b2",
+          "outlet_id": "bbc",
+          "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "snippet": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+          "published_at": "2026-11-28T10:34:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "9950355b4e00",
+          "outlet_id": "thehindu",
+          "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+          "snippet": "MSF said the two men, who worked as security guards at a clinic, were killed in “a direct hit”, while the Israeli army called them Hamas “terrorists”",
+          "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+          "published_at": "2026-11-28T11:41:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/i3yq47/article71754316.ece/alternates/LANDSCAPE_1200/APTOPIX_Israel_Palestinians_Gaza_73746.jpg"
+        },
+        {
+          "id": "28c122da7a4f",
+          "outlet_id": "guardian",
+          "headline": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+          "snippet": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+          "published_at": "2026-11-28T12:14:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=17414e117406c6076badbe58dacef6b7"
+        },
+        {
+          "id": "4e682a1c97ca",
+          "outlet_id": "mirror",
+          "headline": "Two MSF staff killed in 'direct' Israeli strike on Gaza medical clinic",
+          "snippet": "Medical charity MSF accused the Israeli military of killing two workers in a 'direct hit' on a Gaza clinic - the organisation said the number of workers killed in the occupied territory has risen to…",
+          "url": "https://www.mirror.co.uk/news/world-news/msf-gaza-palestine-israel-strike-37924956",
+          "published_at": "2026-11-28T14:08:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37925040.ece/ALTERNATES/s615/0_Two-MSF-Workers-Killed-In-Israeli-Strike.jpg"
+        },
+        {
+          "id": "4116fccd7256",
+          "outlet_id": "nyt",
+          "headline": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "snippet": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "published_at": "2026-11-28T17:58:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "37f1aac4b07d",
+          "outlet_id": "timesofisrael",
+          "headline": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders",
+          "snippet": "Guterres says he 'stands in solidarity' with medical organization after Gaza City strike that Israel said hit terror operatives employed as watchmen",
+          "url": "https://www.timesofisrael.com/un-chief-pans-idf-killing-of-2-alleged-terrorists-who-worked-for-doctors-without-borders/",
+          "published_at": "2026-11-29T06:52:31Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "791ed4d869ba",
+          "outlet_id": "france24",
+          "headline": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+          "snippet": "Isabelle Defourny, President of MSF France, is live from Paris.",
+          "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+          "published_at": "2026-11-29T11:54:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/2df31b12-ebeb-11f1-8167-77d069279b82/w:1024/p:16x9/EN-20261128-210153-211404-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Two MSF staff were killed by Israeli military action in Gaza.",
+          "sources": [
+            "fcee1f2781b2",
+            "9950355b4e00",
+            "28c122da7a4f",
+            "4e682a1c97ca",
+            "4116fccd7256",
+            "37f1aac4b07d",
+            "791ed4d869ba"
+          ]
+        },
+        {
+          "text": "The strike hit a clinic or medical facility.",
+          "sources": [
+            "fcee1f2781b2",
+            "9950355b4e00",
+            "28c122da7a4f",
+            "4e682a1c97ca",
+            "4116fccd7256"
+          ]
+        },
+        {
+          "text": "Israel said those killed were Hamas members, operatives or terrorists.",
+          "sources": [
+            "fcee1f2781b2",
+            "9950355b4e00",
+            "28c122da7a4f",
+            "4116fccd7256",
+            "37f1aac4b07d"
+          ]
+        },
+        {
+          "text": "The two killed worked as security guards or watchmen.",
+          "sources": [
+            "9950355b4e00",
+            "28c122da7a4f",
+            "4116fccd7256",
+            "37f1aac4b07d"
+          ]
+        },
+        {
+          "text": "The World Health Organization or its head condemned the attack.",
+          "sources": [
+            "fcee1f2781b2",
+            "28c122da7a4f"
+          ]
+        },
+        {
+          "text": "MSF described the strike as a direct hit.",
+          "sources": [
+            "9950355b4e00",
+            "4e682a1c97ca"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4e682a1c97ca",
+              "quote": "Two MSF staff killed in 'direct' Israeli strike on Gaza medical clinic",
+              "field": "headline"
+            },
+            {
+              "article_id": "28c122da7a4f",
+              "quote": "MSF and head of WHO denounce attack on Gaza City clinic",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4116fccd7256",
+              "quote": "The aid group condemned the attack on a medical facility",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with MSF's condemnation and its account of a direct hit on the clinic.",
+              "sources": [
+                "28c122da7a4f",
+                "4e682a1c97ca",
+                "4116fccd7256"
+              ]
+            },
+            {
+              "text": "Presents Israel's description of the guards as Hamas members as Israel's claim.",
+              "sources": [
+                "28c122da7a4f",
+                "4116fccd7256"
+              ]
+            },
+            {
+              "text": "Notes MSF's statement that the number of its workers killed in the territory has risen.",
+              "sources": [
+                "4e682a1c97ca"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "fcee1f2781b2",
+              "quote": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "field": "headline"
+            },
+            {
+              "article_id": "791ed4d869ba",
+              "quote": "MSF demands accountability",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the deaths to MSF and quotes the Israeli military saying it targeted \"Hamas terrorists\", alongside WHO condemnation.",
+              "sources": [
+                "fcee1f2781b2"
+              ]
+            },
+            {
+              "text": "Emphasises MSF's demand for accountability, with MSF France's president interviewed live.",
+              "sources": [
+                "791ed4d869ba"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the two killed worked as security guards.",
+          "sources": [
+            "28c122da7a4f",
+            "4116fccd7256"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention MSF's description of the strike as a direct hit.",
+          "sources": [
+            "4e682a1c97ca"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention MSF's demand for accountability.",
+          "sources": [
+            "791ed4d869ba"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "fcee1f2781b2",
+              "quote": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "field": "headline"
+            },
+            {
+              "article_id": "4e682a1c97ca",
+              "quote": "Two MSF staff killed in 'direct' Israeli strike on Gaza medical clinic",
+              "field": "headline"
+            },
+            {
+              "article_id": "791ed4d869ba",
+              "quote": "MSF demands accountability",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with MSF's account of the deaths and condemnation by MSF and the WHO.",
+              "sources": [
+                "fcee1f2781b2",
+                "28c122da7a4f",
+                "4e682a1c97ca",
+                "4116fccd7256"
+              ]
+            },
+            {
+              "text": "Reports MSF's call for accountability.",
+              "sources": [
+                "791ed4d869ba"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "37f1aac4b07d",
+              "quote": "UN chief pans IDF killing of 2 alleged terrorists who worked for Doctors Without Borders",
+              "field": "headline"
+            },
+            {
+              "article_id": "9950355b4e00",
+              "quote": "were killed in “a direct hit”",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The Times of Israel leads with UN chief Guterres's criticism and describes the dead as alleged terrorists employed as watchmen.",
+              "sources": [
+                "37f1aac4b07d"
+              ]
+            },
+            {
+              "text": "The Hindu sets MSF's direct-hit account beside the Israeli army calling the guards Hamas terrorists.",
+              "sources": [
+                "9950355b4e00"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "An Israeli strike on a Médecins Sans Frontières (MSF) clinic in Gaza City killed two MSF staff who worked as security guards. Israel said the strike targeted Hamas members, while MSF, the head of the WHO and UN chief Guterres condemned or criticised it.",
+        "sources": [
+          "fcee1f2781b2",
+          "9950355b4e00",
+          "28c122da7a4f",
+          "4e682a1c97ca",
+          "4116fccd7256",
+          "37f1aac4b07d",
+          "791ed4d869ba"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that an Israeli strike killed two MSF staff, and most carry Israel's statement that they were Hamas members. Left outlets lead with MSF's condemnation and direct-hit account; centre outlets cite Israel, the WHO and MSF's call for accountability. The Times of Israel leads with the UN chief's criticism and calls the dead alleged terrorists.",
+        "sources": [
+          "fcee1f2781b2",
+          "9950355b4e00",
+          "28c122da7a4f",
+          "4e682a1c97ca",
+          "4116fccd7256",
+          "37f1aac4b07d",
+          "791ed4d869ba"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ca37fbaa0dff",
+      "title": "Pakistan sends troops to Saudi Arabia amid Houthi attacks",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "545d5f31c278",
+          "outlet_id": "thenational",
+          "headline": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+          "snippet": "Pakistan has sent troops to Saudi Arabia to help strengthen the kingdom’s defensive capabilities amid emerging security concerns, the Pakistani armed forces said on Sunday. Saudi Arabia has been…",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
+          "published_at": "2026-11-29T08:28:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/I54EJ3L3YBBD7H77U5FUZLY6ZI.jpg?auth=9d8bfb274eaa8a20d88317e9bb92c4e52303a2588583416d45da35adae8a84e4&smart=true&width=1280&height=852"
+        },
+        {
+          "id": "ce76e331150b",
+          "outlet_id": "scmp",
+          "headline": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "snippet": "Pakistan’s military announced on Sunday that it will send troops to help strengthen Saudi Arabia’s defences following attacks by Yemen’s Iran-backed Houthi rebels. In a statement, it said the troops…",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+          "published_at": "2026-11-29T08:29:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/36a04289-030b-4356-9a6d-31003a020b7b_a7c1ddce.jpg?itok=phuAdkkh&v=1795940950"
+        },
+        {
+          "id": "6ce069a84002",
+          "outlet_id": "thehindu",
+          "headline": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
+          "snippet": "A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public…",
+          "url": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+          "published_at": "2026-11-29T08:50:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ftqnku/article71757200.ece/alternates/LANDSCAPE_1200/2026-11-28T164621Z_1968645128_RC24XOALSPT3_RTRMADP_3_SAUDI-DEFENCE-AGREEMENT.JPG"
+        },
+        {
+          "id": "e3946dc54338",
+          "outlet_id": "aljazeera",
+          "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "snippet": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+          "published_at": "2026-11-29T10:19:27Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fd1fc5f455cd",
+          "outlet_id": "france24",
+          "headline": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+          "snippet": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to what they said…",
+          "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+          "published_at": "2026-11-29T10:27:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9dbcde46-ebdd-11f1-933a-77d069279b82/w:1024/p:16x9/2026-11-28T102938Z-1647969742-RC2WWOAT2BV6-RTRMADP-3-IRAN-CRISIS-YEMEN-STRIKE.jpg"
+        },
+        {
+          "id": "cddade2d5daa",
+          "outlet_id": "npr",
+          "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "snippet": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "published_at": "2026-11-29T11:29:44Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ffb7c0d9a19f",
+          "outlet_id": "nyt",
+          "headline": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "snippet": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+          "published_at": "2026-11-29T12:02:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Pakistan is sending troops to Saudi Arabia to strengthen or bolster its defences.",
+          "sources": [
+            "545d5f31c278",
+            "ce76e331150b",
+            "6ce069a84002",
+            "e3946dc54338",
+            "fd1fc5f455cd",
+            "cddade2d5daa",
+            "ffb7c0d9a19f"
+          ]
+        },
+        {
+          "text": "The deployment was announced in a statement by Pakistan's military.",
+          "sources": [
+            "545d5f31c278",
+            "ce76e331150b",
+            "6ce069a84002",
+            "fd1fc5f455cd",
+            "cddade2d5daa"
+          ]
+        },
+        {
+          "text": "The move comes amid attacks or threats by Yemen's Houthis.",
+          "sources": [
+            "ce76e331150b",
+            "e3946dc54338",
+            "fd1fc5f455cd",
+            "cddade2d5daa",
+            "ffb7c0d9a19f"
+          ]
+        },
+        {
+          "text": "The Houthis are described as backed by Iran.",
+          "sources": [
+            "ce76e331150b",
+            "cddade2d5daa",
+            "ffb7c0d9a19f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ffb7c0d9a19f",
+              "quote": "Amid War With Houthis",
+              "field": "headline"
+            },
+            {
+              "article_id": "ffb7c0d9a19f",
+              "quote": "its intensifying renewed fight with the Yemeni militia",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Saudi Arabia as at war with the Houthis in an intensifying renewed fight.",
+              "sources": [
+                "ffb7c0d9a19f"
+              ]
+            },
+            {
+              "text": "Notes the kingdom has sought support from several allies.",
+              "sources": [
+                "ffb7c0d9a19f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "fd1fc5f455cd",
+              "quote": "as Yemen's Houthis threaten Red Sea ports",
+              "field": "headline"
+            },
+            {
+              "article_id": "cddade2d5daa",
+              "quote": "amid relentless attacks by Yemen's Iran-backed Houthi rebels",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Pakistani military's statement on the deployment.",
+              "sources": [
+                "fd1fc5f455cd",
+                "cddade2d5daa"
+              ]
+            },
+            {
+              "text": "Foregrounds Houthi attacks and threats to strike Red Sea ports.",
+              "sources": [
+                "fd1fc5f455cd",
+                "cddade2d5daa"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention that the deployment was announced in a statement by Pakistan's military.",
+          "sources": [
+            "fd1fc5f455cd",
+            "cddade2d5daa"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention that Saudi Arabia has sought support from several allies.",
+          "sources": [
+            "ffb7c0d9a19f"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Pakistan deployed the troops on Saturday.",
+          "asserted_by": [
+            "fd1fc5f455cd"
+          ],
+          "disputed_by": [
+            "6ce069a84002",
+            "ce76e331150b",
+            "cddade2d5daa"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ffb7c0d9a19f",
+              "quote": "Amid War With Houthis",
+              "field": "headline"
+            },
+            {
+              "article_id": "fd1fc5f455cd",
+              "quote": "as Yemen's Houthis threaten Red Sea ports",
+              "field": "headline"
+            },
+            {
+              "article_id": "cddade2d5daa",
+              "quote": "relentless attacks",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the conflict with the Houthis, including threats to Red Sea ports and a renewed fight.",
+              "sources": [
+                "ffb7c0d9a19f",
+                "fd1fc5f455cd",
+                "cddade2d5daa"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "545d5f31c278",
+              "quote": "'emerging security concerns'",
+              "field": "headline"
+            },
+            {
+              "article_id": "6ce069a84002",
+              "quote": "to bolster defence ties",
+              "field": "headline"
+            },
+            {
+              "article_id": "e3946dc54338",
+              "quote": "Houthi media report Saudi attack on Yemen's Ras Isa port",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the deployment around emerging security concerns and defence ties.",
+              "sources": [
+                "545d5f31c278",
+                "6ce069a84002"
+              ]
+            },
+            {
+              "text": "Reports a send-off ceremony a day after the Makkah Defence Alliance's top body met in Islamabad.",
+              "sources": [
+                "6ce069a84002"
+              ]
+            },
+            {
+              "text": "Notes Houthi media reports of a Saudi attack on Yemen's Ras Isa port.",
+              "sources": [
+                "e3946dc54338"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Pakistan's military said on Sunday that it is sending troops to Saudi Arabia to strengthen the kingdom's defences. Several outlets link the move to attacks or threats by Yemen's Iran-backed Houthi rebels.",
+        "sources": [
+          "545d5f31c278",
+          "ce76e331150b",
+          "6ce069a84002",
+          "e3946dc54338",
+          "fd1fc5f455cd",
+          "cddade2d5daa",
+          "ffb7c0d9a19f"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Pakistan sending troops to bolster Saudi defences. Western outlets foreground the Houthi conflict, while Eastern ones also stress security concerns, defence ties and a reported Saudi strike on Ras Isa. Timing differs: one report says troops deployed Saturday, others say a send-off on 29 November or a future deployment.",
+        "sources": [
+          "545d5f31c278",
+          "ce76e331150b",
+          "6ce069a84002",
+          "e3946dc54338",
+          "fd1fc5f455cd",
+          "cddade2d5daa",
+          "ffb7c0d9a19f"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "24e229320769",
+      "title": "Magnitude 5.0 earthquake and aftershocks hit Los Angeles area",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d09f33565b61",
+          "outlet_id": "nbc",
+          "headline": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+          "snippet": "A magnitude-5 earthquake and a series of strong aftershocks hit Southern California on Saturday, according to federal officials.",
+          "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+          "published_at": "2026-11-28T18:20:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/161128-LAX-earthquake-aa-310-d6307b.jpg"
+        },
+        {
+          "id": "3268c5131141",
+          "outlet_id": "nbc",
+          "headline": "Magnitude 5 earthquake rattles Southern California",
+          "snippet": "A Magnitude 5 earthquake and dozens of aftershocks struck Southern California on Saturday. NBC News’ Dana Griffin reports.",
+          "url": "https://www.nbcnews.com/nightly-news/video/magnitude-5-earthquake-rattles-southern-california-274304581878",
+          "published_at": "2026-11-28T23:57:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_11/1795910259220_wnn_dgr_earthquake_261128_S3_1920x1080-y7r754.jpg"
+        },
+        {
+          "id": "36208b1c43a5",
+          "outlet_id": "bbc",
+          "headline": "Watch: Flight aborts landing at LAX due to earthquake",
+          "snippet": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo",
+          "published_at": "2026-11-29T00:15:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
+        },
+        {
+          "id": "93afe6acc4c6",
+          "outlet_id": "nypost",
+          "headline": "Swarm of large earthquakes wreak havoc on LA as homes destroyed, owners fleeing in terror: ‘Very intense’",
+          "snippet": "Her chimney was completely destroyed, with wreckage strewn across her yard as firefighters flooded the surrounding streets.",
+          "url": "https://nypost.com/2026/11/28/us-news/south-bay-homeowners-survey-5-0-earthquake-wreckage/",
+          "published_at": "2026-11-29T02:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2Fsummer-mecham-looks-earthquake-damage-150306243.jpg?w%3D683"
+        },
+        {
+          "id": "e1236823a4e6",
+          "outlet_id": "bbc",
+          "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "snippet": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+          "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+          "published_at": "2026-11-29T02:00:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg"
+        },
+        {
+          "id": "15fc014fc4bc",
+          "outlet_id": "nypost",
+          "headline": "Celebs rocked by LA earthquake reveal how they rode out the shaking — and endless aftershocks",
+          "snippet": "Supermodel Heidi Klum was among those closely tracking the seismic activity.",
+          "url": "https://nypost.com/2026/11/28/us-news/heidi-klum-lizzo-and-hollywood-stars-react-to-powerful-la-earthquake-and-aftershocks/",
+          "published_at": "2026-11-29T02:53:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2Fcleaned-spilled-wine-crews-clean-150306181_ac2ce5.jpg?w%3D1024"
+        },
+        {
+          "id": "11b67d7ee2cf",
+          "outlet_id": "thehindu",
+          "headline": "Magnitude 5 earthquake hits California: USGS",
+          "snippet": "The Los Angeles Fire Department, deploying personnel from 106 neighbourhood fire stations, determined no damage or injuries have been reported; it was followed by dozens of aftershocks",
+          "url": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
+          "published_at": "2026-11-29T06:08:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/mahl3g/article71755732.ece/alternates/LANDSCAPE_1200/2026-11-28T193412Z_2026637033_RC26XOAMFREV_RTRMADP_3_CALIFORNIA-EARTHQUAKE.JPG"
+        },
+        {
+          "id": "c47312f7b96f",
+          "outlet_id": "france24",
+          "headline": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
+          "snippet": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.The quake was…",
+          "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
+          "published_at": "2026-11-29T12:15:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/55554cc2-ebee-11f1-9172-f9cf020caef6/w:1024/p:16x9/2026-11-28T222305Z-450719489-RC29XOAGFOI9-RTRMADP-3-CALIFORNIA-EARTHQUAKE.jpg"
+        },
+        {
+          "id": "29870b5cfc26",
+          "outlet_id": "thesun",
+          "headline": "California ‘at risk of larger earthquake’ expert warns as over 90 aftershocks rattle region after 5.0 magnitude quake",
+          "snippet": "CALIFORNIANS have been warned of the risk of a larger and more powerful earthquake hitting the state. It comes after a 5.0 magnitude quake rocked Southern California on Saturday, with over 90…",
+          "url": "https://www.thesun.co.uk/news/41200219/california-earthquake-risk-expert-warns-aftershocks/",
+          "published_at": "2026-11-29T14:53:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F11%2Fnewspress-collage-pkiu9yrbb-1795963961492.jpg?quality%3D90%26"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A magnitude 5.0 earthquake struck Southern California, in the Los Angeles area, on Saturday.",
+          "sources": [
+            "d09f33565b61",
+            "3268c5131141",
+            "36208b1c43a5",
+            "e1236823a4e6",
+            "11b67d7ee2cf",
+            "c47312f7b96f",
+            "29870b5cfc26"
+          ]
+        },
+        {
+          "text": "The earthquake was followed by multiple aftershocks, described as dozens or over 90.",
+          "sources": [
+            "d09f33565b61",
+            "3268c5131141",
+            "e1236823a4e6",
+            "11b67d7ee2cf",
+            "c47312f7b96f",
+            "29870b5cfc26",
+            "15fc014fc4bc"
+          ]
+        },
+        {
+          "text": "The earthquake forced an airliner to abort its landing at Los Angeles airport.",
+          "sources": [
+            "36208b1c43a5",
+            "c47312f7b96f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d09f33565b61",
+              "quote": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+              "field": "headline"
+            },
+            {
+              "article_id": "d09f33565b61",
+              "quote": "according to federal officials",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the number of aftershocks and attributes the information to federal officials.",
+              "sources": [
+                "d09f33565b61",
+                "3268c5131141"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "36208b1c43a5",
+              "quote": "Flight aborts landing at LAX due to earthquake",
+              "field": "headline"
+            },
+            {
+              "article_id": "e1236823a4e6",
+              "quote": "Windows at Los Angeles International Airport (LAX) were shattered",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c47312f7b96f",
+              "quote": "struck off the southern California coast",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds effects at LAX, including the aborted landing and shattered windows.",
+              "sources": [
+                "36208b1c43a5",
+                "e1236823a4e6",
+                "c47312f7b96f"
+              ]
+            },
+            {
+              "text": "Notes that some stores and residents reported damage.",
+              "sources": [
+                "e1236823a4e6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "93afe6acc4c6",
+              "quote": "homes destroyed, owners fleeing in terror",
+              "field": "headline"
+            },
+            {
+              "article_id": "15fc014fc4bc",
+              "quote": "Celebs rocked by LA earthquake",
+              "field": "headline"
+            },
+            {
+              "article_id": "29870b5cfc26",
+              "quote": "California ‘at risk of larger earthquake’ expert warns",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises damage to homes and residents' fear.",
+              "sources": [
+                "93afe6acc4c6"
+              ]
+            },
+            {
+              "text": "Reports how celebrities, including Heidi Klum, experienced the shaking.",
+              "sources": [
+                "15fc014fc4bc"
+              ]
+            },
+            {
+              "text": "Leads with an expert warning of the risk of a larger earthquake after over 90 aftershocks.",
+              "sources": [
+                "29870b5cfc26"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the aborted landing at LAX.",
+          "sources": [
+            "36208b1c43a5",
+            "c47312f7b96f"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention reports of property damage.",
+          "sources": [
+            "e1236823a4e6",
+            "93afe6acc4c6"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the aborted landing at LAX.",
+          "sources": [
+            "36208b1c43a5",
+            "c47312f7b96f"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention an expert warning of a larger earthquake.",
+          "sources": [
+            "29870b5cfc26"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The earthquake caused damage, including shattered windows at LAX and destroyed property, versus no damage or injuries reported per the Los Angeles Fire Department.",
+          "asserted_by": [
+            "93afe6acc4c6",
+            "e1236823a4e6"
+          ],
+          "disputed_by": [
+            "11b67d7ee2cf"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "93afe6acc4c6",
+              "quote": "Swarm of large earthquakes wreak havoc on LA",
+              "field": "headline"
+            },
+            {
+              "article_id": "36208b1c43a5",
+              "quote": "Flight aborts landing at LAX due to earthquake",
+              "field": "headline"
+            },
+            {
+              "article_id": "d09f33565b61",
+              "quote": "Dozens of aftershocks follow magnitude-5 earthquake near Los Angeles",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds aftershocks, the aborted landing, reported damage and a warning of a larger quake.",
+              "sources": [
+                "d09f33565b61",
+                "36208b1c43a5",
+                "e1236823a4e6",
+                "93afe6acc4c6",
+                "29870b5cfc26"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "11b67d7ee2cf",
+              "quote": "Magnitude 5 earthquake hits California: USGS",
+              "field": "headline"
+            },
+            {
+              "article_id": "11b67d7ee2cf",
+              "quote": "no damage or injuries have been reported",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the report to USGS and cites the Los Angeles Fire Department, using 106 fire stations, as finding no damage or injuries.",
+              "sources": [
+                "11b67d7ee2cf"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [
+        {
+          "topic": "Whether the earthquake caused damage.",
+          "west": {
+            "text": "Report shattered windows at LAX, damage reported by stores and residents, and a destroyed chimney and homes.",
+            "sources": [
+              "e1236823a4e6",
+              "93afe6acc4c6"
+            ]
+          },
+          "east": {
+            "text": "Reports the Los Angeles Fire Department determined no damage or injuries have been reported.",
+            "sources": [
+              "11b67d7ee2cf"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "text": "A magnitude 5.0 earthquake struck Southern California near Los Angeles on Saturday, followed by dozens of aftershocks, and a Delta Air Lines flight aborted its landing at LAX. Accounts of damage differ: some report shattered windows and a destroyed chimney, while another says the fire department found no damage or injuries reported.",
+        "sources": [
+          "d09f33565b61",
+          "3268c5131141",
+          "36208b1c43a5",
+          "e1236823a4e6",
+          "c47312f7b96f",
+          "11b67d7ee2cf",
+          "29870b5cfc26",
+          "93afe6acc4c6"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report a magnitude 5 earthquake near Los Angeles on Saturday followed by many aftershocks. Left coverage leads with aftershocks, centre with LAX disruption, right with damage, celebrities and a larger-quake warning. Whether damage occurred is contested: Western outlets report damage while The Hindu cites the fire department finding none.",
+        "sources": [
+          "d09f33565b61",
+          "36208b1c43a5",
+          "e1236823a4e6",
+          "93afe6acc4c6",
+          "15fc014fc4bc",
+          "29870b5cfc26",
+          "11b67d7ee2cf",
+          "c47312f7b96f"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e808665602e8",
+      "title": "Report says Iran used Starlink in attacks on US forces",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 1
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f338e44e2c4f",
+          "outlet_id": "huffpost",
+          "headline": "Iran Used Starlink In Attacks On U.S. Forces, Washington Post Reports",
+          "snippet": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, the report said.",
+          "url": "https://www.huffpost.com/entry/iran-starlink-attacks-elon-musk_n_6b0b62bfe4b084fa2e1858f3",
+          "published_at": "2026-11-28T23:28:12Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ae6cb51f2250",
+          "outlet_id": "thehindu",
+          "headline": "Iran used Starlink in attacks on U.S. forces: report",
+          "snippet": "Starlink is not licensed to operate in Iran but Elon Musk has previously said the service is active there.",
+          "url": "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+          "published_at": "2026-11-29T00:25:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/vhfh14/article71756735.ece/alternates/LANDSCAPE_1200/2026-11-26T150851Z_1543167519_RC29TNAKQQQ9_RTRMADP_3_SPACE-EXPLORATION-SPACEX.JPG"
+        },
+        {
+          "id": "3a145dcb7e01",
+          "outlet_id": "timesofisrael",
+          "headline": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
+          "snippet": "Washington Post reports that billionaire was furious at discovery, also angered that US was using Starshield to operate drones but paying for a cheaper plan meant for ground ops",
+          "url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+          "published_at": "2026-11-29T04:25:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3486df1079ef",
+          "outlet_id": "thenational",
+          "headline": "Iran ‘used Starlink’ against US forces",
+          "snippet": "Iran used SpaceX's Starlink satellite internet services in attacks against American troops after the US and Israel launched strikes against Iran, The Washington Post has reported. SpaceX chief…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/iran-used-starlink-against-us-forces/",
+          "published_at": "2026-11-29T08:20:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/QIPITPIXHVGUPO52B5SCJVUY4U.jpg?auth=27858ac113f33ec64136884783482ef222a2e31b0f6435c4226a8407f8a331aa&smart=true&width=8192&height=5464"
+        },
+        {
+          "id": "8a25ffc79eda",
+          "outlet_id": "thesun",
+          "headline": "Iran ‘used Starlink in drone attack on US soldiers that killed 6’ as raging Elon Musk ‘sacked 2 execs’ over deadly blitz",
+          "snippet": "IRAN used Starlink to launch a deadly drone attack on US troops with Elon Musk left red-faced over the worrying breach, new reports claim. Six American soldiers were killed after a powerful drone…",
+          "url": "https://www.thesun.co.uk/news/41197154/iran-drones-kill-us-soldiers-using-starlink/",
+          "published_at": "2026-11-29T10:16:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F11%2Fnewspress-collage-0tvuj6lqh-1795946741930.jpg?quality%3D90%26"
+        },
+        {
+          "id": "37c30576dd65",
+          "outlet_id": "aljazeera",
+          "headline": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "snippet": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+          "published_at": "2026-11-29T12:05:31Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A report says Iran used Starlink in attacks on US forces or troops.",
+          "sources": [
+            "f338e44e2c4f",
+            "ae6cb51f2250",
+            "3a145dcb7e01",
+            "3486df1079ef",
+            "8a25ffc79eda",
+            "37c30576dd65"
+          ]
+        },
+        {
+          "text": "The report is attributed to The Washington Post.",
+          "sources": [
+            "f338e44e2c4f",
+            "3a145dcb7e01",
+            "3486df1079ef",
+            "37c30576dd65"
+          ]
+        },
+        {
+          "text": "Elon Musk is described as angered by the discovery.",
+          "sources": [
+            "f338e44e2c4f",
+            "3a145dcb7e01",
+            "8a25ffc79eda"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f338e44e2c4f",
+              "quote": "Iran Used Starlink In Attacks On U.S. Forces, Washington Post Reports",
+              "field": "headline"
+            },
+            {
+              "article_id": "f338e44e2c4f",
+              "quote": "Elon Musk became enraged",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Washington Post as source and says Musk's team concluded two unauthorised uses were related to Iran's efforts against US forces.",
+              "sources": [
+                "f338e44e2c4f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "8a25ffc79eda",
+              "quote": "drone attack on US soldiers that killed 6",
+              "field": "headline"
+            },
+            {
+              "article_id": "8a25ffc79eda",
+              "quote": "Six American soldiers were killed after a powerful drone",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds a deadly drone attack that killed six American soldiers.",
+              "sources": [
+                "8a25ffc79eda"
+              ]
+            },
+            {
+              "text": "Reports Musk was raging and allegedly sacked two executives, attributing claims to new reports.",
+              "sources": [
+                "8a25ffc79eda"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention six American soldiers being killed in a drone attack.",
+          "sources": [
+            "8a25ffc79eda"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not name The Washington Post as the source of the report.",
+          "sources": [
+            "f338e44e2c4f"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "f338e44e2c4f",
+              "quote": "Elon Musk became enraged",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8a25ffc79eda",
+              "quote": "drone attack on US soldiers that killed 6",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on Musk's anger and, in one outlet, on six US soldiers killed in a drone attack.",
+              "sources": [
+                "f338e44e2c4f",
+                "8a25ffc79eda"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ae6cb51f2250",
+              "quote": "Starlink is not licensed to operate in Iran",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3a145dcb7e01",
+              "quote": "also angered that US was using Starshield to operate drones",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3486df1079ef",
+              "quote": "after the US and Israel launched strikes against Iran",
+              "field": "snippet"
+            },
+            {
+              "article_id": "37c30576dd65",
+              "quote": "Did Iran use Musk’s Starlink in attacks against US forces?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes Starlink is not licensed in Iran although Musk has said the service is active there.",
+              "sources": [
+                "ae6cb51f2250"
+              ]
+            },
+            {
+              "text": "Reports Musk was also angered that the US used Starshield for drones while paying for a cheaper ground plan.",
+              "sources": [
+                "3a145dcb7e01"
+              ]
+            },
+            {
+              "text": "Places the use after US and Israeli strikes on Iran, in the early days of the war.",
+              "sources": [
+                "3486df1079ef",
+                "37c30576dd65"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Coverage relays a Washington Post report that Iran used SpaceX's Starlink satellite internet service in attacks on US forces. Several outlets say Elon Musk was enraged or furious on learning of it. The Sun adds that a drone attack using Starlink killed six American soldiers.",
+        "sources": [
+          "f338e44e2c4f",
+          "ae6cb51f2250",
+          "3a145dcb7e01",
+          "3486df1079ef",
+          "8a25ffc79eda",
+          "37c30576dd65"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets relay a report that Iran used Starlink against US forces, most crediting The Washington Post. The right-leaning outlet leads with six soldiers killed and executives sacked, the left with Musk's anger. Eastern outlets add licensing, Starshield and war-timing context; no outlet contradicts another.",
+        "sources": [
+          "f338e44e2c4f",
+          "ae6cb51f2250",
+          "3a145dcb7e01",
+          "3486df1079ef",
+          "8a25ffc79eda",
+          "37c30576dd65"
+        ]
+      },
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "36698247e2c6",
+      "title": "Beach Boys co-founder Mike Love dies at 85",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 4,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "24c04c0bdbd9",
+          "outlet_id": "nbc",
+          "headline": "Mike Love, Beach Boys co-founder, dies at 85",
+          "snippet": "Mike Love, a founding member and frontman of the Beach Boys who helped shape many of the band’s biggest hits and who would later wrest control of the group, died Saturday.",
+          "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
+          "published_at": "2026-11-29T04:36:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261129-mike-love-vl-951a-01fa91.jpg"
+        },
+        {
+          "id": "c26c5e0f4099",
+          "outlet_id": "sky",
+          "headline": "Beach Boys co-founder and singer Mike Love dies",
+          "snippet": "Mike Love, Beach Boys co-founder and singer, has died aged 85.",
+          "url": "https://news.sky.com/story/beach-boys-co-founder-and-singer-mike-love-dies-aged-85-13617859",
+          "published_at": "2026-11-29T06:12:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-mike-love-beach-boys_7419346.jpg?20261129080718"
+        },
+        {
+          "id": "f3ac713a0217",
+          "outlet_id": "npr",
+          "headline": "Beach Boys co-founder Mike Love dies",
+          "snippet": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys. He was 85.",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+          "published_at": "2026-11-29T06:29:30Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8268e47ee27a",
+          "outlet_id": "france24",
+          "headline": "Beach Boys frontman and co-founder Mike Love dies at 85",
+          "snippet": "Longtime Beach Boys frontman Mike Love died on Saturday at the age of 85, his publicist said in a statement. No cause of death has yet been given.",
+          "url": "https://www.france24.com/en/americas/20261129-beach-boy-frontman-and-co-founder-mike-love-dies-at-85",
+          "published_at": "2026-11-29T06:55:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f262aa68-ebbd-11f1-a904-77d069279b82/w:1024/p:16x9/AP26333170477476.jpg"
+        },
+        {
+          "id": "43d162012920",
+          "outlet_id": "scmp",
+          "headline": "US musician and Beach Boys co-founder Mike Love dies at 85",
+          "snippet": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s long-time frontman on stage, has died. He was…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+          "published_at": "2026-11-29T07:07:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/9ed07228-e14f-4a70-945d-2b7a3ed1b50e_5ca08386.jpg?itok=f-tceCRZ&v=1795936045"
+        },
+        {
+          "id": "15e7f6279db0",
+          "outlet_id": "bbc",
+          "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+          "snippet": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+          "published_at": "2026-11-29T10:50:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "eb142c614337",
+          "outlet_id": "france24",
+          "headline": "Mike Love, a founding member of the Beach Boys, has died at 85",
+          "snippet": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85.",
+          "url": "https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85",
+          "published_at": "2026-11-29T14:07:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3f6d345a-ebfe-11f1-adac-1991d4929b54/w:1024/p:16x9/2026-11-29T054551Z-7774926-RC2BV7AR1LG8-RTRMADP-3-PEOPLE-MIKE-LOVE.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Mike Love, a co-founder of the Beach Boys, has died aged 85.",
+          "sources": [
+            "24c04c0bdbd9",
+            "c26c5e0f4099",
+            "f3ac713a0217",
+            "8268e47ee27a",
+            "43d162012920",
+            "15e7f6279db0",
+            "eb142c614337"
+          ]
+        },
+        {
+          "text": "Love was the Beach Boys' frontman.",
+          "sources": [
+            "24c04c0bdbd9",
+            "8268e47ee27a",
+            "43d162012920",
+            "eb142c614337"
+          ]
+        },
+        {
+          "text": "Love sang lead on songs including \"Surfin' USA\" and \"California Girls\".",
+          "sources": [
+            "f3ac713a0217",
+            "43d162012920",
+            "eb142c614337"
+          ]
+        },
+        {
+          "text": "He died on Saturday.",
+          "sources": [
+            "24c04c0bdbd9",
+            "8268e47ee27a"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "24c04c0bdbd9",
+              "quote": "Mike Love, Beach Boys co-founder, dies at 85",
+              "field": "headline"
+            },
+            {
+              "article_id": "24c04c0bdbd9",
+              "quote": "who would later wrest control of the group",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that Love helped shape many of the band's biggest hits and later took control of the group.",
+              "sources": [
+                "24c04c0bdbd9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c26c5e0f4099",
+              "quote": "Beach Boys co-founder and singer Mike Love dies",
+              "field": "headline"
+            },
+            {
+              "article_id": "15e7f6279db0",
+              "quote": "California Girls, Good Vibrations and I Get Around",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8268e47ee27a",
+              "quote": "No cause of death has yet been given.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Love's lead vocals and the band's hits, naming specific songs.",
+              "sources": [
+                "f3ac713a0217",
+                "15e7f6279db0",
+                "eb142c614337"
+              ]
+            },
+            {
+              "text": "Reports the death was announced by his publicist and that no cause has been given.",
+              "sources": [
+                "8268e47ee27a"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not name specific songs such as \"California Girls\".",
+          "sources": [
+            "f3ac713a0217",
+            "15e7f6279db0",
+            "eb142c614337"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Love later taking control of the group.",
+          "sources": [
+            "24c04c0bdbd9"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8268e47ee27a",
+              "quote": "Beach Boys frontman and co-founder Mike Love dies at 85",
+              "field": "headline"
+            },
+            {
+              "article_id": "24c04c0bdbd9",
+              "quote": "who would later wrest control of the group",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers Love's role as co-founder and frontman, his hits, and in one case his later control of the group.",
+              "sources": [
+                "24c04c0bdbd9",
+                "8268e47ee27a",
+                "f3ac713a0217",
+                "15e7f6279db0",
+                "eb142c614337"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "43d162012920",
+              "quote": "US musician and Beach Boys co-founder Mike Love dies at 85",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Identifies Love as a US musician and notes he co-wrote and sang lead on classics and was the long-time frontman on stage.",
+              "sources": [
+                "43d162012920"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Mike Love, a co-founder and longtime frontman of the Beach Boys, has died aged 85. Several outlets report he died on Saturday and note he sang lead on songs including \"Surfin' U.S.A.\" and \"California Girls\".",
+        "sources": [
+          "24c04c0bdbd9",
+          "c26c5e0f4099",
+          "f3ac713a0217",
+          "8268e47ee27a",
+          "43d162012920",
+          "15e7f6279db0",
+          "eb142c614337"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 20,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "32debaefc88f",
+      "title": "Taiwan local elections: KMT keeps Taipei as DPP posts strong gains",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2646ea0f78bb",
+          "outlet_id": "thehindu",
+          "headline": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate",
+          "snippet": "The main race to watch is for the Taipei mayorship, where Chiang ‌has faced a stiff challenge from Shen, an academic-turned-lawmaker and an expert on China’s information warfare",
+          "url": "https://www.thehindu.com/news/international/taiwan-votes-in-key-local-elections-as-china-looks-on/article71753506.ece",
+          "published_at": "2026-11-28T04:31:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/mupmcb/article71753509.ece/alternates/LANDSCAPE_1200/Taiwan_Election_73887.jpg"
+        },
+        {
+          "id": "1058e0a5207c",
+          "outlet_id": "nyt",
+          "headline": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "snippet": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "published_at": "2026-11-28T15:39:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-taiwan-election-vglk/28int-taiwan-election-vglk-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "05fe31254a1e",
+          "outlet_id": "thehindu",
+          "headline": "Taipei mayor re-elected in tight race",
+          "snippet": "Chiang Wan-an, 47, is a rising star in the Kuomintang party (KMT), which favours closer relations with China, and is seen as a potential future presidential candidate",
+          "url": "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece",
+          "published_at": "2026-11-28T17:09:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ml59y1/article71755541.ece/alternates/LANDSCAPE_1200/2026-11-28T131416Z_592444910_RC20XOAQ2JSL_RTRMADP_3_TAIWAN-ELECTION.JPG"
+        },
+        {
+          "id": "a60c4de4b6df",
+          "outlet_id": "guardian",
+          "headline": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "snippet": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections, doubling the…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "published_at": "2026-11-29T01:41:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ecb243f3b0ec0e6d765c3757f5f45d17"
+        },
+        {
+          "id": "285106363676",
+          "outlet_id": "bbc",
+          "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "snippet": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+          "published_at": "2026-11-29T02:17:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "9c7ae572574f",
+          "outlet_id": "scmp",
+          "headline": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+          "snippet": "Shifts in Taiwan’s political landscape will not alter the trajectory of cross-strait relations or stop the trend towards reunification, Beijing said in response to the island’s local elections. In…",
+          "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
+          "published_at": "2026-11-29T02:48:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/47186ab3-4144-4556-a653-15f86b2e9401_0e1afb87.jpg?itok=sXvZ9fIw&v=1795920500"
+        },
+        {
+          "id": "51820efc71e3",
+          "outlet_id": "thehindu",
+          "headline": "China says ‘reunification' cannot be stopped, after Taiwan election",
+          "snippet": "China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control. Taiwan’s government ‌rejects Beijing’s territorial…",
+          "url": "https://www.thehindu.com/news/international/china-says-reunification-cannot-be-stopped-after-taiwan-election/article71756917.ece",
+          "published_at": "2026-11-29T04:34:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/international/wcso25/article71756923.ece/alternates/LANDSCAPE_1200/China-Taiwan.jpg"
+        },
+        {
+          "id": "0aee1a354f61",
+          "outlet_id": "scmp",
+          "headline": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
+          "snippet": "Taiwan’s main opposition party, the Kuomintang, faces a period of soul-searching after Saturday’s local election setbacks exposed weaknesses that could undermine its chances of returning to power in…",
+          "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
+          "published_at": "2026-11-29T13:56:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/83ab7ea4-077d-4cca-84f5-7cf3a42ec1f8_16ae5959.jpg?itok=GF8BitJA&v=1795962523"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The KMT's Chiang Wan-an held the Taipei mayoralty, defeating a challenger described as a critic of Beijing.",
+          "sources": [
+            "05fe31254a1e",
+            "285106363676",
+            "1058e0a5207c"
+          ]
+        },
+        {
+          "text": "The challenger, Shen, is an academic-turned-lawmaker and an expert on China's information warfare.",
+          "sources": [
+            "2646ea0f78bb"
+          ]
+        },
+        {
+          "text": "The ruling DPP made gains elsewhere, including in areas considered opposition strongholds, while the KMT suffered setbacks.",
+          "sources": [
+            "a60c4de4b6df",
+            "285106363676",
+            "0aee1a354f61"
+          ]
+        },
+        {
+          "text": "Beijing responded that the results would not alter cross-strait relations or stop the trend towards reunification.",
+          "sources": [
+            "9c7ae572574f",
+            "51820efc71e3"
+          ]
+        },
+        {
+          "text": "China claims Taiwan as its territory.",
+          "sources": [
+            "1058e0a5207c",
+            "51820efc71e3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "1058e0a5207c",
+              "quote": "A Critic of Beijing Falls Short",
+              "field": "headline"
+            },
+            {
+              "article_id": "1058e0a5207c",
+              "quote": "will probably bring a sigh of relief in China",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a60c4de4b6df",
+              "quote": "Victory for democracy",
+              "field": "headline"
+            },
+            {
+              "article_id": "a60c4de4b6df",
+              "quote": "secures best result in a decade",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The New York Times leads with the Beijing critic's defeat in Taipei and expects relief in China.",
+              "sources": [
+                "1058e0a5207c"
+              ]
+            },
+            {
+              "text": "The Guardian leads with the DPP's best result in a decade, nearly doubling the constituencies it controls, and expects the outcome to anger Beijing.",
+              "sources": [
+                "a60c4de4b6df"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "285106363676",
+              "quote": "fends off Beijing critic to hold Taipei mayoralty",
+              "field": "headline"
+            },
+            {
+              "article_id": "285106363676",
+              "quote": "won in other areas considered strongholds for the opposition",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the opposition holding Taipei, then notes DPP wins in opposition strongholds and that Beijing views the DPP as separatists.",
+              "sources": [
+                "285106363676"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the DPP nearly doubled the constituencies it controls or achieved its best result in a decade.",
+          "sources": [
+            "a60c4de4b6df"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "1058e0a5207c",
+              "quote": "A Critic of Beijing Falls Short",
+              "field": "headline"
+            },
+            {
+              "article_id": "a60c4de4b6df",
+              "quote": "Victory for democracy",
+              "field": "headline"
+            },
+            {
+              "article_id": "285106363676",
+              "quote": "fends off Beijing critic to hold Taipei mayoralty",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "West-bloc articles focus on the Taipei result as a loss for a Beijing critic alongside DPP gains elsewhere.",
+              "sources": [
+                "1058e0a5207c",
+                "a60c4de4b6df",
+                "285106363676"
+              ]
+            },
+            {
+              "text": "They frame the outcome in terms of expected reactions in Beijing.",
+              "sources": [
+                "1058e0a5207c",
+                "a60c4de4b6df"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "2646ea0f78bb",
+              "quote": "China sends warplanes, lambastes Taipei candidate",
+              "field": "headline"
+            },
+            {
+              "article_id": "9c7ae572574f",
+              "quote": "will not alter the trajectory of cross-strait relations",
+              "field": "snippet"
+            },
+            {
+              "article_id": "51820efc71e3",
+              "quote": "cannot be stopped, after Taiwan election",
+              "field": "headline"
+            },
+            {
+              "article_id": "0aee1a354f61",
+              "quote": "KMT faces reckoning after setbacks cloud 2028 bid",
+              "field": "headline"
+            },
+            {
+              "article_id": "05fe31254a1e",
+              "quote": "is a rising star in the Kuomintang party (KMT)",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "East-bloc articles foreground Beijing's statement that reunification cannot be stopped and that the results will not change cross-strait course.",
+              "sources": [
+                "9c7ae572574f",
+                "51820efc71e3"
+              ]
+            },
+            {
+              "text": "They report China sending warplanes during the vote and criticising a Taipei candidate.",
+              "sources": [
+                "2646ea0f78bb"
+              ]
+            },
+            {
+              "text": "They highlight KMT setbacks threatening its 2028 prospects and Chiang as a potential future presidential candidate.",
+              "sources": [
+                "0aee1a354f61",
+                "05fe31254a1e"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Taipei mayor Chiang Wan-an of the Kuomintang (KMT) was re-elected in a tight race against Shen, a lawmaker and critic of Beijing, in Taiwan's local elections. The ruling DPP won areas seen as opposition strongholds. Beijing said the results would not stop the trend towards reunification.",
+        "sources": [
+          "05fe31254a1e",
+          "285106363676",
+          "1058e0a5207c",
+          "2646ea0f78bb",
+          "a60c4de4b6df",
+          "9c7ae572574f",
+          "51820efc71e3"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the KMT holding Taipei and DPP gains elsewhere. The New York Times expects relief in China over Taipei, while the Guardian expects the overall outcome to anger Beijing; East-bloc outlets foreground Beijing's reunification statement and KMT setbacks. No direct factual contradictions appear.",
+        "sources": [
+          "05fe31254a1e",
+          "285106363676",
+          "1058e0a5207c",
+          "a60c4de4b6df",
+          "9c7ae572574f",
+          "51820efc71e3",
+          "0aee1a354f61"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e50085ccc95f",
+      "title": "Costa Rica bars UN rapporteur Francesca Albanese from entering",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "76eb778450c3",
+          "outlet_id": "guardian",
+          "headline": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "snippet": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied…",
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "published_at": "2026-11-28T18:44:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=460&quality=85&auto=format&fit=max&s=80680f2f21aa3a68b8932b11de7d2101"
+        },
+        {
+          "id": "b74320078f8c",
+          "outlet_id": "huffpost",
+          "headline": "UN Expert Albanese Leaves Costa Rica After Being Denied Entry, Stuck At Airport",
+          "snippet": "Israel’s U.N. ambassador, Danny Danon, praised the move, suggesting on X that she was facing consequences for using her U.N. mandate to spread “vile propaganda” about Israel.",
+          "url": "https://www.huffpost.com/entry/un-expert-barred-from-entering-costa-rica-to-accept-honorary-degree_n_6b0b266ce4b084fa2e1855f0",
+          "published_at": "2026-11-28T19:30:34Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c0d5de6df4b8",
+          "outlet_id": "bbc",
+          "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
+          "snippet": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
+          "published_at": "2026-11-28T20:57:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
+        },
+        {
+          "id": "29e198a42d6c",
+          "outlet_id": "koreaherald",
+          "headline": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport",
+          "snippet": "The UN special rapporteur on the Israeli-occupied Palestinian territories arrived in Mexico on Saturday to a hero’s welcome after Costa Rica barred her from entering the country to accept an…",
+          "url": "https://www.koreaherald.com/article/10952817",
+          "published_at": "2026-11-29T03:10:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/11/29/rcv.YNA.20261129.PAP20261129051601009_T1.jpg"
+        },
+        {
+          "id": "7ca6c7e18eab",
+          "outlet_id": "thehindu",
+          "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+          "snippet": "Costa Rica has joined several Latin American countries in a rightward ​political shift and deepening ties with Washington, which gives military aid to Israel and sanctioned Ms. Albanese in 2025 over…",
+          "url": "https://www.thehindu.com/news/international/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry/article71756850.ece",
+          "published_at": "2026-11-29T03:27:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/bdsf45/article71756854.ece/alternates/LANDSCAPE_1200/2026-11-28T171155Z_1809976189_RC25XOA5J4JG_RTRMADP_3_COSTA-RICA-UNITED-NATIONS-ALBANESE-MEXICO.JPG"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Costa Rica barred UN special rapporteur Francesca Albanese from entering the country.",
+          "sources": [
+            "76eb778450c3",
+            "b74320078f8c",
+            "c0d5de6df4b8",
+            "29e198a42d6c",
+            "7ca6c7e18eab"
+          ]
+        },
+        {
+          "text": "Albanese was stopped or stuck at the airport.",
+          "sources": [
+            "b74320078f8c",
+            "c0d5de6df4b8",
+            "29e198a42d6c"
+          ]
+        },
+        {
+          "text": "After being denied entry she left Costa Rica, arriving in Mexico.",
+          "sources": [
+            "b74320078f8c",
+            "29e198a42d6c",
+            "7ca6c7e18eab"
+          ]
+        },
+        {
+          "text": "Albanese is described as a critic of Israel's conduct in Gaza.",
+          "sources": [
+            "76eb778450c3",
+            "c0d5de6df4b8"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "76eb778450c3",
+              "quote": "leading critic of Israeli abuses in Gaza and West Bank",
+              "field": "snippet"
+            },
+            {
+              "article_id": "76eb778450c3",
+              "quote": "barred on ‘national security grounds’",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b74320078f8c",
+              "quote": "Stuck At Airport",
+              "field": "headline"
+            },
+            {
+              "article_id": "b74320078f8c",
+              "quote": "vile propaganda",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that the entry ban was made on national security grounds.",
+              "sources": [
+                "76eb778450c3"
+              ]
+            },
+            {
+              "text": "Leads with Israeli UN ambassador Danny Danon praising the move and accusing her of spreading propaganda.",
+              "sources": [
+                "b74320078f8c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c0d5de6df4b8",
+              "quote": "from entering country for award",
+              "field": "headline"
+            },
+            {
+              "article_id": "c0d5de6df4b8",
+              "quote": "an outspoken critic of Israel's conduct in Gaza",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds that she was travelling to receive an honorary university doctorate.",
+              "sources": [
+                "c0d5de6df4b8"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Israeli UN ambassador Danny Danon's praise of the decision.",
+          "sources": [
+            "b74320078f8c"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the ban was made on national security grounds.",
+          "sources": [
+            "76eb778450c3"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that she was due to receive an honorary university doctorate.",
+          "sources": [
+            "c0d5de6df4b8"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "76eb778450c3",
+              "quote": "barred on ‘national security grounds’",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b74320078f8c",
+              "quote": "vile propaganda",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c0d5de6df4b8",
+              "quote": "was set to receive an honorary university doctorate",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the entry ban itself, its stated grounds, Israeli reaction and the purpose of her visit.",
+              "sources": [
+                "76eb778450c3",
+                "b74320078f8c",
+                "c0d5de6df4b8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "29e198a42d6c",
+              "quote": "arrived in Mexico on Saturday to a hero’s welcome",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7ca6c7e18eab",
+              "quote": "deepening ties with Washington",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7ca6c7e18eab",
+              "quote": "sanctioned Ms. Albanese in 2025",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with her arrival in Mexico, described as a hero's welcome.",
+              "sources": [
+                "29e198a42d6c",
+                "7ca6c7e18eab"
+              ]
+            },
+            {
+              "text": "Places the ban in the context of Costa Rica's political shift, closer ties with Washington, and US sanctions on Albanese in 2025.",
+              "sources": [
+                "7ca6c7e18eab"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Costa Rica barred Francesca Albanese, the UN special rapporteur on the Israeli-occupied Palestinian territories, from entering the country, and she was stopped at the airport. She had been due to receive an honorary university doctorate. She then left and arrived in Mexico.",
+        "sources": [
+          "76eb778450c3",
+          "b74320078f8c",
+          "c0d5de6df4b8",
+          "29e198a42d6c",
+          "7ca6c7e18eab"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Costa Rica barred Albanese from entering. Western outlets emphasise the stated national security grounds, Israeli praise and her planned doctorate, while Eastern outlets emphasise her welcome in Mexico and Costa Rica's ties with Washington. No claims are contested between them.",
+        "sources": [
+          "76eb778450c3",
+          "b74320078f8c",
+          "c0d5de6df4b8",
+          "29e198a42d6c",
+          "7ca6c7e18eab"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
