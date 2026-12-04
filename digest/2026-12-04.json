@@ -1,0 +1,4221 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-04T14:34:18.221987Z",
+  "date": "2026-12-04",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.656116,
+    "outlets_polled": 29,
+    "articles_collected": 636,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "2 feed item(s) dropped at collect (link_off_domain=2)"
+    ],
+    "validation": {
+      "kept": 321,
+      "dropped_by_reason": {}
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "a77eb8c2b0be",
+      "title": "Blast and fire at Russian nuclear research centre in Sarov kills five",
+      "rank": 1,
+      "outlet_count": 14,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 8,
+          "east": 6
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "74e5809d3b2a",
+          "outlet_id": "sky",
+          "headline": "Five die after gunpowder spontaneously ignites at Russian nuclear arms centre",
+          "snippet": "Five people have been killed after gunpowder \"spontaneously detonated\" and triggered a fire at Russia's main nuclear arms research centre.",
+          "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+          "published_at": "2026-12-04T06:23:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331"
+        },
+        {
+          "id": "be3d354ce5dd",
+          "outlet_id": "moscowtimes",
+          "headline": "Explosion Kills 5 at Top Nuclear Research Facility in Nizhny Novgorod",
+          "snippet": "Officials said the incident took place at a non-nuclear production site, adding that there was no threat to nearby facilities housing fissile material.",
+          "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449",
+          "published_at": "2026-12-04T07:42:01Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "79c7848c33a7",
+          "outlet_id": "aljazeera",
+          "headline": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+          "snippet": "Emergency services say radiation levels are within normal range after incident.",
+          "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre",
+          "published_at": "2026-12-04T08:54:56Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "35c083910697",
+          "outlet_id": "nbc",
+          "headline": "Blast at Russia’s main nuclear research center kills 5",
+          "snippet": "A blast at Russia’s largest nuclear research center killed five workers and sparked a fire that was quickly contained and put out, authorities said Friday.",
+          "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+          "published_at": "2026-12-04T09:18:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg"
+        },
+        {
+          "id": "cb357f73c24d",
+          "outlet_id": "mirror",
+          "headline": "Sarov incident: Multiple dead in explosion at Putin's secret nuclear site - 'severe consequences'",
+          "snippet": "Officials at the Sarov nuclear weapons research centre declared an emergency and warned of 'severe consequences' after what it now emerges was an 'explosion and fire'",
+          "url": "https://www.mirror.co.uk/news/world-news/sarov-nuclear-incident-russia-emergency-37944062",
+          "published_at": "2026-12-04T09:26:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/news/latest-news/article37227455.ece/ALTERNATES/s615/1_An-individual-dressed-in-a-formal-suit-and-tie-is-delivering-a-speech-at-a-podium-with-microphones-positioned-in-front.jpg"
+        },
+        {
+          "id": "4ace0887f8af",
+          "outlet_id": "scmp",
+          "headline": "5 dead after fire at Russian nuclear arms research centre",
+          "snippet": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+          "published_at": "2026-12-04T10:02:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/65b1c23f-ef40-44d2-aa41-16df0a813b01_c2be54c3.jpg?itok=FZPHq7u3&v=1796378520"
+        },
+        {
+          "id": "41a879708da3",
+          "outlet_id": "thenational",
+          "headline": "Five killed in incident at Russian nuclear research centre",
+          "snippet": "Five people have been killed in an incident at a Russian nuclear arms research facility in the central town of Sarov, the Kremlin said on Friday. Management said the incident occurred on ⁠Thursday…",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/04/russia-investigates-nuclear-incident-after-five-killed/",
+          "published_at": "2026-12-04T10:32:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/IWQITTTROVDRFI5OSXRHMX23RM.jpeg?auth=8dd9ebc110e88a723aa26f40fe5adddc886662b0ace738ff97f8b5a2b3af1a5b&smart=true&width=4500&height=2934"
+        },
+        {
+          "id": "ccbc1ccfb48e",
+          "outlet_id": "thehindu",
+          "headline": "Emergency at Russia's main nuclear research centre leaves five dead",
+          "snippet": "The emergency occurred at an industrial site unrelated to the nuclear cycle, and “there was no threat to people and the environment,” says the research centre",
+          "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+          "published_at": "2026-12-04T10:59:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/national/2c5lie/article71776767.ece/alternates/LANDSCAPE_1200/iStock-1174446552.jpg"
+        },
+        {
+          "id": "d224c6c32da2",
+          "outlet_id": "japantimes",
+          "headline": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
+          "snippet": "Radiation levels are normal and there is no threat to the public, according to Russian officials.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+          "published_at": "2026-12-04T11:04:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577643.jpg"
+        },
+        {
+          "id": "454534e41924",
+          "outlet_id": "dailymail",
+          "headline": "Explosion kills five at Russian nuclear research centre after gunpowder charge detonates, wiping out 'experimental unit' workers",
+          "snippet": "A serious emergency incident occurred on Thursday evening at Russia's nuclear research centre in the Nizhny Novgorod region during routine work, the centre said on Friday.",
+          "url": "https://www.dailymail.com/news/article-16344533/Serious-emergency-incident-declared-Russias-secretive-nuclear-research-centre-Officials-claim-no-threat-public.html",
+          "published_at": "2026-12-04T13:13:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/04/09/112898389-0-image-a-15_1796376523187.jpg"
+        },
+        {
+          "id": "bbac3c7264c8",
+          "outlet_id": "examiner",
+          "headline": "Five killed at Russian nuclear weapons research center",
+          "snippet": "Five people were killed in a fire at a Russian nuclear weapons research facility, officials said Friday, as authorities investigate the cause of the incident. The fire broke out Friday at the…",
+          "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
+          "published_at": "2026-12-04T13:20:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26329277552214.jpg?w=1024"
+        },
+        {
+          "id": "d061db887ec1",
+          "outlet_id": "bbc",
+          "headline": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "snippet": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+          "published_at": "2026-12-04T13:27:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "ff10049d2dfc",
+          "outlet_id": "guardian",
+          "headline": "Five killed in fire at Russian nuclear research centre",
+          "snippet": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "published_at": "2026-12-04T13:27:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=460&quality=85&auto=format&fit=max&s=7eeb651ad4f3d015a21d639ad062d8b6"
+        },
+        {
+          "id": "b6ae91b138fa",
+          "outlet_id": "nyt",
+          "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "snippet": "The authorities said that the situation was under control.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "published_at": "2026-12-04T13:53:15Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "22743d7d72bc",
+          "outlet_id": "bbc",
+          "headline": "What we know about deadly accident at Russian nuclear centre",
+          "snippet": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo",
+          "published_at": "2026-12-04T14:19:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1228/live/b56fba20-efea-11f1-99b6-a35a62fa4264.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Five people were killed in the incident at a Russian nuclear research centre.",
+          "sources": [
+            "74e5809d3b2a",
+            "be3d354ce5dd",
+            "79c7848c33a7",
+            "35c083910697",
+            "4ace0887f8af",
+            "41a879708da3",
+            "ccbc1ccfb48e",
+            "d224c6c32da2",
+            "454534e41924",
+            "bbac3c7264c8",
+            "d061db887ec1",
+            "ff10049d2dfc",
+            "b6ae91b138fa",
+            "22743d7d72bc"
+          ]
+        },
+        {
+          "text": "The facility is in Sarov, in Russia's Nizhny Novgorod region.",
+          "sources": [
+            "cb357f73c24d",
+            "41a879708da3",
+            "d061db887ec1",
+            "22743d7d72bc",
+            "be3d354ce5dd",
+            "454534e41924",
+            "ff10049d2dfc"
+          ]
+        },
+        {
+          "text": "A fire broke out during the incident.",
+          "sources": [
+            "74e5809d3b2a",
+            "79c7848c33a7",
+            "35c083910697",
+            "cb357f73c24d",
+            "4ace0887f8af",
+            "bbac3c7264c8",
+            "ff10049d2dfc"
+          ]
+        },
+        {
+          "text": "A gunpowder or powder charge spontaneously detonated.",
+          "sources": [
+            "74e5809d3b2a",
+            "4ace0887f8af",
+            "454534e41924"
+          ]
+        },
+        {
+          "text": "Officials said there was no threat to people, the public or the environment.",
+          "sources": [
+            "ccbc1ccfb48e",
+            "d224c6c32da2",
+            "d061db887ec1",
+            "ff10049d2dfc"
+          ]
+        },
+        {
+          "text": "Radiation levels were reported to be within the normal range.",
+          "sources": [
+            "79c7848c33a7",
+            "d224c6c32da2"
+          ]
+        },
+        {
+          "text": "The incident occurred at a site not linked to nuclear material, such as a conventional ammunition facility.",
+          "sources": [
+            "be3d354ce5dd",
+            "4ace0887f8af",
+            "ccbc1ccfb48e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "cb357f73c24d",
+              "quote": "Putin's secret nuclear site",
+              "field": "headline"
+            },
+            {
+              "article_id": "cb357f73c24d",
+              "quote": "'severe consequences'",
+              "field": "headline"
+            },
+            {
+              "article_id": "35c083910697",
+              "quote": "quickly contained and put out",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b6ae91b138fa",
+              "quote": "Blast at a Top Russian Nuclear Weapons Center Kills 5",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a blast or explosion at a nuclear weapons centre.",
+              "sources": [
+                "35c083910697",
+                "cb357f73c24d",
+                "b6ae91b138fa"
+              ]
+            },
+            {
+              "text": "Reports officials' warning of 'severe consequences' and an emergency declaration.",
+              "sources": [
+                "cb357f73c24d"
+              ]
+            },
+            {
+              "text": "Notes the fire was contained and the situation under control.",
+              "sources": [
+                "35c083910697",
+                "b6ae91b138fa"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "74e5809d3b2a",
+              "quote": "gunpowder spontaneously ignites at Russian nuclear arms centre",
+              "field": "headline"
+            },
+            {
+              "article_id": "d061db887ec1",
+              "quote": "Five killed in explosives accident at Russian nuclear centre",
+              "field": "headline"
+            },
+            {
+              "article_id": "d061db887ec1",
+              "quote": "\"no threat to people or the environment\"",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the event as an accident caused by gunpowder or explosives.",
+              "sources": [
+                "74e5809d3b2a",
+                "d061db887ec1",
+                "22743d7d72bc"
+              ]
+            },
+            {
+              "text": "Reports officials saying there was no threat to people or the environment.",
+              "sources": [
+                "d061db887ec1"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "454534e41924",
+              "quote": "wiping out 'experimental unit' workers",
+              "field": "headline"
+            },
+            {
+              "article_id": "bbac3c7264c8",
+              "quote": "authorities investigate the cause of the incident",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the dead were workers of an 'experimental unit' and the charge went off during routine work.",
+              "sources": [
+                "454534e41924"
+              ]
+            },
+            {
+              "text": "Notes authorities are investigating the cause.",
+              "sources": [
+                "bbac3c7264c8"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention officials' statement that there was no threat to people or the environment.",
+          "sources": [
+            "d061db887ec1",
+            "ff10049d2dfc"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the gunpowder charge that spontaneously detonated.",
+          "sources": [
+            "74e5809d3b2a",
+            "454534e41924"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The incident took place on Friday.",
+          "asserted_by": [
+            "bbac3c7264c8"
+          ],
+          "disputed_by": [
+            "41a879708da3",
+            "454534e41924"
+          ]
+        },
+        {
+          "claim": "Officials warned of 'severe consequences' from the incident.",
+          "asserted_by": [
+            "cb357f73c24d"
+          ],
+          "disputed_by": [
+            "ccbc1ccfb48e",
+            "d061db887ec1",
+            "ff10049d2dfc",
+            "d224c6c32da2"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "cb357f73c24d",
+              "quote": "Putin's secret nuclear site",
+              "field": "headline"
+            },
+            {
+              "article_id": "b6ae91b138fa",
+              "quote": "Blast at a Top Russian Nuclear Weapons Center Kills 5",
+              "field": "headline"
+            },
+            {
+              "article_id": "74e5809d3b2a",
+              "quote": "gunpowder spontaneously ignites at Russian nuclear arms centre",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a blast or explosion at a nuclear weapons research centre.",
+              "sources": [
+                "35c083910697",
+                "cb357f73c24d",
+                "b6ae91b138fa",
+                "454534e41924",
+                "bbac3c7264c8"
+              ]
+            },
+            {
+              "text": "Some reports cite officials saying there was no threat to people or the environment.",
+              "sources": [
+                "d061db887ec1",
+                "ff10049d2dfc"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "79c7848c33a7",
+              "quote": "no wider risk reported",
+              "field": "headline"
+            },
+            {
+              "article_id": "be3d354ce5dd",
+              "quote": "non-nuclear production site",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ccbc1ccfb48e",
+              "quote": "an industrial site unrelated to the nuclear cycle",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d224c6c32da2",
+              "quote": "in unspecified incident",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds that the site was non-nuclear and there was no threat to fissile material, people or the environment.",
+              "sources": [
+                "be3d354ce5dd",
+                "ccbc1ccfb48e",
+                "4ace0887f8af"
+              ]
+            },
+            {
+              "text": "Reports radiation levels as normal.",
+              "sources": [
+                "79c7848c33a7",
+                "d224c6c32da2"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Five people were killed in an explosion and fire at Russia's main nuclear weapons research centre in Sarov, Nizhny Novgorod region. Several reports say a gunpowder charge spontaneously detonated. Officials said there was no threat to people or the environment and radiation levels were normal.",
+        "sources": [
+          "74e5809d3b2a",
+          "be3d354ce5dd",
+          "79c7848c33a7",
+          "35c083910697",
+          "cb357f73c24d",
+          "4ace0887f8af",
+          "41a879708da3",
+          "ccbc1ccfb48e",
+          "d224c6c32da2",
+          "454534e41924",
+          "bbac3c7264c8",
+          "d061db887ec1",
+          "ff10049d2dfc",
+          "b6ae91b138fa",
+          "22743d7d72bc"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees five died at a Russian nuclear research centre, with many citing a fire and officials' assurance of no public threat. West-bloc outlets lead with the blast at a weapons centre, while East-bloc outlets stress the non-nuclear site and normal radiation. Reports differ on whether it happened Thursday or Friday, and one cites warnings of 'severe consequences'.",
+        "sources": [
+          "35c083910697",
+          "b6ae91b138fa",
+          "be3d354ce5dd",
+          "79c7848c33a7",
+          "ccbc1ccfb48e",
+          "d061db887ec1",
+          "bbac3c7264c8",
+          "41a879708da3",
+          "cb357f73c24d"
+        ]
+      },
+      "validation": {
+        "kept": 40,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "c64511806e91",
+      "title": "Nvidia CEO Jensen Huang testifies before Senate Banking Committee on chips and alleged spy",
+      "rank": 2,
+      "outlet_count": 12,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 4,
+          "right": 1
+        },
+        "bloc": {
+          "west": 8,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d006b034ad3f",
+          "outlet_id": "thehindu",
+          "headline": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+          "snippet": "The Senate Banking Committee is due to open its hearing at 10:00 a.m. (1500 GMT)",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+          "published_at": "2026-12-03T06:13:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/r0kq6u/article71772115.ece/alternates/LANDSCAPE_1200/2026-12-02T174530Z_750167945_RC2RZOAGXBBQ_RTRMADP_3_NVIDIA-AI.JPG"
+        },
+        {
+          "id": "8cddd620c1d3",
+          "outlet_id": "nbc",
+          "headline": "Jensen Huang’s testimony leaves Washington with more questions than answers",
+          "snippet": "Nvidia CEO Jensen Huang said he carried on an affair with cloud company executive even after learning of concerns that the firm was smuggling chips into China.",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+          "published_at": "2026-12-03T10:00:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261203-16x9-huang-ch-1310-e26b4a.jpg"
+        },
+        {
+          "id": "b0ded86176b0",
+          "outlet_id": "dw",
+          "headline": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "snippet": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain…",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-03T14:57:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "71597d42105f",
+          "outlet_id": "bbc",
+          "headline": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "snippet": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
+          "published_at": "2026-12-03T17:17:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg"
+        },
+        {
+          "id": "9aaefe1b8adf",
+          "outlet_id": "axios",
+          "headline": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+          "snippet": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what…",
+          "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+          "published_at": "2026-12-03T17:40:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/i6_txzT1FmHM7flsF4TeBpOh5ig=/0x0:6000x3375/1366x768/2026/12/03/1796311032817.jpeg"
+        },
+        {
+          "id": "b42a3fccf4f9",
+          "outlet_id": "thehindu",
+          "headline": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
+          "snippet": "Senators of both parties forcefully pressed Jensen Huang on his close relationship with President Donald Trump and his acknowledged affair with Alice Huang",
+          "url": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
+          "published_at": "2026-12-03T17:48:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/shm671/article71774517.ece/alternates/LANDSCAPE_1200/2026-12-03T173906Z_1813827766_RC2H0PA2KOTY_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG"
+        },
+        {
+          "id": "cd75ae0364d2",
+          "outlet_id": "telegraph",
+          "headline": "Huang admits suspected spy applied for job at Nvidia",
+          "snippet": "",
+          "url": "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/",
+          "published_at": "2026-12-03T19:01:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.telegraph.co.uk/content/dam/business/2026/12/03/TELEMMGLPICT000513905095_17963206950350_trans_NvBQzQNjv4BqpVlberWd9EgFPZtcLiMQf0Rf_Wk3V23H2268P_XkPxc.jpeg"
+        },
+        {
+          "id": "e87690226a0f",
+          "outlet_id": "nbc",
+          "headline": "Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang",
+          "snippet": "Sen. John Kennedy, R-La., questioned Nvidia CEO Jensen Huang about his relationship with Alice Huang, an alleged Chinese spy, and the \"red flags\" he may have ignored or missed about her interest in…",
+          "url": "https://www.nbcnews.com/video/kennedy-asks-jensen-huang-about-red-flags-he-missed-with-alice-huang-274601541806",
+          "published_at": "2026-12-03T19:57:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796327848165_f_mo_cln_kennedy_huang_redflags_261203_S3_1920x1080-5hwnpf.jpg"
+        },
+        {
+          "id": "85758e29b2a1",
+          "outlet_id": "bbc",
+          "headline": "What we learned from Jensen Huang's tense Senate hearing",
+          "snippet": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o",
+          "published_at": "2026-12-03T22:57:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "85190b9e21a0",
+          "outlet_id": "cgtn",
+          "headline": "Nvidia CEO stresses company's full compliance with US policy",
+          "snippet": "Jensen Huang, president and CEO of US chipmaker Nvidia, told US lawmakers on Thursday that the company would continue investigating allegations of chip diversion involving Singapore-based data…",
+          "url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/p.html",
+          "published_at": "2026-12-04T02:27:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-04/Nvidia-CEO-stresses-company-s-full-compliance-with-US-policy-1SAQZbSVPFe/img/0f4197c7d9f1435abc6b66f08ec98c28/0f4197c7d9f1435abc6b66f08ec98c28-750.jpeg"
+        },
+        {
+          "id": "5dfab9eefc61",
+          "outlet_id": "nbc",
+          "headline": "Democrats and Republicans grill Nvidia CEO Jensen Huang in Senate hearing",
+          "snippet": "Nvidia CEO Jensen Huang faced tough questions from both parties on Capitol Hill during the Senate Banking Committee hearing, including his company’s chip sales, his relationship with an alleged…",
+          "url": "https://www.nbcnews.com/nightly-news/video/democrats-and-republicans-grill-nvidia-ceo-jensen-huang-in-senate-hearing-274636357751",
+          "published_at": "2026-12-04T04:58:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_rno_nvidia_261203-damxj3.jpg"
+        },
+        {
+          "id": "8531cd7895b3",
+          "outlet_id": "mirror",
+          "headline": "Nvidia boss Jensen Huang's five outrageous moments during intense Senate hearing",
+          "snippet": "When being offered 'the benefit of the doubt' that the Nvidia boss and Alice Huang were madly in love, Jensen Huang was quick to respond: \"We were not in love.\"",
+          "url": "https://www.mirror.co.uk/news/world-news/jensen-huang-senate-moments-nvidia-37943633",
+          "published_at": "2026-12-04T06:03:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.irishstar.com/incoming/article37943295.ece/ALTERNATES/s615/0_DC-NVIDIA-President-and-CEO-Jensen-Huang-Testifies-on-AI-Washington-District-of-Columbia-USA-0.jpg"
+        },
+        {
+          "id": "3ce9609c00c8",
+          "outlet_id": "thehindu",
+          "headline": "Nvidia CEO Jensen Huang: Few takeaways from combative Senate hearing",
+          "snippet": "It was in many ways a remarkable grilling of a man whose advanced chips are at the centre of artificial intelligence technology that could transform the economy",
+          "url": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-few-takeaways-from-combative-senate-hearing/article71776103.ece",
+          "published_at": "2026-12-04T07:35:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/3dq6hv/article71776142.ece/alternates/LANDSCAPE_1200/AP12_04_2026_000016A.jpg"
+        },
+        {
+          "id": "be53ced378f4",
+          "outlet_id": "scmp",
+          "headline": "Jensen Huang grilling, Kim state visit, China economy meeting",
+          "snippet": "United States senators battered Nvidia chief executive Jensen Huang in three hours of public testimony on Thursday over his relationship with an alleged Chinese spy and security lapses that helped…",
+          "url": "https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting",
+          "published_at": "2026-12-04T09:00:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/88dddc6f-03ba-4f67-9091-dc833c317306_28c8f5f1.jpg?itok=BE6VwRpi&v=1796373682"
+        },
+        {
+          "id": "2a11b44cf8b1",
+          "outlet_id": "npr",
+          "headline": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+          "snippet": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "published_at": "2026-12-04T11:40:42Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2ebdef6ffb5d",
+          "outlet_id": "guardian",
+          "headline": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+          "snippet": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of…",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+          "published_at": "2026-12-04T13:15:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=460&quality=85&auto=format&fit=max&s=c82d10cf4212fee267144d81d583554a"
+        },
+        {
+          "id": "0b9a9aadb056",
+          "outlet_id": "toi",
+          "headline": "'Step one of being careful...': Jensen Huang trolled after his handwritten notes were caught on camera during Senate grilling",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/step-one-of-being-careful-jensen-huang-trolled-after-his-handwritten-notes-were-caught-on-camera-during-senate-grilling-revealed/articleshow/136455349.cms",
+          "published_at": "2026-12-04T13:20:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136455390,imgsize-44192.cms"
+        },
+        {
+          "id": "2469542f48b9",
+          "outlet_id": "guardian",
+          "headline": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
+          "snippet": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues Huang Senate hearing exposes Republicans’…",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+          "published_at": "2026-12-04T14:16:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/257842bce227436374f326ab4e2d3a0e8229a6ac/449_0_4640_3712/master/4640.jpg?width=460&quality=85&auto=format&fit=max&s=37665992255c3e7a757c6cb696e6ae88"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Jensen Huang gave public testimony at a Senate Banking Committee hearing.",
+          "sources": [
+            "d006b034ad3f",
+            "5dfab9eefc61",
+            "71597d42105f",
+            "85758e29b2a1",
+            "be53ced378f4",
+            "3ce9609c00c8"
+          ]
+        },
+        {
+          "text": "Senators from both parties pressed Huang during the hearing.",
+          "sources": [
+            "5dfab9eefc61",
+            "b42a3fccf4f9",
+            "2ebdef6ffb5d"
+          ]
+        },
+        {
+          "text": "Huang was questioned about his relationship with Alice Huang, described as a suspected or alleged Chinese spy.",
+          "sources": [
+            "b0ded86176b0",
+            "71597d42105f",
+            "9aaefe1b8adf",
+            "b42a3fccf4f9",
+            "e87690226a0f",
+            "5dfab9eefc61",
+            "be53ced378f4",
+            "2469542f48b9"
+          ]
+        },
+        {
+          "text": "Huang acknowledged that some Nvidia chips may have reached China through the supply chain.",
+          "sources": [
+            "b0ded86176b0",
+            "9aaefe1b8adf",
+            "b42a3fccf4f9"
+          ]
+        },
+        {
+          "text": "Huang said he continued the affair after concerns arose about the company smuggling chips or after Nvidia stopped selling to it.",
+          "sources": [
+            "8cddd620c1d3",
+            "9aaefe1b8adf"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8cddd620c1d3",
+              "quote": "leaves Washington with more questions than answers",
+              "field": "headline"
+            },
+            {
+              "article_id": "8531cd7895b3",
+              "quote": "five outrageous moments during intense Senate hearing",
+              "field": "headline"
+            },
+            {
+              "article_id": "e87690226a0f",
+              "quote": "Kennedy asks Jensen Huang about 'red flags' he missed with Alice Huang",
+              "field": "headline"
+            },
+            {
+              "article_id": "2ebdef6ffb5d",
+              "quote": "rare bipartisan unity and fury",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the personal relationship, including Huang continuing the affair and his statement that they were not in love.",
+              "sources": [
+                "8cddd620c1d3",
+                "8531cd7895b3",
+                "e87690226a0f"
+              ]
+            },
+            {
+              "text": "Emphasises bipartisan anger and the prospect of further congressional action.",
+              "sources": [
+                "2ebdef6ffb5d",
+                "2469542f48b9",
+                "5dfab9eefc61"
+              ]
+            },
+            {
+              "text": "Reports Democrats suggesting the Trump administration turned a blind eye to the issues.",
+              "sources": [
+                "2469542f48b9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b0ded86176b0",
+              "quote": "tells Senate of 'leakages' in chip supply chain",
+              "field": "headline"
+            },
+            {
+              "article_id": "9aaefe1b8adf",
+              "quote": "\"Possible\" chips were diverted to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "2a11b44cf8b1",
+              "quote": "Senators subpoena Nvidia's board",
+              "field": "headline"
+            },
+            {
+              "article_id": "85758e29b2a1",
+              "quote": "his extramarital affairs and his reinstatement at the company",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Huang's acknowledgement that restricted chips may have reached China.",
+              "sources": [
+                "b0ded86176b0",
+                "9aaefe1b8adf",
+                "71597d42105f"
+              ]
+            },
+            {
+              "text": "Reports that senators, unsatisfied with the testimony, subpoenaed Nvidia's board.",
+              "sources": [
+                "2a11b44cf8b1"
+              ]
+            },
+            {
+              "text": "Notes questions about Huang's reinstatement at the company.",
+              "sources": [
+                "85758e29b2a1"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "cd75ae0364d2",
+              "quote": "Huang admits suspected spy applied for job at Nvidia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Huang's admission that the suspected spy applied for a job at Nvidia.",
+              "sources": [
+                "cd75ae0364d2"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention reports of Nvidia chips being diverted or smuggled to China.",
+          "sources": [
+            "b0ded86176b0",
+            "9aaefe1b8adf",
+            "71597d42105f",
+            "2469542f48b9"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention senators subpoenaing Nvidia's board.",
+          "sources": [
+            "2a11b44cf8b1"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Democrats suggesting the Trump administration turned a blind eye to the issues.",
+          "sources": [
+            "2469542f48b9"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "9aaefe1b8adf",
+              "quote": "\"Possible\" chips were diverted to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "cd75ae0364d2",
+              "quote": "Huang admits suspected spy applied for job at Nvidia",
+              "field": "headline"
+            },
+            {
+              "article_id": "2a11b44cf8b1",
+              "quote": "Senators subpoena Nvidia's board",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the affair with a suspected Chinese spy and what Huang knew about her.",
+              "sources": [
+                "8cddd620c1d3",
+                "71597d42105f",
+                "e87690226a0f",
+                "cd75ae0364d2",
+                "9aaefe1b8adf"
+              ]
+            },
+            {
+              "text": "Foregrounds follow-up action, including the board subpoena and calls for further investigation.",
+              "sources": [
+                "2a11b44cf8b1",
+                "2469542f48b9",
+                "2ebdef6ffb5d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "85190b9e21a0",
+              "quote": "Nvidia CEO stresses company's full compliance with US policy",
+              "field": "headline"
+            },
+            {
+              "article_id": "b42a3fccf4f9",
+              "quote": "Jensen Huang concedes that Nvidia chips have been smuggled",
+              "field": "headline"
+            },
+            {
+              "article_id": "be53ced378f4",
+              "quote": "United States senators battered Nvidia chief executive Jensen Huang",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0b9a9aadb056",
+              "quote": "Jensen Huang trolled after his handwritten notes were caught on camera",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "CGTN leads with Huang's stress on compliance with US policy and continued investigation of diversion allegations involving Singapore-based data firms.",
+              "sources": [
+                "85190b9e21a0"
+              ]
+            },
+            {
+              "text": "Notes senators' questions about Huang's close relationship with President Donald Trump.",
+              "sources": [
+                "b42a3fccf4f9"
+              ]
+            },
+            {
+              "text": "Highlights the intensity and length of the hearing and the importance of Nvidia's chips to AI.",
+              "sources": [
+                "be53ced378f4",
+                "3ce9609c00c8",
+                "d006b034ad3f"
+              ]
+            },
+            {
+              "text": "Reports online mockery of Huang's handwritten notes seen on camera.",
+              "sources": [
+                "0b9a9aadb056"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Nvidia CEO Jensen Huang testified before the US Senate Banking Committee, where senators of both parties questioned him about his affair with Alice Huang, described as a suspected Chinese spy, and about reports of Nvidia chips reaching China. Huang said it was possible some chips were diverted via the supply chain, and senators later subpoenaed Nvidia's board.",
+        "sources": [
+          "d006b034ad3f",
+          "5dfab9eefc61",
+          "b42a3fccf4f9",
+          "b0ded86176b0",
+          "9aaefe1b8adf",
+          "71597d42105f",
+          "e87690226a0f",
+          "2a11b44cf8b1"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that senators of both parties questioned Huang over his affair with a suspected Chinese spy and chips reaching China. Left outlets lead with the affair and further investigation, centre with possible diversion and the board subpoena, the right with the job application; CGTN leads with Huang's stress on compliance.",
+        "sources": [
+          "5dfab9eefc61",
+          "b42a3fccf4f9",
+          "9aaefe1b8adf",
+          "8cddd620c1d3",
+          "2469542f48b9",
+          "2a11b44cf8b1",
+          "cd75ae0364d2",
+          "85190b9e21a0"
+        ]
+      },
+      "validation": {
+        "kept": 39,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "148f6762fcb9",
+      "title": "Russia summons UK and French envoys over disputed Burnham-Macron call transcript",
+      "rank": 3,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "458e65f0beda",
+          "outlet_id": "moscowtimes",
+          "headline": "Moscow Accuses Europe of Possible Plan to ‘Annex’ Kaliningrad",
+          "snippet": "The claim echoes an alleged leaked transcript of a call between the leaders of France and Britain that has circulated online in recent days.",
+          "url": "https://www.themoscowtimes.com/2026/12/03/moscow-accuses-europe-of-possible-plan-to-annex-kaliningrad-a812441",
+          "published_at": "2026-12-03T11:57:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0f8515395f45",
+          "outlet_id": "bbc",
+          "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "snippet": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+          "published_at": "2026-12-03T18:48:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png"
+        },
+        {
+          "id": "7999ca480fb5",
+          "outlet_id": "thehindu",
+          "headline": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
+          "snippet": "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia",
+          "url": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+          "published_at": "2026-12-03T19:21:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/43wxgw/article71774609.ece/alternates/LANDSCAPE_1200/2026-01-20T114637Z_745721807_RC2Z4JA8TQS0_RTRMADP_3_RUSSIA-LAVROV.JPG"
+        },
+        {
+          "id": "706863d2d378",
+          "outlet_id": "fox",
+          "headline": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+          "snippet": "The Kremlin claimed Thursday Britain and France are plotting a nuclear war with Russia, but London and Paris dismissed the purported transcript as a fake.",
+          "url": "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+          "published_at": "2026-12-03T20:22:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/putin-burnham-russia-ukraine.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "5f489f5ecb0a",
+          "outlet_id": "nyt",
+          "headline": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+          "snippet": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+          "published_at": "2026-12-03T23:31:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/03/world/03int-russia-disinformation-001/03int-russia-disinformation-001-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "679c932c2859",
+          "outlet_id": "cgtn",
+          "headline": "Russia summons UK, French ambassadors over purported phone transcript",
+          "snippet": "The Russian Ministry of Foreign Affairs has summoned the British and French ambassadors to Russia over a purported transcript of a telephone conversation between the leaders of France and Britain…",
+          "url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/p.html",
+          "published_at": "2026-12-04T01:12:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-04/Russia-summons-UK-French-ambassadors-over-purported-phone-transcript-1SAJ25UOQ8M/img/f6e29e78eeb743bbaf39ac7105cc610b/f6e29e78eeb743bbaf39ac7105cc610b-750.png"
+        },
+        {
+          "id": "dc1d25b4118e",
+          "outlet_id": "france24",
+          "headline": "Live: French envoy arrives at Russian foreign ministry amid 'fake' Macron-Burnham transcript row",
+          "snippet": "France's ambassador to Russia arrived at the foreign ministry in Moscow on Friday, following his UK counterpart, over an alleged transcript of a Ukraine war conversation between French President…",
+          "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+          "published_at": "2026-12-04T06:37:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f5ae41fc-efe4-11f1-ad3f-bb901a9e300d/w:1024/p:16x9/2026-12-04T130631Z-957359914-RC201PAD2YMQ-RTRMADP-3-UKRAINE-CRISIS-RUSSIA-BRITIAN-FRANCE.jpg"
+        },
+        {
+          "id": "fc95ced524e6",
+          "outlet_id": "aljazeera",
+          "headline": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "snippet": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+          "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+          "published_at": "2026-12-04T10:24:28Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "64beb03a874c",
+          "outlet_id": "thehindu",
+          "headline": "Kremlin says Europe's participation in Ukraine talks now ‘problematic’",
+          "snippet": "Russian Foreign Minister Sergei Lavrov said in a statement that he had \"all grounds to believe the transcript is authentic\", without providing evidence",
+          "url": "https://www.thehindu.com/news/international/russia-summons-envoys-over-macron-burnham-fake-transcript/article71776502.ece",
+          "published_at": "2026-12-04T11:13:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1f93zy/article71776527.ece/alternates/LANDSCAPE_1200/2026-12-04T085114Z_1013626430_RC2W0PAWE5BC_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-BRITIAN-FRANCE.JPG"
+        },
+        {
+          "id": "e737cb8e9f95",
+          "outlet_id": "scmp",
+          "headline": "Russia, UK and France trade barbs, summons over alleged call transcript",
+          "snippet": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain’s ambassador in Moscow saying it was a “fake”, while France summoned a senior Russian diplomat in Paris to…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
+          "published_at": "2026-12-04T11:30:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/5573a822-bd65-4b9e-82ec-bb6a5f335f5e_b732efc6.jpg?itok=lorlONMv&v=1796383819"
+        },
+        {
+          "id": "27ec38a9e886",
+          "outlet_id": "nyt",
+          "headline": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+          "snippet": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+          "published_at": "2026-12-04T11:50:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "9f55823043fe",
+          "outlet_id": "france24",
+          "headline": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+          "snippet": "PRESS REVIEW – Friday, December 4: Russian media accuse French and British leaders Emmanuel Macron and Andy Burnham of plotting against Moscow in a phone conversation that Britain and France say is…",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261204-paranoia-why-russia-is-angry-over-a-fake-call-between-britain-and-france",
+          "published_at": "2026-12-04T12:43:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/fbb164f8-efb2-11f1-81fe-3d6b480227b1/w:1024/p:16x9/Anglais-2026-12-04T06-23-11-029Z.jpg"
+        },
+        {
+          "id": "0422366ba1a2",
+          "outlet_id": "france24",
+          "headline": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
+          "snippet": "On Friday, December 4, French Foreign Minister Jean-Noël Barrot announced that France would summon Russia’s chargé d’affaires in Paris, in response to Moscow’s decision to summon the French and…",
+          "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript",
+          "published_at": "2026-12-04T13:39:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/96bea608-efeb-11f1-974d-6f4f4903fd92/w:1024/p:16x9/En-Russia-thumbnail.jpg"
+        },
+        {
+          "id": "7855bf7cbc74",
+          "outlet_id": "aljazeera",
+          "headline": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+          "snippet": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call",
+          "published_at": "2026-12-04T13:40:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5346d83825d7",
+          "outlet_id": "guardian",
+          "headline": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+          "snippet": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+          "published_at": "2026-12-04T14:19:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=460&quality=85&auto=format&fit=max&s=469f1402a662c360a18df19259daabcd"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia summoned the British and French ambassadors over the purported call transcript.",
+          "sources": [
+            "7999ca480fb5",
+            "679c932c2859",
+            "dc1d25b4118e",
+            "fc95ced524e6",
+            "e737cb8e9f95",
+            "0422366ba1a2",
+            "7855bf7cbc74"
+          ]
+        },
+        {
+          "text": "The UK and France dismissed the transcript as fake.",
+          "sources": [
+            "0f8515395f45",
+            "706863d2d378",
+            "fc95ced524e6",
+            "e737cb8e9f95",
+            "9f55823043fe",
+            "7855bf7cbc74",
+            "5346d83825d7",
+            "dc1d25b4118e"
+          ]
+        },
+        {
+          "text": "The Kremlin and Foreign Minister Sergei Lavrov said the transcript was genuine or authentic.",
+          "sources": [
+            "7999ca480fb5",
+            "64beb03a874c"
+          ]
+        },
+        {
+          "text": "The Kremlin claimed Britain and France were planning or plotting a nuclear clash with Russia.",
+          "sources": [
+            "7999ca480fb5",
+            "706863d2d378"
+          ]
+        },
+        {
+          "text": "France summoned a senior Russian diplomat, Russia's chargé d'affaires, in Paris in response.",
+          "sources": [
+            "e737cb8e9f95",
+            "0422366ba1a2"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "5f489f5ecb0a",
+              "quote": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+              "field": "headline"
+            },
+            {
+              "article_id": "5f489f5ecb0a",
+              "quote": "all the hallmarks of a state-sponsored disinformation campaign",
+              "field": "snippet"
+            },
+            {
+              "article_id": "27ec38a9e886",
+              "quote": "So why is Moscow so eager to spread it?",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5346d83825d7",
+              "quote": "‘ridiculous nonsense’, says UK foreign minister",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the transcript being widely dismissed or derided, citing analysts on disinformation hallmarks.",
+              "sources": [
+                "5f489f5ecb0a",
+                "27ec38a9e886"
+              ]
+            },
+            {
+              "text": "Foregrounds the question of Moscow's motive in spreading the transcript.",
+              "sources": [
+                "27ec38a9e886"
+              ]
+            },
+            {
+              "text": "Quotes the UK foreign minister calling Russia's claims ridiculous nonsense.",
+              "sources": [
+                "5346d83825d7"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "0f8515395f45",
+              "quote": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "field": "headline"
+            },
+            {
+              "article_id": "9f55823043fe",
+              "quote": "Paranoia? Why Russia is angry over a 'fake call' between Britain and France",
+              "field": "headline"
+            },
+            {
+              "article_id": "dc1d25b4118e",
+              "quote": "French envoy arrives at Russian foreign ministry",
+              "field": "headline"
+            },
+            {
+              "article_id": "0422366ba1a2",
+              "quote": "France would summon Russia’s chargé d’affaires in Paris",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Asks why Russia is reacting angrily to a call the UK and France call fake.",
+              "sources": [
+                "0f8515395f45",
+                "9f55823043fe"
+              ]
+            },
+            {
+              "text": "Follows the diplomatic steps: envoys arriving at the Moscow foreign ministry and France's counter-summons.",
+              "sources": [
+                "dc1d25b4118e",
+                "0422366ba1a2"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "706863d2d378",
+              "quote": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Kremlin's accusation that Britain and France are plotting nuclear war, describing them as NATO allies.",
+              "sources": [
+                "706863d2d378"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Russia summoning the ambassadors or France summoning Russia's chargé d'affaires.",
+          "sources": [
+            "dc1d25b4118e",
+            "0422366ba1a2"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Russia summoning the ambassadors or France summoning Russia's chargé d'affaires.",
+          "sources": [
+            "dc1d25b4118e",
+            "0422366ba1a2"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The transcript of the Burnham-Macron call is genuine.",
+          "asserted_by": [
+            "7999ca480fb5",
+            "64beb03a874c"
+          ],
+          "disputed_by": [
+            "0f8515395f45",
+            "706863d2d378",
+            "5346d83825d7",
+            "e737cb8e9f95"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "Analysts say the transcript has all the hallmarks of a state-sponsored disinformation campaign.",
+          "sources": [
+            "5f489f5ecb0a"
+          ]
+        },
+        {
+          "text": "A press review reports Russian media accusing Macron and Burnham of plotting against Moscow, asking whether Russia's anger is paranoia.",
+          "sources": [
+            "9f55823043fe"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "706863d2d378",
+              "quote": "phone call they say never happened",
+              "field": "headline"
+            },
+            {
+              "article_id": "5f489f5ecb0a",
+              "quote": "Widely Dismissed Tale",
+              "field": "headline"
+            },
+            {
+              "article_id": "0f8515395f45",
+              "quote": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the UK and French dismissal of the transcript as fake and questions Russia's motive.",
+              "sources": [
+                "706863d2d378",
+                "5f489f5ecb0a",
+                "27ec38a9e886",
+                "0f8515395f45",
+                "9f55823043fe",
+                "5346d83825d7"
+              ]
+            },
+            {
+              "text": "Reports the diplomatic summonses in Moscow and Paris.",
+              "sources": [
+                "dc1d25b4118e",
+                "0422366ba1a2"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "458e65f0beda",
+              "quote": "Moscow Accuses Europe of Possible Plan to ‘Annex’ Kaliningrad",
+              "field": "headline"
+            },
+            {
+              "article_id": "64beb03a874c",
+              "quote": "Kremlin says Europe's participation in Ukraine talks now ‘problematic’",
+              "field": "headline"
+            },
+            {
+              "article_id": "7855bf7cbc74",
+              "quote": "an alleged plot to seize Russian territory that both countries call fake",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the summons of the UK and French ambassadors and the dispute escalating.",
+              "sources": [
+                "679c932c2859",
+                "7999ca480fb5",
+                "fc95ced524e6",
+                "e737cb8e9f95",
+                "7855bf7cbc74"
+              ]
+            },
+            {
+              "text": "Reports Russian claims of a plan to annex Kaliningrad or seize Russian territory.",
+              "sources": [
+                "458e65f0beda",
+                "7855bf7cbc74"
+              ]
+            },
+            {
+              "text": "Reports the Kremlin saying Europe's role in Ukraine talks is now problematic, and that Lavrov gave no evidence.",
+              "sources": [
+                "64beb03a874c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russia summoned the UK and French ambassadors over a purported transcript of a call between UK Prime Minister Andy Burnham and French President Emmanuel Macron, which the Kremlin called genuine. Britain and France dismissed the transcript as fake, and France summoned Russia's chargé d'affaires in Paris.",
+        "sources": [
+          "679c932c2859",
+          "7999ca480fb5",
+          "0f8515395f45",
+          "fc95ced524e6",
+          "e737cb8e9f95",
+          "0422366ba1a2",
+          "dc1d25b4118e",
+          "7855bf7cbc74"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage across leans and blocs agrees that Russia summoned the envoys and that the UK and France call the transcript fake while the Kremlin calls it genuine. Left outlets stress disinformation and motive, centre the diplomatic steps, right the nuclear-war accusation; East outlets add Kaliningrad and Ukraine-talks claims. The transcript's authenticity stays contested.",
+        "sources": [
+          "679c932c2859",
+          "0f8515395f45",
+          "7999ca480fb5",
+          "64beb03a874c",
+          "5f489f5ecb0a",
+          "27ec38a9e886",
+          "0422366ba1a2",
+          "706863d2d378",
+          "458e65f0beda"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "837ca01a082b",
+      "title": "Eisenkot advances bid to form Israeli government after Bennett dispute",
+      "rank": 4,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d65c0943ed28",
+          "outlet_id": "thehindu",
+          "headline": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+          "snippet": "Gadi Eisenkot has promised to present a new government before a December 6, 2026 deadline, with caretaker Prime Minister Benjamin Netanyahu looking for opportunities to stay in power",
+          "url": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+          "published_at": "2026-12-03T08:44:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/international/obhk5m/article71772377.ece/alternates/LANDSCAPE_1200/NKV-Knesset.jpg"
+        },
+        {
+          "id": "2d3a557955e6",
+          "outlet_id": "huffpost",
+          "headline": "Israel's Eisenkot Back On Track In Bid To Oust Netanyahu After Brief Coalition Snag",
+          "snippet": "His efforts appeared to hit a major roadblock, when Naftali Bennett said he would not agree to be part of a minority government that relies on the country’s main Arab factions.",
+          "url": "https://www.huffpost.com/entry/eisenkot-clears-key-coalition-hurdle_n_6b115846e4b027e2a872239b",
+          "published_at": "2026-12-03T12:11:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "a83db23e8884",
+          "outlet_id": "bbc",
+          "headline": "Race to form new Israeli governing coalition hit by ultimatum",
+          "snippet": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
+          "published_at": "2026-12-03T13:51:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "8f8b3772230e",
+          "outlet_id": "cgtn",
+          "headline": "Six lawmakers defy Bennett, boost Eisenkot's bid to oust Netanyahu",
+          "snippet": "Six Israeli lawmakers broke ranks with their party leader on Thursday, pledging to hold separate coalition talks with former army chief Gadi Eisenkot, in a fresh boost to his bid to form a…",
+          "url": "https://news.cgtn.com/news/2026-12-03/Six-lawmakers-defy-Bennett-boost-Eisenkot-s-bid-to-oust-Netanyahu-1SzYbMCI2hq/p.html",
+          "published_at": "2026-12-03T14:52:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-03/Six-lawmakers-defy-Bennett-boost-Eisenkot-s-bid-to-oust-Netanyahu-1SzYbMCI2hq/img/8311987e2c1b42a18df828e2fd1aacc4/8311987e2c1b42a18df828e2fd1aacc4-750.png"
+        },
+        {
+          "id": "825f5cd82ce9",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+          "snippet": "Gadi Eisenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+          "published_at": "2026-12-03T15:29:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-Israel-Orthodox-SWAP3-kbfc/02int-Israel-Orthodox-SWAP3-kbfc-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "f7e7939edcb9",
+          "outlet_id": "axios",
+          "headline": "Israel inches toward new government after night of political drama",
+          "snippet": "Gadi Eisenkot is closer than ever to forming a new Israeli government and ousting Benjamin Netanyahu as prime minister after a stunning turn in negotiations overnight. Why it matters: Though…",
+          "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett",
+          "published_at": "2026-12-03T16:29:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/YfQVhypjiobfO0XRxg9kByl8URA=/0x0:6779x3813/1366x768/2026/12/03/1796314345575.jpeg"
+        },
+        {
+          "id": "4fd018d0c0ab",
+          "outlet_id": "thehindu",
+          "headline": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "snippet": "Eisenkot moved closer this week to forming a government, having secured deals with allied parties for a minority coalition that he has sought to bring ‌to a confidence vote in Parliament within days",
+          "url": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+          "published_at": "2026-12-03T16:56:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/pziv6f/article71774351.ece/alternates/LANDSCAPE_1200/2026-12-03T105801Z_354053323_RC2L5OAAHHRH_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "67b346d88f6b",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+          "snippet": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+          "published_at": "2026-12-03T21:02:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg"
+        },
+        {
+          "id": "af95383ffe10",
+          "outlet_id": "timesofisrael",
+          "headline": "Eisenkot’s bloc meets sans Bennett, agrees on next steps to form new gov’t ‘ASAP’",
+          "snippet": "Meeting ends without announcement of new coalition, as UTJ set to meet with rabbinical leadership Saturday night; B'Yachad lawmakers represented by MK Eitan Ginzburg",
+          "url": "https://www.timesofisrael.com/eisenkots-bloc-meets-sans-bennett-agrees-on-next-steps-to-form-new-govt-asap/",
+          "published_at": "2026-12-03T23:25:40Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "326d162b36a1",
+          "outlet_id": "france24",
+          "headline": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
+          "snippet": "Gadi Eisenkot appeared back on track on Thursday in his bid to unseat Israeli Prime Minister Benjamin Netanyahu, after a group of allied lawmakers broke with their party leader's rejection of…",
+          "url": "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
+          "published_at": "2026-12-04T10:58:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/1d9d281a-efcf-11f1-a260-3d6b480227b1/w:1024/p:16x9/EN-20261204-105020-105206-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Gadi Eisenkot is seeking to form a new government that would oust Benjamin Netanyahu as prime minister.",
+          "sources": [
+            "d65c0943ed28",
+            "2d3a557955e6",
+            "8f8b3772230e",
+            "825f5cd82ce9",
+            "f7e7939edcb9",
+            "4fd018d0c0ab",
+            "67b346d88f6b",
+            "326d162b36a1"
+          ]
+        },
+        {
+          "text": "Naftali Bennett objected to joining a government that relies on Arab parties, threatening to block the coalition.",
+          "sources": [
+            "2d3a557955e6",
+            "a83db23e8884",
+            "d65c0943ed28",
+            "67b346d88f6b"
+          ]
+        },
+        {
+          "text": "Lawmakers from Bennett's party broke with their leader and backed talks with Eisenkot.",
+          "sources": [
+            "8f8b3772230e",
+            "67b346d88f6b",
+            "326d162b36a1"
+          ]
+        },
+        {
+          "text": "Eisenkot's bid is described as back on track or closer to forming a government.",
+          "sources": [
+            "2d3a557955e6",
+            "4fd018d0c0ab",
+            "67b346d88f6b",
+            "f7e7939edcb9",
+            "326d162b36a1",
+            "8f8b3772230e"
+          ]
+        },
+        {
+          "text": "Ultra-Orthodox Jewish parties are a factor in whether a coalition can be formed.",
+          "sources": [
+            "a83db23e8884",
+            "825f5cd82ce9",
+            "af95383ffe10"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "2d3a557955e6",
+              "quote": "Back On Track In Bid To Oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "825f5cd82ce9",
+              "quote": "May Rely on Two Rabbis",
+              "field": "headline"
+            },
+            {
+              "article_id": "67b346d88f6b",
+              "quote": "A mutiny in Mr. Bennett’s party put them back on track.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Eisenkot overcoming a coalition snag after a revolt in Bennett's party.",
+              "sources": [
+                "2d3a557955e6",
+                "67b346d88f6b"
+              ]
+            },
+            {
+              "text": "Emphasises that the bid could depend on a deal with an ultra-Orthodox Jewish party.",
+              "sources": [
+                "825f5cd82ce9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "a83db23e8884",
+              "quote": "hit by ultimatum",
+              "field": "headline"
+            },
+            {
+              "article_id": "f7e7939edcb9",
+              "quote": "after night of political drama",
+              "field": "headline"
+            },
+            {
+              "article_id": "326d162b36a1",
+              "quote": "on cusp of new Israel government after torpedo attempt backfires",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Bennett's ultimatum and his conditions for ultra-Orthodox parties joining.",
+              "sources": [
+                "a83db23e8884"
+              ]
+            },
+            {
+              "text": "Emphasises Eisenkot being close to forming a government after the turn in negotiations.",
+              "sources": [
+                "f7e7939edcb9",
+                "326d162b36a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Bennett setting conditions for ultra-Orthodox parties to join.",
+          "sources": [
+            "a83db23e8884"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not describe the planned government as a minority government.",
+          "sources": [
+            "2d3a557955e6"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "2d3a557955e6",
+              "quote": "Back On Track In Bid To Oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "a83db23e8884",
+              "quote": "hit by ultimatum",
+              "field": "headline"
+            },
+            {
+              "article_id": "326d162b36a1",
+              "quote": "torpedo attempt backfires",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Bennett dispute and Eisenkot's recovery towards forming a government.",
+              "sources": [
+                "2d3a557955e6",
+                "a83db23e8884",
+                "67b346d88f6b",
+                "f7e7939edcb9",
+                "326d162b36a1"
+              ]
+            },
+            {
+              "text": "Highlights the role of ultra-Orthodox parties in the coalition.",
+              "sources": [
+                "a83db23e8884",
+                "825f5cd82ce9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "8f8b3772230e",
+              "quote": "Six lawmakers defy Bennett",
+              "field": "headline"
+            },
+            {
+              "article_id": "d65c0943ed28",
+              "quote": "Naftali Bennett tried to veto coalition",
+              "field": "headline"
+            },
+            {
+              "article_id": "af95383ffe10",
+              "quote": "agrees on next steps to form new gov’t ‘ASAP’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes a December 6, 2026 deadline and Netanyahu as caretaker prime minister seeking to stay in power.",
+              "sources": [
+                "d65c0943ed28"
+              ]
+            },
+            {
+              "text": "Reports Eisenkot aiming for a confidence vote in parliament within days.",
+              "sources": [
+                "4fd018d0c0ab"
+              ]
+            },
+            {
+              "text": "Reports the bloc meeting ended without a coalition announcement, with UTJ due to consult rabbinical leadership.",
+              "sources": [
+                "af95383ffe10"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Gadi Eisenkot is trying to form an Israeli government that would unseat Benjamin Netanyahu. Naftali Bennett said he would not join a government relying on Arab parties' support, but lawmakers from his party broke ranks, putting Eisenkot's bid back on track.",
+        "sources": [
+          "d65c0943ed28",
+          "2d3a557955e6",
+          "a83db23e8884",
+          "8f8b3772230e",
+          "825f5cd82ce9",
+          "f7e7939edcb9",
+          "4fd018d0c0ab",
+          "67b346d88f6b",
+          "326d162b36a1"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Eisenkot's bid to oust Netanyahu, Bennett's objection and the revolt in his party that revived the bid. Left coverage stresses the ultra-Orthodox deal, centre the ultimatum and near-completion, and East-bloc coverage the deadline and next steps; no contradictions appear.",
+        "sources": [
+          "2d3a557955e6",
+          "825f5cd82ce9",
+          "67b346d88f6b",
+          "a83db23e8884",
+          "326d162b36a1",
+          "d65c0943ed28",
+          "8f8b3772230e",
+          "af95383ffe10"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "4c5334097e5f",
+      "title": "Syrian navy chief and officers killed in Saudi Arabia amid Houthi attack claims",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b68f75baf061",
+          "outlet_id": "thehindu",
+          "headline": "At least 4 Syrian military personnel killed in Houthi attack in Saudi Arabia, officials say",
+          "snippet": "The Saudi Defence Ministry said that a joint investigation committee has been formed to probe the cause of the incident",
+          "url": "https://www.thehindu.com/news/international/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/article71774371.ece",
+          "published_at": "2026-12-03T17:00:01Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3f47715ed0f1",
+          "outlet_id": "bbc",
+          "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "snippet": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+          "published_at": "2026-12-03T19:10:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
+        },
+        {
+          "id": "0416ddf6abb4",
+          "outlet_id": "huffpost",
+          "headline": "Navy Commander Among 4 Syrian Officers Killed In Houthi Attack In Saudi Arabia, Officials Say",
+          "snippet": "Four Syrian military officers, including the navy commander, were killed Thursday in a Houthi strike on a Saudi military base.",
+          "url": "https://www.huffpost.com/entry/syria-saudi-arabia-houthis_n_6b11df73e4b0aec87aceb759",
+          "published_at": "2026-12-03T21:33:56Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e9f1b8bf03dc",
+          "outlet_id": "cgtn",
+          "headline": "Houthis claim attacks on Saudi targets, draw Arab League condemnation",
+          "snippet": "Yemen's Houthi group said on Thursday that it carried out four military operations against Saudi Arabia's airport, oil pipeline and military camps, claiming damage and casualties, while the…",
+          "url": "https://news.cgtn.com/news/2026-12-04/Houthis-claim-attacks-on-Saudi-targets-draw-Arab-League-condemnation-1SAICXNcGs0/p.html",
+          "published_at": "2026-12-04T00:53:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-04/Houthis-claim-attacks-on-Saudi-targets-draw-Arab-League-condemnation-1SAICXNcGs0/img/585131129f224a82ab396669460063f2/585131129f224a82ab396669460063f2-1920.png"
+        },
+        {
+          "id": "009949a7467d",
+          "outlet_id": "thenational",
+          "headline": "Syria's navy chief dies in Saudi Arabia, Bitcoin slides amid AI fears and flydubai resumes Tel Aviv flights",
+          "snippet": "Today on Trending Middle East, four Syrian military officers, including the country’s naval commander, Maj Gen Muhammad Al Saud, have been killed during a training exercise in Saudi Arabia. Bitcoin…",
+          "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/04/syrias-navy-chief-dies-in-saudi-arabia-bitcoin-slides-amid-ai-fears-and-flydubai-resumes-tel-aviv-flights/",
+          "published_at": "2026-12-04T05:41:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/RKIKT2XPHFGDPD34H7AEENSRNI.jpg?auth=7a59304aa7ad42d7bc99f6db17c3d3439b2f54c93a2a29ea8c5d7775218b4b12&smart=true&width=2409&height=1355"
+        },
+        {
+          "id": "cdac10d7e0bf",
+          "outlet_id": "nyt",
+          "headline": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "snippet": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+          "published_at": "2026-12-04T06:28:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "74db98331bee",
+          "outlet_id": "aljazeera",
+          "headline": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+          "snippet": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return",
+          "published_at": "2026-12-04T12:27:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Syrian military officers were killed in Saudi Arabia, with most outlets giving the number as four.",
+          "sources": [
+            "b68f75baf061",
+            "3f47715ed0f1",
+            "0416ddf6abb4",
+            "009949a7467d",
+            "cdac10d7e0bf",
+            "74db98331bee"
+          ]
+        },
+        {
+          "text": "Syria's navy commander was among those killed.",
+          "sources": [
+            "3f47715ed0f1",
+            "0416ddf6abb4",
+            "009949a7467d",
+            "cdac10d7e0bf",
+            "74db98331bee"
+          ]
+        },
+        {
+          "text": "The deaths occurred during a training exercise in Saudi Arabia.",
+          "sources": [
+            "3f47715ed0f1",
+            "009949a7467d",
+            "cdac10d7e0bf"
+          ]
+        },
+        {
+          "text": "The deaths are linked by officials to a Houthi attack, and the Houthis say they attacked Saudi targets.",
+          "sources": [
+            "b68f75baf061",
+            "3f47715ed0f1",
+            "0416ddf6abb4",
+            "e9f1b8bf03dc"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0416ddf6abb4",
+              "quote": "Navy Commander Among 4 Syrian Officers Killed In Houthi Attack In Saudi Arabia",
+              "field": "headline"
+            },
+            {
+              "article_id": "cdac10d7e0bf",
+              "quote": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+              "field": "headline"
+            },
+            {
+              "article_id": "cdac10d7e0bf",
+              "quote": "as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "HuffPost states the officers were killed in a Houthi strike on a Saudi military base.",
+              "sources": [
+                "0416ddf6abb4"
+              ]
+            },
+            {
+              "text": "The New York Times describes the deaths as an incident during a training exercise and notes Syria is weighing sending troops to help Saudi Arabia.",
+              "sources": [
+                "cdac10d7e0bf"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3f47715ed0f1",
+              "quote": "Naval chief was killed during Saudi exercise, Syria says",
+              "field": "headline"
+            },
+            {
+              "article_id": "3f47715ed0f1",
+              "quote": "as Houthis claim attack",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the Houthi strike account to Syrian officials speaking to Reuters, alongside the Houthis' claim of attacking two Saudi bases.",
+              "sources": [
+                "3f47715ed0f1"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the Houthis' own claim of having attacked Saudi bases.",
+          "sources": [
+            "3f47715ed0f1"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that Syria is considering sending troops to help Saudi Arabia in its war with the Houthis.",
+          "sources": [
+            "cdac10d7e0bf"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3f47715ed0f1",
+              "quote": "as Houthis claim attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "0416ddf6abb4",
+              "quote": "killed Thursday in a Houthi strike on a Saudi military base",
+              "field": "snippet"
+            },
+            {
+              "article_id": "cdac10d7e0bf",
+              "quote": "Killed in Incident in Saudi Arabia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the navy chief's death, its attribution to a Houthi strike by Syrian officials, and Syria weighing troops for Saudi Arabia.",
+              "sources": [
+                "3f47715ed0f1",
+                "0416ddf6abb4",
+                "cdac10d7e0bf"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b68f75baf061",
+              "quote": "a joint investigation committee has been formed to probe the cause of the incident",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e9f1b8bf03dc",
+              "quote": "Houthis claim attacks on Saudi targets, draw Arab League condemnation",
+              "field": "headline"
+            },
+            {
+              "article_id": "74db98331bee",
+              "quote": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the Saudi Defence Ministry formed a joint investigation committee to probe the cause.",
+              "sources": [
+                "b68f75baf061"
+              ]
+            },
+            {
+              "text": "Leads with the Houthis' claim of four operations against a Saudi airport, oil pipeline and military camps, and Arab League condemnation.",
+              "sources": [
+                "e9f1b8bf03dc"
+              ]
+            },
+            {
+              "text": "Names the naval commander as Maj Gen Muhammad Al Saud and reports the bodies' return to Syria.",
+              "sources": [
+                "009949a7467d",
+                "74db98331bee"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Four Syrian military officers, including the navy commander, were killed in Saudi Arabia, during a training exercise according to several outlets. Syrian officials attribute the deaths to a Houthi strike, and Yemen's Houthis claim attacks on Saudi targets. The bodies have returned to Syria.",
+        "sources": [
+          "b68f75baf061",
+          "3f47715ed0f1",
+          "0416ddf6abb4",
+          "e9f1b8bf03dc",
+          "009949a7467d",
+          "cdac10d7e0bf",
+          "74db98331bee"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Syria's navy commander and other officers killed in Saudi Arabia, with officials linking it to a Houthi attack. HuffPost states a Houthi strike, the New York Times calls it an incident and BBC attributes the cause to Syrian officials. East outlets add a Saudi investigation, Arab League condemnation and the bodies' return.",
+        "sources": [
+          "b68f75baf061",
+          "3f47715ed0f1",
+          "0416ddf6abb4",
+          "cdac10d7e0bf",
+          "e9f1b8bf03dc",
+          "009949a7467d",
+          "74db98331bee"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8cfb75d1c829",
+      "title": "Nepal declares thousands missing in August floods dead, toll passes 5,000",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "1a886be8f0e1",
+          "outlet_id": "thehindu",
+          "headline": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
+          "snippet": "The flood was triggered when a high-altitude glacier on the Nepal-China border collapsed, unleashing a torrent of water, ice, rock and debris",
+          "url": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
+          "published_at": "2026-12-03T04:33:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/udy7hb/article71771850.ece/alternates/LANDSCAPE_1200/2026-10-20T100319Z_1470784485_RC268NA06SCB_RTRMADP_3_CLIMATE-HEAT-STORMS-SCIENCE.JPG"
+        },
+        {
+          "id": "ed6e7150ff7f",
+          "outlet_id": "bbc",
+          "headline": "Nepal confirms thousands more deaths from August floods",
+          "snippet": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+          "published_at": "2026-12-03T09:28:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg"
+        },
+        {
+          "id": "574ff3fda6ad",
+          "outlet_id": "guardian",
+          "headline": "Thousands missing since Nepal flood disaster declared dead",
+          "snippet": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic floods in August…",
+          "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+          "published_at": "2026-12-03T10:29:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/b585b3b975054b5ee413c41fd9233a84f222978c/179_0_5200_4160/master/5200.jpg?width=460&quality=85&auto=format&fit=max&s=60f7c1094ee821e1fb9b4f443fe7df1b"
+        },
+        {
+          "id": "fd8d5e5ecd62",
+          "outlet_id": "ecns",
+          "headline": "Nepal declares 3,915 people missing in August disaster dead",
+          "snippet": "Nepal has officially declared all 3,915 people who went missing in a devastating landslide and flash flood in August dead, the country's National Disaster Risk Reduction and Management Authority…",
+          "url": "https://www.ecns.cn/news/society/2026-12-03/detail-ihfnrfsz5109156.shtml",
+          "published_at": "2026-12-03T15:54:46Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bbeae7490c9d",
+          "outlet_id": "fox",
+          "headline": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
+          "snippet": "Nepal has declared 3,915 people missing in the Aug. 26 flash flood dead, pushing the probable death toll above 5,000, including 69 Americans, as winter sets in.",
+          "url": "https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter",
+          "published_at": "2026-12-03T21:27:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/flash-flooding-nepal-devighat-likhu-river.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "e7b51c78d148",
+          "outlet_id": "nyt",
+          "headline": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+          "snippet": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+          "published_at": "2026-12-04T12:38:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-nepal-deaths-ktwv/04xp-nepal-deaths-ktwv-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Nepal has declared dead thousands of people who went missing in the August floods.",
+          "sources": [
+            "ed6e7150ff7f",
+            "574ff3fda6ad",
+            "fd8d5e5ecd62",
+            "bbeae7490c9d",
+            "e7b51c78d148"
+          ]
+        },
+        {
+          "text": "The number of missing people declared dead is 3,915, described elsewhere as around or nearly 4,000.",
+          "sources": [
+            "fd8d5e5ecd62",
+            "bbeae7490c9d",
+            "ed6e7150ff7f"
+          ]
+        },
+        {
+          "text": "The death toll from the August disaster now exceeds 5,000.",
+          "sources": [
+            "1a886be8f0e1",
+            "574ff3fda6ad",
+            "bbeae7490c9d",
+            "e7b51c78d148"
+          ]
+        },
+        {
+          "text": "The disaster involved a glacier collapse and a landslide in the Himalayas.",
+          "sources": [
+            "1a886be8f0e1",
+            "e7b51c78d148",
+            "fd8d5e5ecd62"
+          ]
+        },
+        {
+          "text": "The announcement came from Nepal's disaster management authority.",
+          "sources": [
+            "1a886be8f0e1",
+            "fd8d5e5ecd62",
+            "574ff3fda6ad"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "574ff3fda6ad",
+              "quote": "Thousands missing since Nepal flood disaster declared dead",
+              "field": "headline"
+            },
+            {
+              "article_id": "574ff3fda6ad",
+              "quote": "catastrophic floods in August",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e7b51c78d148",
+              "quote": "Official Death Toll From Summer Floods Rises Past 5,000",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death toll passing 5,000 and describes the floods as a catastrophe.",
+              "sources": [
+                "574ff3fda6ad",
+                "e7b51c78d148"
+              ]
+            },
+            {
+              "text": "Describes the cause as a Himalayan landslide and glacial collapse.",
+              "sources": [
+                "e7b51c78d148"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ed6e7150ff7f",
+              "quote": "Nepal confirms thousands more deaths from August floods",
+              "field": "headline"
+            },
+            {
+              "article_id": "ed6e7150ff7f",
+              "quote": "will no longer be stuck in legal limbo",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the grieving families of around 4,000 missing victims and the end of their legal limbo.",
+              "sources": [
+                "ed6e7150ff7f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "bbeae7490c9d",
+              "quote": "survivors face bitter Himalayan winter",
+              "field": "headline"
+            },
+            {
+              "article_id": "bbeae7490c9d",
+              "quote": "including 69 Americans",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds survivors facing winter and states that 69 Americans are among the dead.",
+              "sources": [
+                "bbeae7490c9d"
+              ]
+            },
+            {
+              "text": "Gives the date of the flash flood as 26 August and calls the toll above 5,000 probable.",
+              "sources": [
+                "bbeae7490c9d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that 69 Americans are among the dead.",
+          "sources": [
+            "bbeae7490c9d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that 69 Americans are among the dead.",
+          "sources": [
+            "bbeae7490c9d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the glacial collapse or landslide behind the floods.",
+          "sources": [
+            "e7b51c78d148"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention families of the missing being in legal limbo.",
+          "sources": [
+            "ed6e7150ff7f"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ed6e7150ff7f",
+              "quote": "Grieving families of around 4,000 victims",
+              "field": "snippet"
+            },
+            {
+              "article_id": "bbeae7490c9d",
+              "quote": "as survivors face bitter Himalayan winter",
+              "field": "headline"
+            },
+            {
+              "article_id": "574ff3fda6ad",
+              "quote": "catastrophic floods in August",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the human consequences: families in legal limbo, survivors facing winter and American victims.",
+              "sources": [
+                "ed6e7150ff7f",
+                "bbeae7490c9d"
+              ]
+            },
+            {
+              "text": "Leads with the toll rising past 5,000.",
+              "sources": [
+                "574ff3fda6ad",
+                "e7b51c78d148"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1a886be8f0e1",
+              "quote": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
+              "field": "headline"
+            },
+            {
+              "article_id": "1a886be8f0e1",
+              "quote": "glacier on the Nepal-China border collapsed",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fd8d5e5ecd62",
+              "quote": "Nepal declares 3,915 people missing in August disaster dead",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives exact figures attributed to Nepal's disaster authority: a toll of 5,366 and 3,915 missing declared dead.",
+              "sources": [
+                "1a886be8f0e1",
+                "fd8d5e5ecd62"
+              ]
+            },
+            {
+              "text": "Describes the cause as a glacier collapse on the Nepal-China border, and as a landslide and flash flood.",
+              "sources": [
+                "1a886be8f0e1",
+                "fd8d5e5ecd62"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Nepal has officially declared dead 3,915 people who went missing in an August landslide and flash flood, pushing the death toll from the disaster above 5,000. One report puts the toll at 5,366 and says the flood was triggered when a glacier on the Nepal-China border collapsed.",
+        "sources": [
+          "fd8d5e5ecd62",
+          "bbeae7490c9d",
+          "574ff3fda6ad",
+          "e7b51c78d148",
+          "1a886be8f0e1",
+          "ed6e7150ff7f"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Nepal declared nearly 4,000 missing people dead, taking the August flood toll past 5,000. Western outlets foreground families' legal limbo, winter and American victims, while Eastern outlets give exact official figures and the glacier collapse; no claims are contradicted.",
+        "sources": [
+          "ed6e7150ff7f",
+          "574ff3fda6ad",
+          "bbeae7490c9d",
+          "e7b51c78d148",
+          "1a886be8f0e1",
+          "fd8d5e5ecd62"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "03b908cab6fa",
+      "title": "US general says international force could deploy 500 troops to Gaza within 60 days",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "7a7d03c937c8",
+          "outlet_id": "thehindu",
+          "headline": "International force for Gaza says aims to deploy up to 500 troops in 'next 60 days'",
+          "snippet": "The force was given various goals including overseeing Hamas' demilitarisation and facilitating aid",
+          "url": "https://www.thehindu.com/news/international/international-force-for-gaza-says-aims-to-deploy-up-to-500-troops-in-next-60-days/article71774230.ece",
+          "published_at": "2026-12-03T16:46:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/yrndmz/article71774291.ece/alternates/LANDSCAPE_1200/2026-12-03T121322Z_1662309020_RC2A0PA3RS75_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG"
+        },
+        {
+          "id": "15820b478101",
+          "outlet_id": "guardian",
+          "headline": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+          "snippet": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to…",
+          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+          "published_at": "2026-12-03T20:06:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/17c5e86e7a54d223e9a318ef88999ab1332a702e/0_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=21c99d99bf694e717e2b70bb0d59e6e4"
+        },
+        {
+          "id": "9f52e8326156",
+          "outlet_id": "fox",
+          "headline": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+          "snippet": "Maj. Gen. Jasper Jeffers III warns the Gaza mission is \"incredibly risky\" as up to 500 troops arrive within 60 days under President Donald Trump's plan.",
+          "url": "https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission",
+          "published_at": "2026-12-03T21:28:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/931/523/israeli-convoy.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "cfb5af81a441",
+          "outlet_id": "thenational",
+          "headline": "About 500 International Stabilisation Force troops could be sent to Gaza by February, says commander",
+          "snippet": "Up to 500 troops could be sent to Gaza by February as part of the International Stabilisation Force backed by the Board of Peace, the commander of the multinational mission said. US Maj Gen Jasper…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/04/about-500-international-stabilisation-force-troops-could-be-sent-to-gaza-by-february-says-commander/",
+          "published_at": "2026-12-04T07:56:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/OE5IQVE3NPAHXH2TYZNTRCLJXU.jpg?auth=6a331875e7a82256f83946a8489ccba14a9a3f87015fb90f119d821745a1e714&smart=true&width=3000&height=2000"
+        },
+        {
+          "id": "8bf9f5b6465b",
+          "outlet_id": "france24",
+          "headline": "US general says 500 troops could deploy to Gaza within 60 days",
+          "snippet": "The US general heading a multinational peacekeeping mission backed by President Donald Trump's Board of Peace said on Thursday the force would deploy up to 500 personnel to an Israeli…",
+          "url": "https://www.france24.com/en/video/20261204-us-general-says-500-troops-could-deploy-to-gaza-within-60-days",
+          "published_at": "2026-12-04T12:40:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3d8d8060-efdf-11f1-98c4-39135063a4e7/w:1024/p:16x9/EN-20261204-130756-130944-CS.jpg"
+        },
+        {
+          "id": "1ed7e0996073",
+          "outlet_id": "aljazeera",
+          "headline": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+          "snippet": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
+          "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks",
+          "published_at": "2026-12-04T14:06:02Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Up to 500 international troops could be deployed to Gaza.",
+          "sources": [
+            "7a7d03c937c8",
+            "15820b478101",
+            "9f52e8326156",
+            "cfb5af81a441",
+            "8bf9f5b6465b",
+            "1ed7e0996073"
+          ]
+        },
+        {
+          "text": "The deployment is planned within 60 days, described by one outlet as by February.",
+          "sources": [
+            "7a7d03c937c8",
+            "9f52e8326156",
+            "8bf9f5b6465b",
+            "cfb5af81a441"
+          ]
+        },
+        {
+          "text": "The announcement came from US Maj Gen Jasper Jeffers, who heads the multinational mission.",
+          "sources": [
+            "15820b478101",
+            "9f52e8326156",
+            "cfb5af81a441",
+            "8bf9f5b6465b"
+          ]
+        },
+        {
+          "text": "The force is linked to President Donald Trump's plan and his Board of Peace.",
+          "sources": [
+            "9f52e8326156",
+            "cfb5af81a441",
+            "8bf9f5b6465b"
+          ]
+        },
+        {
+          "text": "The mission's goals include facilitating demilitarisation, including of Hamas.",
+          "sources": [
+            "7a7d03c937c8",
+            "15820b478101"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "15820b478101",
+              "quote": "with no winter relief for Palestinians",
+              "field": "headline"
+            },
+            {
+              "article_id": "15820b478101",
+              "quote": "describes vague mission",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the absence of winter relief for Palestinians alongside the troop plan.",
+              "sources": [
+                "15820b478101"
+              ]
+            },
+            {
+              "text": "Describes the mission as vague, quoting its aim to establish security and facilitate demilitarisation.",
+              "sources": [
+                "15820b478101"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8bf9f5b6465b",
+              "quote": "US general says 500 troops could deploy to Gaza within 60 days",
+              "field": "headline"
+            },
+            {
+              "article_id": "8bf9f5b6465b",
+              "quote": "multinational peacekeeping mission backed by President Donald Trump's Board of Peace",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the general's statement on numbers and timing, and describes the force as a peacekeeping mission backed by the Board of Peace.",
+              "sources": [
+                "8bf9f5b6465b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "9f52e8326156",
+              "quote": "warns of 'incredibly risky' mission",
+              "field": "headline"
+            },
+            {
+              "article_id": "9f52e8326156",
+              "quote": "under President Donald Trump's plan",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the general's warning that the mission is incredibly risky.",
+              "sources": [
+                "9f52e8326156"
+              ]
+            },
+            {
+              "text": "Places the deployment under President Donald Trump's plan.",
+              "sources": [
+                "9f52e8326156"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention President Donald Trump, his plan or the Board of Peace.",
+          "sources": [
+            "9f52e8326156",
+            "8bf9f5b6465b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the mission's demilitarisation goal.",
+          "sources": [
+            "15820b478101"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "An analyst says the force's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
+          "sources": [
+            "1ed7e0996073"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "15820b478101",
+              "quote": "US plans to send 500 international troops to Gaza",
+              "field": "headline"
+            },
+            {
+              "article_id": "9f52e8326156",
+              "quote": "warns of 'incredibly risky' mission",
+              "field": "headline"
+            },
+            {
+              "article_id": "8bf9f5b6465b",
+              "quote": "US general says 500 troops could deploy to Gaza within 60 days",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the deployment as a US plan or US-led force, with attention to the general's risk warning and the lack of winter relief.",
+              "sources": [
+                "15820b478101",
+                "9f52e8326156",
+                "8bf9f5b6465b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "7a7d03c937c8",
+              "quote": "aims to deploy up to 500 troops in 'next 60 days'",
+              "field": "headline"
+            },
+            {
+              "article_id": "cfb5af81a441",
+              "quote": "could be sent to Gaza by February",
+              "field": "headline"
+            },
+            {
+              "article_id": "1ed7e0996073",
+              "quote": "What are the risks?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the force's goals, including overseeing Hamas' demilitarisation and facilitating aid.",
+              "sources": [
+                "7a7d03c937c8"
+              ]
+            },
+            {
+              "text": "Names the International Stabilisation Force and its Board of Peace backing.",
+              "sources": [
+                "cfb5af81a441"
+              ]
+            },
+            {
+              "text": "Carries analyst views that the mandate is unclear and risky.",
+              "sources": [
+                "1ed7e0996073"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US Maj Gen Jasper Jeffers, commander of an international force for Gaza, said up to 500 troops could deploy within 60 days, or by February. The multinational mission is backed by President Donald Trump's Board of Peace and has goals including overseeing Hamas' demilitarisation and facilitating aid.",
+        "sources": [
+          "7a7d03c937c8",
+          "15820b478101",
+          "9f52e8326156",
+          "cfb5af81a441",
+          "8bf9f5b6465b"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that up to 500 troops could deploy to Gaza within about 60 days under a US general. The left leads with missing winter relief and a vague mission, the right with the general's risk warning, the centre with the Board of Peace backing; East outlets add the force's goals and analyst doubts about its mandate. No factual claims are disputed.",
+        "sources": [
+          "7a7d03c937c8",
+          "15820b478101",
+          "9f52e8326156",
+          "cfb5af81a441",
+          "8bf9f5b6465b",
+          "1ed7e0996073"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "7b74fb04fa72",
+      "title": "Hong Kong jury convicts Abby Choi's ex-husband and in-laws of murder",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "6bcc03b5ee50",
+          "outlet_id": "bbc",
+          "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+          "snippet": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+          "published_at": "2026-12-04T04:38:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
+        },
+        {
+          "id": "15e9f45560ad",
+          "outlet_id": "guardian",
+          "headline": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+          "snippet": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "published_at": "2026-12-04T05:24:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/962d506f4d063080e6b467704b3ebd5f23760cd7/0_29_816_653/master/816.jpg?width=460&quality=85&auto=format&fit=max&s=a17f84818d08a2d81a7236f321e6e749"
+        },
+        {
+          "id": "02766d9943e8",
+          "outlet_id": "scmp",
+          "headline": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
+          "snippet": "The murder trial of Hong Kong socialite Abby Choi Tin-fung has shed light on her complex three-way relationship with her ex-husband and new partner, as well as a financial arrangement that allowed…",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
+          "published_at": "2026-12-04T07:20:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/d4f28092-ee9c-495d-8f53-fd54b0f22b38_208b8058.jpg?itok=49ypSnWs&v=1796368839"
+        },
+        {
+          "id": "30f29ed3a4c3",
+          "outlet_id": "mirror",
+          "headline": "Model Abby Choi's ex and in-laws guilty of 'abominable' murder as head found in soup pot",
+          "snippet": "Abby Choi, a 28-year-old model and influencer, was killed and dismembered by her ex and his family",
+          "url": "https://www.mirror.co.uk/news/world-news/hong-kong-influencer-abby-chois-37943762",
+          "published_at": "2026-12-04T08:06:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37943789.ece/ALTERNATES/s615/2_Abby-Choi.jpg"
+        },
+        {
+          "id": "ca4e324a0170",
+          "outlet_id": "scmp",
+          "headline": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
+          "snippet": "The grieving family members of Hong Kong socialite Abby Choi Tin-fung cried in relief and a former lead police investigator cheered the outcome after a jury convicted her ex-husband and two former…",
+          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
+          "published_at": "2026-12-04T10:25:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/75b1665c-f131-4c3e-a64c-8eb97b6e6088_c74fa2e9.jpg?itok=XPNQUNRZ&v=1796379913"
+        },
+        {
+          "id": "917628585b62",
+          "outlet_id": "thesun",
+          "headline": "Hammered to death, dismembered & dumped in soup pot… The murder of model, 28, killed by ex-husband over £6m property row",
+          "snippet": "POSING on magazine covers, enjoying glitzy fashion shows and eating at fancy restaurants, glamorous Hong Kong social media star Abby Choi lived in luxury. But the young influencer's lavish lifestyle…",
+          "url": "https://www.thesun.co.uk/news/41261189/model-murdered-dismembered-husband-property/",
+          "published_at": "2026-12-04T11:28:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-8ly303m1x-1796382803188.jpg?quality%3D90%26"
+        },
+        {
+          "id": "58e0a3d522e3",
+          "outlet_id": "toi",
+          "headline": "Abby Choi murder: Ex-husband, two former in-laws found guilty nearly four years after Hong Kong model's killing over property dispute; 'This wasn't just murder, it was butchery'",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/abby-choi-murder-ex-husband-two-former-in-laws-found-guilty-nearly-four-years-after-hong-kong-models-killing-over-property-dispute-this-wasnt-just-murder-it-was-butchery/articleshow/136453474.cms",
+          "published_at": "2026-12-04T12:21:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136453542,imgsize-120968.cms"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Abby Choi's ex-husband and former in-laws were found guilty of her murder.",
+          "sources": [
+            "6bcc03b5ee50",
+            "15e9f45560ad",
+            "30f29ed3a4c3",
+            "ca4e324a0170",
+            "58e0a3d522e3"
+          ]
+        },
+        {
+          "text": "The verdict was delivered by a jury.",
+          "sources": [
+            "15e9f45560ad",
+            "ca4e324a0170"
+          ]
+        },
+        {
+          "text": "The verdict came nearly four years after the killing.",
+          "sources": [
+            "15e9f45560ad",
+            "58e0a3d522e3"
+          ]
+        },
+        {
+          "text": "Choi's body was dismembered.",
+          "sources": [
+            "15e9f45560ad",
+            "30f29ed3a4c3",
+            "917628585b62"
+          ]
+        },
+        {
+          "text": "Choi's head was found in a soup pot.",
+          "sources": [
+            "30f29ed3a4c3",
+            "917628585b62"
+          ]
+        },
+        {
+          "text": "Choi was a 28-year-old model and influencer.",
+          "sources": [
+            "30f29ed3a4c3",
+            "917628585b62"
+          ]
+        },
+        {
+          "text": "The killing is linked to a property dispute.",
+          "sources": [
+            "917628585b62",
+            "58e0a3d522e3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "15e9f45560ad",
+              "quote": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+              "field": "headline"
+            },
+            {
+              "article_id": "30f29ed3a4c3",
+              "quote": "guilty of 'abominable' murder as head found in soup pot",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the guilty verdict against the ex-husband and in-laws.",
+              "sources": [
+                "15e9f45560ad",
+                "30f29ed3a4c3"
+              ]
+            },
+            {
+              "text": "Describes the dismemberment and the discovery of body parts, including the head in a soup pot.",
+              "sources": [
+                "15e9f45560ad",
+                "30f29ed3a4c3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6bcc03b5ee50",
+              "quote": "convicted of her brutal murder",
+              "field": "headline"
+            },
+            {
+              "article_id": "6bcc03b5ee50",
+              "quote": "The case sent shockwaves through Hong Kong",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the impact of the case in Hong Kong, attributing it to Choi's prominence and the violent nature of her death.",
+              "sources": [
+                "6bcc03b5ee50"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "917628585b62",
+              "quote": "Hammered to death, dismembered & dumped in soup pot",
+              "field": "headline"
+            },
+            {
+              "article_id": "917628585b62",
+              "quote": "killed by ex-husband over £6m property row",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the method of killing and a £6m property row as the motive.",
+              "sources": [
+                "917628585b62"
+              ]
+            },
+            {
+              "text": "Describes Choi's luxury lifestyle, magazine covers and fashion shows.",
+              "sources": [
+                "917628585b62"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention a property dispute as the motive.",
+          "sources": [
+            "917628585b62"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the jury's guilty verdict or the in-laws' conviction.",
+          "sources": [
+            "6bcc03b5ee50",
+            "15e9f45560ad",
+            "30f29ed3a4c3"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the dismemberment of Choi's body.",
+          "sources": [
+            "15e9f45560ad",
+            "30f29ed3a4c3",
+            "917628585b62"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6bcc03b5ee50",
+              "quote": "convicted of her brutal murder",
+              "field": "headline"
+            },
+            {
+              "article_id": "917628585b62",
+              "quote": "Hammered to death, dismembered & dumped in soup pot",
+              "field": "headline"
+            },
+            {
+              "article_id": "30f29ed3a4c3",
+              "quote": "head found in soup pot",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the violence of the killing and the dismemberment.",
+              "sources": [
+                "6bcc03b5ee50",
+                "15e9f45560ad",
+                "30f29ed3a4c3",
+                "917628585b62"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "02766d9943e8",
+              "quote": "‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
+              "field": "headline"
+            },
+            {
+              "article_id": "ca4e324a0170",
+              "quote": "Tears and cheers after marathon trial",
+              "field": "headline"
+            },
+            {
+              "article_id": "58e0a3d522e3",
+              "quote": "'This wasn't just murder, it was butchery'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Examines Choi's three-way relationship with her ex-husband and new partner and a financial arrangement revealed at trial.",
+              "sources": [
+                "02766d9943e8"
+              ]
+            },
+            {
+              "text": "Reports the reactions of Choi's family and a former lead police investigator to the verdict.",
+              "sources": [
+                "ca4e324a0170"
+              ]
+            },
+            {
+              "text": "Links the killing to a property dispute.",
+              "sources": [
+                "58e0a3d522e3"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A Hong Kong jury has convicted the ex-husband and two former in-laws of model and influencer Abby Choi of her murder, nearly four years after her killing. Parts of her dismembered body were found in the city, and some reports link the killing to a property dispute.",
+        "sources": [
+          "6bcc03b5ee50",
+          "15e9f45560ad",
+          "30f29ed3a4c3",
+          "ca4e324a0170",
+          "917628585b62",
+          "58e0a3d522e3"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Choi's ex-husband and former in-laws were convicted of her murder after a long trial. Western outlets foreground the violence of the killing, while Eastern outlets also cover the relationship and financial arrangement, and the family's reaction. No outlet's account contradicts another's.",
+        "sources": [
+          "6bcc03b5ee50",
+          "15e9f45560ad",
+          "30f29ed3a4c3",
+          "917628585b62",
+          "02766d9943e8",
+          "ca4e324a0170",
+          "58e0a3d522e3"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f23b5d3025bb",
+      "title": "Venezuelan opposition figure Edmundo González returns from exile",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "7cbbe2af7225",
+          "outlet_id": "thehindu",
+          "headline": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+          "snippet": "Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024",
+          "url": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+          "published_at": "2026-12-04T02:58:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg"
+        },
+        {
+          "id": "3cd167514294",
+          "outlet_id": "france24",
+          "headline": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+          "snippet": "Former Venezuelan presidential candidate Edmundo Gonzalez Urrutia returned home on Thursday after two years in exile, receiving a hero's welcome from supporters who see him as the rightful winner of…",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile",
+          "published_at": "2026-12-04T03:49:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/d7eb6a3a-efe1-11f1-9900-7347ce762d59/w:1024/p:16x9/AFP-20261204-D9FE7C2-v3-HighRes-TopshotVenezuelaPoliticsOpposition.jpg"
+        },
+        {
+          "id": "cdf6d2999de5",
+          "outlet_id": "bbc",
+          "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "snippet": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+          "published_at": "2026-12-04T04:22:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
+        },
+        {
+          "id": "28c0c0737a06",
+          "outlet_id": "npr",
+          "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "snippet": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+          "published_at": "2026-12-04T06:32:22Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bc529551b222",
+          "outlet_id": "nyt",
+          "headline": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "snippet": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+          "published_at": "2026-12-04T07:45:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/04/04vid-Gonzalez-32554-cover/04vid-Gonzalez-32554-cover-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "19191c1b919e",
+          "outlet_id": "guardian",
+          "headline": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "snippet": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s…",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "published_at": "2026-12-04T14:14:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=460&quality=85&auto=format&fit=max&s=4bde386dc78e2824b427b463bf402031"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Edmundo González returned to Venezuela from exile.",
+          "sources": [
+            "7cbbe2af7225",
+            "3cd167514294",
+            "cdf6d2999de5",
+            "28c0c0737a06",
+            "bc529551b222",
+            "19191c1b919e"
+          ]
+        },
+        {
+          "text": "He is widely seen or recognised as the winner of Venezuela's 2024 presidential election.",
+          "sources": [
+            "7cbbe2af7225",
+            "3cd167514294",
+            "cdf6d2999de5",
+            "28c0c0737a06",
+            "bc529551b222",
+            "19191c1b919e"
+          ]
+        },
+        {
+          "text": "His exile lasted about two years.",
+          "sources": [
+            "3cd167514294",
+            "28c0c0737a06",
+            "19191c1b919e"
+          ]
+        },
+        {
+          "text": "He had been in exile in Spain.",
+          "sources": [
+            "7cbbe2af7225",
+            "28c0c0737a06"
+          ]
+        },
+        {
+          "text": "He left Venezuela to avoid arrest.",
+          "sources": [
+            "28c0c0737a06",
+            "19191c1b919e"
+          ]
+        },
+        {
+          "text": "Nicolás Maduro claimed the 2024 election, which González is widely believed to have won.",
+          "sources": [
+            "cdf6d2999de5",
+            "19191c1b919e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "19191c1b919e",
+              "quote": "after escaping Maduro crackdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "bc529551b222",
+              "quote": "His return follows that of his ally, María Corina Machado",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes his departure as escaping a crackdown by Maduro.",
+              "sources": [
+                "19191c1b919e"
+              ]
+            },
+            {
+              "text": "Places his return after that of his ally María Corina Machado, described as the most popular opposition leader.",
+              "sources": [
+                "bc529551b222"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3cd167514294",
+              "quote": "receiving a hero's welcome from supporters",
+              "field": "snippet"
+            },
+            {
+              "article_id": "cdf6d2999de5",
+              "quote": "seen by many as the rightful winner of disputed 2024 elections",
+              "field": "snippet"
+            },
+            {
+              "article_id": "28c0c0737a06",
+              "quote": "the retired ambassador widely recognized as the winner",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports a hero's welcome from supporters on his return.",
+              "sources": [
+                "3cd167514294"
+              ]
+            },
+            {
+              "text": "Describes the 2024 elections as disputed and claimed by Maduro.",
+              "sources": [
+                "cdf6d2999de5"
+              ]
+            },
+            {
+              "text": "Identifies him as a retired ambassador returning from Spain.",
+              "sources": [
+                "28c0c0737a06"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that his exile was in Spain.",
+          "sources": [
+            "28c0c0737a06"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the earlier return of his ally María Corina Machado.",
+          "sources": [
+            "bc529551b222"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "19191c1b919e",
+              "quote": "after escaping Maduro crackdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "3cd167514294",
+              "quote": "receiving a hero's welcome from supporters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises his status as the rightful or recognised winner and the circumstances of his flight from arrest.",
+              "sources": [
+                "3cd167514294",
+                "cdf6d2999de5",
+                "28c0c0737a06",
+                "19191c1b919e"
+              ]
+            },
+            {
+              "text": "Notes the return of his ally María Corina Machado and a hero's welcome from supporters.",
+              "sources": [
+                "bc529551b222",
+                "3cd167514294"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "7cbbe2af7225",
+              "quote": "on a flight from Spain",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with him being widely recognised as the election winner and details his arrival at an airport outside Caracas from Spain.",
+              "sources": [
+                "7cbbe2af7225"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Edmundo González, the Venezuelan opposition figure widely regarded as the winner of the country's 2024 presidential election, returned to Venezuela from exile in Spain. He had left more than two years earlier to avoid arrest.",
+        "sources": [
+          "7cbbe2af7225",
+          "3cd167514294",
+          "cdf6d2999de5",
+          "28c0c0737a06",
+          "bc529551b222",
+          "19191c1b919e"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees González returned from exile and is widely seen as the 2024 election winner. Left outlets add a Maduro crackdown and Machado's prior return, centre outlets a hero's welcome and a disputed vote, and the East-bloc outlet arrival details. No claims are contested.",
+        "sources": [
+          "7cbbe2af7225",
+          "3cd167514294",
+          "cdf6d2999de5",
+          "28c0c0737a06",
+          "bc529551b222",
+          "19191c1b919e"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "43c13b47c277",
+      "title": "Russian strikes on Kyiv hit shopping centre and opera house",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "30823a8ee038",
+          "outlet_id": "mirror",
+          "headline": "Four dead at Kyiv shopping centre after Putin launches wave of deadly attacks",
+          "snippet": "The German Embassy and Ukraine's National Opera House were also targeted",
+          "url": "https://www.mirror.co.uk/news/world-news/german-embassy-ukraine-russia-strikes-37939826",
+          "published_at": "2026-12-03T03:43:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37940369.ece/ALTERNATES/s615/0_Aftermath-Of-Repeated-Russian-Attacks-On-Kyiv.jpg"
+        },
+        {
+          "id": "1ac15b1e141c",
+          "outlet_id": "nyt",
+          "headline": "The Aftermath of a Strike in Central Kyiv",
+          "snippet": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed…",
+          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+          "published_at": "2026-12-03T10:31:51Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "9ce0101a6743",
+          "outlet_id": "thehindu",
+          "headline": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+          "snippet": "Over three days this week, the Russian attacks have killed at least 33 civilians and given little respite to war-weary locals kept on edge by constant air raid alerts and the sound of explosions",
+          "url": "https://www.thehindu.com/news/international/4-killed-as-kyiv-mall-takes-a-direct-russian-hit-in-third-straight-day-of-daytime-strikes/article71774170.ece",
+          "published_at": "2026-12-03T16:20:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/q91y9a/article71774196.ece/alternates/LANDSCAPE_1200/2026-12-03T153857Z_2083782686_RC2F0PA15EUR_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-REGION.JPG"
+        },
+        {
+          "id": "d6c7a3ee9c5a",
+          "outlet_id": "nyt",
+          "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "snippet": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "published_at": "2026-12-03T17:34:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-ukraine-attack-new-zlgv/02int-ukraine-attack-new-zlgv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "7f2319c03842",
+          "outlet_id": "bbc",
+          "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "snippet": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+          "published_at": "2026-12-03T22:21:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
+        },
+        {
+          "id": "d14a86d110a1",
+          "outlet_id": "japantimes",
+          "headline": "Ukrainian ballerina vows to dance on after Russian attack on venue",
+          "snippet": "There has been no comment on the incident at Ukraine's National Opera House from Moscow, which regularly denies targeting civilians.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
+          "published_at": "2026-12-04T07:50:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/04/thumbs/400x400/577592.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A Russian strike on a shopping centre in Kyiv killed four people.",
+          "sources": [
+            "30823a8ee038",
+            "9ce0101a6743",
+            "7f2319c03842"
+          ]
+        },
+        {
+          "text": "Ukraine's National Opera House in Kyiv was hit or targeted in the attacks.",
+          "sources": [
+            "30823a8ee038",
+            "d6c7a3ee9c5a",
+            "d14a86d110a1"
+          ]
+        },
+        {
+          "text": "The strikes formed part of a sustained wave of Russian attacks on Kyiv.",
+          "sources": [
+            "30823a8ee038",
+            "1ac15b1e141c",
+            "9ce0101a6743",
+            "d6c7a3ee9c5a",
+            "7f2319c03842"
+          ]
+        },
+        {
+          "text": "Civilians were killed in the strikes.",
+          "sources": [
+            "d6c7a3ee9c5a",
+            "9ce0101a6743"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "30823a8ee038",
+              "quote": "after Putin launches wave of deadly attacks",
+              "field": "headline"
+            },
+            {
+              "article_id": "1ac15b1e141c",
+              "quote": "an area long considered relatively safe",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d6c7a3ee9c5a",
+              "quote": "A day of relentless attacks on the Ukrainian capital was not over.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the attacks to Putin personally and notes the German Embassy was also targeted.",
+              "sources": [
+                "30823a8ee038"
+              ]
+            },
+            {
+              "text": "Emphasises that strikes hit the centre of Kyiv, an area long considered relatively safe.",
+              "sources": [
+                "1ac15b1e141c"
+              ]
+            },
+            {
+              "text": "Describes scenes on the ground, including firefighters at the opera house as a nearby building was gutted.",
+              "sources": [
+                "d6c7a3ee9c5a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "7f2319c03842",
+              "quote": "wave of deadly attacks causes chaos in Kyiv",
+              "field": "headline"
+            },
+            {
+              "article_id": "7f2319c03842",
+              "quote": "overwhelmed air defences",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the volume of drones and missiles overwhelming Kyiv's air defences.",
+              "sources": [
+                "7f2319c03842"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the strike on Ukraine's National Opera House.",
+          "sources": [
+            "30823a8ee038",
+            "d6c7a3ee9c5a"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention air defences being overwhelmed by the volume of drones and missiles.",
+          "sources": [
+            "7f2319c03842"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "30823a8ee038",
+              "quote": "Four dead at Kyiv shopping centre",
+              "field": "headline"
+            },
+            {
+              "article_id": "7f2319c03842",
+              "quote": "Russia strikes shopping centre",
+              "field": "headline"
+            },
+            {
+              "article_id": "d6c7a3ee9c5a",
+              "quote": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the shopping centre, opera house and central Kyiv strikes, with mention of the German Embassy and overwhelmed air defences.",
+              "sources": [
+                "30823a8ee038",
+                "1ac15b1e141c",
+                "d6c7a3ee9c5a",
+                "7f2319c03842"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "9ce0101a6743",
+              "quote": "third straight day of daytime strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "d14a86d110a1",
+              "quote": "Ukrainian ballerina vows to dance on",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives a cumulative toll of at least 33 civilians over three days and describes war-weary locals under constant air raid alerts.",
+              "sources": [
+                "9ce0101a6743"
+              ]
+            },
+            {
+              "text": "Focuses on a ballerina's response and notes no comment from Moscow, which regularly denies targeting civilians.",
+              "sources": [
+                "d14a86d110a1"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russian strikes on Kyiv killed four people at a shopping centre, and Ukraine's National Opera House was also hit, as part of a wave of attacks on the capital. One report says the German Embassy was targeted and another says at least 33 civilians were killed over three days of strikes.",
+        "sources": [
+          "30823a8ee038",
+          "9ce0101a6743",
+          "7f2319c03842",
+          "d6c7a3ee9c5a",
+          "d14a86d110a1"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Russian strikes killed four at a Kyiv shopping centre and hit the opera house amid a wave of attacks. Western outlets stress Putin, central Kyiv and overwhelmed air defences; Eastern outlets add a three-day toll of 33 civilians and Moscow's lack of comment. No reports contradict one another.",
+        "sources": [
+          "30823a8ee038",
+          "1ac15b1e141c",
+          "9ce0101a6743",
+          "d6c7a3ee9c5a",
+          "7f2319c03842",
+          "d14a86d110a1"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
