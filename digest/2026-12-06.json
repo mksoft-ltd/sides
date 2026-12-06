@@ -1,0 +1,4600 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-06T15:28:28.484921Z",
+  "date": "2026-12-06",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.66829,
+    "outlets_polled": 29,
+    "articles_collected": 558,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 329,
+      "dropped_by_reason": {
+        "contested_same_outlet": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "88be5ff28e2c",
+      "title": "US military executes Fort Hood gunman Nidal Hasan by firing squad",
+      "rank": 1,
+      "outlet_count": 11,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 3
+        },
+        "bloc": {
+          "west": 8,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "69c5662da168",
+          "outlet_id": "mirror",
+          "headline": "US Supreme Court refuses to halt firing squad execution of Fort Hood gunman Nidal Hasan",
+          "snippet": "Nidal Hasan's execution is scheduled for Saturday. It will be the Army's first military execution in decades and its first firing squad execution since 1945.",
+          "url": "https://www.mirror.co.uk/news/world-news/nidal-hasan-execution-supreme-court-37947286",
+          "published_at": "2026-12-05T04:04:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37940481.ece/ALTERNATES/s615/2_Nidal-Hasan-jailed-for-mass-shooting-in-Texas.jpg"
+        },
+        {
+          "id": "47c4f0919136",
+          "outlet_id": "bbc",
+          "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "snippet": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+          "published_at": "2026-12-05T08:54:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
+        },
+        {
+          "id": "b79b185619e1",
+          "outlet_id": "france24",
+          "headline": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
+          "snippet": "",
+          "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
+          "published_at": "2026-12-05T19:40:17Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8632435a3756",
+          "outlet_id": "axios",
+          "headline": "U.S. military executes Fort Hood shooter by firing squad",
+          "snippet": "The United States executed former Army Maj. Nidal Hasan by firing squad Saturday at Fort Hood, Texas, 17 years after he killed 13 people at the military base. The big picture: The execution ends 65…",
+          "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+          "published_at": "2026-12-05T21:01:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/FZ5lmK4x1pqw_Gk518ZvG6TUw6s=/0x0:1920x1080/1366x768/2026/12/05/1796498950891.jpeg"
+        },
+        {
+          "id": "ce4795927c19",
+          "outlet_id": "bbc",
+          "headline": "US military executes Fort Hood attacker by firing squad",
+          "snippet": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "published_at": "2026-12-05T21:48:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+        },
+        {
+          "id": "e7288c284f37",
+          "outlet_id": "france24",
+          "headline": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+          "snippet": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution took place in Texas…",
+          "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+          "published_at": "2026-12-05T21:56:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/745d5c68-f161-11f1-b9f7-7347ce762d59/w:1024/p:16x9/2026-12-04T233547Z-1144516800-RC2B1PA982YF-RTRMADP-3-USA-MILITARY-EXECUTION.jpg"
+        },
+        {
+          "id": "15774600dd4f",
+          "outlet_id": "thenational",
+          "headline": "Nidal Hasan executed by firing squad in US",
+          "snippet": "The US executed convicted murderer Nidal Hasan by firing squad on Saturday, the first such execution in more than 80 years. Hasan, a former army psychiatrist, murdered 13 people and injured more…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/05/fort-hood-shooter-execution/",
+          "published_at": "2026-12-05T23:19:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/573DP5UCSXV4BDFU4QHD4W4W2U.jpg?auth=747ea6b361e303b94964e0d6f6a711637c31f7d25493398f9e642d55945c3042&smart=true&width=1000&height=665"
+        },
+        {
+          "id": "be40991741f3",
+          "outlet_id": "nbc",
+          "headline": "U.S. military executes Fort Hood gunman Nidal Hasan",
+          "snippet": "The U.S. military executed Fort Hood gunman Nidal Hasan by firing squad, the first U.S. military execution in 65 years. NBC News’ Courtney Kube reports from Texas.",
+          "url": "https://www.nbcnews.com/nightly-news/video/u-s-military-executes-fort-hood-gunman-nidal-hasan-274727493539",
+          "published_at": "2026-12-06T00:46:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Ft_Hood-izek83.jpg"
+        },
+        {
+          "id": "1014cd2d23b9",
+          "outlet_id": "nbc",
+          "headline": "Defense Department officials told to film multiple angles of Fort Hood gunman’s execution",
+          "snippet": "KILLEEN, Texas — Defense Department personnel were directed to film the Saturday execution of former Army Maj.",
+          "url": "https://www.nbcnews.com/politics/national-security/soldiers-told-film-multiple-angles-fort-hood-gunmans-execution-rcna613027",
+          "published_at": "2026-12-06T01:08:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261205-Moskowitz-crop-Fort-Hood-ww-1-8bdc39.jpg"
+        },
+        {
+          "id": "c1aa799d22f6",
+          "outlet_id": "examiner",
+          "headline": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
+          "snippet": "Journalists, survivors, and victims’ families witnessed the execution of the Fort Hood shooter at the Texas Army post on Saturday. Fox News’ Lucas Tomlinson and Reuters’ Phil Stewart were the two…",
+          "url": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/",
+          "published_at": "2026-12-06T02:15:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26339788015072_4fb828.jpg?w=1024"
+        },
+        {
+          "id": "f14507b465de",
+          "outlet_id": "bbc",
+          "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "snippet": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+          "published_at": "2026-12-06T02:39:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "456f40910de6",
+          "outlet_id": "thehindu",
+          "headline": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+          "snippet": "Hasan's lawyers spent his final hours on a series of appeals, including one that the U.S. Supreme Court denied about 10 minutes before the execution was scheduled to happen",
+          "url": "https://www.thehindu.com/news/international/firing-squad-executes-former-us-army-major-nidal-hasan-at-fort-hood/article71782010.ece",
+          "published_at": "2026-12-06T02:49:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/7d2j8f/article71782981.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_44_39.jpg"
+        },
+        {
+          "id": "d87c04c6eb55",
+          "outlet_id": "thehindu",
+          "headline": "Fort Hood families, survivors meet Nidal Hasan’s execution with anguish and relief",
+          "snippet": "More than 50 family members of victims and survivors returned to Fort Hood to witness the U.S. military's first execution since 1961",
+          "url": "https://www.thehindu.com/news/international/fort-hood-families-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/article71783002.ece",
+          "published_at": "2026-12-06T03:34:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/639ctq/article71783003.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Execution_676_2.jpg"
+        },
+        {
+          "id": "aaa8f67fba09",
+          "outlet_id": "nypost",
+          "headline": "Fort Hood terrorist Nidal Hasan declined final meal — but US granted dying request to comply with Islamic beliefs",
+          "snippet": "Fort Hood terrorist Nidal Hasan declined to feast on a last meal before he was shot to death at the same base he gunned down unsuspecting soldiers in a 2009.",
+          "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-refused-last-minute-accomodations-before-execution/",
+          "published_at": "2026-12-06T03:42:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fundated-photo-provided-bell-county-149953442_c9f84e.jpg?w%3D1024"
+        },
+        {
+          "id": "45cc44cdd048",
+          "outlet_id": "thehindu",
+          "headline": "What are the debates surrounding Nidal Hasan’s execution? | Explained",
+          "snippet": "The move to make livestream the execution by firing squad has drawn criticism from activists, lawmakers across party lines, other nations, and international organisations alike for its “barbaric”…",
+          "url": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece",
+          "published_at": "2026-12-06T07:15:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/sf7cb4/article71577953.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f.jpg"
+        },
+        {
+          "id": "cdbddade43db",
+          "outlet_id": "aljazeera",
+          "headline": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+          "snippet": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman",
+          "published_at": "2026-12-06T09:03:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5db567b7ccaa",
+          "outlet_id": "dailymail",
+          "headline": "Fort Hood terrorist's open-air execution revealed: Dramatic moment garage door lifted and witnesses looked into his eyes. Then three words rang out - and a 'doctor of death' wearing a black trench coat moved in",
+          "snippet": "It was a gruesome death that seemed like something from a long ago era. Nidal Hasan was strapped to a metal chair in a military base parking lot facing over a dozen soldiers.",
+          "url": "https://www.dailymail.com/news/article-16348205/fort-hood-execution-nidal-hasan.html",
+          "published_at": "2026-12-06T12:51:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/00/112927649-0-image-a-49_1796518523234.jpg"
+        },
+        {
+          "id": "9b3811737bcc",
+          "outlet_id": "dailymail",
+          "headline": "Eagle-eyed photographer captures chilling sketches inside notebook of reporter who witnessed Fort Hood terrorist's execution",
+          "snippet": "A photographer captured morbid sketches inside the notebook of Reuters reporter Phil Stewart, who witnessed Nidal Hasan's execution. Stewart was one of only two journalists permitted to observe.",
+          "url": "https://www.dailymail.com/news/article-16348061/photographer-captures-morbid-sketches-inside-notebook-Fort-Hood-execution.html",
+          "published_at": "2026-12-06T12:51:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/05/22/112926359-0-image-m-12_1796511003655.jpg"
+        },
+        {
+          "id": "5f80ac42863b",
+          "outlet_id": "dailymail",
+          "headline": "Fort Hood terrorist Nidal Hasan's final moments laid bare: The last meal he refused and the Muslim religious request granted before his execution",
+          "snippet": "Nidal Hasan, the Fort Hood terrorist who murdered 13 people in 2009, was executed by firing squad at the Texas military base.",
+          "url": "https://www.dailymail.com/news/article-16348515/Fort-Hood-terrorist-Nidal-Hasans-final-moments-execution.html",
+          "published_at": "2026-12-06T12:51:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/06/112929273-0-image-m-72_1796540126008.jpg"
+        },
+        {
+          "id": "025e66aa2228",
+          "outlet_id": "dailymail",
+          "headline": "Fort Hood gunman executed by firing squad as emotional victims and families 'had a front row seat'",
+          "snippet": "Fort Hood killer Nidal Hasan was executed by firing squad Saturday, 17 years after murdering 13 people at the Texas military base. Survivors and victims' relatives were emotional.",
+          "url": "https://www.dailymail.com/news/article-16348415/Fort-Hood-gunman-executed-firing-squad-emotional-victims-families.html",
+          "published_at": "2026-12-06T12:51:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/02/112928139-0-image-a-29_1796524554460.jpg"
+        },
+        {
+          "id": "cd896672d106",
+          "outlet_id": "dailymail",
+          "headline": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
+          "snippet": "Strapped into a special execution chair and with a black hood placed over his head, ex-military psychiatrist Nidal Hasan never saw the 12 men and one woman who killed him on Saturday.",
+          "url": "https://www.dailymail.com/news/article-16348033/firing-squad-TOM-LEONARD-soldiers-Islamist.html",
+          "published_at": "2026-12-06T14:06:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/05/22/112925915-0-image-m-57_1796508619642.jpg"
+        },
+        {
+          "id": "fde48edf1f9a",
+          "outlet_id": "nypost",
+          "headline": "Army filmed Fort Hood shooter Nidal Hasan’s firing squad execution after controversy about public livestream",
+          "snippet": "The Pentagon had soldiers film the firing squad execution of Fort Hood shooter Nidal Hasan’ — and it would one day be released.",
+          "url": "https://nypost.com/2026/12/06/us-news/army-filmed-fort-hood-shooter-nidal-hasans-firing-squad-execution-from-multiple-angles/",
+          "published_at": "2026-12-06T14:26:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fundated-photo-provided-bell-county-151094599_aabeca.jpg?w%3D1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Nidal Hasan was executed by firing squad on Saturday at Fort Hood in Texas.",
+          "sources": [
+            "8632435a3756",
+            "e7288c284f37",
+            "15774600dd4f",
+            "be40991741f3",
+            "ce4795927c19",
+            "b79b185619e1",
+            "456f40910de6",
+            "025e66aa2228",
+            "cd896672d106",
+            "5f80ac42863b",
+            "f14507b465de"
+          ]
+        },
+        {
+          "text": "Hasan, a former Army psychiatrist and major, killed 13 people at the Fort Hood base in 2009.",
+          "sources": [
+            "e7288c284f37",
+            "8632435a3756",
+            "15774600dd4f",
+            "f14507b465de",
+            "5f80ac42863b",
+            "025e66aa2228",
+            "cd896672d106"
+          ]
+        },
+        {
+          "text": "The US Supreme Court declined to stop the execution.",
+          "sources": [
+            "69c5662da168",
+            "456f40910de6"
+          ]
+        },
+        {
+          "text": "Two journalists witnessed the execution, along with survivors and victims' relatives.",
+          "sources": [
+            "c1aa799d22f6",
+            "cdbddade43db",
+            "9b3811737bcc",
+            "d87c04c6eb55",
+            "025e66aa2228"
+          ]
+        },
+        {
+          "text": "Defence officials directed that the execution be filmed.",
+          "sources": [
+            "1014cd2d23b9",
+            "fde48edf1f9a"
+          ]
+        },
+        {
+          "text": "Hasan declined a final meal and a request linked to his Islamic beliefs was granted.",
+          "sources": [
+            "aaa8f67fba09",
+            "5f80ac42863b"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "69c5662da168",
+              "quote": "refuses to halt firing squad execution",
+              "field": "headline"
+            },
+            {
+              "article_id": "be40991741f3",
+              "quote": "the first U.S. military execution in 65 years",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1014cd2d23b9",
+              "quote": "told to film multiple angles",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Supreme Court's refusal to halt the execution and its historical rarity.",
+              "sources": [
+                "69c5662da168",
+                "be40991741f3"
+              ]
+            },
+            {
+              "text": "Reports that Defense Department personnel were directed to film the execution.",
+              "sources": [
+                "1014cd2d23b9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b79b185619e1",
+              "quote": "first time since 1961",
+              "field": "headline"
+            },
+            {
+              "article_id": "ce4795927c19",
+              "quote": "had been the subject of a years-long legal battle",
+              "field": "snippet"
+            },
+            {
+              "article_id": "47c4f0919136",
+              "quote": "'There's no way to prepare'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the execution as the first of its kind in decades.",
+              "sources": [
+                "b79b185619e1",
+                "ce4795927c19",
+                "47c4f0919136",
+                "8632435a3756"
+              ]
+            },
+            {
+              "text": "Mentions the years-long legal battle over the execution.",
+              "sources": [
+                "ce4795927c19"
+              ]
+            },
+            {
+              "text": "Features accounts from people who witnessed firing squad executions.",
+              "sources": [
+                "47c4f0919136",
+                "f14507b465de"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "aaa8f67fba09",
+              "quote": "Fort Hood terrorist Nidal Hasan declined final meal",
+              "field": "headline"
+            },
+            {
+              "article_id": "cd896672d106",
+              "quote": "A firing squad of 13... one for each comrade",
+              "field": "headline"
+            },
+            {
+              "article_id": "5db567b7ccaa",
+              "quote": "It was a gruesome death that seemed like something from a long ago era",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Hasan as a terrorist and the attack as an Islamist massacre.",
+              "sources": [
+                "aaa8f67fba09",
+                "5f80ac42863b",
+                "5db567b7ccaa",
+                "cd896672d106"
+              ]
+            },
+            {
+              "text": "Details the execution itself: the chair, the hood, and 13 volunteer soldiers including one woman.",
+              "sources": [
+                "5db567b7ccaa",
+                "cd896672d106"
+              ]
+            },
+            {
+              "text": "Foregrounds his final meal refusal, a religious request, and victims' families witnessing.",
+              "sources": [
+                "aaa8f67fba09",
+                "5f80ac42863b",
+                "025e66aa2228",
+                "c1aa799d22f6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the Supreme Court's refusal to halt the execution or the legal battle.",
+          "sources": [
+            "69c5662da168",
+            "ce4795927c19"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention survivors and victims' families witnessing the execution.",
+          "sources": [
+            "c1aa799d22f6",
+            "025e66aa2228"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the execution was filmed.",
+          "sources": [
+            "1014cd2d23b9",
+            "fde48edf1f9a"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "France 24 headlines this as the first firing squad execution since 1961; other outlets date the last firing squad execution to 1945 or more than 80 years ago.",
+          "asserted_by": [
+            "b79b185619e1"
+          ],
+          "disputed_by": [
+            "69c5662da168",
+            "47c4f0919136",
+            "15774600dd4f"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "The Hindu's explainer reports criticism of the livestream plan by activists, lawmakers, other nations and international organisations as \"barbaric\".",
+          "sources": [
+            "45cc44cdd048"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8632435a3756",
+              "quote": "U.S. military executes Fort Hood shooter by firing squad",
+              "field": "headline"
+            },
+            {
+              "article_id": "5db567b7ccaa",
+              "quote": "Fort Hood terrorist's open-air execution revealed",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the execution's historical rarity, the Supreme Court ruling and the filming.",
+              "sources": [
+                "69c5662da168",
+                "ce4795927c19",
+                "1014cd2d23b9",
+                "fde48edf1f9a"
+              ]
+            },
+            {
+              "text": "Details execution procedure and Hasan's final moments.",
+              "sources": [
+                "5db567b7ccaa",
+                "cd896672d106",
+                "5f80ac42863b",
+                "aaa8f67fba09"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "d87c04c6eb55",
+              "quote": "meet Nidal Hasan’s execution with anguish and relief",
+              "field": "headline"
+            },
+            {
+              "article_id": "cdbddade43db",
+              "quote": "describing it as a 'surreal' near-silent event",
+              "field": "snippet"
+            },
+            {
+              "article_id": "15774600dd4f",
+              "quote": "the first such execution in more than 80 years",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports last-minute appeals, including a Supreme Court denial about 10 minutes before the scheduled time.",
+              "sources": [
+                "456f40910de6"
+              ]
+            },
+            {
+              "text": "Foregrounds families' reactions, witness descriptions and criticism of the livestream plan.",
+              "sources": [
+                "d87c04c6eb55",
+                "cdbddade43db",
+                "45cc44cdd048"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US military executed former Army Maj. Nidal Hasan by firing squad on Saturday at Fort Hood, Texas, 17 years after he killed 13 people at the base in 2009. The Supreme Court refused to halt the execution, which journalists, survivors and victims' families witnessed.",
+        "sources": [
+          "8632435a3756",
+          "e7288c284f37",
+          "5f80ac42863b",
+          "69c5662da168",
+          "456f40910de6",
+          "c1aa799d22f6",
+          "025e66aa2228"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Hasan's firing squad execution at Fort Hood for killing 13 people. Right-leaning outlets lead with the terrorist label and execution details, left with the Supreme Court and filming, and Eastern outlets with appeals, families' reactions and criticism. France 24 cites 1961 as the last firing squad execution; others cite 1945.",
+        "sources": [
+          "8632435a3756",
+          "15774600dd4f",
+          "cd896672d106",
+          "69c5662da168",
+          "1014cd2d23b9",
+          "456f40910de6",
+          "d87c04c6eb55",
+          "45cc44cdd048",
+          "b79b185619e1",
+          "47c4f0919136"
+        ]
+      },
+      "validation": {
+        "kept": 39,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "0697cfd3bdca",
+      "title": "Militants attack Barrick's Reko Diq mine in Pakistan, killing eight hostages",
+      "rank": 2,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 5,
+          "right": 1
+        },
+        "bloc": {
+          "west": 8,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "00f1e39b6e49",
+          "outlet_id": "guardian",
+          "headline": "At least two Australians among miners taken hostage in Pakistan",
+          "snippet": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast…",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+          "published_at": "2026-12-05T04:46:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d93892b250d6bad60c0e66caf226d3307c95018a/495_1880_2210_1768/master/2210.jpg?width=460&quality=85&auto=format&fit=max&s=ff068942cc21f3e8d04bc126a140f782"
+        },
+        {
+          "id": "ccc2e253d371",
+          "outlet_id": "cgtn",
+          "headline": "Pakistan PM orders safe recovery of hostages after mine attack",
+          "snippet": "Pakistani Prime Minister Shehbaz Sharif on Saturday directed officials and security forces to prioritize the safety of all hostages during an ongoing rescue operation following a terrorist attack on…",
+          "url": "https://news.cgtn.com/news/2026-12-05/Pakistan-PM-orders-safe-recovery-of-hostages-after-mine-attack-1SCW5bXiFKU/p.html",
+          "published_at": "2026-12-05T10:16:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-05/Pakistan-PM-orders-safe-recovery-of-hostages-after-mine-attack-1SCW5bXiFKU/img/7e66af1ba7334fa6a32bed327cf5d575/7e66af1ba7334fa6a32bed327cf5d575-750.png"
+        },
+        {
+          "id": "245aeade0c12",
+          "outlet_id": "thehindu",
+          "headline": "Pakistan mine attack: 5 people killed, 950 rescued",
+          "snippet": "Gunmen stormed a copper and gold mine in Pakistan operated by Canadian mining giant Barrick",
+          "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+          "published_at": "2026-12-05T11:29:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/7m9gpw/article71780614.ece/alternates/LANDSCAPE_1200/2026-12-05T110408Z_1683798294_RC2M1PADB9WI_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG"
+        },
+        {
+          "id": "8484c9a5f903",
+          "outlet_id": "sky",
+          "headline": "Eight hostages among 16 killed after gold mine attack",
+          "snippet": "An attack on a gold mine in southwest Pakistan has left eight hostages, seven gunmen and a soldier dead, officials have said.",
+          "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+          "published_at": "2026-12-05T11:32:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-pakistan-attack_7425624.jpg?20261205204651"
+        },
+        {
+          "id": "566806a3e201",
+          "outlet_id": "fox",
+          "headline": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+          "snippet": "Barrick Mining confirmed a deadly attack on its Reko Diq gold project in Balochistan, Pakistan, and officials say dozens of workers remain held hostage.",
+          "url": "https://www.foxnews.com/world/deadly-attack-canadian-operated-gold-mine-pakistan-leaves-dozens-held-hostage",
+          "published_at": "2026-12-05T16:18:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Balochistan.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "383bf082ca6c",
+          "outlet_id": "dw",
+          "headline": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "snippet": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as security forces…",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-05T20:01:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "762771671373",
+          "outlet_id": "france24",
+          "headline": "Eight killed, including three foreigners, in separatist attack on Pakistan's Reko Diq mine",
+          "snippet": "All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including…",
+          "url": "https://www.france24.com/en/video/20261205-eight-killed-including-three-foreigners-in-separatist-attack-on-pakistan-s-reko-diq-mine",
+          "published_at": "2026-12-05T22:02:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/58f1bb32-f0f7-11f1-aae1-bb901a9e300d/w:1024/p:16x9/EN-20261205-213719-213906-CS.jpg"
+        },
+        {
+          "id": "05b7868c1046",
+          "outlet_id": "nyt",
+          "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "snippet": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "published_at": "2026-12-05T22:08:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "5524669b5163",
+          "outlet_id": "thehindu",
+          "headline": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+          "snippet": "Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency",
+          "url": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
+          "published_at": "2026-12-05T22:25:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/s08jvm/article71781922.ece/alternates/LANDSCAPE_1200/2026-12-05T110408Z_1683798294_RC2M1PADB9WI_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG"
+        },
+        {
+          "id": "c57507d11dfd",
+          "outlet_id": "bbc",
+          "headline": "Watch: What we know about attack on Pakistan mine",
+          "snippet": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+          "published_at": "2026-12-05T22:59:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "846e6aa9b136",
+          "outlet_id": "thehindu",
+          "headline": "Pakistan says all attackers are dead in mining camp attack; eight hostages killed",
+          "snippet": "Pakistan’s Foreign Ministry said in a statement that the attack resulted “in the tragic loss of lives of one Australian, two South African and five Pakistani nationals”; the Balochistan Liberation…",
+          "url": "https://www.thehindu.com/news/international/foreigners-among-hostages-seized-in-militant-attack-on-pakistan-mine/article71779930.ece",
+          "published_at": "2026-12-06T01:49:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9j8ihu/article71782515.ece/alternates/LANDSCAPE_1200/2026-12-05T200217Z_1869130646_RC2W1PAV1G25_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG"
+        },
+        {
+          "id": "fcaab0f53502",
+          "outlet_id": "bbc",
+          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "snippet": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "published_at": "2026-12-06T03:21:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+        },
+        {
+          "id": "1852483c2436",
+          "outlet_id": "npr",
+          "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "snippet": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "published_at": "2026-12-06T08:53:14Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6dd32807c60a",
+          "outlet_id": "guardian",
+          "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+          "snippet": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or…",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "published_at": "2026-12-06T09:43:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/5957cd87ccfaf7b82b4eb66555b38c5afc0a2d39/530_0_2534_2028/master/2534.jpg?width=460&quality=85&auto=format&fit=max&s=95237a5d49251537386825f9cc2beee2"
+        },
+        {
+          "id": "510a852a4b7d",
+          "outlet_id": "france24",
+          "headline": "Pakistan says all attackers are dead following a mining camp attack",
+          "snippet": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the…",
+          "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+          "published_at": "2026-12-06T09:52:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f955b42a-f156-11f1-b802-7347ce762d59/w:1024/p:16x9/EN-20261206-080943-081131-CS.jpg"
+        },
+        {
+          "id": "aec1f9147957",
+          "outlet_id": "thehindu",
+          "headline": "Pakistan gold mine was attacked using massive car bomb, official says",
+          "snippet": "The separatist Baloch Liberation Front has ​claimed responsibility for the attack, which comes as a setback to Islamabad's efforts to seek international ⁠investment in the volatile region's mining…",
+          "url": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece",
+          "published_at": "2026-12-06T14:22:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/hic02p/article71784115.ece/alternates/LANDSCAPE_1200/AP12_06_2026_000126B.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Militants attacked Barrick's Reko Diq mining project in Balochistan, south-western Pakistan.",
+          "sources": [
+            "00f1e39b6e49",
+            "566806a3e201",
+            "6dd32807c60a",
+            "fcaab0f53502",
+            "1852483c2436",
+            "762771671373",
+            "245aeade0c12",
+            "510a852a4b7d"
+          ]
+        },
+        {
+          "text": "The attackers took a group of people hostage, described as dozens or around two dozen.",
+          "sources": [
+            "00f1e39b6e49",
+            "05b7868c1046",
+            "566806a3e201",
+            "fcaab0f53502",
+            "762771671373"
+          ]
+        },
+        {
+          "text": "Eight hostages were killed, among them three foreigners: one Australian and two South Africans, alongside five Pakistanis.",
+          "sources": [
+            "383bf082ca6c",
+            "846e6aa9b136",
+            "1852483c2436",
+            "510a852a4b7d",
+            "762771671373",
+            "05b7868c1046",
+            "c57507d11dfd",
+            "fcaab0f53502",
+            "6dd32807c60a",
+            "8484c9a5f903"
+          ]
+        },
+        {
+          "text": "All seven attackers and a Pakistani soldier were also killed during the security operation.",
+          "sources": [
+            "762771671373",
+            "8484c9a5f903",
+            "846e6aa9b136",
+            "510a852a4b7d",
+            "383bf082ca6c"
+          ]
+        },
+        {
+          "text": "The attack is attributed to separatists, with the Baloch Liberation Front reported as claiming responsibility.",
+          "sources": [
+            "762771671373",
+            "aec1f9147957"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "00f1e39b6e49",
+              "quote": "At least two Australians among miners taken hostage in Pakistan",
+              "field": "headline"
+            },
+            {
+              "article_id": "6dd32807c60a",
+              "quote": "Former soldier named as Australian hostage killed by militants",
+              "field": "headline"
+            },
+            {
+              "article_id": "05b7868c1046",
+              "quote": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Australian nationals among the hostages and names the Australian killed as a former soldier.",
+              "sources": [
+                "00f1e39b6e49",
+                "6dd32807c60a"
+              ]
+            },
+            {
+              "text": "Notes the project is half owned by a Canadian company.",
+              "sources": [
+                "05b7868c1046"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8484c9a5f903",
+              "quote": "Eight hostages among 16 killed after gold mine attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "762771671373",
+              "quote": "separatist attack on Pakistan's Reko Diq mine",
+              "field": "headline"
+            },
+            {
+              "article_id": "1852483c2436",
+              "quote": "Canada's Barrick suspends Pakistan mining operations",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the full death toll, including the three foreign victims, the seven attackers and a soldier.",
+              "sources": [
+                "8484c9a5f903",
+                "383bf082ca6c",
+                "762771671373",
+                "c57507d11dfd",
+                "fcaab0f53502",
+                "510a852a4b7d"
+              ]
+            },
+            {
+              "text": "Reports Barrick's suspension of operations at Reko Diq.",
+              "sources": [
+                "1852483c2436"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "566806a3e201",
+              "quote": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
+              "field": "headline"
+            },
+            {
+              "article_id": "566806a3e201",
+              "quote": "dozens of workers remain held hostage",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Canadian operator, Barrick's confirmation of the attack and workers still held hostage.",
+              "sources": [
+                "566806a3e201"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that eight hostages, including an Australian and two South Africans, were killed.",
+          "sources": [
+            "383bf082ca6c",
+            "1852483c2436",
+            "05b7868c1046",
+            "6dd32807c60a",
+            "8484c9a5f903"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that all attackers and a Pakistani soldier were killed.",
+          "sources": [
+            "762771671373",
+            "8484c9a5f903",
+            "510a852a4b7d"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that the attackers and a Pakistani soldier were killed.",
+          "sources": [
+            "762771671373",
+            "8484c9a5f903",
+            "510a852a4b7d"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Barrick suspending operations at the project.",
+          "sources": [
+            "1852483c2436"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "383bf082ca6c",
+              "quote": "3 foreign nationals among 8 killed in mine attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "1852483c2436",
+              "quote": "Canada's Barrick suspends Pakistan mining operations",
+              "field": "headline"
+            },
+            {
+              "article_id": "00f1e39b6e49",
+              "quote": "At least two Australians among miners taken hostage in Pakistan",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the foreign victims and the overall death toll.",
+              "sources": [
+                "383bf082ca6c",
+                "762771671373",
+                "fcaab0f53502",
+                "00f1e39b6e49",
+                "6dd32807c60a",
+                "8484c9a5f903"
+              ]
+            },
+            {
+              "text": "Reports Barrick's response, including confirmation of the attack and suspension of operations.",
+              "sources": [
+                "566806a3e201",
+                "1852483c2436"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ccc2e253d371",
+              "quote": "Pakistan PM orders safe recovery of hostages after mine attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "5524669b5163",
+              "quote": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "aec1f9147957",
+              "quote": "Pakistan gold mine was attacked using massive car bomb, official says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Prime Minister Shehbaz Sharif directing forces to prioritise hostage safety and calls it a terrorist attack.",
+              "sources": [
+                "ccc2e253d371"
+              ]
+            },
+            {
+              "text": "Reports Indian government sources dismissing a Pakistani 'Indian proxy' link as propaganda.",
+              "sources": [
+                "5524669b5163"
+              ]
+            },
+            {
+              "text": "Reports a car bomb, the Baloch Liberation Front's claim and a setback to Islamabad's investment efforts.",
+              "sources": [
+                "aec1f9147957"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Militants attacked Barrick's Reko Diq copper-gold project in Balochistan, Pakistan, and took hostages. Officials said eight hostages were killed, five Pakistanis, an Australian and two South Africans, along with all seven attackers and a Pakistani soldier. Barrick has suspended operations at the project.",
+        "sources": [
+          "00f1e39b6e49",
+          "383bf082ca6c",
+          "762771671373",
+          "8484c9a5f903",
+          "846e6aa9b136",
+          "510a852a4b7d",
+          "1852483c2436",
+          "c57507d11dfd"
+        ]
+      },
+      "conclusion": {
+        "text": "Outlets across leans and blocs agree eight hostages, including an Australian and two South Africans, were killed with all attackers and a soldier. Western coverage leads with foreign victims and Barrick's response; Eastern coverage adds Pakistan's government response and an India-Pakistan dispute over blame. One early report gave five dead.",
+        "sources": [
+          "383bf082ca6c",
+          "846e6aa9b136",
+          "762771671373",
+          "1852483c2436",
+          "ccc2e253d371",
+          "5524669b5163",
+          "245aeade0c12"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {
+          "contested_same_outlet": 1
+        }
+      }
+    },
+    {
+      "id": "d1a2d28c9699",
+      "title": "Israeli strike kills Hamas military wing chief Nafez Sabih in Gaza",
+      "rank": 3,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0f4b50e0d37d",
+          "outlet_id": "france24",
+          "headline": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+          "snippet": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is…",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "published_at": "2026-12-06T06:15:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/0583da90-f13b-11f1-b330-7347ce762d59/w:1024/p:16x9/2026-12-05T094538Z-433647022-RC2I1PAZSKWW-RTRMADP-3-ISRAEL-PALESTINIANS-GAZA.jpg"
+        },
+        {
+          "id": "e51f0190a534",
+          "outlet_id": "timesofisrael",
+          "headline": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+          "snippet": "Nafez Sabih was 5th commander to hold role in terror group since start of war; Palestinian media says strike on high-rise apartment killed 4, including child",
+          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+          "published_at": "2026-12-06T09:15:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bb44ef52894a",
+          "outlet_id": "thesun",
+          "headline": "Israel kills latest Hamas boss in deadly airstrike months after becoming terror group’s military chief",
+          "snippet": "ISRAEL has killed the head of Hamas' military wing in an overnight strike on the Gaza strip, the Israeli Defence Forces (IDF) said. Prime Minister Benjamin Netanyahu said Nafez Sabih was taken out…",
+          "url": "https://www.thesun.co.uk/news/41284405/israel-kills-hamas-boss-airstrike/",
+          "published_at": "2026-12-06T09:48:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-sxytf631z-1796550406227.jpg?quality%3D90%26"
+        },
+        {
+          "id": "f04f16bf17e7",
+          "outlet_id": "nbc",
+          "headline": "Israel says it killed latest Hamas leader as deadline looms for push to oust Netanyahu",
+          "snippet": "Israel was on tenterhooks Sunday to see if a former general had secured enough support to finally oust Prime Minister Benjamin Netanyahu by an evening deadline.",
+          "url": "https://www.nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+          "published_at": "2026-12-06T10:00:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-gaza-nd-65781e.jpg"
+        },
+        {
+          "id": "db413b962837",
+          "outlet_id": "thenational",
+          "headline": "Hamas military wing chief Nafez Sabih killed in Israeli strike on Gaza city",
+          "snippet": "The Israeli military has killed Nafez Sabih, the head of Hamas's military wing, in an overnight air strike on Gaza city. The army described him as a central figure in Hamas's leadership in the Gaza…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
+          "published_at": "2026-12-06T10:29:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/3PMXI3M6T5DLDMQYQRNLAFZIZM.jpg?auth=4960304de63412142db462685eaae8cf02f5da4d3e04a469f92d65265e1b4df5&smart=true&width=5489&height=3659"
+        },
+        {
+          "id": "c26da205e779",
+          "outlet_id": "scmp",
+          "headline": "Hamas confirms Israeli strike killed military chief in Gaza",
+          "snippet": "A senior Hamas official confirmed the death of the militant group’s military chief in an Israeli strike. Bassem Naim, a senior Hamas official, said that Nafez Sbeih was killed in the strike early on…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza",
+          "published_at": "2026-12-06T12:14:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/69150477-537f-45f8-8524-44d339f0f960_b6c43e16.jpg?itok=XMJSpEZm&v=1796559274"
+        },
+        {
+          "id": "e91066d9405e",
+          "outlet_id": "bbc",
+          "headline": "Hamas military chief killed in overnight Gaza strike",
+          "snippet": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "published_at": "2026-12-06T12:17:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "id": "e2e70fb397e6",
+          "outlet_id": "aljazeera",
+          "headline": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+          "snippet": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+          "published_at": "2026-12-06T13:05:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "58bf234edae4",
+          "outlet_id": "thehindu",
+          "headline": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
+          "snippet": "Sabih was the third leader of Hamas’ military wing to be killed by Israel since the militant group’s long-time leader, Yahya Sinwar, was struck in October 2024",
+          "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+          "published_at": "2026-12-06T13:06:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/589x6l/article71783779.ece/alternates/LANDSCAPE_1200/Israel_Palestinians_Gaza_3527_.jpg"
+        },
+        {
+          "id": "e7b5751e2a84",
+          "outlet_id": "npr",
+          "headline": "Israeli strike kills Hamas military chief in Gaza",
+          "snippet": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "published_at": "2026-12-06T14:55:35Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "An Israeli strike in Gaza killed Nafez Sabih, the head of Hamas's military wing.",
+          "sources": [
+            "0f4b50e0d37d",
+            "e51f0190a534",
+            "bb44ef52894a",
+            "db413b962837",
+            "c26da205e779",
+            "e91066d9405e",
+            "e2e70fb397e6",
+            "58bf234edae4",
+            "e7b5751e2a84"
+          ]
+        },
+        {
+          "text": "The strike took place overnight or early in the morning.",
+          "sources": [
+            "0f4b50e0d37d",
+            "bb44ef52894a",
+            "db413b962837",
+            "c26da205e779",
+            "e91066d9405e"
+          ]
+        },
+        {
+          "text": "The strike hit Gaza City.",
+          "sources": [
+            "e51f0190a534",
+            "db413b962837"
+          ]
+        },
+        {
+          "text": "Prime Minister Benjamin Netanyahu announced the killing.",
+          "sources": [
+            "0f4b50e0d37d",
+            "bb44ef52894a"
+          ]
+        },
+        {
+          "text": "Sabih was described as the fifth commander to be killed since the war began.",
+          "sources": [
+            "e51f0190a534",
+            "e2e70fb397e6"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f04f16bf17e7",
+              "quote": "deadline looms for push to oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "f04f16bf17e7",
+              "quote": "Israel says it killed latest Hamas leader",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Israeli domestic politics, namely a former general's bid to oust Netanyahu by an evening deadline.",
+              "sources": [
+                "f04f16bf17e7"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "0f4b50e0d37d",
+              "quote": "Israel kills head of Hamas military wing in Gaza strike",
+              "field": "headline"
+            },
+            {
+              "article_id": "e91066d9405e",
+              "quote": "to remove the threat he posed",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e7b5751e2a84",
+              "quote": "Board of Peace attempts to advance a plan for Hamas to disarm",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Quotes the IDF's stated rationale for the strike.",
+              "sources": [
+                "e91066d9405e"
+              ]
+            },
+            {
+              "text": "Places the strike alongside a US Board of Peace plan for Hamas disarmament and Israeli withdrawal.",
+              "sources": [
+                "e7b5751e2a84"
+              ]
+            },
+            {
+              "text": "Attributes the announcement to Netanyahu.",
+              "sources": [
+                "0f4b50e0d37d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "bb44ef52894a",
+              "quote": "Israel kills latest Hamas boss in deadly airstrike",
+              "field": "headline"
+            },
+            {
+              "article_id": "bb44ef52894a",
+              "quote": "months after becoming terror group’s military chief",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Hamas as a terror group and notes Sabih had held the role for only months.",
+              "sources": [
+                "bb44ef52894a"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "The left's coverage does not name Nafez Sabih or say the strike was overnight in Gaza.",
+          "sources": [
+            "0f4b50e0d37d",
+            "bb44ef52894a",
+            "e91066d9405e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "The centre's coverage does not mention the deadline in the push to oust Netanyahu.",
+          "sources": [
+            "f04f16bf17e7"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "The right's coverage does not mention the deadline in the push to oust Netanyahu.",
+          "sources": [
+            "f04f16bf17e7"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "bb44ef52894a",
+              "quote": "Israel kills latest Hamas boss in deadly airstrike",
+              "field": "headline"
+            },
+            {
+              "article_id": "f04f16bf17e7",
+              "quote": "deadline looms for push to oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "e91066d9405e",
+              "quote": "to remove the threat he posed",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the killing to statements by the IDF and Netanyahu.",
+              "sources": [
+                "0f4b50e0d37d",
+                "bb44ef52894a",
+                "e91066d9405e"
+              ]
+            },
+            {
+              "text": "Sets the strike against Israeli domestic politics and a US-led peace plan.",
+              "sources": [
+                "f04f16bf17e7",
+                "e7b5751e2a84"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c26da205e779",
+              "quote": "Hamas confirms Israeli strike killed military chief in Gaza",
+              "field": "headline"
+            },
+            {
+              "article_id": "e2e70fb397e6",
+              "quote": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+              "field": "headline"
+            },
+            {
+              "article_id": "e51f0190a534",
+              "quote": "Palestinian media says strike on high-rise apartment killed 4, including child",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Hamas's confirmation of the death via senior official Bassem Naim.",
+              "sources": [
+                "c26da205e779"
+              ]
+            },
+            {
+              "text": "Reports that the strike on a high-rise apartment killed four people, including a child, citing Palestinian media.",
+              "sources": [
+                "e51f0190a534"
+              ]
+            },
+            {
+              "text": "Counts Sabih among successive military chiefs killed by Israel.",
+              "sources": [
+                "e51f0190a534",
+                "e2e70fb397e6",
+                "58bf234edae4"
+              ]
+            },
+            {
+              "text": "Describes the killing as an assassination and says Israel uses the Gaza truce to hunt Hamas leaders.",
+              "sources": [
+                "e2e70fb397e6"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israel killed Nafez Sabih, head of Hamas's military wing, in an overnight strike in Gaza, according to the Israeli military and Prime Minister Benjamin Netanyahu. A senior Hamas official confirmed his death, and Palestinian media said the strike on a high-rise apartment killed four people, including a child.",
+        "sources": [
+          "0f4b50e0d37d",
+          "bb44ef52894a",
+          "db413b962837",
+          "e91066d9405e",
+          "c26da205e779",
+          "e51f0190a534"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that an Israeli strike in Gaza killed Hamas military chief Nafez Sabih. Western outlets attribute it to the IDF and Netanyahu and add Israeli political and peace-plan context, while Eastern outlets add Hamas's confirmation, reported civilian deaths and, in one case, a 'ceasefire trap' framing. No direct contradictions appear.",
+        "sources": [
+          "0f4b50e0d37d",
+          "e91066d9405e",
+          "f04f16bf17e7",
+          "e7b5751e2a84",
+          "c26da205e779",
+          "e51f0190a534",
+          "e2e70fb397e6",
+          "db413b962837",
+          "58bf234edae4",
+          "bb44ef52894a"
+        ]
+      },
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "9381b5d1a9a9",
+      "title": "Eisenkot faces deadline to form Israeli government replacing Netanyahu",
+      "rank": 4,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "db2ede832df7",
+          "outlet_id": "france24",
+          "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+          "snippet": "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has managed to form a new government or request…",
+          "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+          "published_at": "2026-12-06T07:16:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/0bbd0194-f162-11f1-b596-bb901a9e300d/w:1024/p:16x9/2026-11-17T133419Z-262320988-RC2OPOASAJUJ-RTRMADP-3-ISRAEL-POLITICS.jpg"
+        },
+        {
+          "id": "99752f1dcfcd",
+          "outlet_id": "timesofisrael",
+          "headline": "Bennett on his own after inexplicable maneuvers that led nowhere with Netanyahu and cost him his party",
+          "snippet": "Bennett’s meandering apologia can't explain away his backroom push for a 'unity' government with Netanyahu. With all six of his lawmakers joining Eisenkot's Yashar, he’s left with unanswered…",
+          "url": "https://www.timesofisrael.com/bennett-on-his-own-after-inexplicable-maneuvers-that-led-nowhere-with-netanyahu-and-cost-him-his-party/",
+          "published_at": "2026-12-06T08:11:47Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2139783d53b3",
+          "outlet_id": "sky",
+          "headline": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+          "snippet": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance.",
+          "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+          "published_at": "2026-12-06T08:28:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/10/1920x1080/skynews-gadi-eisenkot-yashar_7380023.jpg?20261018165046"
+        },
+        {
+          "id": "f24248b2b5fc",
+          "outlet_id": "france24",
+          "headline": "Israel's Eisenkot races to form government as Sunday deadline looms",
+          "snippet": "Gadi Eisenkot faces a midnight deadline on Sunday to form an Israeli government that would push Prime Minister Benjamin Netanyahu out of power, or else ask for a two-week extension. The former army…",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+          "published_at": "2026-12-06T08:32:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3ed0860e-f14f-11f1-8f22-bb901a9e300d/w:1024/p:16x9/2026-12-01T133517Z-1553880880-RC2OPOATB90N-RTRMADP-3-ISRAEL-POLITICS.jpg"
+        },
+        {
+          "id": "668f6f620449",
+          "outlet_id": "japantimes",
+          "headline": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+          "snippet": "If he fails to form a government on Sunday, Eisenkot can request a 14-day extension from President Isaac Herzog.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+          "published_at": "2026-12-06T08:59:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577768.jpg"
+        },
+        {
+          "id": "c7d9f98e73a9",
+          "outlet_id": "timesofisrael",
+          "headline": "Eisenkot set to declare Sunday he can form government, despite missing pieces",
+          "snippet": "United Torah Judaism says no agreement yet on army conscription exemption deal that could see it join coalition; ministerial portfolios said shuffled to include 6 B'Yachad MKs who jumped ship",
+          "url": "https://www.timesofisrael.com/eisenkot-set-to-declare-sunday-he-can-form-government-despite-missing-pieces/",
+          "published_at": "2026-12-06T11:54:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bfc044a94260",
+          "outlet_id": "fox",
+          "headline": "Netanyahu rival looks to secure leadership in final hours before deadline",
+          "snippet": "Gadi Eisenkot sits at just 47 Knesset seats with hours left before Sunday's deadline, courting Haredi and Arab parties to oust Benjamin Netanyahu.",
+          "url": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+          "published_at": "2026-12-06T12:39:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/Netanyahu-Eisenkot-split.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "038a875d69f7",
+          "outlet_id": "thehindu",
+          "headline": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
+          "snippet": "The four-week window granted by the President expires at midnight, though Mr. Eisenkot can ask for a two-week extension.",
+          "url": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+          "published_at": "2026-12-06T13:05:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/l9xi6r/article71783681.ece/alternates/LANDSCAPE_1200/Israel_Politics_85634.jpg"
+        },
+        {
+          "id": "cfec2ef95a77",
+          "outlet_id": "timesofisrael",
+          "headline": "Daily Briefing Dec. 6: Bennett left behind as his faction gives Eisenkot’s coalition bid a boost",
+          "snippet": "Political correspondent Ariela Karmel discusses the next steps for Yashar's Gadi Eisenkot as he closes in on announcing a government, and the political drama surrounding Naftali Bennett",
+          "url": "https://www.timesofisrael.com/daily-briefing-dec-6-bennett-left-behind-as-his-faction-gives-eisenkots-coalition-bid-a-boost/",
+          "published_at": "2026-12-06T13:13:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fdc22630808d",
+          "outlet_id": "guardian",
+          "headline": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+          "snippet": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime…",
+          "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+          "published_at": "2026-12-06T13:22:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/347c6163ba8f3ace875d3f205db9138ec3eb237a/0_803_5487_4392/master/5487.jpg?width=460&quality=85&auto=format&fit=max&s=19bed04f88102d71cd7b6605d2044067"
+        },
+        {
+          "id": "30df9b5a940a",
+          "outlet_id": "nbc",
+          "headline": "Israel’s Eisenkot Races to Form Government as Deadline Looms",
+          "snippet": "Benjamin Netanyahu, the longest-running prime minister in Israel’s history, could be approaching the end of his decades in power as Sunday’s deadline looms for former military general Gadi Eisenkot…",
+          "url": "https://www.today.com/video/israel-s-eisenkot-races-to-form-government-as-deadline-looms-274736709793",
+          "published_at": "2026-12-06T14:25:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796567110286_tdy_sun_bradley_israel_eisenkot_netanyahu_261206_S3_1920x1080-7bu73v.jpg"
+        },
+        {
+          "id": "11f974d94cd9",
+          "outlet_id": "france24",
+          "headline": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+          "snippet": "Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in…",
+          "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+          "published_at": "2026-12-06T14:29:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/eb34956c-f180-11f1-b1af-7347ce762d59/w:1024/p:16x9/2026-11-30T101535Z-1578504085-RC2ZBOAITMYJ-RTRMADP-3-ISRAEL-POLITICS-EXPLAINER.jpg"
+        },
+        {
+          "id": "df7102ee902b",
+          "outlet_id": "thenational",
+          "headline": "Eisenkot's talks with ultra-Orthodox party keep Israel waiting for new government",
+          "snippet": "Israel was kept waiting for a new government on Sunday as ultra-Orthodox politicians said “weighty issues” were still unresolved hours before Gadi Eisenkot's deadline to complete talks. A 28-day…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/eisenkots-talks-with-ultra-orthodox-party-keep-israel-waiting-for-new-government/",
+          "published_at": "2026-12-06T14:56:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/SW2ZIGIBTO5AZ4CJDZQQ5ZOHPE.jpg?auth=1d44ebfe8caf1083f58da2920c83ddfc8551d3519ce017bffc8874bd1181fdf2&smart=true&width=3835&height=2557"
+        },
+        {
+          "id": "5153a5861e45",
+          "outlet_id": "nyt",
+          "headline": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+          "snippet": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+          "published_at": "2026-12-06T15:05:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Gadi Eisenkot faced a Sunday deadline to form a new Israeli government that would unseat Prime Minister Benjamin Netanyahu.",
+          "sources": [
+            "db2ede832df7",
+            "2139783d53b3",
+            "f24248b2b5fc",
+            "668f6f620449",
+            "bfc044a94260",
+            "038a875d69f7",
+            "fdc22630808d",
+            "30df9b5a940a",
+            "11f974d94cd9",
+            "df7102ee902b",
+            "5153a5861e45"
+          ]
+        },
+        {
+          "text": "If he does not form a government by the deadline, Eisenkot can ask the president for a two-week extension.",
+          "sources": [
+            "f24248b2b5fc",
+            "668f6f620449",
+            "038a875d69f7",
+            "5153a5861e45"
+          ]
+        },
+        {
+          "text": "Eisenkot was in talks with ultra-Orthodox parties about joining his coalition, with issues still unresolved.",
+          "sources": [
+            "c7d9f98e73a9",
+            "bfc044a94260",
+            "fdc22630808d",
+            "df7102ee902b"
+          ]
+        },
+        {
+          "text": "Eisenkot is a former military chief or general.",
+          "sources": [
+            "db2ede832df7",
+            "f24248b2b5fc",
+            "30df9b5a940a"
+          ]
+        },
+        {
+          "text": "Netanyahu is described as the longest-serving prime minister in Israel's history.",
+          "sources": [
+            "30df9b5a940a",
+            "11f974d94cd9"
+          ]
+        },
+        {
+          "text": "The president's mandate to Eisenkot ran for four weeks, or 28 days.",
+          "sources": [
+            "038a875d69f7",
+            "df7102ee902b"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "fdc22630808d",
+              "quote": "vowed to form emergency minority government if negotiations prove unsuccessful",
+              "field": "snippet"
+            },
+            {
+              "article_id": "30df9b5a940a",
+              "quote": "could be approaching the end of his decades in power",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5153a5861e45",
+              "quote": "he may request more time from the president",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with ultra-Orthodox leaders considering backing Eisenkot and his vow of an emergency minority government.",
+              "sources": [
+                "fdc22630808d"
+              ]
+            },
+            {
+              "text": "Emphasises the possible end of Netanyahu's decades in power.",
+              "sources": [
+                "30df9b5a940a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "db2ede832df7",
+              "quote": "bid to end Netanyahu era",
+              "field": "headline"
+            },
+            {
+              "article_id": "2139783d53b3",
+              "quote": "the country's political future hanging in the balance",
+              "field": "snippet"
+            },
+            {
+              "article_id": "11f974d94cd9",
+              "quote": "cobble together a coalition government",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the deadline itself and Eisenkot's bid to end the Netanyahu era.",
+              "sources": [
+                "db2ede832df7",
+                "2139783d53b3",
+                "f24248b2b5fc",
+                "11f974d94cd9"
+              ]
+            },
+            {
+              "text": "Describes Israel's political future as hanging in the balance.",
+              "sources": [
+                "2139783d53b3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "bfc044a94260",
+              "quote": "sits at just 47 Knesset seats",
+              "field": "snippet"
+            },
+            {
+              "article_id": "bfc044a94260",
+              "quote": "courting Haredi and Arab parties to oust Benjamin Netanyahu",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Eisenkot's seat count of 47 and his courting of Haredi and Arab parties.",
+              "sources": [
+                "bfc044a94260"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that Eisenkot can request more time or a two-week extension.",
+          "sources": [
+            "f24248b2b5fc",
+            "5153a5861e45"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention talks with ultra-Orthodox or Haredi parties.",
+          "sources": [
+            "fdc22630808d",
+            "bfc044a94260"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Eisenkot's seat count or his courting of Arab parties.",
+          "sources": [
+            "bfc044a94260"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A Times of Israel political correspondent discusses Eisenkot's next steps and the political drama around Naftali Bennett.",
+          "sources": [
+            "cfec2ef95a77"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "db2ede832df7",
+              "quote": "bid to end Netanyahu era",
+              "field": "headline"
+            },
+            {
+              "article_id": "bfc044a94260",
+              "quote": "Netanyahu rival looks to secure leadership in final hours before deadline",
+              "field": "headline"
+            },
+            {
+              "article_id": "fdc22630808d",
+              "quote": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the looming deadline and the prospect of Netanyahu leaving power.",
+              "sources": [
+                "db2ede832df7",
+                "2139783d53b3",
+                "f24248b2b5fc",
+                "30df9b5a940a",
+                "11f974d94cd9",
+                "5153a5861e45"
+              ]
+            },
+            {
+              "text": "Some coverage highlights outreach to ultra-Orthodox and Arab parties.",
+              "sources": [
+                "bfc044a94260",
+                "fdc22630808d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c7d9f98e73a9",
+              "quote": "set to declare Sunday he can form government, despite missing pieces",
+              "field": "headline"
+            },
+            {
+              "article_id": "cfec2ef95a77",
+              "quote": "Bennett left behind as his faction gives Eisenkot’s coalition bid a boost",
+              "field": "headline"
+            },
+            {
+              "article_id": "df7102ee902b",
+              "quote": "keep Israel waiting for new government",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Naftali Bennett's six lawmakers joining Eisenkot's Yashar, leaving Bennett without his party.",
+              "sources": [
+                "99752f1dcfcd",
+                "c7d9f98e73a9",
+                "cfec2ef95a77"
+              ]
+            },
+            {
+              "text": "Reports United Torah Judaism saying no agreement yet on an army conscription exemption deal.",
+              "sources": [
+                "c7d9f98e73a9",
+                "df7102ee902b"
+              ]
+            },
+            {
+              "text": "Notes the extension option from President Isaac Herzog.",
+              "sources": [
+                "668f6f620449",
+                "038a875d69f7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israeli opposition leader Gadi Eisenkot, a former military chief, faced a midnight Sunday deadline to form a government unseating Benjamin Netanyahu, or else request a two-week extension. Talks with ultra-Orthodox parties were unresolved, while lawmakers from Naftali Bennett's faction joined Eisenkot's Yashar.",
+        "sources": [
+          "db2ede832df7",
+          "f24248b2b5fc",
+          "2139783d53b3",
+          "11f974d94cd9",
+          "5153a5861e45",
+          "668f6f620449",
+          "038a875d69f7",
+          "df7102ee902b",
+          "c7d9f98e73a9",
+          "fdc22630808d",
+          "99752f1dcfcd",
+          "cfec2ef95a77"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Eisenkot's Sunday deadline to unseat Netanyahu, with an extension option. Left and right coverage stress ultra-Orthodox and Arab party talks, centre the end of the Netanyahu era; East-bloc outlets add Bennett's faction defecting and the unresolved conscription issue. No claims are contradicted.",
+        "sources": [
+          "db2ede832df7",
+          "2139783d53b3",
+          "f24248b2b5fc",
+          "11f974d94cd9",
+          "5153a5861e45",
+          "fdc22630808d",
+          "bfc044a94260",
+          "668f6f620449",
+          "038a875d69f7",
+          "cfec2ef95a77",
+          "c7d9f98e73a9"
+        ]
+      },
+      "validation": {
+        "kept": 36,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "c6d599cad556",
+      "title": "Chuck Schumer says he will not seek reelection in 2028",
+      "rank": 5,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 3
+        },
+        "bloc": {
+          "west": 7,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f86be22f41e2",
+          "outlet_id": "nypost",
+          "headline": "New York Sen. Chuck Schumer to retire in 2028: ‘It’s time to pass the torch’",
+          "snippet": "Senate Democratic Leader Chuck Schumer will retire in 2028 after serving 45 years in Congress, saying it's time to pass the torch.",
+          "url": "https://nypost.com/2026/12/06/us-news/new-york-sen-chuck-schumer-to-retire-in-2028-its-time-to-pass-the-torch/",
+          "published_at": "2026-12-06T10:36:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2025-washington-dc-wednesday-senate-151184892.jpg?w%3D1024"
+        },
+        {
+          "id": "b204c6cf1c3f",
+          "outlet_id": "nbc",
+          "headline": "Sen. Chuck Schumer says he will not seek re-election in 2028",
+          "snippet": "Chuck Schumer, the Senate majority leader-designate, will retire and not seek re-election in 2028, a spokesperson confirmed to NBC News on Sunday.",
+          "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+          "published_at": "2026-12-06T10:47:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261206-Schumer-2-nd-b7eced.jpg"
+        },
+        {
+          "id": "01c812dee881",
+          "outlet_id": "axios",
+          "headline": "Chuck Schumer won't seek reelection in 2028",
+          "snippet": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning. Why it matters: The giant of…",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "published_at": "2026-12-06T11:56:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/l8_mjkdFbiqpVHX1j8Z4IK12qOE=/0x0:6668x3751/1366x768/2026/12/06/1796553382510.jpeg"
+        },
+        {
+          "id": "be80f8a0a4f5",
+          "outlet_id": "npr",
+          "headline": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+          "snippet": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+          "published_at": "2026-12-06T12:25:35Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e3f6250779c2",
+          "outlet_id": "japantimes",
+          "headline": "U.S. Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+          "snippet": "Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the top.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/chuck-schumer-to-retire/",
+          "published_at": "2026-12-06T12:26:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577775.jpg"
+        },
+        {
+          "id": "fd97e3186969",
+          "outlet_id": "guardian",
+          "headline": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+          "snippet": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator Chuck Schumer, after fending off a bid to oust him as the Senate…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+          "published_at": "2026-12-06T12:37:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/fdab25df47041be0d17a659f0ebc8656a1c74ab6/84_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=e21f375ecf80b4218ba09d2fe0ff12d9"
+        },
+        {
+          "id": "e2925849d7ac",
+          "outlet_id": "nypost",
+          "headline": "AOC gushes about Schumer following his retirement news — after shading him just days earlier",
+          "snippet": "Rep. Alexandria Ocasio-Cortez heaped praise on Sen. Chuck Schumer Sunday after his retirement announcement — just days after she called for for “generational change” in Washington in response to his…",
+          "url": "https://nypost.com/2026/12/06/us-news/aoc-gushes-about-schumer-following-his-retirement-news-after-shading-him-just-days-earlier/",
+          "published_at": "2026-12-06T12:43:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F20261119_zaa_nc09_011-1.jpg?w%3D1024"
+        },
+        {
+          "id": "46e7407d65cc",
+          "outlet_id": "examiner",
+          "headline": "Schumer to retire in 2028 after securing Senate leadership bid",
+          "snippet": "Senate Minority Leader Chuck Schumer (D-NY) will retire in 2028 after a successful leadership bid to lead Democrats in the upper chamber and 40 years representing New York. A spokesperson for…",
+          "url": "https://www.washingtonexaminer.com/news/senate/4824433/chuck-schumer-retire-2028-senate-leader/",
+          "published_at": "2026-12-06T13:11:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP24191771922510.jpg?w=1024"
+        },
+        {
+          "id": "5e09d7802d08",
+          "outlet_id": "timesofisrael",
+          "headline": "Schumer to announce he’ll retire in 2028: ‘It’s time to pass the torch’",
+          "snippet": "Pro-Israel veteran Jewish Democrat, who last week was selected as Senate majority leader, says he wants to bow out 'on my own terms,' has experience to share with new colleagues",
+          "url": "https://www.timesofisrael.com/schumer-to-announce-hell-retire-in-2028-its-time-to-pass-the-torch/",
+          "published_at": "2026-12-06T14:05:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3547757a2b7c",
+          "outlet_id": "axios",
+          "headline": "Behind the Curtain: Two lame ducks",
+          "snippet": "The two most powerful men in Washington — Donald Trump and Chuck Schumer — are old, white, male New Yorkers with no future in elected politics. Why it matters: January will bring a rare historical…",
+          "url": "https://www.axios.com/2026/12/06/schumer-trump-lame-duck",
+          "published_at": "2026-12-06T14:07:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/Puw1VZ5Xy0Ohll7tVvviDh6riXg=/1366x768/smart/2024/11/12/175957-1731434397761.jpg"
+        },
+        {
+          "id": "0e9c5f64e306",
+          "outlet_id": "dailymail",
+          "headline": "Chuck Schumer, 76, will retire at the end of his current term saying 'it's time to pass the torch' just days after narrowly shutting down Democratic rebellion",
+          "snippet": "Schumer has faced questions about whether he could win another term in New York, with some Democrats demanding a change at the ​top.",
+          "url": "https://www.dailymail.com/news/article-16348861/Chuck-Schumer-retire-end-current-term.html",
+          "published_at": "2026-12-06T14:54:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/12/112930727-0-image-a-2_1796559163197.jpg"
+        },
+        {
+          "id": "c5929bbc0ca2",
+          "outlet_id": "dailymail",
+          "headline": "Chuck Schumer's rival shades retiring veteran Democrat as he backs Alexandria Ocasio-Cortez to replace him: 'She has the right values'",
+          "snippet": "Amid long-term Democrat Chuck Schumer's retirement from the U.S. Senate, the race to replace him is already on.",
+          "url": "https://www.dailymail.com/news/article-16349009/Chuck-Schumer-Chris-Van-Hollen-Democrat-backs-Alexandria-Ocasio-Cortez.html",
+          "published_at": "2026-12-06T15:23:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/15/112932075-0-image-m-13_1796569417860.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Chuck Schumer will retire and not seek re-election in 2028.",
+          "sources": [
+            "f86be22f41e2",
+            "b204c6cf1c3f",
+            "01c812dee881",
+            "be80f8a0a4f5",
+            "e3f6250779c2",
+            "fd97e3186969",
+            "46e7407d65cc",
+            "5e09d7802d08",
+            "0e9c5f64e306",
+            "c5929bbc0ca2",
+            "e2925849d7ac"
+          ]
+        },
+        {
+          "text": "Schumer said it was time to pass the torch.",
+          "sources": [
+            "f86be22f41e2",
+            "be80f8a0a4f5",
+            "5e09d7802d08",
+            "0e9c5f64e306"
+          ]
+        },
+        {
+          "text": "Schumer made the announcement to The New York Times.",
+          "sources": [
+            "01c812dee881",
+            "be80f8a0a4f5",
+            "e3f6250779c2"
+          ]
+        },
+        {
+          "text": "A spokesperson confirmed the decision.",
+          "sources": [
+            "b204c6cf1c3f",
+            "46e7407d65cc"
+          ]
+        },
+        {
+          "text": "Schumer is set to lead Senate Democrats as majority leader after a leadership contest.",
+          "sources": [
+            "b204c6cf1c3f",
+            "01c812dee881",
+            "5e09d7802d08",
+            "46e7407d65cc"
+          ]
+        },
+        {
+          "text": "Some Democrats had demanded change at the top, and Schumer fended off a challenge to his leadership.",
+          "sources": [
+            "fd97e3186969",
+            "e3f6250779c2",
+            "0e9c5f64e306"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "fd97e3186969",
+              "quote": "after bid to oust him as Senate Democratic leader",
+              "field": "headline"
+            },
+            {
+              "article_id": "b204c6cf1c3f",
+              "quote": "a spokesperson confirmed to NBC News on Sunday",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the retirement alongside a bid to oust him and calls for change after the party's midterms success.",
+              "sources": [
+                "fd97e3186969"
+              ]
+            },
+            {
+              "text": "Leads with confirmation from a spokesperson and describes him as majority leader-designate.",
+              "sources": [
+                "b204c6cf1c3f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "be80f8a0a4f5",
+              "quote": "\"time to pass the torch\" to the next generation",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3547757a2b7c",
+              "quote": "Behind the Curtain: Two lame ducks",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the announcement to an interview with The New York Times.",
+              "sources": [
+                "01c812dee881",
+                "be80f8a0a4f5"
+              ]
+            },
+            {
+              "text": "Pairs Schumer with Donald Trump as powerful New Yorkers with no future in elected politics.",
+              "sources": [
+                "3547757a2b7c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "e2925849d7ac",
+              "quote": "AOC gushes about Schumer following his retirement news",
+              "field": "headline"
+            },
+            {
+              "article_id": "0e9c5f64e306",
+              "quote": "just days after narrowly shutting down Democratic rebellion",
+              "field": "headline"
+            },
+            {
+              "article_id": "c5929bbc0ca2",
+              "quote": "the race to replace him is already on",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights Alexandria Ocasio-Cortez praising Schumer days after calling for generational change.",
+              "sources": [
+                "e2925849d7ac"
+              ]
+            },
+            {
+              "text": "Focuses on the race to succeed him, including a rival backing Ocasio-Cortez.",
+              "sources": [
+                "c5929bbc0ca2"
+              ]
+            },
+            {
+              "text": "Notes his age of 76 and length of service in Congress.",
+              "sources": [
+                "0e9c5f64e306",
+                "f86be22f41e2",
+                "46e7407d65cc"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Schumer's \"time to pass the torch\" remark.",
+          "sources": [
+            "f86be22f41e2",
+            "be80f8a0a4f5",
+            "0e9c5f64e306"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the challenge to Schumer's leadership or calls for change in the party.",
+          "sources": [
+            "fd97e3186969",
+            "0e9c5f64e306"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention that Schumer announced the decision to The New York Times.",
+          "sources": [
+            "01c812dee881",
+            "be80f8a0a4f5"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Length of Schumer's service: 45 years in Congress versus 40 years representing New York.",
+          "asserted_by": [
+            "f86be22f41e2"
+          ],
+          "disputed_by": [
+            "46e7407d65cc"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "fd97e3186969",
+              "quote": "Chuck Schumer to step aside in 2028",
+              "field": "headline"
+            },
+            {
+              "article_id": "e2925849d7ac",
+              "quote": "after shading him just days earlier",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers internal Democratic challenges, Ocasio-Cortez's reaction and the race to replace him.",
+              "sources": [
+                "fd97e3186969",
+                "e2925849d7ac",
+                "c5929bbc0ca2",
+                "0e9c5f64e306"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5e09d7802d08",
+              "quote": "Pro-Israel veteran Jewish Democrat",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e3f6250779c2",
+              "quote": "he tells NYT",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Schumer as a pro-Israel Jewish Democrat who wants to bow out on his own terms.",
+              "sources": [
+                "5e09d7802d08"
+              ]
+            },
+            {
+              "text": "Notes questions over whether he could win another term in New York.",
+              "sources": [
+                "e3f6250779c2"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Senate Democratic leader Chuck Schumer will not seek re-election in 2028, he told The New York Times, saying it was \"time to pass the torch\". The announcement follows a failed bid to oust him as Senate Democratic leader amid calls for change in the party, and a race to replace him has begun.",
+        "sources": [
+          "f86be22f41e2",
+          "b204c6cf1c3f",
+          "01c812dee881",
+          "be80f8a0a4f5",
+          "e3f6250779c2",
+          "fd97e3186969",
+          "46e7407d65cc",
+          "5e09d7802d08",
+          "0e9c5f64e306",
+          "c5929bbc0ca2"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Schumer will not seek re-election in 2028. Left and right coverage foreground the challenge to his leadership, right coverage adds Ocasio-Cortez and succession, and an East outlet stresses his pro-Israel record. Figures for his years of service differ between outlets.",
+        "sources": [
+          "b204c6cf1c3f",
+          "fd97e3186969",
+          "e2925849d7ac",
+          "c5929bbc0ca2",
+          "0e9c5f64e306",
+          "5e09d7802d08",
+          "f86be22f41e2",
+          "46e7407d65cc",
+          "01c812dee881"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2ab7271ed87d",
+      "title": "Australia marks first anniversary of Bondi Beach Hanukkah shooting",
+      "rank": 6,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0c4092e4ebc1",
+          "outlet_id": "koreaherald",
+          "headline": "Australia PM says more needed to fight antisemitism",
+          "snippet": "SYDNEY (AFP) -- Australian leader Anthony Albanese said Sunday that more needed to be done to fight antisemitism almost a year on from a mass shooting at a Hanukkah festival that killed 16 people…",
+          "url": "https://www.koreaherald.com/article/10960379",
+          "published_at": "2026-12-06T04:14:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/06/rcv.YNA.20261119.PEP20261119098601009_T1.jpg"
+        },
+        {
+          "id": "cd695f115617",
+          "outlet_id": "thehindu",
+          "headline": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
+          "snippet": "‘A 32-year-old man was arrested by officers, and an exclusion zone has been established,’ a police spokesman said.",
+          "url": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece",
+          "published_at": "2026-12-06T07:42:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gvdzcc/article71783192.ece/alternates/LANDSCAPE_1200/2026-12-05T235841Z_117735514_RC2EFOAC5BBO_RTRMADP_3_AUSTRALIA-CRIME-BONDI.JPG"
+        },
+        {
+          "id": "3869cb64dab0",
+          "outlet_id": "sky",
+          "headline": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+          "snippet": "Thousands of people have gathered at Sydney's Bondi Beach for an event to commemorate a year since a deadly terror attack saw 15 people killed at a Hanukkah celebration.",
+          "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+          "published_at": "2026-12-06T07:46:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-bondi-sydney_7425890.jpg?20261206105259"
+        },
+        {
+          "id": "4c403b8b7e19",
+          "outlet_id": "japantimes",
+          "headline": "Man arrested at Bondi beach as community gathers to remember attack",
+          "snippet": "The Dec. 14, 2025, attack on Bondi beach was Australia's deadliest mass shooting in decades.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
+          "published_at": "2026-12-06T08:19:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577762.jpg"
+        },
+        {
+          "id": "ddf4bfcfa123",
+          "outlet_id": "france24",
+          "headline": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+          "snippet": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured…",
+          "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+          "published_at": "2026-12-06T10:12:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e183d3d0-f15c-11f1-b8d9-6f4f4903fd92/w:1024/p:16x9/2026-12-06T100213Z-575360585-RC2A2PACYDA7-RTRMADP-3-AUSTRALIA-CRIME-BONDI.jpg"
+        },
+        {
+          "id": "11a45cc3924e",
+          "outlet_id": "france24",
+          "headline": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+          "snippet": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there…",
+          "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+          "published_at": "2026-12-06T10:29:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/08667e3e-f159-11f1-a479-bb901a9e300d/w:1024/p:16x9/EN-20261206-090121-090624-CS.jpg"
+        },
+        {
+          "id": "e5e45a0f19d5",
+          "outlet_id": "bbc",
+          "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "snippet": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+          "published_at": "2026-12-06T10:51:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
+        },
+        {
+          "id": "e26be5f51481",
+          "outlet_id": "guardian",
+          "headline": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+          "snippet": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email, free app or daily news podcast…",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+          "published_at": "2026-12-06T11:01:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=460&quality=85&auto=format&fit=max&s=c17e21e5efb9dfe80a24ba565442639f"
+        },
+        {
+          "id": "32cefc3f0d59",
+          "outlet_id": "timesofisrael",
+          "headline": "Thousands honor Bondi massacre victims as Australian PM draws boos at memorial",
+          "snippet": "Albanese says ‘there is always more to do’ to combat antisemitism; authorities say some 1,700 police officers to guard anniversary events amid fears of copycat attacks",
+          "url": "https://www.timesofisrael.com/thousands-honor-bondi-massacre-victims-as-australian-pm-draws-boos-at-memorial/",
+          "published_at": "2026-12-06T12:38:02Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3474687caa85",
+          "outlet_id": "aljazeera",
+          "headline": "Australia remembers Bondi shooting victims, almost one year on",
+          "snippet": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on",
+          "published_at": "2026-12-06T13:02:54Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "52503d90fab0",
+          "outlet_id": "bbc",
+          "headline": "One year on from Bondi Beach shooting, Australia remembers",
+          "snippet": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "published_at": "2026-12-06T13:04:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Thousands of people, or crowds, gathered at Bondi Beach in Sydney to commemorate the shooting a year on.",
+          "sources": [
+            "3869cb64dab0",
+            "ddf4bfcfa123",
+            "e5e45a0f19d5",
+            "e26be5f51481",
+            "32cefc3f0d59",
+            "52503d90fab0",
+            "4c403b8b7e19"
+          ]
+        },
+        {
+          "text": "The original attack took place at a Hanukkah celebration or festival.",
+          "sources": [
+            "0c4092e4ebc1",
+            "3869cb64dab0",
+            "e5e45a0f19d5",
+            "e26be5f51481"
+          ]
+        },
+        {
+          "text": "Anthony Albanese said more needed to be done to combat antisemitism.",
+          "sources": [
+            "0c4092e4ebc1",
+            "32cefc3f0d59"
+          ]
+        },
+        {
+          "text": "The attack took place on 14 December 2025.",
+          "sources": [
+            "4c403b8b7e19",
+            "e26be5f51481"
+          ]
+        },
+        {
+          "text": "A man was arrested at Bondi beach around the commemoration.",
+          "sources": [
+            "cd695f115617",
+            "4c403b8b7e19"
+          ]
+        },
+        {
+          "text": "Authorities or Australia's spy agency warned of the risk of copycat attacks.",
+          "sources": [
+            "32cefc3f0d59",
+            "3474687caa85"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "e26be5f51481",
+              "quote": "Bondi beach saw tears, laughter – and defiance",
+              "field": "headline"
+            },
+            {
+              "article_id": "e26be5f51481",
+              "quote": "you do not stand alone",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the mood of the gathering and Albanese telling the crowd they do not stand alone.",
+              "sources": [
+                "e26be5f51481"
+              ]
+            },
+            {
+              "text": "Describes the event as Australia's worst terror attack.",
+              "sources": [
+                "e26be5f51481"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3869cb64dab0",
+              "quote": "one-year anniversary of terror attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "ddf4bfcfa123",
+              "quote": "deadly anti-Semitic attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "11a45cc3924e",
+              "quote": "'very difficult' for Jewish Australians",
+              "field": "headline"
+            },
+            {
+              "article_id": "e5e45a0f19d5",
+              "quote": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the size of the crowds gathering at Bondi Beach.",
+              "sources": [
+                "3869cb64dab0",
+                "ddf4bfcfa123",
+                "e5e45a0f19d5",
+                "52503d90fab0"
+              ]
+            },
+            {
+              "text": "Describes the attack as a terror attack or anti-Semitic attack.",
+              "sources": [
+                "3869cb64dab0",
+                "ddf4bfcfa123"
+              ]
+            },
+            {
+              "text": "Reports Albanese saying the weekend would be hard for the Jewish community.",
+              "sources": [
+                "11a45cc3924e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not state a death toll for the attack.",
+          "sources": [
+            "3869cb64dab0",
+            "ddf4bfcfa123"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The number of people killed in the Bondi Beach attack was 16.",
+          "asserted_by": [
+            "0c4092e4ebc1",
+            "ddf4bfcfa123"
+          ],
+          "disputed_by": [
+            "3869cb64dab0",
+            "3474687caa85"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3869cb64dab0",
+              "quote": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "ddf4bfcfa123",
+              "quote": "deadly anti-Semitic attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "e26be5f51481",
+              "quote": "you do not stand alone",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with crowds gathering to commemorate the attack.",
+              "sources": [
+                "3869cb64dab0",
+                "ddf4bfcfa123",
+                "e5e45a0f19d5",
+                "e26be5f51481",
+                "52503d90fab0"
+              ]
+            },
+            {
+              "text": "Reports Albanese's remarks on the Jewish community's difficulty and solidarity.",
+              "sources": [
+                "11a45cc3924e",
+                "e26be5f51481"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "cd695f115617",
+              "quote": "Man arrested at Bondi beach ahead of event marking shooting anniversary",
+              "field": "headline"
+            },
+            {
+              "article_id": "32cefc3f0d59",
+              "quote": "Australian PM draws boos at memorial",
+              "field": "headline"
+            },
+            {
+              "article_id": "3474687caa85",
+              "quote": "Australia's spy agency warns of risk of 'copycat' attacks",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0c4092e4ebc1",
+              "quote": "Australia PM says more needed to fight antisemitism",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the arrest of a man at Bondi beach and an exclusion zone.",
+              "sources": [
+                "cd695f115617",
+                "4c403b8b7e19"
+              ]
+            },
+            {
+              "text": "Reports security concerns, including copycat attack warnings and some 1,700 police officers on guard.",
+              "sources": [
+                "32cefc3f0d59",
+                "3474687caa85"
+              ]
+            },
+            {
+              "text": "Reports Albanese drew boos at the memorial.",
+              "sources": [
+                "32cefc3f0d59"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Thousands gathered at Sydney's Bondi Beach to mark a year since a mass shooting at a Hanukkah celebration; reports put the death toll at 15 or 16. Prime Minister Anthony Albanese said more needed to be done against antisemitism, and police arrested a man ahead of the event.",
+        "sources": [
+          "3869cb64dab0",
+          "e5e45a0f19d5",
+          "ddf4bfcfa123",
+          "0c4092e4ebc1",
+          "3474687caa85",
+          "32cefc3f0d59",
+          "cd695f115617",
+          "4c403b8b7e19",
+          "52503d90fab0",
+          "e26be5f51481"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a commemoration at Bondi Beach a year after the Hanukkah shooting. West-bloc outlets lead with the crowds and describe the attack as terror or anti-Semitic, while East-bloc outlets add the arrest, boos for Albanese and copycat warnings. The death toll is given as 16 by some outlets and 15 by others, in both blocs.",
+        "sources": [
+          "3869cb64dab0",
+          "ddf4bfcfa123",
+          "e5e45a0f19d5",
+          "cd695f115617",
+          "32cefc3f0d59",
+          "3474687caa85",
+          "0c4092e4ebc1"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f408d909e145",
+      "title": "MI6 chief Blaise Metreweli warns of AI, Russia and Iran threats in Doha speech",
+      "rank": 7,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "3553861bdc81",
+          "outlet_id": "mirror",
+          "headline": "UK spy chief issues war warning as she says world faces 'unprecedented danger'",
+          "snippet": "MI6 chief Blaise Metreweli has warned of escalating global conflicts and 'potentially catastrophic' AI threats, saying the technology could help develop chemical, biological and autonomous weapons",
+          "url": "https://www.mirror.co.uk/news/world-news/uk-spy-chief-issues-war-37947504",
+          "published_at": "2026-12-05T09:32:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37947505.ece/ALTERNATES/s615/0_BRITAIN-RUSSIA-UKRAINE-DEFENCE-POLITICS.jpg"
+        },
+        {
+          "id": "2417a08599ce",
+          "outlet_id": "thehindu",
+          "headline": "Over 6,00,000 Russian troops killed in Ukraine since Moscow invaded, U.K. MI6 spy agency chief says",
+          "snippet": "“Costs are being felt across Russia: nationwide fuel shortages, a ballooning budget deficit, a sovereign wealth fund bled dry,” Metreweli said; “Russia is destroying its economy in service of the…",
+          "url": "https://www.thehindu.com/news/international/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-mi6-spy-agency-chief-says/article71780720.ece",
+          "published_at": "2026-12-05T12:20:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ucw7hx/article71780744.ece/alternates/LANDSCAPE_1200/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.JPG"
+        },
+        {
+          "id": "ae0808693300",
+          "outlet_id": "dw",
+          "headline": "'Act now' on AI weapons threat, warns UK spy chief",
+          "snippet": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-05T13:45:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "624143376416",
+          "outlet_id": "nyt",
+          "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "snippet": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "published_at": "2026-12-05T23:31:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "6ca960ea768c",
+          "outlet_id": "sky",
+          "headline": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+          "snippet": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine democracies across Europe, the head of MI6 has signalled.",
+          "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+          "published_at": "2026-12-06T00:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/25/11/1920x1080/skynews-kremlin-russia-putin_7084879.jpg?20251118110248"
+        },
+        {
+          "id": "599068dbe384",
+          "outlet_id": "koreaherald",
+          "headline": "Over 600,000 Russian troops killed in Ukraine",
+          "snippet": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of Britain’s foreign intelligence agency said Saturday. MI6…",
+          "url": "https://www.koreaherald.com/article/10960374",
+          "published_at": "2026-12-06T04:09:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/06/rcv.YNA.20261205.PAP20261205160801009_T1.jpg"
+        },
+        {
+          "id": "869c0a38d898",
+          "outlet_id": "thehindu",
+          "headline": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "snippet": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”",
+          "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+          "published_at": "2026-12-06T07:44:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9vhui/article71783332.ece/alternates/LANDSCAPE_1200/2026-12-06T000005Z_257413665_RC202PANWCVB_RTRMADP_3_BRITAIN-SECURITY-MI6.JPG"
+        },
+        {
+          "id": "019a37d9b94a",
+          "outlet_id": "thenational",
+          "headline": "MI6 chief warns Iran's actions could reignite war",
+          "snippet": "Britain's MI6 spy chief has warned Iran's activities could reignite the regional war, saying Tehran was rearming, harassing its neighbours and holding the Strait of Hormuz hostage. In a rare speech…",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/mi6-chief-warns-irans-actions-could-reignite-war/",
+          "published_at": "2026-12-06T11:01:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/GVDCHY75GYHHCUKYEA5RBCSAVE.jpg?auth=4a29abc6fed4fcd078227d681277fa52300bd00592a8bf0816a16556db70a580&smart=true&width=3584&height=2010"
+        },
+        {
+          "id": "f4451dc6a393",
+          "outlet_id": "mirror",
+          "headline": "MI6 warning as Russia 'dramatically' steps up spend on weaponised lies to cause friction among western nations",
+          "snippet": "MI6 chief Blaise Metreweli issued the stark warning during a rare speech as she cautioned that Moscow is preparing to ramp up its so-called 'cognitive warfare' which would be supercharged by AI",
+          "url": "https://www.mirror.co.uk/news/world-news/mi6-warning-russia-dramatically-steps-37949688",
+          "published_at": "2026-12-06T12:43:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37949757.ece/ALTERNATES/s615/0_Qatar-Doha-Forum-26339564850175.jpg"
+        },
+        {
+          "id": "b7bddbd046ff",
+          "outlet_id": "dailymail",
+          "headline": "Cold war-style hotline with China 'can prevent AI disaster', says MI6 boss",
+          "snippet": "China shocked the world last year when it revealed that DeepSeek, a tech firm based in Hangzhou city, had released a powerful AI model that was far cheaper than its American rivals.",
+          "url": "https://www.dailymail.com/news/article-16347923/Hotline-China-AI-catastrophe-MI6-boss.html",
+          "published_at": "2026-12-06T14:28:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/05/23/112925519-0-image-m-16_1796514260482.jpg"
+        },
+        {
+          "id": "77b3b12e5358",
+          "outlet_id": "dailymail",
+          "headline": "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+          "snippet": "In a candid speech, Blaise Metreweli said the UK needed to 'buckle up for extraordinary changes ahead'.",
+          "url": "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html",
+          "published_at": "2026-12-06T14:28:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/05/21/112925209-0-image-m-14_1796504791447.jpg"
+        },
+        {
+          "id": "4542382d6928",
+          "outlet_id": "dailymail",
+          "headline": "MI6 chief warns Britain to 'buckle up for extraordinary changes ahead' in major speech highlighting threats posed by Russia, Iran and AI",
+          "snippet": "The head of MI6 has warned Britain to 'buckle up' for a tumultuous year ahead and warned: the 'front line has edged closer to home'.",
+          "url": "https://www.dailymail.com/news/article-16347019/MI6-chief-warns-world-buckle-extraordinary-changes-ahead-major-speech-highlighting-threats-posed-Russia-Iran-AI.html",
+          "published_at": "2026-12-06T14:28:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/05/09/112917845-0-image-m-33_1796462781962.jpg"
+        },
+        {
+          "id": "b9c848874cf0",
+          "outlet_id": "dailymail",
+          "headline": "MI6 chief warns 'flood' of Russian AI-enabled fake news will seek to interfere in elections, target politicians and sow social discord",
+          "snippet": "Blaise Metreweli, the head of MI6, has warned that Europe should prepare for a flood of AI-enabled fake news from Russia in the coming year.",
+          "url": "https://www.dailymail.com/news/article-16348753/MI6-chief-warns-Russian-investment-AI-boosted-misinformation.html",
+          "published_at": "2026-12-06T14:33:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/12/112917845-0-image-m-16_1796561557828.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "MI6 chief Blaise Metreweli warned of threats posed by artificial intelligence.",
+          "sources": [
+            "3553861bdc81",
+            "ae0808693300",
+            "869c0a38d898",
+            "77b3b12e5358",
+            "b7bddbd046ff"
+          ]
+        },
+        {
+          "text": "She said AI could help develop chemical and biological weapons.",
+          "sources": [
+            "3553861bdc81",
+            "77b3b12e5358"
+          ]
+        },
+        {
+          "text": "The speech was given at a conference or security forum in Doha, Qatar.",
+          "sources": [
+            "ae0808693300",
+            "869c0a38d898"
+          ]
+        },
+        {
+          "text": "She said the world could face 'unprecedented danger'.",
+          "sources": [
+            "3553861bdc81",
+            "869c0a38d898"
+          ]
+        },
+        {
+          "text": "She warned Russia will step up AI-enabled disinformation aimed at dividing Europe and interfering in elections.",
+          "sources": [
+            "6ca960ea768c",
+            "f4451dc6a393",
+            "b9c848874cf0"
+          ]
+        },
+        {
+          "text": "Russia and Iran were highlighted as major threats.",
+          "sources": [
+            "624143376416",
+            "4542382d6928",
+            "019a37d9b94a"
+          ]
+        },
+        {
+          "text": "She said more than 600,000 Russian troops have been killed in Ukraine since the invasion.",
+          "sources": [
+            "2417a08599ce",
+            "599068dbe384"
+          ]
+        },
+        {
+          "text": "The address was described as a rare speech.",
+          "sources": [
+            "019a37d9b94a",
+            "f4451dc6a393"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "3553861bdc81",
+              "quote": "UK spy chief issues war warning",
+              "field": "headline"
+            },
+            {
+              "article_id": "624143376416",
+              "quote": "Global Conflicts Are Merging, Making Them Harder to End",
+              "field": "headline"
+            },
+            {
+              "article_id": "f4451dc6a393",
+              "quote": "Russia 'dramatically' steps up spend on weaponised lies",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with warnings of escalating and merging global conflicts that are harder to end.",
+              "sources": [
+                "3553861bdc81",
+                "624143376416"
+              ]
+            },
+            {
+              "text": "Emphasises Russia's 'cognitive warfare' supercharged by AI to cause friction among western nations.",
+              "sources": [
+                "f4451dc6a393"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ae0808693300",
+              "quote": "'Act now' on AI weapons threat",
+              "field": "headline"
+            },
+            {
+              "article_id": "6ca960ea768c",
+              "quote": "weaponised Russian lies boosted by AI during key election year",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises a call to act on AI weapons and an expected period of broad cyber disruption.",
+              "sources": [
+                "ae0808693300"
+              ]
+            },
+            {
+              "text": "Foregrounds expected Russian disinformation aimed at undermining democracies in an election year.",
+              "sources": [
+                "6ca960ea768c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "4542382d6928",
+              "quote": "'buckle up for extraordinary changes ahead'",
+              "field": "headline"
+            },
+            {
+              "article_id": "b7bddbd046ff",
+              "quote": "Cold war-style hotline with China 'can prevent AI disaster'",
+              "field": "headline"
+            },
+            {
+              "article_id": "b9c848874cf0",
+              "quote": "'flood' of Russian AI-enabled fake news",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the warning that Britain should 'buckle up' and that the front line has edged closer to home.",
+              "sources": [
+                "4542382d6928",
+                "77b3b12e5358"
+              ]
+            },
+            {
+              "text": "Reports a proposed Cold War-style hotline with China to prevent AI disaster.",
+              "sources": [
+                "b7bddbd046ff"
+              ]
+            },
+            {
+              "text": "Highlights AI risks to critical infrastructure and Russian AI-enabled fake news targeting elections and politicians.",
+              "sources": [
+                "77b3b12e5358",
+                "b9c848874cf0"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the proposed Cold War-style hotline with China on AI.",
+          "sources": [
+            "b7bddbd046ff"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the proposed Cold War-style hotline with China on AI.",
+          "sources": [
+            "b7bddbd046ff"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Iran as one of the threats highlighted in the speech.",
+          "sources": [
+            "624143376416",
+            "4542382d6928"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6ca960ea768c",
+              "quote": "MI6 chief warns of weaponised Russian lies boosted by AI",
+              "field": "headline"
+            },
+            {
+              "article_id": "77b3b12e5358",
+              "quote": "'catastrophic risk' AI will develop chemical and biological weapons",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with AI weapons risks and Russian AI-enabled disinformation targeting Europe.",
+              "sources": [
+                "3553861bdc81",
+                "77b3b12e5358",
+                "6ca960ea768c",
+                "f4451dc6a393",
+                "b9c848874cf0"
+              ]
+            },
+            {
+              "text": "Reports warnings of merging conflicts and a need for Britain to prepare for turbulent change.",
+              "sources": [
+                "624143376416",
+                "4542382d6928"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "599068dbe384",
+              "quote": "Over 600,000 Russian troops killed in Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "869c0a38d898",
+              "quote": "conflict with Russia not 'inexorable'",
+              "field": "headline"
+            },
+            {
+              "article_id": "019a37d9b94a",
+              "quote": "MI6 chief warns Iran's actions could reignite war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Russian troop losses in Ukraine and economic costs such as fuel shortages and a budget deficit.",
+              "sources": [
+                "2417a08599ce",
+                "599068dbe384"
+              ]
+            },
+            {
+              "text": "Reports the chief's statement that conflict with Russia is not 'inexorable'.",
+              "sources": [
+                "869c0a38d898"
+              ]
+            },
+            {
+              "text": "Emphasises Iran rearming, harassing neighbours and holding the Strait of Hormuz hostage.",
+              "sources": [
+                "019a37d9b94a"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "MI6 chief Blaise Metreweli, speaking at a security forum in Doha, warned of AI threats including help in developing chemical and biological weapons, and of AI-boosted Russian disinformation. She singled out Russia and Iran as acute threats and said over 600,000 Russian troops had been killed in Ukraine.",
+        "sources": [
+          "ae0808693300",
+          "869c0a38d898",
+          "3553861bdc81",
+          "77b3b12e5358",
+          "6ca960ea768c",
+          "b9c848874cf0",
+          "624143376416",
+          "2417a08599ce",
+          "599068dbe384"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Metreweli warned in Doha of AI dangers, Russian disinformation and threats from Russia and Iran. Western outlets lead with AI weapons and Russian fake news, while Eastern outlets foreground Russian troop losses and Iran. No claims are disputed between outlets.",
+        "sources": [
+          "ae0808693300",
+          "869c0a38d898",
+          "77b3b12e5358",
+          "b9c848874cf0",
+          "6ca960ea768c",
+          "599068dbe384",
+          "2417a08599ce",
+          "019a37d9b94a"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f728419590cf",
+      "title": "Hezbollah supporters continue protests against Lebanese government",
+      "rank": 8,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "179aa9890ee0",
+          "outlet_id": "nyt",
+          "headline": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+          "snippet": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+          "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+          "published_at": "2026-12-05T15:13:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "ec390a787861",
+          "outlet_id": "thehindu",
+          "headline": "Hezbollah leader vows more protests against Lebanese government",
+          "snippet": "Hundreds of the group's supporters have taken to the streets in recent days to voice their disapproval at the referral of the explosives case to the judiciary, resulting in clashes between…",
+          "url": "https://www.thehindu.com/news/international/hezbollah-leader-vows-more-protests-against-lebanese-government/article71781820.ece",
+          "published_at": "2026-12-05T17:04:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/st6i7j/article71781849.ece/alternates/LANDSCAPE_1200/Hezbollah-rejecG38FP3DUL.4.jpg.jpg"
+        },
+        {
+          "id": "632f30f3671c",
+          "outlet_id": "thenational",
+          "headline": "From Hezbollah protests to Israeli strikes, Belgian king sees Lebanon’s reality",
+          "snippet": "King Philippe of Belgium was forced to travel by helicopter rather than by motorcade to the Lebanese presidential palace on Friday after pro-Hezbollah protesters blocked the road to Beirut’s…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/from-hezbollah-protests-to-israeli-strikes-belgiums-king-experiences-lebanons-reality-first-hand/",
+          "published_at": "2026-12-05T17:05:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/JYMWEXZFVMFZDKDZRU6N4VNSSU.jpg?auth=21401c8abd9591d9eca36522c92bbee6ff3adb530f2619b386e0767d59932901&smart=true&width=5749&height=3827"
+        },
+        {
+          "id": "78668846598d",
+          "outlet_id": "bbc",
+          "headline": "Hezbollah says it is launching political campaign to defend its existence",
+          "snippet": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+          "published_at": "2026-12-05T18:55:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "9e1eb12a494a",
+          "outlet_id": "france24",
+          "headline": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+          "snippet": "Hezbollah leader Naim Qassem said Saturday that the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of…",
+          "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
+          "published_at": "2026-12-05T19:27:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e3251594-f0e1-11f1-8cd7-7347ce762d59/w:1024/p:16x9/be6ac67ceb0c309991edd30a71cbc70586254ff4.jpg"
+        },
+        {
+          "id": "ca0ca80fb0d7",
+          "outlet_id": "koreaherald",
+          "headline": "Hezbollah vows to protest Lebanon government",
+          "snippet": "BEIRUT (AFP) -- Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests \"indefinitely\" against Lebanon's government…",
+          "url": "https://www.koreaherald.com/article/10960380",
+          "published_at": "2026-12-06T04:15:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/06/rcv.YNA.20261205.PAP20261205040301009_T1.jpg"
+        },
+        {
+          "id": "16b7f5f6f5ba",
+          "outlet_id": "thenational",
+          "headline": "Lebanon bans sale of fireworks as Aoun urges restraint in Hezbollah protests",
+          "snippet": "Lebanese President Joseph Aoun has called on protesters to exercise restraint and avoid escalating hostilities, as demonstrations by Hezbollah supporters continued for a fifth day over a government…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/06/lebanons-aoun-urges-restraint-as-hezbollah-supporters-persist-with-protests/",
+          "published_at": "2026-12-06T09:29:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/U2VZQI7P3NQHUYSGGTPPX464NA.jpg?auth=530efabd08c1a63255f220a8fe7adc7040c055c8e7dc0922402f38b7b7e13f13&smart=true&width=5749&height=3827"
+        },
+        {
+          "id": "77c3c36832ac",
+          "outlet_id": "france24",
+          "headline": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+          "snippet": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+          "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+          "published_at": "2026-12-06T09:55:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/d839c2dc-f155-11f1-9bca-6f4f4903fd92/w:1024/p:16x9/EN-20261206-080525-080713-CS.jpg"
+        },
+        {
+          "id": "aefae99d6265",
+          "outlet_id": "aljazeera",
+          "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+          "snippet": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+          "published_at": "2026-12-06T10:25:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2e886dbbca0c",
+          "outlet_id": "aljazeera",
+          "headline": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+          "snippet": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+          "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case",
+          "published_at": "2026-12-06T13:08:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Hezbollah supporters have protested against the Lebanese government over several days.",
+          "sources": [
+            "179aa9890ee0",
+            "ec390a787861",
+            "78668846598d",
+            "ca0ca80fb0d7",
+            "16b7f5f6f5ba",
+            "aefae99d6265",
+            "2e886dbbca0c",
+            "632f30f3671c"
+          ]
+        },
+        {
+          "text": "Hezbollah leader Naim Qassem vowed to continue protests against the government, described as 'indefinitely' or 'open-ended'.",
+          "sources": [
+            "9e1eb12a494a",
+            "ca0ca80fb0d7",
+            "77c3c36832ac",
+            "ec390a787861",
+            "aefae99d6265"
+          ]
+        },
+        {
+          "text": "President Joseph Aoun called on protesters to show restraint and warned against escalation.",
+          "sources": [
+            "16b7f5f6f5ba",
+            "77c3c36832ac",
+            "aefae99d6265"
+          ]
+        },
+        {
+          "text": "There have been clashes or violence linked to the protests, including between pro-Hezbollah protesters and security forces.",
+          "sources": [
+            "ec390a787861",
+            "9e1eb12a494a",
+            "77c3c36832ac"
+          ]
+        },
+        {
+          "text": "The dispute is described as a matter of Hezbollah's survival or existence.",
+          "sources": [
+            "179aa9890ee0",
+            "78668846598d",
+            "2e886dbbca0c"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "179aa9890ee0",
+              "quote": "Casts Showdown With Lebanese Government as Fight for Survival",
+              "field": "headline"
+            },
+            {
+              "article_id": "179aa9890ee0",
+              "quote": "the government’s efforts to disarm the Iran-backed militia",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Hezbollah chief's framing of the showdown as a fight for survival and links the protests to government efforts to disarm the group.",
+              "sources": [
+                "179aa9890ee0"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "78668846598d",
+              "quote": "launching political campaign to defend its existence",
+              "field": "headline"
+            },
+            {
+              "article_id": "78668846598d",
+              "quote": "a significant escalation of political tensions in Lebanon",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9e1eb12a494a",
+              "quote": "'indefinitely' as violence flares",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Qassem's vow to protest indefinitely and the flaring of violence.",
+              "sources": [
+                "9e1eb12a494a",
+                "77c3c36832ac"
+              ]
+            },
+            {
+              "text": "Describes the protests as a significant escalation of political tensions and a campaign to defend Hezbollah's existence.",
+              "sources": [
+                "78668846598d"
+              ]
+            },
+            {
+              "text": "Reports Aoun's warning against escalation after clashes with security forces.",
+              "sources": [
+                "77c3c36832ac"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention President Aoun's call for restraint or clashes between protesters and security forces.",
+          "sources": [
+            "77c3c36832ac",
+            "9e1eb12a494a"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention the government's efforts to disarm Hezbollah as the background to the dispute.",
+          "sources": [
+            "179aa9890ee0"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Analysts say Hezbollah views the protests as existential but that the security situation is not out of control.",
+          "sources": [
+            "2e886dbbca0c"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "179aa9890ee0",
+              "quote": "Fight for Survival",
+              "field": "headline"
+            },
+            {
+              "article_id": "78668846598d",
+              "quote": "defend its existence",
+              "field": "headline"
+            },
+            {
+              "article_id": "9e1eb12a494a",
+              "quote": "as violence flares",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Hezbollah's framing of the confrontation as a struggle for survival and its vow to protest indefinitely.",
+              "sources": [
+                "179aa9890ee0",
+                "78668846598d",
+                "9e1eb12a494a",
+                "77c3c36832ac"
+              ]
+            },
+            {
+              "text": "Links the dispute to government efforts to disarm the group.",
+              "sources": [
+                "179aa9890ee0"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "aefae99d6265",
+              "quote": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "ec390a787861",
+              "quote": "the referral of the explosives case to the judiciary",
+              "field": "snippet"
+            },
+            {
+              "article_id": "632f30f3671c",
+              "quote": "forced to travel by helicopter rather than by motorcade",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds President Aoun's calls for restraint and a ban on fireworks sales.",
+              "sources": [
+                "16b7f5f6f5ba",
+                "aefae99d6265"
+              ]
+            },
+            {
+              "text": "Attributes the protests to the referral of an explosives case to the judiciary.",
+              "sources": [
+                "ec390a787861"
+              ]
+            },
+            {
+              "text": "Reports that protesters blocked a road, forcing Belgium's King Philippe to travel by helicopter to the presidential palace.",
+              "sources": [
+                "632f30f3671c"
+              ]
+            },
+            {
+              "text": "Cites analysts saying the security situation is not out of control.",
+              "sources": [
+                "2e886dbbca0c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Hezbollah supporters protested against Lebanon's government for a fifth day, after leader Naim Qassem vowed to keep up protests 'indefinitely'. President Joseph Aoun urged restraint and warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+        "sources": [
+          "ca0ca80fb0d7",
+          "9e1eb12a494a",
+          "77c3c36832ac",
+          "16b7f5f6f5ba",
+          "aefae99d6265",
+          "ec390a787861"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees that Hezbollah supporters protested for days and that Qassem vowed to continue. Western outlets lead with Hezbollah's survival framing and disarmament efforts, while Eastern outlets give more space to Aoun's calls for calm, the explosives case referral and disruption such as the Belgian king's helicopter trip.",
+        "sources": [
+          "179aa9890ee0",
+          "78668846598d",
+          "9e1eb12a494a",
+          "ca0ca80fb0d7",
+          "aefae99d6265",
+          "16b7f5f6f5ba",
+          "ec390a787861",
+          "632f30f3671c"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "68412cd0aba4",
+      "title": "US F-16 downed over Strait of Hormuz; pilot rescued amid friendly fire probe",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "08e36c53fb49",
+          "outlet_id": "cgtn",
+          "headline": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html",
+          "published_at": "2026-12-05T06:54:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/img/5818115b09f34fd38411aa84b7da50db/5818115b09f34fd38411aa84b7da50db-1920.png"
+        },
+        {
+          "id": "54636d1e8885",
+          "outlet_id": "mirror",
+          "headline": "Trump says 'it could have been hit' after US fighter jet downed in Strait of Hormuz",
+          "snippet": "Donald Trump says the US fighter jet that went down over the Strait of Hormuz 'could have been hit' after its pilot was rescued following an emergency ejection",
+          "url": "https://www.mirror.co.uk/news/world-news/trump-says-it-could-been-37947346",
+          "published_at": "2026-12-05T07:59:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37947348.ece/ALTERNATES/s615/0_President-Trump-Visits-Ronald-Reagan-Presidential-Library-In-Caliornia.jpg"
+        },
+        {
+          "id": "5b5a2358064a",
+          "outlet_id": "thehindu",
+          "headline": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+          "snippet": "The President, however, said it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months",
+          "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+          "published_at": "2026-12-05T09:19:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ybp27h/article71779850.ece/alternates/LANDSCAPE_1200/2026-12-04T080412Z_133570863_RC2R0PAVMCHQ_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG"
+        },
+        {
+          "id": "79ac6ac567b5",
+          "outlet_id": "bbc",
+          "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "published_at": "2026-12-05T19:04:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+        },
+        {
+          "id": "f9ad3e0fb95b",
+          "outlet_id": "nbc",
+          "headline": "American pilot downed in Middle East investigated as friendly fire",
+          "snippet": "The American fighter pilot that was downed over the Strait of Hormuz is now being investigated as a possible incident of friendly fire, according to two U.S. officials familiar with the incident…",
+          "url": "https://www.nbcnews.com/nightly-news/video/american-pilot-downed-in-middle-east-investigated-as-friendly-fire-274722373912",
+          "published_at": "2026-12-05T23:42:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796514158321_wnn_mbr_investigation_f16_crash_hormuz_261205_S3_1920x1080-nu001e.jpg"
+        },
+        {
+          "id": "0a38fe7691b6",
+          "outlet_id": "aljazeera",
+          "headline": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+          "snippet": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire",
+          "published_at": "2026-12-06T13:40:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A US fighter jet, identified as an F-16 in some reports, went down over the Strait of Hormuz.",
+          "sources": [
+            "08e36c53fb49",
+            "54636d1e8885",
+            "5b5a2358064a",
+            "79ac6ac567b5",
+            "f9ad3e0fb95b",
+            "0a38fe7691b6"
+          ]
+        },
+        {
+          "text": "The pilot was rescued; Trump said the pilot is in great shape.",
+          "sources": [
+            "54636d1e8885",
+            "5b5a2358064a",
+            "79ac6ac567b5"
+          ]
+        },
+        {
+          "text": "Trump said it is unclear what happened to the plane, including whether it was hit.",
+          "sources": [
+            "54636d1e8885",
+            "5b5a2358064a",
+            "79ac6ac567b5"
+          ]
+        },
+        {
+          "text": "Friendly fire is being examined as a possible cause, with Washington saying it is investigating.",
+          "sources": [
+            "f9ad3e0fb95b",
+            "0a38fe7691b6"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "54636d1e8885",
+              "quote": "Trump says 'it could have been hit'",
+              "field": "headline"
+            },
+            {
+              "article_id": "f9ad3e0fb95b",
+              "quote": "investigated as friendly fire",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's remark that the jet could have been hit.",
+              "sources": [
+                "54636d1e8885"
+              ]
+            },
+            {
+              "text": "Reports a friendly fire investigation, citing two US officials familiar with the incident.",
+              "sources": [
+                "f9ad3e0fb95b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "79ac6ac567b5",
+              "quote": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "field": "headline"
+            },
+            {
+              "article_id": "79ac6ac567b5",
+              "quote": "\"nobody knows exactly what happened to the plane\"",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the pilot's rescue and Trump's statements on the pilot's condition and the uncertain cause.",
+              "sources": [
+                "79ac6ac567b5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the incident is being investigated as possible friendly fire.",
+          "sources": [
+            "f9ad3e0fb95b"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "79ac6ac567b5",
+              "quote": "Pilot rescued after US fighter jet downed",
+              "field": "headline"
+            },
+            {
+              "article_id": "54636d1e8885",
+              "quote": "'could have been hit'",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f9ad3e0fb95b",
+              "quote": "a possible incident of friendly fire, according to two U.S. officials",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the pilot's rescue and Trump's comments on the incident.",
+              "sources": [
+                "54636d1e8885",
+                "79ac6ac567b5"
+              ]
+            },
+            {
+              "text": "Attributes the friendly fire line of inquiry to US officials.",
+              "sources": [
+                "f9ad3e0fb95b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "08e36c53fb49",
+              "quote": "Iran says US F-16 jet downed by 'friendly fire'",
+              "field": "headline"
+            },
+            {
+              "article_id": "0a38fe7691b6",
+              "quote": "Iran first claimed it shot the jet down, then blamed US friendly fire.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5b5a2358064a",
+              "quote": "as the Iran war stretches past nine months",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Iran's attribution of the downing to US friendly fire.",
+              "sources": [
+                "08e36c53fb49",
+                "0a38fe7691b6"
+              ]
+            },
+            {
+              "text": "Notes that Iran first claimed it shot the jet down before blaming friendly fire.",
+              "sources": [
+                "0a38fe7691b6"
+              ]
+            },
+            {
+              "text": "Places the incident in the context of an Iran war lasting more than nine months.",
+              "sources": [
+                "5b5a2358064a"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A US F-16 fighter jet went down over the Strait of Hormuz and its pilot was rescued after an emergency ejection. Donald Trump said the pilot is in great shape but it is unclear what happened to the plane. US officials say it is being investigated as possible friendly fire, while Iran blamed US friendly fire after first claiming it shot the jet down.",
+        "sources": [
+          "08e36c53fb49",
+          "54636d1e8885",
+          "5b5a2358064a",
+          "79ac6ac567b5",
+          "f9ad3e0fb95b",
+          "0a38fe7691b6"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a US jet down over the Strait of Hormuz, with the cause unestablished. West coverage leads with the pilot's rescue, Trump's remarks and a US friendly fire probe, while East coverage foregrounds Iran's friendly fire claim, with Al Jazeera noting Iran first said it shot the jet down.",
+        "sources": [
+          "08e36c53fb49",
+          "54636d1e8885",
+          "5b5a2358064a",
+          "79ac6ac567b5",
+          "f9ad3e0fb95b",
+          "0a38fe7691b6"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e31587eecbb3",
+      "title": "Death of Chinese chef after New York subway beating prompts marches",
+      "rank": 10,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": "right",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e34d93fda253",
+          "outlet_id": "scmp",
+          "headline": "New Yorkers march for Chinese chef Jacky Liang, who died after teens beat him on subway",
+          "snippet": "New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376994/new-yorkers-march-chinese-chef-jacky-liang-who-died-after-teens-beat-him-subway",
+          "published_at": "2026-12-05T22:53:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/08de1473-fce8-41e7-9985-ac245efd9e35_c519a182.jpg?itok=V4eLKT1h&v=1796511180"
+        },
+        {
+          "id": "dcecfd01ebf2",
+          "outlet_id": "cgtn",
+          "headline": "Elon Musk supports “Chinese lives matter” post on X",
+          "snippet": "Billionaire Elon Musk has voiced support for the message “Chinese lives matter” following the death of a Chinese chef who was beaten on a New York City subway.",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/Elon-Musk-supports-Chinese-lives-matter-post-on-X-1SE2f32AZgc/p.html",
+          "published_at": "2026-12-06T00:10:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-06/Elon-Musk-supports-Chinese-lives-matter-post-on-X-1SE2f32AZgc/img/77450d4f49984547873770b0969ff00a/77450d4f49984547873770b0969ff00a-750.png"
+        },
+        {
+          "id": "236513b8d5f2",
+          "outlet_id": "cgtn",
+          "headline": "Suspect in beating death of Chinese chef may get short sentence",
+          "snippet": "For his alleged role in the fatal beating of Chinese chef Liang Jie Cai, 12-year-old Christopher Rodriguez could spend as little as 18 months in juvenile custody, or potentially less, if found…",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/Suspect-in-beating-death-of-Chinese-chef-may-get-short-sentence-1SE2EdMzHkQ/p.html",
+          "published_at": "2026-12-06T00:10:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-06/Suspect-in-beating-death-of-Chinese-chef-may-get-short-sentence-1SE2EdMzHkQ/img/dec0a4dcb30140a68cdd759e16ae9ae3/dec0a4dcb30140a68cdd759e16ae9ae3-1280.jpeg"
+        },
+        {
+          "id": "f470d2b39c82",
+          "outlet_id": "cgtn",
+          "headline": "What can be done to stop Asian hate in the US?",
+          "snippet": "John C. Yang, President and Executive Director of Asian Americans Advancing Justice discusses the responsibilities society has to stoop the spread of prejudice and violence in American youth.",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/p.html",
+          "published_at": "2026-12-06T00:10:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/img/848123bcd26540a3a13ee99ad5c8e0f9/848123bcd26540a3a13ee99ad5c8e0f9-1280.jpeg"
+        },
+        {
+          "id": "20dd81307850",
+          "outlet_id": "cgtn",
+          "headline": "Thousands march in NYC to honor slain Chinese chef",
+          "snippet": "Thousands of people rallied in New York City on Saturday, Dec. 5, demanding justice for Liang Jie Cai, a 42-year-old Chinese chef who died following a brutal subway beating.",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/Thousands-march-in-NYC-to-honor-slain-Chinese-chef--1SE3hkUf4kg/p.html",
+          "published_at": "2026-12-06T00:10:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-06/Thousands-march-in-NYC-to-honor-slain-Chinese-chef--1SE3hkUf4kg/img/3d8116e7156441a1b6216ce49ea08cc9/3d8116e7156441a1b6216ce49ea08cc9-1280.jpeg"
+        },
+        {
+          "id": "1f2d6120c4a5",
+          "outlet_id": "examiner",
+          "headline": "New York lawmakers offer condolences to family of man slain in subway attack",
+          "snippet": "New York lawmakers offered their condolences to the family of a man who died on Friday evening about a week after being attacked on the subway in Brooklyn. “My heart is with Jacky Liang’s family and…",
+          "url": "https://www.washingtonexaminer.com/news/crime/4824407/new-york-lawmakers-condolences-man-slain-subway-attack/",
+          "published_at": "2026-12-06T03:54:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/07/AP26197476506198.jpg?w=1024"
+        },
+        {
+          "id": "2c4326a36931",
+          "outlet_id": "scmp",
+          "headline": "Jacky Liang’s subway killing: actor Daniel Kim tells Mamdani to deliver ‘change’",
+          "snippet": "Lost and Hawaii Five-0 actor Daniel Dae Kim is calling on New York City Mayor Zohran Mamdani to stand with and protect the city’s Asian community following the death of Brooklyn chef Jacky Liang…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377004/jacky-liangs-subway-killing-actor-daniel-kim-tells-mamdani-deliver-change",
+          "published_at": "2026-12-06T05:02:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/70ce0ef6-1270-4625-b9c6-6cda71ce3691_314f98fb.jpg?itok=izzYFwfl&v=1796533356"
+        },
+        {
+          "id": "e5baa54b3361",
+          "outlet_id": "aljazeera",
+          "headline": "New Yorkers demand justice after Chinese chef dies from subway attack",
+          "snippet": "",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack",
+          "published_at": "2026-12-06T11:50:04Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "422fb32fb8c4",
+          "outlet_id": "toi",
+          "headline": "‘Will you be the change?’: Actor Daniel Dae Kim asks Zohran Mamdani if he will be a performative politician after Chinese chef’s killing in NYC subway",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/will-you-be-the-change-actor-daniel-dae-kim-asks-zohran-mamdani-if-he-will-be-a-performative-politician-after-chinese-chefs-killing-in-nyc-subway/articleshow/136503120.cms",
+          "published_at": "2026-12-06T15:04:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136503334,imgsize-90556.cms"
+        },
+        {
+          "id": "b9f03bcc7423",
+          "outlet_id": "dailymail",
+          "headline": "Lost star calls out NYC mayor Zohran Mamdani over brutal subway killing of much-loved chef by children as young as 12",
+          "snippet": "Actor Daniel Dae Kim mourned the murder of NYC chef Liang Jie Cai and questioned if Mayor Zohran Mamdani will 'be the change that you have promised.'",
+          "url": "https://www.dailymail.com/news/article-16348995/Lost-star-Daniel-Dae-Kim-NYC-mayor-Zohran-Mamdani-brutal-subway-killing-chef-Jie-Cai-Liang.html",
+          "published_at": "2026-12-06T15:22:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/06/14/112911307-0-image-m-8_1796568813789.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A chef in New York died after being beaten or attacked on the subway.",
+          "sources": [
+            "e34d93fda253",
+            "dcecfd01ebf2",
+            "236513b8d5f2",
+            "20dd81307850",
+            "1f2d6120c4a5",
+            "2c4326a36931",
+            "e5baa54b3361",
+            "422fb32fb8c4",
+            "b9f03bcc7423"
+          ]
+        },
+        {
+          "text": "The attackers are described as young, including teens or children as young as 12.",
+          "sources": [
+            "e34d93fda253",
+            "236513b8d5f2",
+            "b9f03bcc7423"
+          ]
+        },
+        {
+          "text": "People marched or rallied in New York on Saturday demanding justice for the chef.",
+          "sources": [
+            "e34d93fda253",
+            "20dd81307850",
+            "e5baa54b3361"
+          ]
+        },
+        {
+          "text": "Actor Daniel Dae Kim called on Mayor Zohran Mamdani to deliver the change he promised after the killing.",
+          "sources": [
+            "2c4326a36931",
+            "422fb32fb8c4",
+            "b9f03bcc7423"
+          ]
+        },
+        {
+          "text": "New York politicians responded, marching or offering condolences to the family.",
+          "sources": [
+            "e34d93fda253",
+            "1f2d6120c4a5"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "1f2d6120c4a5",
+              "quote": "New York lawmakers offer condolences to family of man slain in subway attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "b9f03bcc7423",
+              "quote": "Lost star calls out NYC mayor Zohran Mamdani",
+              "field": "headline"
+            },
+            {
+              "article_id": "b9f03bcc7423",
+              "quote": "brutal subway killing of much-loved chef by children as young as 12",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with lawmakers' condolences to the victim's family.",
+              "sources": [
+                "1f2d6120c4a5"
+              ]
+            },
+            {
+              "text": "Foregrounds Daniel Dae Kim's challenge to Mayor Mamdani and the young age of the attackers.",
+              "sources": [
+                "b9f03bcc7423"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "John C. Yang of Asian Americans Advancing Justice discusses society's responsibilities to stop the spread of prejudice and violence among American youth.",
+          "sources": [
+            "f470d2b39c82"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "1f2d6120c4a5",
+              "quote": "New York lawmakers offer condolences",
+              "field": "headline"
+            },
+            {
+              "article_id": "b9f03bcc7423",
+              "quote": "Lost star calls out NYC mayor Zohran Mamdani",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises political reactions: lawmakers' condolences and Kim's criticism of the mayor.",
+              "sources": [
+                "1f2d6120c4a5",
+                "b9f03bcc7423"
+              ]
+            },
+            {
+              "text": "Describes the death as a killing or murder by children as young as 12.",
+              "sources": [
+                "b9f03bcc7423"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "20dd81307850",
+              "quote": "Thousands march in NYC to honor slain Chinese chef",
+              "field": "headline"
+            },
+            {
+              "article_id": "dcecfd01ebf2",
+              "quote": "Elon Musk supports “Chinese lives matter” post on X",
+              "field": "headline"
+            },
+            {
+              "article_id": "236513b8d5f2",
+              "quote": "Suspect in beating death of Chinese chef may get short sentence",
+              "field": "headline"
+            },
+            {
+              "article_id": "f470d2b39c82",
+              "quote": "What can be done to stop Asian hate in the US?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the marches and demands for justice, and identifies the victim as Chinese.",
+              "sources": [
+                "e34d93fda253",
+                "20dd81307850",
+                "e5baa54b3361"
+              ]
+            },
+            {
+              "text": "Reports Elon Musk's support for a 'Chinese lives matter' message.",
+              "sources": [
+                "dcecfd01ebf2"
+              ]
+            },
+            {
+              "text": "Reports that a 12-year-old suspect could spend as little as 18 months in juvenile custody.",
+              "sources": [
+                "236513b8d5f2"
+              ]
+            },
+            {
+              "text": "Frames the case in terms of anti-Asian hate in the US and the Asian community's protection.",
+              "sources": [
+                "f470d2b39c82",
+                "2c4326a36931"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Chinese chef Liang Jie Cai, also called Jacky Liang, died after being beaten on a New York subway, with reports naming teens and a 12-year-old suspect. Marchers crossed the Brooklyn Bridge on Saturday demanding justice, and actor Daniel Dae Kim called on Mayor Zohran Mamdani to protect the city's Asian community.",
+        "sources": [
+          "e34d93fda253",
+          "236513b8d5f2",
+          "20dd81307850",
+          "e5baa54b3361",
+          "1f2d6120c4a5",
+          "2c4326a36931",
+          "422fb32fb8c4",
+          "b9f03bcc7423"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees a chef died after a New York subway beating and that young attackers were involved. Western right-leaning outlets lead with condolences and Kim's challenge to Mamdani; Eastern outlets foreground the marches, the victim's Chinese identity, Musk's post, sentencing and anti-Asian hate. No incompatible claims appear.",
+        "sources": [
+          "1f2d6120c4a5",
+          "b9f03bcc7423",
+          "20dd81307850",
+          "dcecfd01ebf2",
+          "236513b8d5f2",
+          "f470d2b39c82",
+          "e34d93fda253"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
