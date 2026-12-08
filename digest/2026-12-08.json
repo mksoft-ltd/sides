@@ -1,0 +1,4561 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T17:57:03.217393Z",
+  "date": "2026-12-08",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.680184,
+    "outlets_polled": 29,
+    "articles_collected": 656,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 325,
+      "dropped_by_reason": {
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "b7f9302b07b0",
+      "title": "AfD's Ulrich Siegmund elected premier of Saxony-Anhalt, first far-right state leader…",
+      "rank": 1,
+      "outlet_count": 17,
+      "coverage": {
+        "lean": {
+          "left": 5,
+          "centre": 4,
+          "right": 3
+        },
+        "bloc": {
+          "west": 12,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "12be685a0ccb",
+          "outlet_id": "japantimes",
+          "headline": "German far right moves to take state power in historic test",
+          "snippet": "The Alternative for Germany party is looking to install its candidate to lead the state of Saxony-Anhalt, where it is three seats short of a majority.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/german-far-right-state-power/",
+          "published_at": "2026-12-08T05:59:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/thumbs/400x400/578137.jpg"
+        },
+        {
+          "id": "e0f4ef471f2d",
+          "outlet_id": "nyt",
+          "headline": "Who is Ulrich Siegmund?",
+          "snippet": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+          "published_at": "2026-12-08T08:29:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/09/06/multimedia/08int-germany-afd-siegmund-VERSION/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg"
+        },
+        {
+          "id": "b2f6e1d2d327",
+          "outlet_id": "toi",
+          "headline": "AfD wins historic vote as Germany gets first far-right state govt since Nazi era",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/europe/afd-wins-historic-vote-as-germany-gets-first-far-right-state-government-since-nazi-era/articleshow/136556528.cms",
+          "published_at": "2026-12-08T10:24:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136556715,imgsize-71872.cms"
+        },
+        {
+          "id": "92d4222c84f1",
+          "outlet_id": "scmp",
+          "headline": "Germany elects first far-right state premier since World War II in AfD coup",
+          "snippet": "Germany’s anti-immigration AfD won a vote on Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far-right has taken power in…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state",
+          "published_at": "2026-12-08T10:50:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/27cbd253-9707-41ce-bb83-1626da1722c9_46bb2239.jpg?itok=xR5dQgaA&v=1796731816"
+        },
+        {
+          "id": "87b0f4b450cb",
+          "outlet_id": "nbc",
+          "headline": "Far right takes power in a German state for first time since World War II",
+          "snippet": "A far-right politician will lead a German state for the first time since World War II after he was voted in by lawmakers in Saxony-Anhalt on Tuesday.",
+          "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
+          "published_at": "2026-12-08T10:57:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-Ulrich-Siegmund-afd-mb-0951-b0efa8.jpg"
+        },
+        {
+          "id": "c4176b37272a",
+          "outlet_id": "france24",
+          "headline": "🔴 Germany’s Siegmund elected first far-right premier in eastern state since WWII",
+          "snippet": "",
+          "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+          "published_at": "2026-12-08T11:41:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8381aa8553d6",
+          "outlet_id": "huffpost",
+          "headline": "Far-Right Party Will Lead A German State For First Time Since Nazi Era",
+          "snippet": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party’s candidate, to be the governor of Saxony-Anhalt.",
+          "url": "https://www.huffpost.com/entry/germany-far-right-party_n_6b17ebe8e4b011ad73a53bec",
+          "published_at": "2026-12-08T11:41:39Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6891d89694a0",
+          "outlet_id": "japantimes",
+          "headline": "German far right takes power in eastern state for first time",
+          "snippet": "AfD's rise has mirrored the surge in support for far right groups across Europe.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/afd-eastern-state-win/",
+          "published_at": "2026-12-08T11:55:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/thumbs/400x400/578221.jpg"
+        },
+        {
+          "id": "6500248e0c05",
+          "outlet_id": "mirror",
+          "headline": "Far right takes power in German state for first time since Hitler era",
+          "snippet": "A far-right state premier will take power in Germany for the first time since the fall of the Nazis at the end of World War II as AfD's Ulrich Siegmund was named governor of Saxony-Anhalt",
+          "url": "https://www.mirror.co.uk/news/world-news/germany-far-right-afd-saxony-37956014",
+          "published_at": "2026-12-08T12:15:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37956092.ece/ALTERNATES/s615/1_Germany-Far-Right-26342435314460.jpg"
+        },
+        {
+          "id": "df25aed72997",
+          "outlet_id": "thesun",
+          "headline": "Far-right takes power in German state for first time since WW2 as anti-immigration party AfD wins election",
+          "snippet": "A FAR-right party has taken power in a German state for the first time since World War Two. Ulrich Siegmund, of anti-immigration party Alternative for Germany (Afd), will become governor of…",
+          "url": "https://www.thesun.co.uk/news/41305855/far-right-power-germany/",
+          "published_at": "2026-12-08T12:17:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-6wvn42bbv-1796732069591.jpg?quality%3D90%26"
+        },
+        {
+          "id": "101527af61ea",
+          "outlet_id": "npr",
+          "headline": "A far-right party will lead a German state for the first time since the Nazi era",
+          "snippet": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a…",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+          "published_at": "2026-12-08T12:29:28Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1abe943e5558",
+          "outlet_id": "nbc",
+          "headline": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
+          "snippet": "A victory on Tuesday for the Alternative for Germany party has triggered a major political change: For the first time since 1945 and the collapse of the Nazis, a far-right government will lead a…",
+          "url": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
+          "published_at": "2026-12-08T12:55:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-urlich-siegmund-germany-mn-0745-eebccd.jpg"
+        },
+        {
+          "id": "eeeff38ab589",
+          "outlet_id": "timesofisrael",
+          "headline": "Far-right AfD party to lead a German state for the first time since Nazi era",
+          "snippet": "Ulrich Siegmund wins second ballot in Saxony-Anhalt; over 2,000 protest outside parliament; Jewish leader and Holocaust survivor warns his victory will be 'beginning of the end'",
+          "url": "https://www.timesofisrael.com/far-right-afd-party-to-lead-a-german-state-for-the-first-time-since-nazi-era/",
+          "published_at": "2026-12-08T13:09:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7fcc77b673af",
+          "outlet_id": "timesofisrael",
+          "headline": "How AfD’s rise ended Germany’s post-Nazi ‘firewall’ against far-right rule",
+          "snippet": "Victory in Saxony-Anhalt after apparently persuading lawmakers from other parties to break postwar taboo gives anti-immigration party power over policing, schools and deportation",
+          "url": "https://www.timesofisrael.com/how-afds-rise-ended-germanys-post-nazi-firewall-against-far-right-rule/",
+          "published_at": "2026-12-08T13:09:37Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "19ee78dee584",
+          "outlet_id": "france24",
+          "headline": "🔴Live: Thousands protest in eastern German state as far-right AfD takes power",
+          "snippet": "",
+          "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+          "published_at": "2026-12-08T13:09:57Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "17f7a7b065e4",
+          "outlet_id": "france24",
+          "headline": "'Dark day for democracy': Far-right party to lead a German state for first time since Nazi era",
+          "snippet": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party’s candidate, to be the…",
+          "url": "https://www.france24.com/en/video/20261208-dark-day-for-democracy-far-right-party-to-lead-a-german-state-for-first-time-since-nazi-era",
+          "published_at": "2026-12-08T13:45:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/aabe5880-f309-11f1-8bcd-7347ce762d59/w:1024/p:16x9/EN-20261208-130213-130456-CS.jpg"
+        },
+        {
+          "id": "2f962ccce25e",
+          "outlet_id": "fox",
+          "headline": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+          "snippet": "Ulrich Siegmund's win puts pressure on Chancellor Friedrich Merz as AfD polls at 28% nationwide, topping the CDU ahead of the 2029 federal election.",
+          "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
+          "published_at": "2026-12-08T14:06:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/ulrich-siegmund-elected-governor-saxony-anhalt.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "a547b8417809",
+          "outlet_id": "france24",
+          "headline": "Germany: Far right to lead a state for the first time since the Nazis",
+          "snippet": "Alternative for Germany (AfD) candidate Ulrich Siegmund was elected premier of the eastern state of Saxony-Anhalt on Tuesday. It means a German state will be led by a far-right party for the first…",
+          "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis",
+          "published_at": "2026-12-08T15:07:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/01c2fcb2-f319-11f1-af06-6f4f4903fd92/w:1024/p:16x9/AfD-thumbnail.jpg"
+        },
+        {
+          "id": "c9aeac993efb",
+          "outlet_id": "thehindu",
+          "headline": "Far-right party will lead German State for first time since Nazi era",
+          "snippet": "The win is the latest defeat for Chancellor Friedrich Merz and his unpopular national government",
+          "url": "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
+          "published_at": "2026-12-08T15:15:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9ray4z/article71791965.ece/alternates/LANDSCAPE_1200/Germany_Far_Right_77915.jpg"
+        },
+        {
+          "id": "97e54765a302",
+          "outlet_id": "nyt",
+          "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+          "snippet": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+          "published_at": "2026-12-08T15:32:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "5d7eff13565c",
+          "outlet_id": "guardian",
+          "headline": "Far-right politician elected as German state premier for first time since 1945",
+          "snippet": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ Europe live – latest updates The far right is to head a German state for the first time…",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "published_at": "2026-12-08T15:45:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=460&quality=85&auto=format&fit=max&s=5d6828d4983b089b3a66096e76f3a020"
+        },
+        {
+          "id": "7a7fcc67a5c7",
+          "outlet_id": "dailymail",
+          "headline": "Anti-immigration AfD party wins election to lead a German state government for first time: Chancellor Merz says vote is 'a turning point' as violence breaks out",
+          "snippet": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party's candidate, to be the governor of Saxony-Anhalt.",
+          "url": "https://www.dailymail.com/news/article-16353631/Anti-immigrant-AfD-party-wins-election-lead-German-state-government-time.html",
+          "published_at": "2026-12-08T16:03:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/08/11/112965411-0-image-a-9_1796730533331.jpg"
+        },
+        {
+          "id": "6ecc357a0887",
+          "outlet_id": "nyt",
+          "headline": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+          "snippet": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "published_at": "2026-12-08T16:11:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08afd-wtk-germany-zcwj/08afd-wtk-germany-zcwj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "0cb0a6015408",
+          "outlet_id": "guardian",
+          "headline": "German migrant organisations call for protection as far-right premier elected",
+          "snippet": "AfD, which has taken leadership in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Europe live – latest updates…",
+          "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
+          "published_at": "2026-12-08T16:25:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/59f6da7e3fe9212c2d8805756abb157910bdbf31/541_0_6827_5464/master/6827.jpg?width=460&quality=85&auto=format&fit=max&s=a70d09dbc148c1d4a5f7851feb0cb4be"
+        },
+        {
+          "id": "eb8c5fa7b85a",
+          "outlet_id": "guardian",
+          "headline": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "snippet": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "published_at": "2026-12-08T16:27:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/b46491def341c03fdb170c998d02b4c6989e39dc/522_0_5648_4520/master/5648.jpg?width=460&quality=85&auto=format&fit=max&s=d92610c97849490d1301c1c614897881"
+        },
+        {
+          "id": "6c704327e81f",
+          "outlet_id": "france24",
+          "headline": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+          "snippet": "Germany's far-right AfD party took power in one of Germany's 16 federal states ​on Tuesday for the first time since the end of World War Two, in what Chancellor Friedrich Merz described as a…",
+          "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii",
+          "published_at": "2026-12-08T16:39:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/95372e6e-f323-11f1-bbdd-6f4f4903fd92/w:1024/p:16x9/EN-20261208-170424-170627-CS.jpg"
+        },
+        {
+          "id": "e8f5813c1372",
+          "outlet_id": "france24",
+          "headline": "Far-right AfD takes power in German state: Europe shifting to the far right?",
+          "snippet": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany (AfD) party’s candidate, to be the governor of Saxony-Anhalt. With the far-right Vox party among the winners of last…",
+          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
+          "published_at": "2026-12-08T16:46:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/27c054ea-f324-11f1-a9e5-bb901a9e300d/w:1024/p:16x9/EN-20261208-170637-170833-CS.jpg"
+        },
+        {
+          "id": "8e91c992edb7",
+          "outlet_id": "axios",
+          "headline": "For the first time since Nazi Germany, the far right will run a German state",
+          "snippet": "Alternative for Germany (AfD) took power in a German state government Tuesday, a first for the far right since the fall of the Third Reich. Why it matters: Few European countries have built stronger…",
+          "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+          "published_at": "2026-12-08T16:48:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg"
+        },
+        {
+          "id": "d8cd5e1a7823",
+          "outlet_id": "bbc",
+          "headline": "Far right takes power in German state for first time since World War Two",
+          "snippet": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "published_at": "2026-12-08T16:56:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+        },
+        {
+          "id": "756e91f189b9",
+          "outlet_id": "nyt",
+          "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+          "snippet": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published_at": "2026-12-08T17:18:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "878a0fce7c2b",
+          "outlet_id": "nyt",
+          "headline": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "snippet": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+          "published_at": "2026-12-08T17:32:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Ulrich Siegmund, the Alternative for Germany (AfD) candidate, was elected premier or governor of Saxony-Anhalt on Tuesday.",
+          "sources": [
+            "92d4222c84f1",
+            "87b0f4b450cb",
+            "8381aa8553d6",
+            "6500248e0c05",
+            "df25aed72997",
+            "101527af61ea",
+            "eeeff38ab589",
+            "17f7a7b065e4",
+            "a547b8417809",
+            "5d7eff13565c",
+            "7a7fcc67a5c7",
+            "eb8c5fa7b85a",
+            "e8f5813c1372",
+            "d8cd5e1a7823",
+            "c4176b37272a",
+            "2f962ccce25e"
+          ]
+        },
+        {
+          "text": "It is the first time since World War II, the end of the Nazi era or 1945 that the far right has taken power in a German state.",
+          "sources": [
+            "b2f6e1d2d327",
+            "92d4222c84f1",
+            "87b0f4b450cb",
+            "8381aa8553d6",
+            "6500248e0c05",
+            "df25aed72997",
+            "101527af61ea",
+            "1abe943e5558",
+            "eeeff38ab589",
+            "17f7a7b065e4",
+            "a547b8417809",
+            "c9aeac993efb",
+            "5d7eff13565c",
+            "6ecc357a0887",
+            "eb8c5fa7b85a",
+            "6c704327e81f",
+            "8e91c992edb7",
+            "d8cd5e1a7823",
+            "756e91f189b9",
+            "878a0fce7c2b"
+          ]
+        },
+        {
+          "text": "Chancellor Friedrich Merz described the outcome as a 'profound turning point'.",
+          "sources": [
+            "5d7eff13565c",
+            "eb8c5fa7b85a",
+            "7a7fcc67a5c7",
+            "d8cd5e1a7823"
+          ]
+        },
+        {
+          "text": "The vote was won by lawmakers rather than directly by voters, with regional lawmakers voting for Siegmund.",
+          "sources": [
+            "87b0f4b450cb",
+            "8381aa8553d6",
+            "17f7a7b065e4",
+            "7a7fcc67a5c7",
+            "e8f5813c1372",
+            "6ecc357a0887"
+          ]
+        },
+        {
+          "text": "Several outlets describe the AfD as an anti-immigration party.",
+          "sources": [
+            "92d4222c84f1",
+            "df25aed72997",
+            "2f962ccce25e",
+            "7a7fcc67a5c7",
+            "7fcc77b673af"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6500248e0c05",
+              "quote": "Far right takes power in German state for first time since Hitler era",
+              "field": "headline"
+            },
+            {
+              "article_id": "1abe943e5558",
+              "quote": "how it broke the firewall against the far right",
+              "field": "headline"
+            },
+            {
+              "article_id": "0cb0a6015408",
+              "quote": "German migrant organisations call for protection",
+              "field": "headline"
+            },
+            {
+              "article_id": "97e54765a302",
+              "quote": "a hostile environment for many immigrants",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the breaking of the postwar firewall or blockade against far-right parties.",
+              "sources": [
+                "1abe943e5558",
+                "6ecc357a0887",
+                "878a0fce7c2b",
+                "756e91f189b9"
+              ]
+            },
+            {
+              "text": "Foregrounds AfD plans for the state, including separate schooling for refugees and redirecting integration funds to 'remigration'.",
+              "sources": [
+                "97e54765a302",
+                "0cb0a6015408"
+              ]
+            },
+            {
+              "text": "Reports Merz's 'profound turning point' remark and his insistence that 'liberal democracy is strong'.",
+              "sources": [
+                "5d7eff13565c",
+                "eb8c5fa7b85a"
+              ]
+            },
+            {
+              "text": "Profiles Siegmund, aged 36, who once sold air fresheners.",
+              "sources": [
+                "e0f4ef471f2d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "17f7a7b065e4",
+              "quote": "Dark day for democracy",
+              "field": "headline"
+            },
+            {
+              "article_id": "6c704327e81f",
+              "quote": "'Extremist' AfD to lead Germany's first far-right state government since World War II",
+              "field": "headline"
+            },
+            {
+              "article_id": "19ee78dee584",
+              "quote": "Thousands protest in eastern German state as far-right AfD takes power",
+              "field": "headline"
+            },
+            {
+              "article_id": "e8f5813c1372",
+              "quote": "Europe shifting to the far right?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports thousands protesting in the state as the AfD takes power.",
+              "sources": [
+                "19ee78dee584"
+              ]
+            },
+            {
+              "text": "Carries the labels 'Dark day for democracy' and 'Extremist' in headlines.",
+              "sources": [
+                "17f7a7b065e4",
+                "6c704327e81f"
+              ]
+            },
+            {
+              "text": "Places the result in a wider European context of far-right gains, citing Spain's Vox.",
+              "sources": [
+                "e8f5813c1372"
+              ]
+            },
+            {
+              "text": "Reports Merz's warning of a 'profound turning-point'.",
+              "sources": [
+                "d8cd5e1a7823"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "df25aed72997",
+              "quote": "anti-immigration party AfD wins election",
+              "field": "headline"
+            },
+            {
+              "article_id": "2f962ccce25e",
+              "quote": "in rebuke to chancellor",
+              "field": "headline"
+            },
+            {
+              "article_id": "7a7fcc67a5c7",
+              "quote": "as violence breaks out",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the AfD's anti-immigration stance.",
+              "sources": [
+                "df25aed72997",
+                "2f962ccce25e",
+                "7a7fcc67a5c7"
+              ]
+            },
+            {
+              "text": "Frames the win as pressure on Merz, with AfD polling at 28% nationwide and topping the CDU ahead of the 2029 federal election.",
+              "sources": [
+                "2f962ccce25e"
+              ]
+            },
+            {
+              "text": "Reports that violence broke out.",
+              "sources": [
+                "7a7fcc67a5c7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the breaking of the postwar firewall against far-right parties.",
+          "sources": [
+            "1abe943e5558",
+            "6ecc357a0887",
+            "878a0fce7c2b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention AfD plans affecting refugees and immigrants or migrant organisations' calls for protection.",
+          "sources": [
+            "0cb0a6015408",
+            "97e54765a302"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention protests or unrest around the vote.",
+          "sources": [
+            "19ee78dee584",
+            "7a7fcc67a5c7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the AfD's national polling of 28% ahead of the CDU.",
+          "sources": [
+            "2f962ccce25e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the AfD's national polling of 28% ahead of the CDU.",
+          "sources": [
+            "2f962ccce25e"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The AfD is described as a 'conservative' party, whereas most other outlets describe it as far-right.",
+          "asserted_by": [
+            "2f962ccce25e"
+          ],
+          "disputed_by": [
+            "87b0f4b450cb",
+            "df25aed72997",
+            "d8cd5e1a7823",
+            "6c704327e81f",
+            "92d4222c84f1"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d8cd5e1a7823",
+              "quote": "Far right takes power in German state for first time since World War Two",
+              "field": "headline"
+            },
+            {
+              "article_id": "5d7eff13565c",
+              "quote": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2f962ccce25e",
+              "quote": "in rebuke to chancellor",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Merz's 'profound turning point' reaction.",
+              "sources": [
+                "5d7eff13565c",
+                "eb8c5fa7b85a",
+                "7a7fcc67a5c7",
+                "d8cd5e1a7823"
+              ]
+            },
+            {
+              "text": "Covers the breaking of the firewall and AfD policy plans for immigrants and refugees.",
+              "sources": [
+                "1abe943e5558",
+                "6ecc357a0887",
+                "878a0fce7c2b",
+                "97e54765a302",
+                "0cb0a6015408"
+              ]
+            },
+            {
+              "text": "Reports protests and violence.",
+              "sources": [
+                "19ee78dee584",
+                "7a7fcc67a5c7"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "92d4222c84f1",
+              "quote": "in AfD coup",
+              "field": "headline"
+            },
+            {
+              "article_id": "12be685a0ccb",
+              "quote": "German far right moves to take state power in historic test",
+              "field": "headline"
+            },
+            {
+              "article_id": "eeeff38ab589",
+              "quote": "Jewish leader and Holocaust survivor warns his victory will be 'beginning of the end'",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c9aeac993efb",
+              "quote": "latest defeat for Chancellor Friedrich Merz",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that Siegmund won on a second ballot, with over 2,000 protesting outside parliament and a Holocaust survivor warning.",
+              "sources": [
+                "eeeff38ab589"
+              ]
+            },
+            {
+              "text": "Notes the AfD gains power over policing, schools and deportation after lawmakers from other parties apparently broke the taboo.",
+              "sources": [
+                "7fcc77b673af"
+              ]
+            },
+            {
+              "text": "Frames the win as a defeat for Merz and his unpopular national government.",
+              "sources": [
+                "c9aeac993efb"
+              ]
+            },
+            {
+              "text": "Links the AfD's rise to far-right gains across Europe and notes it was three seats short of a majority.",
+              "sources": [
+                "6891d89694a0",
+                "12be685a0ccb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Regional lawmakers in Saxony-Anhalt voted on Tuesday to make the AfD's Ulrich Siegmund state premier. It is the first time since World War II that a far-right party leads a German state. Chancellor Friedrich Merz called it a 'profound turning point', and thousands protested.",
+        "sources": [
+          "87b0f4b450cb",
+          "8381aa8553d6",
+          "17f7a7b065e4",
+          "a547b8417809",
+          "92d4222c84f1",
+          "5d7eff13565c",
+          "d8cd5e1a7823",
+          "eb8c5fa7b85a",
+          "19ee78dee584",
+          "eeeff38ab589"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree Siegmund's election makes him the first far-right state leader in Germany since WWII. Left outlets stress the firewall and immigrants, centre outlets protests and Europe, right outlets anti-immigration and pressure on Merz; East outlets add a Holocaust survivor's warning. Fox's 'conservative' label differs from the 'far-right' label used elsewhere.",
+        "sources": [
+          "87b0f4b450cb",
+          "d8cd5e1a7823",
+          "92d4222c84f1",
+          "1abe943e5558",
+          "0cb0a6015408",
+          "19ee78dee584",
+          "e8f5813c1372",
+          "2f962ccce25e",
+          "df25aed72997",
+          "eeeff38ab589"
+        ]
+      },
+      "validation": {
+        "kept": 49,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "0092a3e203a3",
+      "title": "Alexandria Ocasio-Cortez announces 2028 run for Schumer's Senate seat",
+      "rank": 2,
+      "outlet_count": 12,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 4,
+          "right": 1
+        },
+        "bloc": {
+          "west": 7,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "4e9208214e2d",
+          "outlet_id": "nypost",
+          "headline": "AOC announces intent to run for Chuck Schumer’s Senate seat in 2028",
+          "snippet": "WASHINGTON — “Squad” Rep. Alexandria Ocasio-Cortez announced Tuesday that she would seek retiring Senate Minority Leader Chuck Schumer’s seat — sidestepping a presidential run despite polling as a…",
+          "url": "https://nypost.com/2026/12/08/us-news/rep-alexandria-ocasio-cortez-announces-run-for-schumers-senate-seat/",
+          "published_at": "2026-12-08T13:15:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftoday-i-announcing-intention-run-151417545.jpg?w%3D1024"
+        },
+        {
+          "id": "2411452031e6",
+          "outlet_id": "nbc",
+          "headline": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+          "snippet": "Rep. Alexandria Ocasio-Cortez, D-N.Y., announced Tuesday she will run for Senate in 2028 to succeed Sen. Chuck Schumer, D-N.Y., two days after the longtime Democratic leader announced he won’t seek…",
+          "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297",
+          "published_at": "2026-12-08T13:19:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261207-alexandria-ocasio-cortez-vl-1110a-63ae6d.jpg"
+        },
+        {
+          "id": "66b9f1df8a82",
+          "outlet_id": "thehindu",
+          "headline": "Ocasio-Cortez says she will run for U.S. Senate in 2028",
+          "snippet": "“Today, I am ‌declaring my intention to run for the United States ‌Senate in 2028. I ‌do ⁠not make this decision ⁠lightly, and I want every New Yorker from the Bronx to Buffalo and ​beyond to know…",
+          "url": "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece",
+          "published_at": "2026-12-08T13:40:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/cxyzg4/article71791857.ece/alternates/LANDSCAPE_1200/Election_2_28_Ocasio_Cortez_12732.jpg"
+        },
+        {
+          "id": "f8b24754910f",
+          "outlet_id": "aljazeera",
+          "headline": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
+          "snippet": "The New York congresswoman enters the race for the seat Schumer will vacate.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
+          "published_at": "2026-12-08T13:41:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e61e38e143f0",
+          "outlet_id": "toi",
+          "headline": "US Rep Alexandria Ocasio-Cortez announces 2028 Senate bid to succeed Chuck Schumer in NY",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-rep-alexandria-ocasio-cortez-announces-2028-senate-bid-to-succeed-chuck-schumer-in-new-york/articleshow/136563664.cms",
+          "published_at": "2026-12-08T13:52:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136563760,imgsize-1323279.cms"
+        },
+        {
+          "id": "371bf27a32cd",
+          "outlet_id": "npr",
+          "headline": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+          "snippet": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+          "published_at": "2026-12-08T13:58:43Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1d5822da36fe",
+          "outlet_id": "axios",
+          "headline": "AOC says she'll run for Senate in New York in 2028",
+          "snippet": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) said Tuesday she will run for Chuck Schumer's Senate seat in 2028. Why it matters: It ends speculation that she might seek the presidency instead. Incoming…",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+          "published_at": "2026-12-08T14:26:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/OPnFvJR1fsLieTVrFLgWl7HPvdQ=/0x333:3367x2227/1366x768/2026/12/08/1796735481246.jpeg"
+        },
+        {
+          "id": "29a4f71dd28a",
+          "outlet_id": "nypost",
+          "headline": "Inside AOC’s decision to run for Senate — despite polling as top contender for 2028 Dem presidential pick",
+          "snippet": "AOC is intended to go for retiring Senate Minority Leader Chuck Schumer's (D-NY) seat in 2028.",
+          "url": "https://nypost.com/2026/12/08/us-news/inside-aocs-decision-to-run-for-senate-despite-polling-as-top-contender-for-2028-dem-presidential-pick/",
+          "published_at": "2026-12-08T14:40:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Faoc-senate-presidency-run-comp.jpg?quality%3D90%26"
+        },
+        {
+          "id": "18dfff0559bb",
+          "outlet_id": "scmp",
+          "headline": "AOC making 2028 US Senate run to replace Chuck Schumer, skipping presidential election",
+          "snippet": "New York Congresswoman Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the US Senate in 2028, announcing in an email to supporters on Tuesday that she would seek to succeed…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house",
+          "published_at": "2026-12-08T14:43:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/f6810116-c4f7-47c4-807d-955dbd87c44f_f4c6d582.jpg?itok=2MDLEyAX&v=1796740977"
+        },
+        {
+          "id": "56efd8936f38",
+          "outlet_id": "axios",
+          "headline": "AOC is running for Senate. Some supporters still see a future president.",
+          "snippet": "Rep. Alexandria Ocasio-Cortez's announcement that she will run for Chuck Schumer's Senate seat in 2028 has already reshaped the political calculus for Democrats. The big picture: Ocasio-Cortez's…",
+          "url": "https://www.axios.com/2026/12/08/aoc-senate-run-2028-president-ny",
+          "published_at": "2026-12-08T14:46:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/FGxUTm5f92MISZPVIRZUU4eH8gs=/0x279:3936x2493/1366x768/2026/12/08/1796738192545.jpeg"
+        },
+        {
+          "id": "015b0278c0bd",
+          "outlet_id": "france24",
+          "headline": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
+          "snippet": "US congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for Senate in 2028 – ending speculation that she may run for the US presidency that year – in a bid to replace…",
+          "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
+          "published_at": "2026-12-08T15:06:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/d9e3b714-f312-11f1-9560-7347ce762d59/w:1024/p:16x9/2026-11-18T151221Z-1307651146-RC2DQOA6EGA5-RTRMADP-3-USA-CONGRESS-DEMOCRATS.jpg"
+        },
+        {
+          "id": "02243edb150c",
+          "outlet_id": "nbc",
+          "headline": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+          "snippet": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and…",
+          "url": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
+          "published_at": "2026-12-08T15:28:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796743695222_now_current_aoc_sen_field_261208_S3_1920x1080-8g5tg7.jpg"
+        },
+        {
+          "id": "2a7aafbcc7c9",
+          "outlet_id": "thenational",
+          "headline": "Alexandria Ocasio-Cortez announces run for Senate seat in 2028",
+          "snippet": "Alexandria Ocasio-Cortez, the popular progressive representative from New York, said on Tuesday that she will run for the US Senate seat to be vacated by Democratic Senate leader Chuck Schumer when…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/08/aoc-senate-2028-progressive-schumer-new-york/",
+          "published_at": "2026-12-08T15:50:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/E2FXZ6YFFAVXGHGLQ5HHVY4XUE.jpg?auth=f3ed7c5d022a2002a33d470316e59aa98d25fe98256598782517dbb440a3dbfb&smart=true&width=3012&height=1684"
+        },
+        {
+          "id": "decef24c3b01",
+          "outlet_id": "bbc",
+          "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "snippet": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+          "published_at": "2026-12-08T15:59:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "id": "d44792ff7153",
+          "outlet_id": "france24",
+          "headline": "Alexandria Ocasio-Cortez announces run for US Senate",
+          "snippet": "Alexandria Ocasio-Cortez, the popular, progressive Democrat known as AOC, has announced she will run for the US Senate in 2028, seeking to succeed Senate Democratic leader Chuck Schumer. It will…",
+          "url": "https://www.france24.com/en/video/20261208-alexandria-ocasio-cortez-announces-run-for-us-senate",
+          "published_at": "2026-12-08T16:45:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/247661ec-f326-11f1-9166-bb901a9e300d/w:1024/p:16x9/AOC-thumbnail.jpg"
+        },
+        {
+          "id": "5dd0d6335deb",
+          "outlet_id": "axios",
+          "headline": "AOC's House district is poised to elevate the next national DSA superstar",
+          "snippet": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) has opened the floodgates for a huge crop of young elected officials affiliated with the Democratic Socialists of America to run for her House seat. Why it…",
+          "url": "https://www.axios.com/2026/12/08/aoc-house-district-dsa-mamdani-queens-nyc-2028",
+          "published_at": "2026-12-08T16:54:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/c_zw0euyoJu40FEoSZ8fujDxu5c=/0x171:2748x1717/1366x768/2026/12/08/1796747351987.png"
+        },
+        {
+          "id": "cb0e5d7140e6",
+          "outlet_id": "aljazeera",
+          "headline": "AOC announces Senate bid, forgoing campaign for president",
+          "snippet": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president",
+          "published_at": "2026-12-08T17:18:57Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8d3900bcdd58",
+          "outlet_id": "guardian",
+          "headline": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
+          "snippet": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the…",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+          "published_at": "2026-12-08T17:39:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=460&quality=85&auto=format&fit=max&s=fca65b995e1f58faee99791d2c353e76"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Ocasio-Cortez announced that she will run for the US Senate in 2028.",
+          "sources": [
+            "4e9208214e2d",
+            "2411452031e6",
+            "66b9f1df8a82",
+            "f8b24754910f",
+            "e61e38e143f0",
+            "371bf27a32cd",
+            "1d5822da36fe",
+            "29a4f71dd28a",
+            "18dfff0559bb",
+            "56efd8936f38",
+            "015b0278c0bd",
+            "02243edb150c",
+            "2a7aafbcc7c9",
+            "decef24c3b01",
+            "d44792ff7153",
+            "cb0e5d7140e6",
+            "8d3900bcdd58"
+          ]
+        },
+        {
+          "text": "She is seeking to succeed Chuck Schumer, who is retiring or will not seek re-election.",
+          "sources": [
+            "4e9208214e2d",
+            "2411452031e6",
+            "f8b24754910f",
+            "e61e38e143f0",
+            "371bf27a32cd",
+            "1d5822da36fe",
+            "29a4f71dd28a",
+            "18dfff0559bb",
+            "56efd8936f38",
+            "015b0278c0bd",
+            "2a7aafbcc7c9",
+            "decef24c3b01",
+            "d44792ff7153",
+            "8d3900bcdd58"
+          ]
+        },
+        {
+          "text": "The announcement was made on Tuesday.",
+          "sources": [
+            "4e9208214e2d",
+            "2411452031e6",
+            "1d5822da36fe",
+            "18dfff0559bb",
+            "015b0278c0bd",
+            "2a7aafbcc7c9"
+          ]
+        },
+        {
+          "text": "The Senate run means she is forgoing a presidential campaign in 2028.",
+          "sources": [
+            "4e9208214e2d",
+            "2411452031e6",
+            "1d5822da36fe",
+            "18dfff0559bb",
+            "015b0278c0bd",
+            "02243edb150c",
+            "cb0e5d7140e6"
+          ]
+        },
+        {
+          "text": "Schumer's decision to step down was announced days before her declaration.",
+          "sources": [
+            "2411452031e6",
+            "decef24c3b01",
+            "8d3900bcdd58"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "2411452031e6",
+              "quote": "forgoing a presidential run",
+              "field": "headline"
+            },
+            {
+              "article_id": "02243edb150c",
+              "quote": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+              "field": "headline"
+            },
+            {
+              "article_id": "8d3900bcdd58",
+              "quote": "welcomed by Mamdani and El-Sayed",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with her decision to forgo a presidential run and its effect on the presidential field.",
+              "sources": [
+                "2411452031e6",
+                "02243edb150c"
+              ]
+            },
+            {
+              "text": "Reports that her Senate run was welcomed by Mamdani and El-Sayed.",
+              "sources": [
+                "8d3900bcdd58"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "371bf27a32cd",
+              "quote": "progressive superstar",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1d5822da36fe",
+              "quote": "It ends speculation that she might seek the presidency instead",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5dd0d6335deb",
+              "quote": "AOC's House district is poised to elevate the next national DSA superstar",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises that the announcement ends speculation about a presidential bid, while some supporters still see her as a future president.",
+              "sources": [
+                "1d5822da36fe",
+                "56efd8936f38",
+                "015b0278c0bd"
+              ]
+            },
+            {
+              "text": "Describes her as a popular or progressive star.",
+              "sources": [
+                "371bf27a32cd",
+                "d44792ff7153"
+              ]
+            },
+            {
+              "text": "Looks at the race for her House seat among Democratic Socialists of America-affiliated officials.",
+              "sources": [
+                "5dd0d6335deb"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "4e9208214e2d",
+              "quote": "“Squad” Rep. Alexandria Ocasio-Cortez",
+              "field": "snippet"
+            },
+            {
+              "article_id": "29a4f71dd28a",
+              "quote": "despite polling as top contender for 2028 Dem presidential pick",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with her choosing the Senate despite polling as a top contender for the 2028 Democratic presidential nomination.",
+              "sources": [
+                "4e9208214e2d",
+                "29a4f71dd28a"
+              ]
+            },
+            {
+              "text": "Describes her as a \"Squad\" member.",
+              "sources": [
+                "4e9208214e2d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the contest among Democratic Socialists of America-affiliated officials for her House seat.",
+          "sources": [
+            "5dd0d6335deb"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention reactions to her run from Mamdani and El-Sayed.",
+          "sources": [
+            "8d3900bcdd58"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention her polling as a top contender for the 2028 Democratic presidential nomination.",
+          "sources": [
+            "4e9208214e2d",
+            "29a4f71dd28a"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Schumer's leadership role in the Senate is described as majority leader in one report and minority leader in others.",
+          "asserted_by": [
+            "8d3900bcdd58"
+          ],
+          "disputed_by": [
+            "4e9208214e2d",
+            "29a4f71dd28a",
+            "decef24c3b01"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "Axios analysis says the announcement has already reshaped the political calculus for Democrats and that some supporters still see her as a future president.",
+          "sources": [
+            "56efd8936f38"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4e9208214e2d",
+              "quote": "sidestepping a presidential run",
+              "field": "snippet"
+            },
+            {
+              "article_id": "56efd8936f38",
+              "quote": "Some supporters still see a future president.",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the implications for the 2028 presidential field and Democratic politics.",
+              "sources": [
+                "4e9208214e2d",
+                "29a4f71dd28a",
+                "1d5822da36fe",
+                "56efd8936f38",
+                "02243edb150c"
+              ]
+            },
+            {
+              "text": "Covers knock-on effects, including the race for her House seat and reactions from other politicians.",
+              "sources": [
+                "5dd0d6335deb",
+                "8d3900bcdd58"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "66b9f1df8a82",
+              "quote": "Ocasio-Cortez says she will run for U.S. Senate in 2028",
+              "field": "headline"
+            },
+            {
+              "article_id": "18dfff0559bb",
+              "quote": "skipping presidential election",
+              "field": "headline"
+            },
+            {
+              "article_id": "2a7aafbcc7c9",
+              "quote": "the popular progressive representative from New York",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the announcement directly, including her own statement of intent and that it was made in an email to supporters.",
+              "sources": [
+                "66b9f1df8a82",
+                "18dfff0559bb",
+                "e61e38e143f0",
+                "f8b24754910f"
+              ]
+            },
+            {
+              "text": "Describes her as a popular or progressive leader who is forgoing a presidential campaign.",
+              "sources": [
+                "2a7aafbcc7c9",
+                "cb0e5d7140e6",
+                "18dfff0559bb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Rep. Alexandria Ocasio-Cortez, a New York Democrat, announced on Tuesday that she will run in 2028 for the Senate seat held by Chuck Schumer, who has said he will not seek re-election. Several outlets report that the decision means she will not run for president that year.",
+        "sources": [
+          "4e9208214e2d",
+          "2411452031e6",
+          "66b9f1df8a82",
+          "f8b24754910f",
+          "e61e38e143f0",
+          "371bf27a32cd",
+          "1d5822da36fe",
+          "18dfff0559bb",
+          "015b0278c0bd",
+          "02243edb150c",
+          "2a7aafbcc7c9",
+          "decef24c3b01",
+          "d44792ff7153",
+          "cb0e5d7140e6",
+          "8d3900bcdd58"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree Ocasio-Cortez will run in 2028 for Schumer's Senate seat, with many noting she is forgoing a presidential bid. Right-leaning coverage stresses her presidential polling, the left her effect on the presidential field and endorsements, and the centre the DSA race for her House seat. One report calls Schumer majority leader where others say minority leader.",
+        "sources": [
+          "4e9208214e2d",
+          "29a4f71dd28a",
+          "2411452031e6",
+          "02243edb150c",
+          "8d3900bcdd58",
+          "5dd0d6335deb",
+          "decef24c3b01",
+          "18dfff0559bb",
+          "cb0e5d7140e6",
+          "1d5822da36fe"
+        ]
+      },
+      "validation": {
+        "kept": 36,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8cfb3a4b7a2c",
+      "title": "Teens charged with murder in New York subway killing of chef Jacky Liang",
+      "rank": 3,
+      "outlet_count": 11,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 7,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e5bd8991ac34",
+          "outlet_id": "bbc",
+          "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+          "snippet": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+          "published_at": "2026-12-07T20:04:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+        },
+        {
+          "id": "8dcf045b897d",
+          "outlet_id": "cgtn",
+          "headline": "CBS News: Youngest suspect in Liang Jiecai beating charged with murder",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-08/news-1SHjkSIV1pS/p.html",
+          "published_at": "2026-12-07T23:17:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-08/news-1SHjkSIV1pS/img/78d29672f0a647869fdd9dced1e6c6e6/78d29672f0a647869fdd9dced1e6c6e6-1280.jpeg"
+        },
+        {
+          "id": "da4f6685c655",
+          "outlet_id": "cgtn",
+          "headline": "Two teens charged with murder in killing of Chinese chef on NY subway",
+          "snippet": "A 13-year-old boy was charged with murder on Monday for allegedly beating a Chinese chef to death on a New York subway, in a case that has sparked widespread outrage among the city's Asian American…",
+          "url": "https://news.cgtn.com/news/2026-12-08/Two-teens-charged-with-murder-in-killing-of-Chinese-chef-on-NY-subway-1SHnrIytx28/p.html",
+          "published_at": "2026-12-08T01:22:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-08/Two-teens-charged-with-murder-in-killing-of-Chinese-chef-on-NY-subway-1SHnrIytx28/img/18f1745522bd4341b68f2745725841d2/18f1745522bd4341b68f2745725841d2-750.png"
+        },
+        {
+          "id": "977894c70113",
+          "outlet_id": "thehindu",
+          "headline": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
+          "snippet": "The accused youths were 17, 15 and 12 when the attack happened. Under state law, only the 17 year old can be tried in adult court",
+          "url": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+          "published_at": "2026-12-08T01:34:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/8h1ysp/article71789815.ece/alternates/LANDSCAPE_1200/New_York_Subway_Attack_72285.jpg"
+        },
+        {
+          "id": "29edac53e7fa",
+          "outlet_id": "thehindu",
+          "headline": "Subway killing of Chinese chef sparks anger in New York and Beijing",
+          "snippet": "The boy, who was 12 at the time of the incident, is one of three youths charged over the attack, which sparked weekend protests in New York and a demand for punishment from Beijing",
+          "url": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
+          "published_at": "2026-12-08T01:36:51Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ce6fad132f16",
+          "outlet_id": "nbc",
+          "headline": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+          "snippet": "Two teens involved in the beating death of New York City chef and Chinese immigrant “Jacky” Jie Cai Liang on a subway, are facing second-degree murder charges. If convicted, the 13-year-old suspect…",
+          "url": "https://www.today.com/video/2-teens-face-upgraded-murder-charges-for-deadly-subway-attack-274848325917",
+          "published_at": "2026-12-08T12:27:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796732854888_tdy_news_7a_ikeda_subway_attack_261208_S3_1920x1080-nssqkc.jpg"
+        },
+        {
+          "id": "80770d40b261",
+          "outlet_id": "scmp",
+          "headline": "Mother of murdered New York chef Jacky Liang Jiecai has not been told about his death",
+          "snippet": "In the hometown of Jacky Liang Jiecai, the Chinese chef who died after being attacked on the New York subway, villagers and officials are trying to keep the news under the radar because of fears it…",
+          "url": "https://www.scmp.com/news/china/article/3377277/murdered-new-york-chefs-mother-has-not-been-told-about-his-death",
+          "published_at": "2026-12-08T12:30:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/83cfb354-d724-4ae4-a8ec-6b071762b825_7445c083.jpg?itok=9aWhJ_AO&v=1796739453"
+        },
+        {
+          "id": "11c3323ba50f",
+          "outlet_id": "bbc",
+          "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "snippet": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+          "published_at": "2026-12-08T12:34:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
+        },
+        {
+          "id": "8ec31673f27e",
+          "outlet_id": "scmp",
+          "headline": "Was it because he was Chinese? New York subway murder heightens concerns about hate crime",
+          "snippet": "The murder of a Chinese chef on the New York subway has triggered a wave of concern online about the vulnerability of the Chinese community in the United States. Jacky Liang Jiecai, a 42-year-old…",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime",
+          "published_at": "2026-12-08T12:49:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/a4fd9754-b368-4ea1-8845-91eb7aae4944_c3fced5d.jpg?itok=uza52cis&v=1796734132"
+        },
+        {
+          "id": "d9210f7f2e5f",
+          "outlet_id": "nyt",
+          "headline": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "snippet": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+          "published_at": "2026-12-08T13:19:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "9646f8f43c02",
+          "outlet_id": "toi",
+          "headline": "Who is Mary Ann Gay? Her 15-year-old daughter Lyanna Jackson is an accused in a fatal NYC subway attack on chef Jackey Liang",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/who-is-mary-ann-gay-her-15-year-old-daughter-lyanna-jackson-is-an-accused-in-a-fatal-nyc-subway-attack-on-chef-jackey-liang-she-defends-daughter-demands-apology-from-nypd/articleshow/136563540.cms",
+          "published_at": "2026-12-08T13:50:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136563809,imgsize-42490.cms"
+        },
+        {
+          "id": "491e741fa60b",
+          "outlet_id": "npr",
+          "headline": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "snippet": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+          "published_at": "2026-12-08T13:59:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3564a3f7248e",
+          "outlet_id": "toi",
+          "headline": "Jacky Liang’s 75-year-old mother in China still unaware of his death after fatal NYC subway attack; family fears she may not recover from shock",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/jacky-liangs-75-year-old-mother-in-china-still-unaware-of-his-death-after-fatal-nyc-subway-attack-family-fears-she-may-not-recover-from-shock/articleshow/136565483.cms",
+          "published_at": "2026-12-08T14:50:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136565538,imgsize-18220.cms"
+        },
+        {
+          "id": "53efc6c104d9",
+          "outlet_id": "dailymail",
+          "headline": "Letitia James suffers brutal X fact check after paying tribute to chef murdered on subway... after New York officials raced to prosecute Daniel Penny for protecting passengers from madman",
+          "snippet": "The Attorney General posted a statement on the vicious killing of Jie Cai 'Jacky' Liang, 42, saying 'my heart is heavy tonight.'",
+          "url": "https://www.dailymail.com/news/article-16353785/letitia-james-nyc-subway-murder-penny.html",
+          "published_at": "2026-12-08T16:38:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/08/14/112968709-0-image-a-23_1796741076143.jpg"
+        },
+        {
+          "id": "014cb860bd82",
+          "outlet_id": "dailymail",
+          "headline": "Public transit deaths double in a year under NYC's woke mayor Zohran Mamdani, as city remains on edge following fatal subway stomping of Chinese chef",
+          "snippet": "New York's subway system has recorded 10 homicides in 2026, compared with just four throughout last year, as a succession of brutal attacks leaves passengers increasingly concerned.",
+          "url": "https://www.dailymail.com/news/article-16353777/NYC-mayor-Mamdani-subway.html",
+          "published_at": "2026-12-08T16:38:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/08/15/112968519-0-Violent_crime_on_New_York_s_transit_infrastructure_has_hit_a_gri-a-14_1796742639097.jpg"
+        },
+        {
+          "id": "973967cc53fe",
+          "outlet_id": "toi",
+          "headline": "Indian-origin Princeton student Aditi Rao under fire for comments on Jacky Liang's death: Cops would have killed the teens who attacked him",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/indian-origin-princeton-student-aditi-rao-under-fire-for-comments-on-jacky-liangs-death-cops-would-have-killed-the-teens-who-attacked-him/articleshow/136568653.cms",
+          "published_at": "2026-12-08T16:53:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136568868,imgsize-73998.cms"
+        },
+        {
+          "id": "dc4eaed7d610",
+          "outlet_id": "nypost",
+          "headline": "NYPD deploying 100 more officers on subways after brutal killing of Jacky Liang",
+          "snippet": "The Mamadani administration is adding dozens more cops underground in the wake of the horrific killing of Chinese immigrant Jie Cai Liang — nearly two weeks after the brutal beatdown that sparked…",
+          "url": "https://nypost.com/2026/12/08/us-news/nypd-deploying-100-more-officers-on-subways-after-brutal-killing-of-jacky-liang/",
+          "published_at": "2026-12-08T17:31:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fvideo-obtained-post-shows-teenage-150877529_b2b7b9.jpg?w%3D655"
+        },
+        {
+          "id": "adf3d72fbe24",
+          "outlet_id": "guardian",
+          "headline": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+          "snippet": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie Cai Liang, the…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
+          "published_at": "2026-12-08T17:32:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/63545c645a930602ea10ce5459886b2de5baf6d9/515_0_5222_4177/master/5222.jpg?width=460&quality=85&auto=format&fit=max&s=f6e09bd4b3b1124600a725771ddb3e4c"
+        },
+        {
+          "id": "78b1bffebee1",
+          "outlet_id": "dailymail",
+          "headline": "Actor dropped from popular podcast in wake of Chinese chef's NYC stomping murder after speaking out about 'black on Asian violence'",
+          "snippet": "Actor Jimmy Wong, 39, was fired from his popular podcast The Command Zone this week after he shared his thoughts on the tragic death of Jie Cai 'Jacky' Liang.",
+          "url": "https://www.dailymail.com/news/article-16354043/Jimmy-Wong-podcast-fired-Jacky-Liang-subway-attack.html",
+          "published_at": "2026-12-08T17:46:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/08/17/112972267-0-image-m-33_1796749563940.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Liang, a chef and Chinese immigrant, died after being beaten on the New York subway.",
+          "sources": [
+            "e5bd8991ac34",
+            "11c3323ba50f",
+            "ce6fad132f16",
+            "dc4eaed7d610",
+            "da4f6685c655",
+            "8ec31673f27e",
+            "491e741fa60b",
+            "adf3d72fbe24"
+          ]
+        },
+        {
+          "text": "Three youths have been charged over the attack.",
+          "sources": [
+            "e5bd8991ac34",
+            "29edac53e7fa",
+            "977894c70113"
+          ]
+        },
+        {
+          "text": "Teenage suspects face murder charges, with the youngest suspect among those charged with murder.",
+          "sources": [
+            "ce6fad132f16",
+            "11c3323ba50f",
+            "da4f6685c655",
+            "8dcf045b897d",
+            "977894c70113"
+          ]
+        },
+        {
+          "text": "The killing prompted outrage or anger in China.",
+          "sources": [
+            "491e741fa60b",
+            "29edac53e7fa"
+          ]
+        },
+        {
+          "text": "The killing raised concerns about racial discrimination or hate crime against Chinese people in the US.",
+          "sources": [
+            "491e741fa60b",
+            "8ec31673f27e"
+          ]
+        },
+        {
+          "text": "Liang was 42 years old.",
+          "sources": [
+            "53efc6c104d9",
+            "8ec31673f27e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ce6fad132f16",
+              "quote": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "adf3d72fbe24",
+              "quote": "subway killing was a hate crime",
+              "field": "headline"
+            },
+            {
+              "article_id": "d9210f7f2e5f",
+              "quote": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the upgrade to second-degree murder charges for two teens.",
+              "sources": [
+                "ce6fad132f16"
+              ]
+            },
+            {
+              "text": "Reports a family lawyer saying there is no evidence the killing was a hate crime.",
+              "sources": [
+                "adf3d72fbe24"
+              ]
+            },
+            {
+              "text": "Compares Beijing's response with its response to a train attack in Tokyo.",
+              "sources": [
+                "d9210f7f2e5f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "e5bd8991ac34",
+              "quote": "Three teenagers have been charged over the fatal beating",
+              "field": "snippet"
+            },
+            {
+              "article_id": "11c3323ba50f",
+              "quote": "upgraded to murder",
+              "field": "headline"
+            },
+            {
+              "article_id": "491e741fa60b",
+              "quote": "sparks outrage in China as Asian stars pay tribute",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the charges and their upgrade to murder, noting Liang was on his way home from work.",
+              "sources": [
+                "e5bd8991ac34",
+                "11c3323ba50f"
+              ]
+            },
+            {
+              "text": "Emphasises outrage in China and tributes from Asian celebrities, including Michelle Yeoh calling Liang a devoted father.",
+              "sources": [
+                "491e741fa60b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "014cb860bd82",
+              "quote": "Public transit deaths double in a year under NYC's woke mayor Zohran Mamdani",
+              "field": "headline"
+            },
+            {
+              "article_id": "dc4eaed7d610",
+              "quote": "NYPD deploying 100 more officers on subways",
+              "field": "headline"
+            },
+            {
+              "article_id": "53efc6c104d9",
+              "quote": "Letitia James suffers brutal X fact check",
+              "field": "headline"
+            },
+            {
+              "article_id": "78b1bffebee1",
+              "quote": "speaking out about 'black on Asian violence'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Links the killing to subway safety, citing 10 subway homicides in 2026 versus four the previous year under Mayor Mamdani.",
+              "sources": [
+                "014cb860bd82"
+              ]
+            },
+            {
+              "text": "Reports the NYPD adding 100 more officers to the subways nearly two weeks after the attack.",
+              "sources": [
+                "dc4eaed7d610"
+              ]
+            },
+            {
+              "text": "Focuses on political reactions, contrasting Letitia James's tribute with the prosecution of Daniel Penny.",
+              "sources": [
+                "53efc6c104d9"
+              ]
+            },
+            {
+              "text": "Reports actor Jimmy Wong was dropped from a podcast after comments on 'black on Asian violence'.",
+              "sources": [
+                "78b1bffebee1"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the murder charges against the teenage suspects.",
+          "sources": [
+            "ce6fad132f16",
+            "11c3323ba50f",
+            "e5bd8991ac34"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the reaction in China or from Beijing.",
+          "sources": [
+            "491e741fa60b",
+            "d9210f7f2e5f"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the NYPD deploying more officers or the rise in subway homicides.",
+          "sources": [
+            "dc4eaed7d610",
+            "014cb860bd82"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the NYPD deploying more officers or the rise in subway homicides.",
+          "sources": [
+            "dc4eaed7d610",
+            "014cb860bd82"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "That the killing may have been a hate crime motivated by Liang being Chinese.",
+          "asserted_by": [
+            "8ec31673f27e",
+            "491e741fa60b"
+          ],
+          "disputed_by": [
+            "adf3d72fbe24"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ce6fad132f16",
+              "quote": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "dc4eaed7d610",
+              "quote": "NYPD deploying 100 more officers on subways",
+              "field": "headline"
+            },
+            {
+              "article_id": "d9210f7f2e5f",
+              "quote": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the upgraded murder charges and the family lawyer's view on the hate-crime question.",
+              "sources": [
+                "ce6fad132f16",
+                "11c3323ba50f",
+                "adf3d72fbe24"
+              ]
+            },
+            {
+              "text": "Covers New York policing, subway homicide figures and local political reactions.",
+              "sources": [
+                "dc4eaed7d610",
+                "014cb860bd82",
+                "53efc6c104d9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "80770d40b261",
+              "quote": "Mother of murdered New York chef Jacky Liang Jiecai has not been told about his death",
+              "field": "headline"
+            },
+            {
+              "article_id": "29edac53e7fa",
+              "quote": "sparks anger in New York and Beijing",
+              "field": "headline"
+            },
+            {
+              "article_id": "8ec31673f27e",
+              "quote": "Was it because he was Chinese?",
+              "field": "headline"
+            },
+            {
+              "article_id": "977894c70113",
+              "quote": "only the 17 year old can be tried in adult court",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that Liang's 75-year-old mother in China has not been told of his death.",
+              "sources": [
+                "80770d40b261",
+                "3564a3f7248e"
+              ]
+            },
+            {
+              "text": "Emphasises anger in Beijing, including a demand for punishment, and concerns for the Chinese community in the US.",
+              "sources": [
+                "29edac53e7fa",
+                "8ec31673f27e",
+                "da4f6685c655"
+              ]
+            },
+            {
+              "text": "Details the suspects' ages and that only the 17-year-old can be tried in adult court under state law.",
+              "sources": [
+                "977894c70113"
+              ]
+            },
+            {
+              "text": "Profiles people connected to the case, including a suspect's mother and a student criticised for her comments.",
+              "sources": [
+                "9646f8f43c02",
+                "973967cc53fe"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Jacky Liang (also written Liang Jie Cai or Liang Jiecai), a 42-year-old chef and Chinese immigrant, was fatally beaten on a New York subway platform. Three teenagers have been charged, and charges against the youngest suspects were upgraded to murder. The killing sparked protests in New York and outrage in China.",
+        "sources": [
+          "e5bd8991ac34",
+          "11c3323ba50f",
+          "ce6fad132f16",
+          "da4f6685c655",
+          "29edac53e7fa",
+          "8ec31673f27e",
+          "491e741fa60b",
+          "53efc6c104d9"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree Liang, a Chinese immigrant chef, was beaten to death on the subway and teens face murder charges. Right-leaning outlets focus on subway safety and local politics, East-bloc outlets on his family and China's reaction. Whether it was a hate crime stays contested: some raise the concern, a family lawyer says there is no evidence.",
+        "sources": [
+          "ce6fad132f16",
+          "11c3323ba50f",
+          "da4f6685c655",
+          "014cb860bd82",
+          "dc4eaed7d610",
+          "80770d40b261",
+          "29edac53e7fa",
+          "8ec31673f27e",
+          "adf3d72fbe24"
+        ]
+      },
+      "validation": {
+        "kept": 45,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "776fca63e3fe",
+      "title": "Eisenkot works to form Israeli government ahead of Knesset confidence vote",
+      "rank": 4,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "10902cd66e25",
+          "outlet_id": "thehindu",
+          "headline": "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister",
+          "snippet": "Gadi Eisenkot, Israel’s 66-year-old former IDF chief and leader of the centrist Yashar party, is poised to unseat Prime Minister Benjamin Netanyahu; know more about the incoming Israel PM",
+          "url": "https://www.thehindu.com/news/international/gadi-eisenkot-what-to-know-about-israel-incoming-prime-minister-knesset-benjamin-netanyahu/article71785868.ece",
+          "published_at": "2026-12-07T11:08:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ublrj8/article71784865.ece/alternates/LANDSCAPE_1200/2026-12-06T191728Z_1340275215_RC2ZBOATD7AV_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "859b72ee14a6",
+          "outlet_id": "nyt",
+          "headline": "5 Things to Know About Gadi Eisenkot",
+          "snippet": "The center-right former military chief of staff differs sharply from Prime Minister Benjamin Netanyahu, whom he is striving to replace.",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+          "published_at": "2026-12-07T11:28:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "10310cb11774",
+          "outlet_id": "nyt",
+          "headline": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
+          "snippet": "As Gadi Eisenkot faces a crucial vote in Parliament, a last-minute betrayal by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+          "published_at": "2026-12-07T14:52:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/05/multimedia/00israel-blog-1990-vwpg/00israel-blog-1990-vwpg-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "8f6c0e4f0052",
+          "outlet_id": "nyt",
+          "headline": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+          "snippet": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "published_at": "2026-12-07T16:01:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "333f1697f0db",
+          "outlet_id": "guardian",
+          "headline": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+          "snippet": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he…",
+          "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+          "published_at": "2026-12-07T16:17:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/006559f62a8bbc7c550df4f87c9eba3788c9883f/0_54_5433_4346/master/5433.jpg?width=460&quality=85&auto=format&fit=max&s=8573b5609b118d5828b34a6adfed6fd4"
+        },
+        {
+          "id": "5b6cbc9fb584",
+          "outlet_id": "nyt",
+          "headline": "When Will Israel’s New Government Take Office? It’s Complicated.",
+          "snippet": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+          "published_at": "2026-12-07T16:31:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "239ed160f475",
+          "outlet_id": "guardian",
+          "headline": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
+          "snippet": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+          "published_at": "2026-12-07T17:50:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3fe596f228dd31c620c353de960e5ee320d60061/1797_368_3116_2494/master/3116.jpg?width=460&quality=85&auto=format&fit=max&s=ecce6261aee3168a31c8dcba12b03e63"
+        },
+        {
+          "id": "9d5a77673151",
+          "outlet_id": "bbc",
+          "headline": "Israel is on the verge of a new government. What next?",
+          "snippet": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o",
+          "published_at": "2026-12-07T19:41:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f751/live/f4e601e0-f261-11f1-96a0-edd3735fea89.jpg"
+        },
+        {
+          "id": "eaa235cc6e77",
+          "outlet_id": "nyt",
+          "headline": "A New Israeli Government?",
+          "snippet": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
+          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+          "published_at": "2026-12-08T05:43:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-theworld-israel-eisenkot-ztmh-promo/08int-theworld-israel-eisenkot-ztmh-promo-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "a0a25c69faac",
+          "outlet_id": "timesofisrael",
+          "headline": "Beset by internal dissent, Eisenkot’s own party may yet sink his hoped-for government",
+          "snippet": "The Chili Tropper-led faction recruited by the Yashar leader to court religious, right-wing voters could imperil his coalition; it has already inadvertently strengthened the Haredi side in…",
+          "url": "https://www.timesofisrael.com/beset-by-internal-dissent-eisenkots-own-party-may-yet-sink-his-hoped-for-government/",
+          "published_at": "2026-12-08T12:14:55Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3fef760fc8c6",
+          "outlet_id": "timesofisrael",
+          "headline": "Top UTJ rabbi tells party to advance talks with Eisenkot, paving way into coalition",
+          "snippet": "After spiritual leader's green light, parties work to resolve outstanding details on draft exemptions, Haredi education, and ministerial posts for ultra-Orthodox party",
+          "url": "https://www.timesofisrael.com/top-utj-rabbi-tells-party-to-advance-talks-with-eisenkot-paving-way-into-coalition/",
+          "published_at": "2026-12-08T12:23:58Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "97f245c513ec",
+          "outlet_id": "timesofisrael",
+          "headline": "Live! Daily Briefing Dec. 8 – Non-Zionists hold the key to the Eisenkot government",
+          "snippet": "Editor David Horovitz on the dramatic lead-up to the expected Knesset vote of confidence, including last-minute deals with the ultra-Orthodox and potential protests from 'change bloc' MKs",
+          "url": "https://www.timesofisrael.com/live-daily-briefing-dec-8-non-zionists-hold-the-key-to-the-eisenkot-government/",
+          "published_at": "2026-12-08T13:08:07Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fae0fdec4d17",
+          "outlet_id": "thenational",
+          "headline": "Can Eisenkot oust Netanyahu? Three hurdles before Knesset test",
+          "snippet": "Former general Gadi Eisenkot cleared another hurdle on his steady march towards forming Israel's next government on Tuesday, after an influential ultra-Orthodox rabbi gave his followers the green…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/08/can-eisenkot-oust-netanyahu-three-hurdles-before-knesset-test/",
+          "published_at": "2026-12-08T13:30:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/ZOY7PRSOELRRGCWK63QU5PNZ7E.jpg?auth=4cdd640ae2c8d0a4152b26f044e62f071014eb9dd6204cfbec3ee88479ffc833&smart=true&width=5472&height=3648"
+        },
+        {
+          "id": "00d27003e8f4",
+          "outlet_id": "nyt",
+          "headline": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+          "snippet": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+          "published_at": "2026-12-08T14:12:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "10b64196cd01",
+          "outlet_id": "aljazeera",
+          "headline": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov’t",
+          "snippet": "Jerusalem Daily: Far-right outrage as ultra-orthodox move to join gov't",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jerusalem-daily-far-right-outrage-as-ultra-orthodox-move-to-join-govt",
+          "published_at": "2026-12-08T14:34:18Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "58ed2a918905",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "snippet": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "published_at": "2026-12-08T15:44:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "ba1390771ff0",
+          "outlet_id": "nyt",
+          "headline": "Why Israel’s Emerging Government Appears Fragile",
+          "snippet": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader…",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+          "published_at": "2026-12-08T16:04:26Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b7df474dd309",
+          "outlet_id": "france24",
+          "headline": "Gaza war: Could a new Israeli government improve Palestinians' lives?",
+          "snippet": "Gadi Eisenkot is seeking to oust Benjamin Netanyahu following a closely fought election. The two men have sharply contrasting political styles, although Eisenkot shares much of the current prime…",
+          "url": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives",
+          "published_at": "2026-12-08T16:35:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/dbe60a4a-f31b-11f1-a7e4-bb901a9e300d/w:1024/p:16x9/EN-20261208-151643-151805-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Eisenkot is seeking to replace or oust Prime Minister Benjamin Netanyahu.",
+          "sources": [
+            "10902cd66e25",
+            "859b72ee14a6",
+            "8f6c0e4f0052",
+            "333f1697f0db",
+            "239ed160f475",
+            "eaa235cc6e77",
+            "fae0fdec4d17",
+            "58ed2a918905",
+            "ba1390771ff0",
+            "b7df474dd309"
+          ]
+        },
+        {
+          "text": "Eisenkot has announced he is ready to form Israel's next government.",
+          "sources": [
+            "239ed160f475",
+            "9d5a77673151",
+            "ba1390771ff0",
+            "eaa235cc6e77"
+          ]
+        },
+        {
+          "text": "His government must pass a vote in the Knesset, expected within the next week.",
+          "sources": [
+            "10310cb11774",
+            "8f6c0e4f0052",
+            "333f1697f0db",
+            "5b6cbc9fb584",
+            "239ed160f475",
+            "97f245c513ec",
+            "fae0fdec4d17",
+            "58ed2a918905"
+          ]
+        },
+        {
+          "text": "Eisenkot is a former military chief of staff or general.",
+          "sources": [
+            "10902cd66e25",
+            "859b72ee14a6",
+            "fae0fdec4d17"
+          ]
+        },
+        {
+          "text": "Ultra-Orthodox parties are key to forming his coalition.",
+          "sources": [
+            "eaa235cc6e77",
+            "00d27003e8f4",
+            "58ed2a918905",
+            "3fef760fc8c6",
+            "97f245c513ec",
+            "fae0fdec4d17",
+            "10b64196cd01"
+          ]
+        },
+        {
+          "text": "Exemptions from military service for ultra-Orthodox religious students are a central issue in the coalition talks.",
+          "sources": [
+            "00d27003e8f4",
+            "58ed2a918905",
+            "3fef760fc8c6"
+          ]
+        },
+        {
+          "text": "The emerging coalition faces internal dissent or remaining hurdles.",
+          "sources": [
+            "8f6c0e4f0052",
+            "9d5a77673151",
+            "ba1390771ff0",
+            "a0a25c69faac",
+            "97f245c513ec"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8f6c0e4f0052",
+              "quote": "Faces Battle in Vote to Unseat Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "333f1697f0db",
+              "quote": "It’s a historic gamble",
+              "field": "headline"
+            },
+            {
+              "article_id": "ba1390771ff0",
+              "quote": "Why Israel’s Emerging Government Appears Fragile",
+              "field": "headline"
+            },
+            {
+              "article_id": "eaa235cc6e77",
+              "quote": "ultra-Orthodox and Arab parties make the math tricky",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the uncertainty of the confidence vote and the fragility of the coalition.",
+              "sources": [
+                "8f6c0e4f0052",
+                "333f1697f0db",
+                "5b6cbc9fb584",
+                "ba1390771ff0",
+                "10310cb11774"
+              ]
+            },
+            {
+              "text": "Emphasises the ultra-Orthodox conscription issue, reporting a deal with a key ultra-Orthodox party.",
+              "sources": [
+                "00d27003e8f4",
+                "58ed2a918905"
+              ]
+            },
+            {
+              "text": "Cites a 1990 betrayal by ultra-Orthodox lawmakers as a historical warning.",
+              "sources": [
+                "10310cb11774"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "9d5a77673151",
+              "quote": "Israel is on the verge of a new government. What next?",
+              "field": "headline"
+            },
+            {
+              "article_id": "b7df474dd309",
+              "quote": "Could a new Israeli government improve Palestinians' lives?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that hurdles remain before the government is formed.",
+              "sources": [
+                "9d5a77673151"
+              ]
+            },
+            {
+              "text": "Frames the story around the Gaza war and the possible impact on Palestinians.",
+              "sources": [
+                "b7df474dd309"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the ultra-Orthodox parties or the military conscription issue.",
+          "sources": [
+            "eaa235cc6e77",
+            "00d27003e8f4",
+            "58ed2a918905"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the Gaza war or the implications for Palestinians.",
+          "sources": [
+            "b7df474dd309"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Times of Israel editor David Horovitz says non-Zionists hold the key to the Eisenkot government.",
+          "sources": [
+            "97f245c513ec"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8f6c0e4f0052",
+              "quote": "Faces Battle in Vote to Unseat Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "9d5a77673151",
+              "quote": "Israel is on the verge of a new government",
+              "field": "headline"
+            },
+            {
+              "article_id": "58ed2a918905",
+              "quote": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the timing and uncertainty of the Knesset vote and the coalition's fragility.",
+              "sources": [
+                "8f6c0e4f0052",
+                "333f1697f0db",
+                "5b6cbc9fb584",
+                "239ed160f475",
+                "ba1390771ff0",
+                "9d5a77673151"
+              ]
+            },
+            {
+              "text": "Reports a coalition deal with a key ultra-Orthodox party.",
+              "sources": [
+                "58ed2a918905"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "a0a25c69faac",
+              "quote": "Eisenkot’s own party may yet sink his hoped-for government",
+              "field": "headline"
+            },
+            {
+              "article_id": "97f245c513ec",
+              "quote": "Non-Zionists hold the key to the Eisenkot government",
+              "field": "headline"
+            },
+            {
+              "article_id": "10b64196cd01",
+              "quote": "Far-right outrage as ultra-orthodox move",
+              "field": "headline"
+            },
+            {
+              "article_id": "10902cd66e25",
+              "quote": "set to be Israel’s next Prime Minister",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights a UTJ rabbi's green light for talks with Eisenkot.",
+              "sources": [
+                "3fef760fc8c6",
+                "fae0fdec4d17"
+              ]
+            },
+            {
+              "text": "Points to dissent within Eisenkot's own party, including a faction led by Chili Tropper.",
+              "sources": [
+                "a0a25c69faac"
+              ]
+            },
+            {
+              "text": "Reports far-right outrage at the ultra-Orthodox move to join the government.",
+              "sources": [
+                "10b64196cd01"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Gadi Eisenkot, a former Israeli military chief, says he is ready to form a government to oust Prime Minister Benjamin Netanyahu. His coalition faces a Knesset confidence vote within a week, and his efforts to bring in ultra-Orthodox parties, including over military draft exemptions, are central to whether it survives.",
+        "sources": [
+          "10902cd66e25",
+          "859b72ee14a6",
+          "8f6c0e4f0052",
+          "333f1697f0db",
+          "239ed160f475",
+          "9d5a77673151",
+          "eaa235cc6e77",
+          "00d27003e8f4",
+          "58ed2a918905",
+          "3fef760fc8c6",
+          "fae0fdec4d17"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Eisenkot is trying to oust Netanyahu and faces a Knesset vote within a week, with ultra-Orthodox parties pivotal. Left outlets stress fragility and conscription, centre outlets the remaining hurdles and Gaza, and East-bloc outlets dissent in his own party and far-right outrage. No direct contradictions appear.",
+        "sources": [
+          "8f6c0e4f0052",
+          "ba1390771ff0",
+          "00d27003e8f4",
+          "9d5a77673151",
+          "b7df474dd309",
+          "a0a25c69faac",
+          "10b64196cd01",
+          "fae0fdec4d17"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "0a4c007acae1",
+      "title": "Trump and Pentagon threaten troop withdrawals and Ukraine aid halt if US government…",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "270cfa70f293",
+          "outlet_id": "axios",
+          "headline": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+          "snippet": "President Trump on Monday claimed a government shutdown would force the U.S. to withdraw troops overseas, cut off foreign aid and halt assistance to immigrants. The big picture: With a government…",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+          "published_at": "2026-12-07T20:24:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/a6ZnhSiM_PAdJkyi4mh39MfXoCE=/0x356:6732x4143/1366x768/2026/12/07/1796672692947.jpeg"
+        },
+        {
+          "id": "d88bf7aa6040",
+          "outlet_id": "japantimes",
+          "headline": "Trump threatens troops and Ukraine aid cuts if government shuts down",
+          "snippet": "Is his latest attempt at brinkmanship with Democrats, Trump said a failure to pass funding for federal agencies could impact Japan and other allies.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/",
+          "published_at": "2026-12-08T08:40:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/thumbs/400x400/577991.jpg"
+        },
+        {
+          "id": "9390a7640bde",
+          "outlet_id": "nbc",
+          "headline": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+          "snippet": "President Donald Trump threatened to end aid to Ukraine and withdraw American troops from countries around the world, including NATO nations, if Congress goes ahead with a government shutdown.",
+          "url": "https://www.nbcnews.com/world/ukraine/trump-threatens-pull-ukraine-aid-government-shutdown-rcna613445",
+          "published_at": "2026-12-08T11:31:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261208-ukraine-mb-0859-15645a.jpg"
+        },
+        {
+          "id": "52c8a8a14a38",
+          "outlet_id": "bbc",
+          "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "snippet": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+          "published_at": "2026-12-08T12:18:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
+        },
+        {
+          "id": "afb59f5699e7",
+          "outlet_id": "aljazeera",
+          "headline": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+          "snippet": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine",
+          "published_at": "2026-12-08T13:43:34Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "951b03c25ee7",
+          "outlet_id": "france24",
+          "headline": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+          "snippet": "Ukrainian President Volodymyr Zelensky on Tuesday pushed back against US President Donald Trump’s threat to cut aid to Kyiv if the US Congress fails to prevent a government shutdown by Friday…",
+          "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+          "published_at": "2026-12-08T16:29:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/4963b33a-f31a-11f1-8088-bb901a9e300d/w:1024/p:16x9/EN-20261208-150656-151115-CS.jpg"
+        },
+        {
+          "id": "a1144a6c3a60",
+          "outlet_id": "examiner",
+          "headline": "Hegseth memo prepares to end Ukraine aid and pull troops from Europe if government shuts down",
+          "snippet": "War Secretary Pete Hegseth could withdraw U.S. troops stationed throughout Europe and pull aid from Ukraine if the government shuts down ahead of a Friday funding deadline. In a memo to staff…",
+          "url": "https://www.washingtonexaminer.com/news/world/4826470/hegseth-memo-insufficient-military-funding-end-ukraine-aid-pull-troop-europe-shutdown/",
+          "published_at": "2026-12-08T16:38:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/10/AP26279700094442.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump threatened to withdraw US troops abroad and cut aid if a government shutdown goes ahead.",
+          "sources": [
+            "270cfa70f293",
+            "d88bf7aa6040",
+            "9390a7640bde",
+            "afb59f5699e7",
+            "951b03c25ee7"
+          ]
+        },
+        {
+          "text": "Aid to Ukraine is among the assistance that could be halted in a shutdown.",
+          "sources": [
+            "d88bf7aa6040",
+            "9390a7640bde",
+            "52c8a8a14a38",
+            "afb59f5699e7",
+            "951b03c25ee7",
+            "a1144a6c3a60"
+          ]
+        },
+        {
+          "text": "The funding deadline falls on Friday, 11 December.",
+          "sources": [
+            "52c8a8a14a38",
+            "951b03c25ee7",
+            "a1144a6c3a60"
+          ]
+        },
+        {
+          "text": "Zelensky responded to the threat to Ukraine aid.",
+          "sources": [
+            "afb59f5699e7",
+            "951b03c25ee7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "9390a7640bde",
+              "quote": "Trump threatens to pull troops, Ukraine aid if Congress doesn’t avoid government shutdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "9390a7640bde",
+              "quote": "including NATO nations",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's threat and notes withdrawals could include troops in NATO countries.",
+              "sources": [
+                "9390a7640bde"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "270cfa70f293",
+              "quote": "Pentagon guidance says otherwise.",
+              "field": "headline"
+            },
+            {
+              "article_id": "52c8a8a14a38",
+              "quote": "Pentagon prepares to pull troops from Europe and halt Ukraine aid",
+              "field": "headline"
+            },
+            {
+              "article_id": "951b03c25ee7",
+              "quote": "Zelensky urges pressure on Russia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Axios contrasts Trump's claim with Pentagon guidance, while the BBC reports the Pentagon preparing withdrawals.",
+              "sources": [
+                "270cfa70f293",
+                "52c8a8a14a38"
+              ]
+            },
+            {
+              "text": "Describes the move as intended to pressure Democrats and Republicans to agree a budget.",
+              "sources": [
+                "52c8a8a14a38"
+              ]
+            },
+            {
+              "text": "Foregrounds Zelensky's pushback and his call for pressure on Russia.",
+              "sources": [
+                "951b03c25ee7"
+              ]
+            },
+            {
+              "text": "Mentions cuts to foreign aid and assistance to immigrants.",
+              "sources": [
+                "270cfa70f293"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "a1144a6c3a60",
+              "quote": "Hegseth memo prepares to end Ukraine aid and pull troops from Europe",
+              "field": "headline"
+            },
+            {
+              "article_id": "a1144a6c3a60",
+              "quote": "War Secretary Pete Hegseth",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the preparations to a memo to staff from War Secretary Pete Hegseth.",
+              "sources": [
+                "a1144a6c3a60"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention Pentagon or Hegseth preparations to carry out withdrawals.",
+          "sources": [
+            "52c8a8a14a38",
+            "a1144a6c3a60"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention Zelensky's response.",
+          "sources": [
+            "951b03c25ee7"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention Zelensky's response.",
+          "sources": [
+            "951b03c25ee7"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention Trump personally making the threat.",
+          "sources": [
+            "270cfa70f293",
+            "9390a7640bde",
+            "951b03c25ee7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention the Friday funding deadline.",
+          "sources": [
+            "52c8a8a14a38",
+            "951b03c25ee7",
+            "a1144a6c3a60"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The Pentagon is preparing to pull troops and halt Ukraine aid in a shutdown, versus Pentagon guidance saying a shutdown would not force troops home.",
+          "asserted_by": [
+            "52c8a8a14a38",
+            "a1144a6c3a60"
+          ],
+          "disputed_by": [
+            "270cfa70f293"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "270cfa70f293",
+              "quote": "Pentagon guidance says otherwise.",
+              "field": "headline"
+            },
+            {
+              "article_id": "52c8a8a14a38",
+              "quote": "Pentagon prepares to pull troops from Europe",
+              "field": "headline"
+            },
+            {
+              "article_id": "a1144a6c3a60",
+              "quote": "Hegseth memo prepares to end Ukraine aid",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on whether the Pentagon is preparing to act, with differing accounts.",
+              "sources": [
+                "270cfa70f293",
+                "52c8a8a14a38",
+                "a1144a6c3a60"
+              ]
+            },
+            {
+              "text": "Notes troops in Europe and NATO nations could be affected.",
+              "sources": [
+                "9390a7640bde",
+                "52c8a8a14a38",
+                "a1144a6c3a60"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "d88bf7aa6040",
+              "quote": "his latest attempt at brinkmanship with Democrats",
+              "field": "snippet"
+            },
+            {
+              "article_id": "afb59f5699e7",
+              "quote": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the threat as brinkmanship with Democrats that could affect Japan and other allies.",
+              "sources": [
+                "d88bf7aa6040"
+              ]
+            },
+            {
+              "text": "Leads with Zelenskyy's hope that aid will not be suspended and frames the trigger as Democrats blocking the budget.",
+              "sources": [
+                "afb59f5699e7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "President Trump threatened that a US government shutdown would lead to troop withdrawals overseas and a halt to aid for Ukraine. Some reports describe the Pentagon or War Secretary Pete Hegseth preparing to act on this ahead of a Friday funding deadline. Ukraine's President Zelensky responded, saying he hopes the US will not suspend aid.",
+        "sources": [
+          "270cfa70f293",
+          "d88bf7aa6040",
+          "9390a7640bde",
+          "52c8a8a14a38",
+          "afb59f5699e7",
+          "951b03c25ee7",
+          "a1144a6c3a60"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Trump threatening troop withdrawals and Ukraine aid cuts if the government shuts down. Western centre and right outlets focus on Pentagon or Hegseth preparations, while Eastern outlets stress Democrats and allies such as Japan. Whether the Pentagon is actually preparing withdrawals is contested between Axios and the BBC and Washington Examiner.",
+        "sources": [
+          "270cfa70f293",
+          "d88bf7aa6040",
+          "9390a7640bde",
+          "52c8a8a14a38",
+          "afb59f5699e7",
+          "a1144a6c3a60"
+        ]
+      },
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ba7012ec326d",
+      "title": "Belgian murderer escapes prison by swapping clothes with teenage daughter",
+      "rank": 6,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 7,
+          "east": 0
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": "west"
+      },
+      "articles": [
+        {
+          "id": "3b31f95e909f",
+          "outlet_id": "mirror",
+          "headline": "Killer mum makes daring escape from prison after swapping clothes with teen daughter",
+          "snippet": "Former psychiatrist Jessica Lancini remains at large after swapping places with her 15-year-old daughter during a family visit at a prison in Belgium",
+          "url": "https://www.mirror.co.uk/news/world-news/jessica-lancini-prison-escape-belgium-37953252",
+          "published_at": "2026-12-07T15:54:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article37953556.ece/ALTERNATES/s615/844497559_1125113757113902_7723705984579124456_njpeg.jpg"
+        },
+        {
+          "id": "2d1135baea71",
+          "outlet_id": "bbc",
+          "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+          "snippet": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+          "published_at": "2026-12-07T17:08:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png"
+        },
+        {
+          "id": "47a98082aeff",
+          "outlet_id": "sky",
+          "headline": "Murderer escapes after swapping clothes with daughter",
+          "snippet": "A convicted murderer has been placed on Europe's most-wanted list after she escaped from a prison in Belgium by swapping clothes with her teenage daughter.",
+          "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+          "published_at": "2026-12-08T00:42:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-belgium-jessica-lancini_7427487.jpg?20261208022319"
+        },
+        {
+          "id": "890af2e4cd83",
+          "outlet_id": "fox",
+          "headline": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
+          "snippet": "Convicted murderer Jessica Lancini escaped Haren prison in Belgium by swapping clothes with her 15-year-old daughter during a family visit, police said.",
+          "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
+          "published_at": "2026-12-08T02:53:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/jessica-lancini-brussels-prison-escape.png?ve=1&tl=1"
+        },
+        {
+          "id": "1ea120b560b4",
+          "outlet_id": "huffpost",
+          "headline": "Woman Convicted Of Killing Her Husband Escapes Prison By Switching Places With Daughter",
+          "snippet": "Jessica Lancini was just months into a 30-year prison sentence for murdering her husband.",
+          "url": "https://www.huffpost.com/entry/belgium-prison-escape_n_6b17c9fde4b0e476b2342448",
+          "published_at": "2026-12-08T09:24:03Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b19c00ca0d58",
+          "outlet_id": "mirror",
+          "headline": "Police share mugshot of killer mum who escaped prison by swapping places with her teen daughter",
+          "snippet": "Jessica Lancini's partner and two daughters visited her in jail but the mum escaped by swapping places with her 15-year-old - police have now put the murderer on Europe's most wanted list",
+          "url": "https://www.mirror.co.uk/news/world-news/jessica-lancini-prison-escape-belgium-37955398",
+          "published_at": "2026-12-08T11:02:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37955674.ece/ALTERNATES/s615/0_GettyImages-2243867268_Msain.jpg"
+        },
+        {
+          "id": "5598cfe736a7",
+          "outlet_id": "thesun",
+          "headline": "Unearthed posts reveal why daughter, 15, helped killer mum, 44, who murdered her dad escape prison by swapping clothes",
+          "snippet": "POSTS uncovered in a secret Facebook group show a killer's daughter protesting her mum's innocence over her dad's murder - before helping her escape prison. Police are still searching for Jessica…",
+          "url": "https://www.thesun.co.uk/news/41302756/daughter-helps-killer-mum-escape-prison/",
+          "published_at": "2026-12-08T14:50:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-pety3k51c-1796724615798.jpg?quality%3D90%26"
+        },
+        {
+          "id": "9e486e291e08",
+          "outlet_id": "nyt",
+          "headline": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+          "snippet": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+          "published_at": "2026-12-08T16:55:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/07/multimedia/07xp-mom-escape2-pfhw/07xp-mom-escape2-pfhw-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A woman convicted of murder escaped a prison in Belgium by swapping clothes or places with her daughter.",
+          "sources": [
+            "3b31f95e909f",
+            "2d1135baea71",
+            "47a98082aeff",
+            "890af2e4cd83",
+            "1ea120b560b4",
+            "b19c00ca0d58",
+            "5598cfe736a7",
+            "9e486e291e08"
+          ]
+        },
+        {
+          "text": "The escaped prisoner is named as Jessica Lancini.",
+          "sources": [
+            "3b31f95e909f",
+            "2d1135baea71",
+            "890af2e4cd83",
+            "1ea120b560b4",
+            "b19c00ca0d58",
+            "5598cfe736a7",
+            "9e486e291e08"
+          ]
+        },
+        {
+          "text": "She was convicted of murdering her husband or ex-husband, the daughter's father.",
+          "sources": [
+            "2d1135baea71",
+            "890af2e4cd83",
+            "1ea120b560b4",
+            "5598cfe736a7",
+            "9e486e291e08"
+          ]
+        },
+        {
+          "text": "The daughter is 15 years old.",
+          "sources": [
+            "3b31f95e909f",
+            "890af2e4cd83",
+            "b19c00ca0d58",
+            "5598cfe736a7"
+          ]
+        },
+        {
+          "text": "The escape happened during a family or private visit.",
+          "sources": [
+            "3b31f95e909f",
+            "890af2e4cd83",
+            "b19c00ca0d58",
+            "9e486e291e08"
+          ]
+        },
+        {
+          "text": "She was serving a 30-year prison sentence.",
+          "sources": [
+            "2d1135baea71",
+            "1ea120b560b4"
+          ]
+        },
+        {
+          "text": "She has been placed on Europe's most-wanted list.",
+          "sources": [
+            "47a98082aeff",
+            "b19c00ca0d58"
+          ]
+        },
+        {
+          "text": "She remains at large and police are still searching for her.",
+          "sources": [
+            "3b31f95e909f",
+            "5598cfe736a7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "3b31f95e909f",
+              "quote": "Killer mum makes daring escape",
+              "field": "headline"
+            },
+            {
+              "article_id": "1ea120b560b4",
+              "quote": "just months into a 30-year prison sentence",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b19c00ca0d58",
+              "quote": "Police share mugshot of killer mum",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Lancini as a \"killer mum\" and a former psychiatrist.",
+              "sources": [
+                "3b31f95e909f",
+                "b19c00ca0d58"
+              ]
+            },
+            {
+              "text": "Notes she was only months into her sentence and that her partner and two daughters visited her.",
+              "sources": [
+                "1ea120b560b4",
+                "b19c00ca0d58"
+              ]
+            },
+            {
+              "text": "Reports that the daughter stayed in the facility after the escape.",
+              "sources": [
+                "9e486e291e08"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2d1135baea71",
+              "quote": "Belgian murderer swaps clothes with daughter to escape prison",
+              "field": "headline"
+            },
+            {
+              "article_id": "47a98082aeff",
+              "quote": "placed on Europe's most-wanted list",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the 30-year sentence near Brussels for the 2019 murder of her ex-husband.",
+              "sources": [
+                "2d1135baea71"
+              ]
+            },
+            {
+              "text": "Foregrounds her placement on Europe's most-wanted list.",
+              "sources": [
+                "47a98082aeff"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "890af2e4cd83",
+              "quote": "reportedly walks out of prison in teen daughter’s clothes",
+              "field": "headline"
+            },
+            {
+              "article_id": "5598cfe736a7",
+              "quote": "Unearthed posts reveal why daughter, 15, helped killer mum",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports posts in a Facebook group in which the daughter protested her mother's innocence before helping her escape.",
+              "sources": [
+                "5598cfe736a7"
+              ]
+            },
+            {
+              "text": "Names Haren prison and attributes the account of the escape to police.",
+              "sources": [
+                "890af2e4cd83"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the 30-year sentence she was serving.",
+          "sources": [
+            "2d1135baea71",
+            "1ea120b560b4"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the escape took place during a family visit.",
+          "sources": [
+            "3b31f95e909f",
+            "890af2e4cd83",
+            "b19c00ca0d58",
+            "9e486e291e08"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the daughter's posts protesting her mother's innocence.",
+          "sources": [
+            "5598cfe736a7"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "2d1135baea71",
+              "quote": "Belgian murderer swaps clothes with daughter to escape prison",
+              "field": "headline"
+            },
+            {
+              "article_id": "3b31f95e909f",
+              "quote": "Killer mum makes daring escape",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the method of escape: swapping clothes or places with her teenage daughter.",
+              "sources": [
+                "3b31f95e909f",
+                "2d1135baea71",
+                "47a98082aeff",
+                "890af2e4cd83",
+                "1ea120b560b4",
+                "b19c00ca0d58",
+                "5598cfe736a7",
+                "9e486e291e08"
+              ]
+            },
+            {
+              "text": "Reports the ongoing search and her listing among Europe's most wanted.",
+              "sources": [
+                "3b31f95e909f",
+                "47a98082aeff",
+                "b19c00ca0d58",
+                "5598cfe736a7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Jessica Lancini, convicted of murdering her husband or ex-husband, escaped a prison in Belgium by swapping clothes or places with her 15-year-old daughter during a visit. She was serving a 30-year sentence and has been placed on Europe's most-wanted list.",
+        "sources": [
+          "3b31f95e909f",
+          "2d1135baea71",
+          "47a98082aeff",
+          "890af2e4cd83",
+          "1ea120b560b4",
+          "b19c00ca0d58",
+          "5598cfe736a7",
+          "9e486e291e08"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "f0581675375a",
+      "title": "Supreme Court hears Arizona proof-of-citizenship voter registration case",
+      "rank": 7,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 0
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": "west"
+      },
+      "articles": [
+        {
+          "id": "e7578cc28d51",
+          "outlet_id": "nbc",
+          "headline": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+          "snippet": "This year’s elections may be over, but legal fights over voting rules continue at the Supreme Court on Tuesday as the justices tackle two restrictions imposed by Republicans in Arizona.",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229",
+          "published_at": "2026-12-08T10:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261119-arizona-ballots-ch-1035-722848.jpg"
+        },
+        {
+          "id": "ac016953afbc",
+          "outlet_id": "npr",
+          "headline": "A Supreme Court case tests the limits of a state's power over voter registration",
+          "snippet": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+          "published_at": "2026-12-08T10:00:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5b8aa438a708",
+          "outlet_id": "nypost",
+          "headline": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
+          "snippet": "The Supreme Court will hear arguments in a high-stakes election law showdown that could reshape states' authority to verify voters' citizenship and remove suspected noncitizens from voter rolls.",
+          "url": "https://nypost.com/2026/12/08/us-news/supreme-court-showdown-could-upend-states-ability-to-prevent-noncitizen-voting-expert-warns/",
+          "published_at": "2026-12-08T14:31:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-supreme-court-day-justices-150845557_2b1b31.jpg?w%3D1024"
+        },
+        {
+          "id": "5a395ebf4b99",
+          "outlet_id": "guardian",
+          "headline": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
+          "snippet": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal…",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+          "published_at": "2026-12-08T17:26:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=7158b0570f29a4f056c5e61255dd9dd5"
+        },
+        {
+          "id": "e89da201b518",
+          "outlet_id": "dailymail",
+          "headline": "Supreme Court considers throwing out Republican-led proof-of-citizenship voter laws… in major election case that could impact 2028",
+          "snippet": "The high court will weigh whether Arizona's election rules run afoul of federal law - a case with potentially major ramifications for the 2028 elections.",
+          "url": "https://www.dailymail.com/news/us-politics/article-16354065/Supreme-Court-Arizona-voter-registration-case-2028-elections.html",
+          "published_at": "2026-12-08T17:48:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/08/14/112330019-0-image-a-5_1796741873809.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Supreme Court is weighing rules requiring voters to prove citizenship when registering to vote.",
+          "sources": [
+            "e7578cc28d51",
+            "ac016953afbc",
+            "5b8aa438a708",
+            "5a395ebf4b99",
+            "e89da201b518"
+          ]
+        },
+        {
+          "text": "The case originates in Arizona.",
+          "sources": [
+            "e7578cc28d51",
+            "ac016953afbc",
+            "e89da201b518"
+          ]
+        },
+        {
+          "text": "The case also concerns states' ability to remove people from voter rolls.",
+          "sources": [
+            "ac016953afbc",
+            "5b8aa438a708",
+            "5a395ebf4b99"
+          ]
+        },
+        {
+          "text": "The Arizona rules are described as imposed or led by Republicans.",
+          "sources": [
+            "e7578cc28d51",
+            "e89da201b518"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "e7578cc28d51",
+              "quote": "two restrictions imposed by Republicans in Arizona",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5a395ebf4b99",
+              "quote": "Trump-backed push for voters to prove citizenship",
+              "field": "headline"
+            },
+            {
+              "article_id": "5a395ebf4b99",
+              "quote": "kick people it suspects of being non-citizens off the voter rolls",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the Arizona rules as restrictions imposed by Republicans and as a Trump-backed push.",
+              "sources": [
+                "e7578cc28d51",
+                "5a395ebf4b99"
+              ]
+            },
+            {
+              "text": "Reports Justice Amy Coney Barrett's remark that federal law still allows removal from voter rolls.",
+              "sources": [
+                "5a395ebf4b99"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ac016953afbc",
+              "quote": "tests the limits of a state's power over voter registration",
+              "field": "headline"
+            },
+            {
+              "article_id": "ac016953afbc",
+              "quote": "mass purges of voter rolls",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the case as a test of the limits of state power over voter registration and voter-roll purges for federal elections.",
+              "sources": [
+                "ac016953afbc"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "5b8aa438a708",
+              "quote": "could upend states’ ability to prevent noncitizen voting, expert warns",
+              "field": "headline"
+            },
+            {
+              "article_id": "e89da201b518",
+              "quote": "major election case that could impact 2028",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the possibility that the ruling could limit states' ability to prevent non-citizen voting, citing an expert.",
+              "sources": [
+                "5b8aa438a708"
+              ]
+            },
+            {
+              "text": "Emphasises potential ramifications for the 2028 elections and whether the rules conflict with federal law.",
+              "sources": [
+                "e89da201b518"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the proof-of-citizenship push is backed by Trump.",
+          "sources": [
+            "5a395ebf4b99"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention potential ramifications for the 2028 elections.",
+          "sources": [
+            "e89da201b518"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the Arizona rules were imposed by Republicans.",
+          "sources": [
+            "e7578cc28d51",
+            "e89da201b518"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "e7578cc28d51",
+              "quote": "Supreme Court weighs proof of citizenship to register to vote in Arizona",
+              "field": "headline"
+            },
+            {
+              "article_id": "ac016953afbc",
+              "quote": "testing the limits of states' power",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5b8aa438a708",
+              "quote": "high-stakes election law showdown",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the scope of state authority over voter registration, citizenship verification and voter-roll removals.",
+              "sources": [
+                "ac016953afbc",
+                "5b8aa438a708",
+                "5a395ebf4b99"
+              ]
+            },
+            {
+              "text": "Notes the Republican origin of the Arizona rules.",
+              "sources": [
+                "e7578cc28d51",
+                "e89da201b518"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US Supreme Court heard a case over Arizona election rules requiring proof of citizenship to register to vote. The case concerns states' power to verify voters' citizenship and to remove suspected non-citizens from voter rolls, and whether the rules conflict with federal law.",
+        "sources": [
+          "e7578cc28d51",
+          "ac016953afbc",
+          "5b8aa438a708",
+          "5a395ebf4b99",
+          "e89da201b518"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the Supreme Court weighing Arizona's proof-of-citizenship voter registration rules. Left-leaning outlets stress Republican and Trump backing, the centre outlet frames it as a test of state power, and right-leaning outlets stress states' ability to prevent non-citizen voting and the 2028 stakes. No factual claims are directly disputed.",
+        "sources": [
+          "e7578cc28d51",
+          "ac016953afbc",
+          "5b8aa438a708",
+          "5a395ebf4b99",
+          "e89da201b518"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "69ac64532c4b",
+      "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "de23370d5e0b",
+          "outlet_id": "nbc",
+          "headline": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
+          "snippet": "NASA is going wide-screen.",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+          "published_at": "2026-12-07T20:55:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-06/260612-nancy-roman-telescope-vsb-2013-d8ad47.jpg"
+        },
+        {
+          "id": "b1ba9ed54ed4",
+          "outlet_id": "bbc",
+          "headline": "Nasa publishes first images of the Universe from new space telescope",
+          "snippet": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+          "published_at": "2026-12-07T21:42:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "87e03214fd68",
+          "outlet_id": "toi",
+          "headline": "Nancy Grace Roman telescope maps the sky; Hubble probes stars, Nasa needs both",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/science/space/nancy-grace-roman-space-telescope-vs-hubble-nasa-says-each-roman-image-will-cover-at-least-100-times-more-sky-and-uncover-distant-planets-while-hubble-studies-exploding-stars-galaxy-formation-and-black-holes-here-is-why-astronomers-need-both/articleshow/136552876.cms",
+          "published_at": "2026-12-08T08:16:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136553314,imgsize-202032.cms"
+        },
+        {
+          "id": "13d1cc376dad",
+          "outlet_id": "mirror",
+          "headline": "'Magical' first pictures from NASA's Roman Space Telescope move scientists to tears",
+          "snippet": "Among the seven images presented at the American Geophysical Union’s annual meeting were brilliant star-forming regions known as nebulas and the Large Magellanic Cloud, a sidekick galaxy to our own…",
+          "url": "https://www.mirror.co.uk/news/world-news/nasa-roman-space-telescope-pictures-37954873",
+          "published_at": "2026-12-08T08:17:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37954879.ece/ALTERNATES/s615/0_NASA-Roman-Telescope-26341764512907.jpg"
+        },
+        {
+          "id": "f6b53deb5eb6",
+          "outlet_id": "france24",
+          "headline": "NASA: Stunning first images from Nancy Grace Roman Space Telescope",
+          "snippet": "NASA released the first set of images on Monday from the new $4.3bn Nancy Grace Roman Space Telescope, showing breathtaking cosmic scenes including vast gas clouds, a “ghost galaxy” and the teeming…",
+          "url": "https://www.france24.com/en/video/20261208-nasa-stunning-first-images-from-nancy-grace-roman-space-telescope",
+          "published_at": "2026-12-08T11:54:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/a97704f6-f2fd-11f1-b331-7347ce762d59/w:1024/p:16x9/Telescope-thumbnail.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "NASA has published the first images taken by the Nancy Grace Roman Space Telescope.",
+          "sources": [
+            "de23370d5e0b",
+            "b1ba9ed54ed4",
+            "13d1cc376dad",
+            "f6b53deb5eb6"
+          ]
+        },
+        {
+          "text": "The images include star-forming regions or vast gas clouds.",
+          "sources": [
+            "13d1cc376dad",
+            "f6b53deb5eb6"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "de23370d5e0b",
+              "quote": "NASA is going wide-screen.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "13d1cc376dad",
+              "quote": "'Magical' first pictures",
+              "field": "headline"
+            },
+            {
+              "article_id": "13d1cc376dad",
+              "quote": "move scientists to tears",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the emotional reaction of scientists to the images.",
+              "sources": [
+                "13d1cc376dad"
+              ]
+            },
+            {
+              "text": "Notes that seven images were presented at the American Geophysical Union's annual meeting.",
+              "sources": [
+                "13d1cc376dad"
+              ]
+            },
+            {
+              "text": "Highlights the telescope's wide field of view.",
+              "sources": [
+                "de23370d5e0b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b1ba9ed54ed4",
+              "quote": "super-powerful Nancy Grace Roman telescope",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f6b53deb5eb6",
+              "quote": "the new $4.3bn Nancy Grace Roman Space Telescope",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f6b53deb5eb6",
+              "quote": "Stunning first images",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the telescope's power and the images of the Universe.",
+              "sources": [
+                "b1ba9ed54ed4"
+              ]
+            },
+            {
+              "text": "States the telescope's $4.3bn cost and describes a 'ghost galaxy' among the scenes.",
+              "sources": [
+                "f6b53deb5eb6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the telescope's $4.3bn cost.",
+          "sources": [
+            "f6b53deb5eb6"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the presentation at the American Geophysical Union meeting or scientists' emotional reaction.",
+          "sources": [
+            "13d1cc376dad"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b1ba9ed54ed4",
+              "quote": "Nasa publishes first images of the Universe from new space telescope",
+              "field": "headline"
+            },
+            {
+              "article_id": "13d1cc376dad",
+              "quote": "move scientists to tears",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the release and content of the first images.",
+              "sources": [
+                "de23370d5e0b",
+                "b1ba9ed54ed4",
+                "13d1cc376dad",
+                "f6b53deb5eb6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "87e03214fd68",
+              "quote": "Hubble probes stars, Nasa needs both",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Compares the Roman telescope's sky mapping with Hubble's study of stars.",
+              "sources": [
+                "87e03214fd68"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "NASA has released the first images from its Nancy Grace Roman Space Telescope. One report says seven images were presented at the American Geophysical Union's annual meeting. Others describe nebulas, gas clouds, a 'ghost galaxy' and the Large Magellanic Cloud, and give the telescope's cost as $4.3bn.",
+        "sources": [
+          "de23370d5e0b",
+          "b1ba9ed54ed4",
+          "13d1cc376dad",
+          "f6b53deb5eb6"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that NASA has released the Roman telescope's first images. Left-leaning outlets foreground scientists' reaction and the wide view, centre outlets the telescope's power and $4.3bn cost, and the East-bloc outlet compares it with Hubble. No claims are contested.",
+        "sources": [
+          "de23370d5e0b",
+          "b1ba9ed54ed4",
+          "13d1cc376dad",
+          "f6b53deb5eb6",
+          "87e03214fd68"
+        ]
+      },
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2f82235f375f",
+      "title": "Nvidia lawyer testifies to Congress about non-public China agreement",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "95611c07361b",
+          "outlet_id": "japantimes",
+          "headline": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+          "snippet": "The Nvidia CEO had said \"I don't know\" or \"I don't recall\" over 200 times in response to legislators' questions just a day earlier.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/",
+          "published_at": "2026-12-08T03:38:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/thumbs/400x400/578023.jpg"
+        },
+        {
+          "id": "f9336acb7d1a",
+          "outlet_id": "timesofisrael",
+          "headline": "Nvidia pledged to keep Israeli Mellanox technology out of US in secret China deal",
+          "snippet": "2020 pact helped Chinese firms link less powerful chips into stronger AI systems, with company keeping 'non-public' terms from investors for over three years",
+          "url": "https://www.timesofisrael.com/nvidia-pledged-to-keep-israeli-mellanox-technology-out-of-us-in-secret-china-deal/",
+          "published_at": "2026-12-08T09:35:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8da14d6e9ca4",
+          "outlet_id": "bbc",
+          "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "snippet": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+          "published_at": "2026-12-08T10:17:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+        },
+        {
+          "id": "d1e18e18b437",
+          "outlet_id": "nbc",
+          "headline": "Nvidia Lawyer Testifies: ‘I Don’t Know What Jensen Was Thinking’",
+          "snippet": "Nvidia CEO Jensen Huang is facing new scrutiny following the release of transcripts of last week’s closed-door testimony by the company’s top lawyer, Tim Teter, before two House committees. Now…",
+          "url": "https://www.today.com/video/nvidia-lawyer-testifies-i-don-t-know-what-jensen-was-thinking-274848325888",
+          "published_at": "2026-12-08T12:21:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796732456060_tdy_news_7a_haake_nvidia_261208_S3_1920x1080-woaptt.jpg"
+        },
+        {
+          "id": "4d7277a22bb3",
+          "outlet_id": "axios",
+          "headline": "Nvidia's secret deal with China",
+          "snippet": "The congressional investigation into Nvidia might have solved a longstanding AI industry mystery and created new questions about a multibillion-dollar deal that had become a hazy memory. Driving the…",
+          "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
+          "published_at": "2026-12-08T15:17:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/2pYkv0g4CKVKGn0P_0kXnw6tY_g=/0x0:1920x1080/1366x768/2026/12/07/1796683237099.jpeg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Nvidia's top lawyer, general counsel Tim Teter, testified before Congress.",
+          "sources": [
+            "8da14d6e9ca4",
+            "d1e18e18b437",
+            "95611c07361b"
+          ]
+        },
+        {
+          "text": "Nvidia made a non-public or secret agreement with China.",
+          "sources": [
+            "8da14d6e9ca4",
+            "4d7277a22bb3",
+            "f9336acb7d1a"
+          ]
+        },
+        {
+          "text": "The agreement related to Nvidia's acquisition of an Israeli firm, named by one outlet as Mellanox.",
+          "sources": [
+            "8da14d6e9ca4",
+            "f9336acb7d1a"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d1e18e18b437",
+              "quote": "I Don’t Know What Jensen Was Thinking",
+              "field": "headline"
+            },
+            {
+              "article_id": "d1e18e18b437",
+              "quote": "Jensen Huang is facing new scrutiny",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the lawyer's remark about Jensen Huang and the scrutiny Huang faces after transcripts of closed-door testimony before two House committees were released.",
+              "sources": [
+                "d1e18e18b437"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8da14d6e9ca4",
+              "quote": "Nvidia made 'non-public' agreement with China",
+              "field": "headline"
+            },
+            {
+              "article_id": "4d7277a22bb3",
+              "quote": "Nvidia's secret deal with China",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the China agreement itself and the terms agreed when acquiring an Israeli firm.",
+              "sources": [
+                "8da14d6e9ca4",
+                "4d7277a22bb3"
+              ]
+            },
+            {
+              "text": "Describes the investigation as possibly solving an AI industry mystery and raising new questions about a multibillion-dollar deal.",
+              "sources": [
+                "4d7277a22bb3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the agreement with China or the acquisition of an Israeli firm.",
+          "sources": [
+            "8da14d6e9ca4",
+            "4d7277a22bb3"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8da14d6e9ca4",
+              "quote": "top lawyer tells Congress",
+              "field": "headline"
+            },
+            {
+              "article_id": "4d7277a22bb3",
+              "quote": "Nvidia's secret deal with China",
+              "field": "headline"
+            },
+            {
+              "article_id": "d1e18e18b437",
+              "quote": "I Don’t Know What Jensen Was Thinking",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the lawyer's congressional testimony, the non-public China agreement and scrutiny of Jensen Huang.",
+              "sources": [
+                "8da14d6e9ca4",
+                "4d7277a22bb3",
+                "d1e18e18b437"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "95611c07361b",
+              "quote": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+              "field": "headline"
+            },
+            {
+              "article_id": "f9336acb7d1a",
+              "quote": "Nvidia pledged to keep Israeli Mellanox technology out of US in secret China deal",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights that Huang said \"I don't know\" or \"I don't recall\" over 200 times to legislators a day before his lawyer's testimony.",
+              "sources": [
+                "95611c07361b"
+              ]
+            },
+            {
+              "text": "Details that the 2020 pact helped Chinese firms link less powerful chips into stronger AI systems and that terms were kept from investors for over three years.",
+              "sources": [
+                "f9336acb7d1a"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Nvidia's general counsel Tim Teter testified to House committees about a 'non-public' agreement Nvidia made with China when acquiring an Israeli firm. One report says the 2020 pact pledged to keep Mellanox technology out of the US. Transcripts of the testimony have brought new scrutiny on CEO Jensen Huang.",
+        "sources": [
+          "8da14d6e9ca4",
+          "d1e18e18b437",
+          "4d7277a22bb3",
+          "f9336acb7d1a",
+          "95611c07361b"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Nvidia's top lawyer testified to Congress about a non-public China agreement linked to an Israeli acquisition. Centre outlets lead with the deal, the left outlet with scrutiny of Huang, and East-bloc outlets with Huang's memory and the Mellanox terms. No direct contradictions appear in the coverage.",
+        "sources": [
+          "8da14d6e9ca4",
+          "4d7277a22bb3",
+          "d1e18e18b437",
+          "95611c07361b",
+          "f9336acb7d1a"
+        ]
+      },
+      "validation": {
+        "kept": 21,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a59688cc3c29",
+      "title": "US charges executive linked to Megaspeed over diverting Nvidia chips to China",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "aff4bb6b04cc",
+          "outlet_id": "sky",
+          "headline": "Three people charged with conspiring to divert Nvidia technology to China",
+          "snippet": "Three people have now been charged with ​conspiring ⁠to ⁠divert Nvidia chip technology ‌to China, the US justice department has said.",
+          "url": "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+          "published_at": "2026-12-08T12:08:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-taiwan-nvidia-taipei_7404808.jpg?20261112101611"
+        },
+        {
+          "id": "3febc010374c",
+          "outlet_id": "scmp",
+          "headline": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "snippet": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China…",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
+          "published_at": "2026-12-08T17:02:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/aa0c9865-d4b2-48c5-9b94-e349022cb956_8d7c6511.jpg?itok=-NtrlQsf&v=1796749342"
+        },
+        {
+          "id": "8929ba6e1287",
+          "outlet_id": "nbc",
+          "headline": "Justice Department accuses three people of conspiring to smuggle AI chips to China",
+          "snippet": "The Department of Justice has accused three individuals of violating export control laws by allegedly conspiring to smuggle Nvidia chips to China on behalf of Megaspeed.",
+          "url": "https://www.nbcnews.com/now/video/justice-department-accuses-three-people-of-conspiring-to-smuggle-ai-chips-to-china-274872901640",
+          "published_at": "2026-12-08T17:18:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796750325110_now_daily_a_alba_doj_chips_china_261208_S3_1920x1080-ovxzou.jpg"
+        },
+        {
+          "id": "63e1fbd292aa",
+          "outlet_id": "nyt",
+          "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "snippet": "Federal prosecutors singled out Megaspeed in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "published_at": "2026-12-08T17:51:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "c4fc428ed6ee",
+          "outlet_id": "bbc",
+          "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "snippet": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "published_at": "2026-12-08T17:54:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Charges allege a conspiracy to divert or smuggle Nvidia chips or chip technology to China.",
+          "sources": [
+            "aff4bb6b04cc",
+            "3febc010374c",
+            "8929ba6e1287",
+            "63e1fbd292aa",
+            "c4fc428ed6ee"
+          ]
+        },
+        {
+          "text": "The case is linked to Megaspeed, with the alleged diversion described as on behalf of or helping the firm.",
+          "sources": [
+            "3febc010374c",
+            "8929ba6e1287",
+            "63e1fbd292aa",
+            "c4fc428ed6ee"
+          ]
+        },
+        {
+          "text": "The charges come from the US justice department or federal prosecutors.",
+          "sources": [
+            "aff4bb6b04cc",
+            "3febc010374c",
+            "8929ba6e1287",
+            "63e1fbd292aa"
+          ]
+        },
+        {
+          "text": "Three people have been charged or accused.",
+          "sources": [
+            "aff4bb6b04cc",
+            "8929ba6e1287"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8929ba6e1287",
+              "quote": "conspiring to smuggle AI chips to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "8929ba6e1287",
+              "quote": "violating export control laws",
+              "field": "snippet"
+            },
+            {
+              "article_id": "63e1fbd292aa",
+              "quote": "revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the alleged conduct as smuggling in violation of export control laws.",
+              "sources": [
+                "8929ba6e1287"
+              ]
+            },
+            {
+              "text": "Places the charge in the context of revelations about the Nvidia chief executive's affair with a suspected Chinese intelligence asset.",
+              "sources": [
+                "63e1fbd292aa"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "aff4bb6b04cc",
+              "quote": "Three people charged with conspiring to divert Nvidia technology to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "c4fc428ed6ee",
+              "quote": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the number of people charged, attributed to the US justice department.",
+              "sources": [
+                "aff4bb6b04cc"
+              ]
+            },
+            {
+              "text": "Identifies Megaspeed as a Singaporean firm central to an ongoing Nvidia scandal.",
+              "sources": [
+                "c4fc428ed6ee"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention export control laws.",
+          "sources": [
+            "8929ba6e1287"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the Nvidia chief executive's reported affair with a suspected Chinese intelligence asset.",
+          "sources": [
+            "63e1fbd292aa"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that Megaspeed is a Singaporean firm.",
+          "sources": [
+            "c4fc428ed6ee"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "aff4bb6b04cc",
+              "quote": "Three people charged",
+              "field": "headline"
+            },
+            {
+              "article_id": "8929ba6e1287",
+              "quote": "conspiring to smuggle AI chips to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "c4fc428ed6ee",
+              "quote": "the ongoing scandal surrounding Nvidia",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the US justice department's charges and the number of people charged.",
+              "sources": [
+                "aff4bb6b04cc",
+                "8929ba6e1287"
+              ]
+            },
+            {
+              "text": "Links the case to a wider Nvidia scandal.",
+              "sources": [
+                "63e1fbd292aa",
+                "c4fc428ed6ee"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "3febc010374c",
+              "quote": "Chinese CEO working on behalf of Megaspeed",
+              "field": "headline"
+            },
+            {
+              "article_id": "3febc010374c",
+              "quote": "US indictment alleges",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Identifies the accused executive as Chinese and frames the conduct as an allegation in a US indictment.",
+              "sources": [
+                "3febc010374c"
+              ]
+            },
+            {
+              "text": "Specifies that the diverted items were servers containing Nvidia AI chips.",
+              "sources": [
+                "3febc010374c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US federal prosecutors have charged people with conspiring to divert Nvidia chip technology to China, with several outlets naming an executive linked to Megaspeed. Two outlets report three people charged. The BBC describes Megaspeed as a Singaporean firm at the heart of an ongoing scandal surrounding Nvidia.",
+        "sources": [
+          "aff4bb6b04cc",
+          "3febc010374c",
+          "8929ba6e1287",
+          "63e1fbd292aa",
+          "c4fc428ed6ee"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report US charges over an alleged conspiracy to divert Nvidia chips to China, mostly tied to Megaspeed. Left outlets stress smuggling, export laws and the Nvidia chief executive's reported affair; centre outlets stress the three charged and Megaspeed's role in a Nvidia scandal. The East outlet names the executive as Chinese. No claims are contested.",
+        "sources": [
+          "aff4bb6b04cc",
+          "3febc010374c",
+          "8929ba6e1287",
+          "63e1fbd292aa",
+          "c4fc428ed6ee"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
