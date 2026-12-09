@@ -1,0 +1,4618 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09T20:19:33.186989Z",
+  "date": "2026-12-09",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.709784,
+    "outlets_polled": 29,
+    "articles_collected": 735,
+    "warnings": [],
+    "validation": {
+      "kept": 342,
+      "dropped_by_reason": {
+        "untrusted_text": 1,
+        "unknown_id": 9
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "23cae823ce81",
+      "title": "Houthi attack damages Riyadh's Kingdom Tower, injuring 13",
+      "rank": 1,
+      "outlet_count": 12,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 7,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b44c3555b147",
+          "outlet_id": "cgtn",
+          "headline": "Saudi coalition says Riyadh tower damaged, 2 missiles intercepted",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-09/news-1SIYKiubKiA/p.html",
+          "published_at": "2026-12-08T23:24:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-09/news-1SIYKiubKiA/img/78d29672f0a647869fdd9dced1e6c6e6/78d29672f0a647869fdd9dced1e6c6e6-1280.jpeg"
+        },
+        {
+          "id": "682bacac0d5b",
+          "outlet_id": "fox",
+          "headline": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+          "snippet": "Kingdom Tower in Riyadh was struck Tuesday, per AFP, as smoke rose from the landmark skyscraper amid a fresh wave of attacks by Yemen's Houthi rebels.",
+          "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+          "published_at": "2026-12-09T02:22:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/kingdom-tower-riyadh.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "cc0e8e0939e7",
+          "outlet_id": "japantimes",
+          "headline": "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark",
+          "snippet": "At least two explosions rattled the area before a projectile appeared to hit the Kingdom Tower, sending a plume of smoke into the sky.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
+          "published_at": "2026-12-09T03:58:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/thumbs/400x400/578299.jpg"
+        },
+        {
+          "id": "16f97f5b2701",
+          "outlet_id": "dw",
+          "headline": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+          "snippet": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
+          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-09T04:21:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c0df8a88edbc",
+          "outlet_id": "mirror",
+          "headline": "Houthi projectile hits Saudi skyscraper injuring at least 13",
+          "snippet": "At least 13 people have been injured after the Kingdom Tower in the Saudi capital of Riyadh was damaged in a Houthi attack on Tuesday night",
+          "url": "https://www.mirror.co.uk/news/world-news/houthi-projectile-hits-saudi-skyscraper-37958545",
+          "published_at": "2026-12-09T09:28:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37958563.ece/ALTERNATES/s615/2_SDC_MDG_-_30809JPG.jpg"
+        },
+        {
+          "id": "908f899eab9e",
+          "outlet_id": "bbc",
+          "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "snippet": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+          "published_at": "2026-12-09T10:33:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "id": "e293d294a54d",
+          "outlet_id": "thehindu",
+          "headline": "Indian among 13 injured in Houthi attack in Saudi Arabia’s Riyadh",
+          "snippet": "Those injured comprised seven Saudi citizens and six foreigners from Syria, Egypt, India, Yemen, Tunisia and Palestine, Saudi Civil Defence said in a statement",
+          "url": "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece",
+          "published_at": "2026-12-09T11:53:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/7vy4a0/article71794772.ece/alternates/LANDSCAPE_1200/2026-12-09T082752Z_1336001669_RC264PAI4J1U_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN.JPG"
+        },
+        {
+          "id": "3aabef3d26ec",
+          "outlet_id": "nbc",
+          "headline": "Iran-backed Houthi strike on Saudi skyscraper injures at least 13",
+          "snippet": "",
+          "url": "https://www.today.com/video/iran-backed-houthi-strike-on-saudi-skyscraper-injures-at-least-13-274941509752",
+          "published_at": "2026-12-09T14:22:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/saudiskyscraper-9m1pti.jpg"
+        },
+        {
+          "id": "60d489f38d09",
+          "outlet_id": "thehindu",
+          "headline": "Yemen’s Houthis say they targeted Riyadh tower and Jeddah port",
+          "snippet": "The Houthis struck one of the Saudi capital’s tallest skyscrapers, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices",
+          "url": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-riyadh-tower-and-jeddah-port/article71796105.ece",
+          "published_at": "2026-12-09T14:27:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/national/abuylk/article71796192.ece/alternates/LANDSCAPE_1200/AFP__20230801__33QH3NQ__v1__HighRes__SaudiYemenConflictEconomy.jpg"
+        },
+        {
+          "id": "dc5b0c5a3562",
+          "outlet_id": "thenational",
+          "headline": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
+          "snippet": "Prince Mohammed bin Abdulrahman Al Saud, deputy governor of the Riyadh region, inspects the damage to the Kingdom Tower following a Houthi attack. Saudi News Agency via Reuters",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/09/live-latest-images-saudi-arabia-kingdom-tower-riyadh-houthi-attack/",
+          "published_at": "2026-12-09T17:07:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/KAKSHXPERXNZMZ7RXBRDPKUOQM.jpg?auth=61dabb1b5697c5842c598a2e4b0bba3ebacdf8f30aded26753074bca9e95ecc9&smart=true&width=2560&height=1706"
+        },
+        {
+          "id": "f508b4dc1e16",
+          "outlet_id": "thenational",
+          "headline": "At least 13 injured as Houthi attack damages Kingdom Tower in Riyadh",
+          "snippet": "A Houthi missile attack damaged a landmark Riyadh tower early on Wednesday, injuring at least 13 people, as the Yemeni rebels stepped up strikes on Saudi Arabia and the kingdom intensified its…",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/latest-saudi-arabia-photos-kingdom-tower-riyadh-houthi-strike/",
+          "published_at": "2026-12-09T17:32:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/KAKSHXPERXNZMZ7RXBRDPKUOQM.jpg?auth=61dabb1b5697c5842c598a2e4b0bba3ebacdf8f30aded26753074bca9e95ecc9&smart=true&width=2560&height=1706"
+        },
+        {
+          "id": "21c219b5f752",
+          "outlet_id": "aljazeera",
+          "headline": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "snippet": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+          "published_at": "2026-12-09T17:40:01Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c674c5cdb54c",
+          "outlet_id": "guardian",
+          "headline": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+          "snippet": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest…",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published_at": "2026-12-09T19:00:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/a749f10a183cdb3bd1762ab115f5eb7f09b33123/111_0_3780_3024/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=9b54297d65a4f953fec09815718057e3"
+        },
+        {
+          "id": "0cb9c0006261",
+          "outlet_id": "nyt",
+          "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "snippet": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "published_at": "2026-12-09T19:27:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Kingdom Tower in Riyadh was damaged in a Houthi attack.",
+          "sources": [
+            "682bacac0d5b",
+            "cc0e8e0939e7",
+            "16f97f5b2701",
+            "c0df8a88edbc",
+            "908f899eab9e",
+            "60d489f38d09",
+            "dc5b0c5a3562",
+            "f508b4dc1e16",
+            "c674c5cdb54c",
+            "0cb9c0006261",
+            "b44c3555b147"
+          ]
+        },
+        {
+          "text": "At least 13 people were injured in the attack.",
+          "sources": [
+            "682bacac0d5b",
+            "cc0e8e0939e7",
+            "16f97f5b2701",
+            "c0df8a88edbc",
+            "908f899eab9e",
+            "e293d294a54d",
+            "3aabef3d26ec",
+            "60d489f38d09",
+            "f508b4dc1e16",
+            "c674c5cdb54c",
+            "0cb9c0006261"
+          ]
+        },
+        {
+          "text": "The strike is described as the latest in a series of Houthi attacks on Saudi Arabia or Riyadh.",
+          "sources": [
+            "682bacac0d5b",
+            "cc0e8e0939e7",
+            "16f97f5b2701",
+            "f508b4dc1e16",
+            "c674c5cdb54c",
+            "0cb9c0006261"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "3aabef3d26ec",
+              "quote": "Iran-backed Houthi strike on Saudi skyscraper",
+              "field": "headline"
+            },
+            {
+              "article_id": "c674c5cdb54c",
+              "quote": "second strike on a skyscraper in Saudi capital in a week",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0cb9c0006261",
+              "quote": "The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the Houthis as Iran-backed.",
+              "sources": [
+                "3aabef3d26ec"
+              ]
+            },
+            {
+              "text": "Places the attack in a string of strikes on Riyadh, including a second skyscraper strike in a week.",
+              "sources": [
+                "c674c5cdb54c",
+                "0cb9c0006261"
+              ]
+            },
+            {
+              "text": "Reports the Houthi statement that the strikes were retaliation for Saudi attacks in Yemen.",
+              "sources": [
+                "0cb9c0006261"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "16f97f5b2701",
+              "quote": "a series of Houthi attacks on key Saudi Arabian infrastructure",
+              "field": "snippet"
+            },
+            {
+              "article_id": "908f899eab9e",
+              "quote": "warned they were preparing to strike the Kingdom Tower",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the tower as part of a series of attacks on key Saudi infrastructure.",
+              "sources": [
+                "16f97f5b2701"
+              ]
+            },
+            {
+              "text": "Reports that the Iran-backed Houthis warned in advance they would strike the tower, attributing injury figures to Saudi officials.",
+              "sources": [
+                "908f899eab9e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "682bacac0d5b",
+              "quote": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the landmark status of the tower, an evacuation, and smoke rising amid a fresh wave of Houthi attacks.",
+              "sources": [
+                "682bacac0d5b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention that the Houthis are Iran-backed.",
+          "sources": [
+            "908f899eab9e",
+            "3aabef3d26ec"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention that the Houthis warned beforehand that they were preparing to strike the tower.",
+          "sources": [
+            "908f899eab9e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention the Houthi statement that the strikes were retaliation for Saudi attacks in Yemen.",
+          "sources": [
+            "0cb9c0006261"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the Houthi statement that the strikes were retaliation for Saudi attacks in Yemen.",
+          "sources": [
+            "0cb9c0006261"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3aabef3d26ec",
+              "quote": "Iran-backed Houthi strike on Saudi skyscraper",
+              "field": "headline"
+            },
+            {
+              "article_id": "682bacac0d5b",
+              "quote": "injuring 13 after evacuation",
+              "field": "headline"
+            },
+            {
+              "article_id": "0cb9c0006261",
+              "quote": "retaliation for Saudi attacks in Yemen",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the Houthis as Iran-backed and notes their prior warning of the strike.",
+              "sources": [
+                "908f899eab9e",
+                "3aabef3d26ec"
+              ]
+            },
+            {
+              "text": "Reports the Houthi claim of retaliation and an evacuation before the strike.",
+              "sources": [
+                "0cb9c0006261",
+                "682bacac0d5b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b44c3555b147",
+              "quote": "2 missiles intercepted",
+              "field": "headline"
+            },
+            {
+              "article_id": "e293d294a54d",
+              "quote": "Indian among 13 injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "21c219b5f752",
+              "quote": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the Saudi coalition statement that two missiles were intercepted.",
+              "sources": [
+                "b44c3555b147"
+              ]
+            },
+            {
+              "text": "Details the injured: seven Saudi citizens and six foreigners, including an Indian, per Saudi Civil Defence.",
+              "sources": [
+                "e293d294a54d"
+              ]
+            },
+            {
+              "text": "Reports the Houthis also said they targeted Jeddah port, and that coalition air strikes reportedly hit Sanaa, Taiz and Saada.",
+              "sources": [
+                "60d489f38d09",
+                "21c219b5f752"
+              ]
+            },
+            {
+              "text": "Notes Saudi release of damage images and an inspection by the Riyadh region's deputy governor.",
+              "sources": [
+                "dc5b0c5a3562"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A Houthi attack damaged the Kingdom Tower, a landmark skyscraper in Riyadh, injuring at least 13 people. The Houthis said they targeted the tower and Jeddah port, and the Saudi-led coalition and Yemeni government forces then reportedly attacked Houthi areas.",
+        "sources": [
+          "682bacac0d5b",
+          "cc0e8e0939e7",
+          "16f97f5b2701",
+          "c0df8a88edbc",
+          "908f899eab9e",
+          "e293d294a54d",
+          "3aabef3d26ec",
+          "60d489f38d09",
+          "f508b4dc1e16",
+          "c674c5cdb54c",
+          "0cb9c0006261",
+          "b44c3555b147",
+          "21c219b5f752"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that a Houthi attack damaged Riyadh's Kingdom Tower and injured at least 13. West-bloc outlets add the Iran-backed label, a prior warning and the Houthi retaliation claim, while East-bloc outlets add injured nationalities, intercepted missiles and coalition counter-strikes; no claims are contested.",
+        "sources": [
+          "c0df8a88edbc",
+          "f508b4dc1e16",
+          "908f899eab9e",
+          "3aabef3d26ec",
+          "0cb9c0006261",
+          "e293d294a54d",
+          "b44c3555b147",
+          "21c219b5f752"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "7ae54da3058e",
+      "title": "Far-right AfD takes power in Saxony-Anhalt, first German state led by far right since 1945",
+      "rank": 2,
+      "outlet_count": 11,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 8,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8381aa8553d6",
+          "outlet_id": "huffpost",
+          "headline": "Far-Right Party Will Lead A German State For First Time Since Nazi Era",
+          "snippet": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party’s candidate, to be the governor of Saxony-Anhalt.",
+          "url": "https://www.huffpost.com/entry/germany-far-right-party_n_6b17ebe8e4b011ad73a53bec",
+          "published_at": "2026-12-08T11:41:39Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6500248e0c05",
+          "outlet_id": "mirror",
+          "headline": "Far right takes power in German state for first time since Hitler era",
+          "snippet": "A far-right state premier will take power in Germany for the first time since the fall of the Nazis at the end of World War II as AfD's Ulrich Siegmund was named governor of Saxony-Anhalt",
+          "url": "https://www.mirror.co.uk/news/world-news/germany-far-right-afd-saxony-37956014",
+          "published_at": "2026-12-08T12:15:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37956092.ece/ALTERNATES/s615/1_Germany-Far-Right-26342435314460.jpg"
+        },
+        {
+          "id": "2f962ccce25e",
+          "outlet_id": "fox",
+          "headline": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+          "snippet": "Ulrich Siegmund's win puts pressure on Chancellor Friedrich Merz as AfD polls at 28% nationwide, topping the CDU ahead of the 2029 federal election.",
+          "url": "https://www.foxnews.com/world/anti-immigration-conservative-party-wins-german-state-governor-race-rebuke-chancellor",
+          "published_at": "2026-12-08T14:06:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/ulrich-siegmund-elected-governor-saxony-anhalt.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "c9aeac993efb",
+          "outlet_id": "thehindu",
+          "headline": "Far-right party will lead German State for first time since Nazi era",
+          "snippet": "The win is the latest defeat for Chancellor Friedrich Merz and his unpopular national government",
+          "url": "https://www.thehindu.com/news/international/far-right-party-will-lead-german-state-for-first-time-since-nazi-era/article71791879.ece",
+          "published_at": "2026-12-08T15:15:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9ray4z/article71791965.ece/alternates/LANDSCAPE_1200/Germany_Far_Right_77915.jpg"
+        },
+        {
+          "id": "97e54765a302",
+          "outlet_id": "nyt",
+          "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+          "snippet": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+          "published_at": "2026-12-08T15:32:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "6ecc357a0887",
+          "outlet_id": "nyt",
+          "headline": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+          "snippet": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "published_at": "2026-12-08T16:11:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08afd-wtk-germany-zcwj/08afd-wtk-germany-zcwj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "8e91c992edb7",
+          "outlet_id": "axios",
+          "headline": "For the first time since Nazi Germany, the far right will run a German state",
+          "snippet": "Alternative for Germany (AfD) took power in a German state government Tuesday, a first for the far right since the fall of the Third Reich. Why it matters: Few European countries have built stronger…",
+          "url": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+          "published_at": "2026-12-08T16:48:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg"
+        },
+        {
+          "id": "756e91f189b9",
+          "outlet_id": "nyt",
+          "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+          "snippet": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published_at": "2026-12-08T17:18:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "2320eb2dac60",
+          "outlet_id": "mirror",
+          "headline": "'Europe staring down hard times after far-right wins in Germany with Trump-style tactics'",
+          "snippet": "OPINION: \"Voters of far-right parties feel deserted by the political establishment, and sidelining the AfD as being fascist will only exacerbate their alienation - it will play right into the…",
+          "url": "https://www.mirror.co.uk/news/politics/far-right-politics-germany-trump-37957751",
+          "published_at": "2026-12-08T18:19:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37635257.ece/ALTERNATES/s615/2_TOPSHOT-GERMANY-POLITICS-VOTE-STATE-SAXONY-ANHALT.jpg"
+        },
+        {
+          "id": "0477fd16302e",
+          "outlet_id": "thehindu",
+          "headline": "How did a far-right party breach the German ‘firewall’? | Explained",
+          "snippet": "AfD leader Ulrich Siegmund became the premier of Saxony-Anhalt, in the formerly Communist east, after two rounds of voting, which saw few legislators from mainstream parties who had vowed to stand…",
+          "url": "https://www.thehindu.com/news/international/how-did-a-far-right-party-breach-the-german-firewall-explained/article71794104.ece",
+          "published_at": "2026-12-09T04:01:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/h7jrj3/article71794111.ece/alternates/LANDSCAPE_1200/2026-12-08T192600Z_91123573_RC2V3PAKNUCZ_RTRMADP_3_GERMANY-POLITICS-PROTESTS-SAXONY-ANHALT.JPG"
+        },
+        {
+          "id": "81b0e36217c7",
+          "outlet_id": "nyt",
+          "headline": "The Far-Right AfD’s Win in Germany Rattles Europe",
+          "snippet": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published_at": "2026-12-09T10:09:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09vid-AfD-reax-cover/09vid-AfD-reax-cover-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "6cd8de1723a9",
+          "outlet_id": "france24",
+          "headline": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+          "snippet": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern…",
+          "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
+          "published_at": "2026-12-09T13:00:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/6b432266-f3cd-11f1-a18e-f7e012e49acf/w:1024/p:16x9/EN-20261209-121048-121230-CS.jpg"
+        },
+        {
+          "id": "c636ccb48cd6",
+          "outlet_id": "timesofisrael",
+          "headline": "As AfD takes power in Saxony-Anhalt, Jewish leaders weigh how to engage without legitimizing it",
+          "snippet": "Internal paper seen by The Times of Israel lays out communal plan for indirectly making interests known to first far-right government of a German state since 1945",
+          "url": "https://www.timesofisrael.com/as-afd-takes-power-in-saxony-anhalt-jewish-leaders-weigh-how-to-engage-without-legitimizing-it/",
+          "published_at": "2026-12-09T14:09:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bc677be03a8f",
+          "outlet_id": "bbc",
+          "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "snippet": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+          "published_at": "2026-12-09T15:45:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
+        },
+        {
+          "id": "08458062fbac",
+          "outlet_id": "france24",
+          "headline": "AfD takes power in Saxony-Anhalt",
+          "snippet": "A first for Germany: Ulrich Siegmund has become the first #AfD premier of the eastern state of #SaxonyAnhalt. Marcus Böick tells #F24Spotlight how Germany’s political centre is losing ground while…",
+          "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+          "published_at": "2026-12-09T16:44:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7b841a48-f3ed-11f1-bc51-f11af202405b/w:1024/p:16x9/Capture-d-%C3%A9cran-2026-12-09-170328.png"
+        },
+        {
+          "id": "5e4cbd12b114",
+          "outlet_id": "guardian",
+          "headline": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+          "snippet": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+          "published_at": "2026-12-09T17:10:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=460&quality=85&auto=format&fit=max&s=ab7c11c3704c49f60b5b948c731af361"
+        },
+        {
+          "id": "f7e956a1a009",
+          "outlet_id": "guardian",
+          "headline": "Farage says he would speak to Germany’s AfD – and Burnham should too",
+          "snippet": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für…",
+          "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
+          "published_at": "2026-12-09T18:07:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/67c8e67982d47767f0c52fdefbeab9781003d11f/850_0_5964_4771/master/5964.jpg?width=460&quality=85&auto=format&fit=max&s=107ddf966fecfac01216d91b87d93257"
+        },
+        {
+          "id": "fe7bb038afb5",
+          "outlet_id": "guardian",
+          "headline": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+          "snippet": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German…",
+          "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+          "published_at": "2026-12-09T18:14:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/5e1e4cc09af030c460818fdf68d3b530aa121b52/310_0_3177_2541/master/3177.jpg?width=460&quality=85&auto=format&fit=max&s=065d0896cb28581afe5420d924ea2737"
+        },
+        {
+          "id": "664ca9a8adc1",
+          "outlet_id": "guardian",
+          "headline": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+          "snippet": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich…",
+          "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+          "published_at": "2026-12-09T18:31:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/f4ed0ae323853a27e5eb6819d8aa1a51b0b65ad4/0_0_3668_2935/master/3668.jpg?width=460&quality=85&auto=format&fit=max&s=8bbaee84bb01777004fdbdd90f39c939"
+        },
+        {
+          "id": "0d60ae5751ef",
+          "outlet_id": "aljazeera",
+          "headline": "Why has the far-right won power in Germany?",
+          "snippet": "AfD to govern eastern state after voters reject centrist parties.",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in",
+          "published_at": "2026-12-09T18:48:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The AfD's Ulrich Siegmund became premier, or governor, of Saxony-Anhalt.",
+          "sources": [
+            "8381aa8553d6",
+            "6500248e0c05",
+            "2f962ccce25e",
+            "0477fd16302e",
+            "08458062fbac",
+            "fe7bb038afb5",
+            "664ca9a8adc1",
+            "756e91f189b9"
+          ]
+        },
+        {
+          "text": "It is the first time a far-right party has led a German state since the Nazi era or the end of the Second World War.",
+          "sources": [
+            "8381aa8553d6",
+            "6500248e0c05",
+            "c9aeac993efb",
+            "6ecc357a0887",
+            "8e91c992edb7",
+            "756e91f189b9",
+            "6cd8de1723a9",
+            "c636ccb48cd6",
+            "fe7bb038afb5"
+          ]
+        },
+        {
+          "text": "Siegmund was chosen by a vote of regional lawmakers, which one report says took two rounds.",
+          "sources": [
+            "8381aa8553d6",
+            "6ecc357a0887",
+            "0477fd16302e"
+          ]
+        },
+        {
+          "text": "The result breaks a 'firewall' against far-right parties in Germany.",
+          "sources": [
+            "6ecc357a0887",
+            "0477fd16302e",
+            "81b0e36217c7"
+          ]
+        },
+        {
+          "text": "The outcome is described as a setback for, or pressure on, Chancellor Friedrich Merz.",
+          "sources": [
+            "2f962ccce25e",
+            "c9aeac993efb",
+            "bc677be03a8f",
+            "664ca9a8adc1"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8381aa8553d6",
+              "quote": "Far-Right Party Will Lead A German State For First Time Since Nazi Era",
+              "field": "headline"
+            },
+            {
+              "article_id": "6500248e0c05",
+              "quote": "first time since Hitler era",
+              "field": "headline"
+            },
+            {
+              "article_id": "97e54765a302",
+              "quote": "This Is Its Plan.",
+              "field": "headline"
+            },
+            {
+              "article_id": "664ca9a8adc1",
+              "quote": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+              "field": "headline"
+            },
+            {
+              "article_id": "81b0e36217c7",
+              "quote": "The Far-Right AfD’s Win in Germany Rattles Europe",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with comparisons to the Nazi or Hitler era.",
+              "sources": [
+                "8381aa8553d6",
+                "6500248e0c05"
+              ]
+            },
+            {
+              "text": "Reports Merz denying his party helped the AfD and threatening to expel any members found to have done so.",
+              "sources": [
+                "664ca9a8adc1",
+                "5e4cbd12b114"
+              ]
+            },
+            {
+              "text": "Describes the AfD's plans, saying the state could become hostile for many immigrants and attractive to German-born families.",
+              "sources": [
+                "97e54765a302"
+              ]
+            },
+            {
+              "text": "Covers wider reaction, including Europe being rattled and Nigel Farage saying he would speak to the AfD.",
+              "sources": [
+                "81b0e36217c7",
+                "f7e956a1a009"
+              ]
+            },
+            {
+              "text": "Notes that Siegmund's new cabinet is all-male.",
+              "sources": [
+                "fe7bb038afb5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8e91c992edb7",
+              "quote": "For the first time since Nazi Germany, the far right will run a German state",
+              "field": "headline"
+            },
+            {
+              "article_id": "6cd8de1723a9",
+              "quote": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
+              "field": "headline"
+            },
+            {
+              "article_id": "bc677be03a8f",
+              "quote": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports rallies by thousands across Germany after the AfD took power.",
+              "sources": [
+                "6cd8de1723a9"
+              ]
+            },
+            {
+              "text": "Reports opponents accusing Merz of a failure of leadership.",
+              "sources": [
+                "bc677be03a8f"
+              ]
+            },
+            {
+              "text": "Includes the AfD's statement that it is not associated with Neo-Nazism.",
+              "sources": [
+                "6cd8de1723a9"
+              ]
+            },
+            {
+              "text": "Frames the result as Germany's political centre losing ground.",
+              "sources": [
+                "08458062fbac"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "2f962ccce25e",
+              "quote": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the AfD as an anti-immigration conservative party and frames the win as a rebuke to Merz.",
+              "sources": [
+                "2f962ccce25e"
+              ]
+            },
+            {
+              "text": "Notes the AfD polls at 28% nationwide, ahead of the CDU, before the 2029 federal election.",
+              "sources": [
+                "2f962ccce25e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that this is the first far-right-led German state since the Nazi era.",
+          "sources": [
+            "8381aa8553d6",
+            "6500248e0c05",
+            "8e91c992edb7",
+            "756e91f189b9"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention protests across Germany after the AfD took power.",
+          "sources": [
+            "6cd8de1723a9"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the AfD's national polling figure of 28%, ahead of the CDU.",
+          "sources": [
+            "2f962ccce25e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the AfD's national polling figure of 28%, ahead of the CDU.",
+          "sources": [
+            "2f962ccce25e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Merz denying that members of his party helped the AfD win.",
+          "sources": [
+            "664ca9a8adc1",
+            "5e4cbd12b114"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The AfD is characterised as an anti-immigration conservative party rather than as far right.",
+          "asserted_by": [
+            "2f962ccce25e"
+          ],
+          "disputed_by": [
+            "8381aa8553d6",
+            "8e91c992edb7",
+            "bc677be03a8f",
+            "c9aeac993efb"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "A Daily Mirror opinion piece argues that sidelining the AfD as fascist will deepen the alienation of voters who feel deserted by the establishment.",
+          "sources": [
+            "2320eb2dac60"
+          ]
+        },
+        {
+          "text": "Analyst Marcus Böick discusses how Germany's political centre is losing ground.",
+          "sources": [
+            "08458062fbac"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6500248e0c05",
+              "quote": "Far right takes power in German state for first time since Hitler era",
+              "field": "headline"
+            },
+            {
+              "article_id": "6cd8de1723a9",
+              "quote": "Thousands rally across Germany",
+              "field": "headline"
+            },
+            {
+              "article_id": "2f962ccce25e",
+              "quote": "in rebuke to chancellor",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Nazi-era historical first and reaction in Germany and Europe.",
+              "sources": [
+                "8381aa8553d6",
+                "6500248e0c05",
+                "8e91c992edb7",
+                "81b0e36217c7",
+                "6cd8de1723a9"
+              ]
+            },
+            {
+              "text": "Focuses on Merz, including criticism of his leadership and his denial that his party helped the AfD.",
+              "sources": [
+                "bc677be03a8f",
+                "664ca9a8adc1",
+                "2f962ccce25e"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c9aeac993efb",
+              "quote": "the latest defeat for Chancellor Friedrich Merz and his unpopular national government",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0477fd16302e",
+              "quote": "How did a far-right party breach the German ‘firewall’?",
+              "field": "headline"
+            },
+            {
+              "article_id": "c636ccb48cd6",
+              "quote": "Jewish leaders weigh how to engage without legitimizing it",
+              "field": "headline"
+            },
+            {
+              "article_id": "0d60ae5751ef",
+              "quote": "voters reject centrist parties",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Offers explanatory pieces on how and why the AfD won, including voters rejecting centrist parties.",
+              "sources": [
+                "0477fd16302e",
+                "0d60ae5751ef"
+              ]
+            },
+            {
+              "text": "Reports Jewish leaders planning how to make their interests known without legitimising the AfD.",
+              "sources": [
+                "c636ccb48cd6"
+              ]
+            },
+            {
+              "text": "Describes the win as a defeat for Merz's unpopular government.",
+              "sources": [
+                "c9aeac993efb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Regional lawmakers in Saxony-Anhalt elected the AfD's Ulrich Siegmund as premier, making it the first German state led by the far right since the Nazi era. The result put pressure on Chancellor Friedrich Merz, who faced criticism and denied that members of his party helped the AfD win.",
+        "sources": [
+          "8381aa8553d6",
+          "6500248e0c05",
+          "6ecc357a0887",
+          "0477fd16302e",
+          "8e91c992edb7",
+          "756e91f189b9",
+          "2f962ccce25e",
+          "c9aeac993efb",
+          "bc677be03a8f",
+          "664ca9a8adc1",
+          "5e4cbd12b114"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that the AfD's Siegmund took power in Saxony-Anhalt, a first for the far right since the Nazi era. Left outlets stress the Nazi comparison and Merz's denial, centre outlets protests and criticism of Merz, the right outlet polling, and East outlets explanations and Jewish responses. The right outlet's 'conservative' label differs from the 'far-right' label used elsewhere.",
+        "sources": [
+          "8381aa8553d6",
+          "6500248e0c05",
+          "664ca9a8adc1",
+          "6cd8de1723a9",
+          "bc677be03a8f",
+          "2f962ccce25e",
+          "0477fd16302e",
+          "c636ccb48cd6",
+          "8e91c992edb7"
+        ]
+      },
+      "validation": {
+        "kept": 47,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "480e1caeb8df",
+      "title": "Killing of chef Jacky Liang on New York subway prompts charges and outcry",
+      "rank": 3,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "79daa6325628",
+          "outlet_id": "cgtn",
+          "headline": "Two teens face murder charges in Chinese chef’s death in NYC",
+          "snippet": "",
+          "url": "https://newsus.cgtn.com/news/2026-12-09/Two-teens-face-murder-charges-in-Chinese-chef-s-death-in-NYC-1SIX4xhCz96/p.html",
+          "published_at": "2026-12-08T23:09:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-09/Two-teens-face-murder-charges-in-Chinese-chef-s-death-in-NYC-1SIX4xhCz96/img/61281aad84b04d58862f49d225ec3e62/61281aad84b04d58862f49d225ec3e62-1280.jpeg"
+        },
+        {
+          "id": "e5bd8991ac34",
+          "outlet_id": "bbc",
+          "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+          "snippet": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+          "published_at": "2026-12-08T23:10:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
+        },
+        {
+          "id": "b1a161c1cd73",
+          "outlet_id": "nbc",
+          "headline": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
+          "snippet": "The New York City police department said it would deploy 100 more officers into the subway after the deadly beating of Brooklyn chef Jacky Liang, who was attacked the day before Thanksgiving and…",
+          "url": "https://www.nbcnews.com/video/nypd-deploying-100-more-officers-to-the-subway-after-deadly-attack-on-jacky-liang-274914885859",
+          "published_at": "2026-12-09T01:15:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796778912053_now_hallie_jacky_liang_nypd_261208_S3_1920x1080-z44c4n.jpg"
+        },
+        {
+          "id": "b6a16335308c",
+          "outlet_id": "koreaherald",
+          "headline": "BTS RM mourns chef killed in New York subway assault",
+          "snippet": "BTS leader RM on Wednesday paid tribute to a Chinese immigrant and chef who recently died after being assaulted by a group of teenagers on the New York City subway. The singer shared a…",
+          "url": "https://www.koreaherald.com/article/10964595",
+          "published_at": "2026-12-09T09:08:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.df73ffa04646445fab727c2fd07cb94d_T1.jpg"
+        },
+        {
+          "id": "2f327246b061",
+          "outlet_id": "scmp",
+          "headline": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
+          "snippet": "Asian-American celebrities like Eileen Gu and Lucy Liu have faced mounting calls to speak out over the killing of a Chinese chef in New York, as internet users urge them to demand justice. On the…",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
+          "published_at": "2026-12-09T10:11:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/0c36e9cf-bd66-4be3-8518-3d21e03fc0c0_6d129955.jpg?itok=GxUQIr8_&v=1796811059"
+        },
+        {
+          "id": "a9857898581e",
+          "outlet_id": "scmp",
+          "headline": "Death of Chinese chef Jacky Liang Jiecai turns focus on Enping’s overseas diaspora",
+          "snippet": "After the death of Chinese chef Jacky Liang Jiecai, his hometown, a small southern city that many Chinese have not heard of, has come into the spotlight. Liang, who died after being attacked on the…",
+          "url": "https://www.scmp.com/news/china/article/3377453/death-chinese-chef-jacky-liang-jiecai-turns-focus-enpings-overseas-diaspora",
+          "published_at": "2026-12-09T11:00:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/9b2d8455-06ac-47da-b81d-3496dc1dc293_0f825963.jpg?itok=tzC_Uy9h&v=1796813027"
+        },
+        {
+          "id": "5d8e47a071ed",
+          "outlet_id": "ecns",
+          "headline": "Chinese chef's death in New York attack draws support from celebrities",
+          "snippet": "A number of Chinese and Chinese American celebrities have spoken out or donated following the death of Jacky Liang Jie Cai, a Chinese chef who was brutally beaten in New York City. The case has…",
+          "url": "https://www.ecns.cn/cns-wire/2026-12-09/detail-ihfnvnhe3781502.shtml",
+          "published_at": "2026-12-09T13:16:26Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "013d782b80ce",
+          "outlet_id": "france24",
+          "headline": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+          "snippet": "New York has expanded its police and National Guard presence in the city’s subway system following the beating fatal beating of a Chinese chef, officials announced Tuesday as anger and sympathy over…",
+          "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+          "published_at": "2026-12-09T14:49:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/b3e9f62e-f3dd-11f1-a829-af8654021c81/w:1024/p:16x9/miniliang.jpg"
+        },
+        {
+          "id": "7cc6cf6731b9",
+          "outlet_id": "nypost",
+          "headline": "Hasan Piker says Jacky Liang’s accused killer should be given therapy not jail: ‘Reintegrated into normal society’",
+          "snippet": "Left-wing streamer Hasan Piker said the 13-year-old accused of fatally stomping on the head of Chinese immigrant Jacky Liang should undergo therapy and eventually be released back into society.",
+          "url": "https://nypost.com/2026/12/09/us-news/hasan-piker-says-jacky-liangs-accused-killer-should-be-given-therapy-not-jail-reintegrated-into-normal-society/",
+          "published_at": "2026-12-09T18:17:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fhasan-piker-streamer-creator-night-151095406_bc4a30.jpg?w%3D1024"
+        },
+        {
+          "id": "710ad26ec914",
+          "outlet_id": "dailymail",
+          "headline": "Poet accuses Asians of attention seeking and copying black community by protesting after Chinese chef was stomped to death by children on NYC subway",
+          "snippet": "Jasmin B. Wells branded demonstrators demanding justice for Liang Jie Cai, 42, 'performative,' questioning why they were taking to the streets when the suspects had already been arrested.",
+          "url": "https://www.dailymail.com/news/article-16356655/Poet-accuses-Asians-attention-seeking-copying-black-community-protesting-Chinese-chef-stomped-death-children-NYC-subway.html",
+          "published_at": "2026-12-09T18:31:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/09/16/112961471-0-image-m-23_1796834936175.jpg"
+        },
+        {
+          "id": "1f972dbc7ed5",
+          "outlet_id": "nypost",
+          "headline": "Jacky Liang’s GoFundMe inches towards $10M — could rival George Floyd’s as celeb donors dig deep",
+          "snippet": "The fundraiser for Chinese chef Jie Cai “Jacky” Liang, who was stomped to death by teens on the New York City subway, has reached almost $10 million — with a slew of high-profile celebrities among…",
+          "url": "https://nypost.com/2026/12/09/us-news/jacky-liangs-gofundme-inches-towards-10m-with-celebrities-among-the-top-donors/",
+          "published_at": "2026-12-09T19:00:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fsubway-beating-victim-chef-jacky-150385154_92e37e.jpg?w%3D768"
+        },
+        {
+          "id": "924d17cf3149",
+          "outlet_id": "dailymail",
+          "headline": "Appallingly violent past of boy, 17, charged with stomping murder of Chinese chef on NYC subway",
+          "snippet": "Naizaya Gaddist, 17, has already accrued a lengthy rap sheet with allegations including assault, multiple robberies and illegal gun possession listed between September 2024 and August this year.",
+          "url": "https://www.dailymail.com/news/article-16357577/chinese-chef-death-nyc-subway-teenager-violent-history.html",
+          "published_at": "2026-12-09T19:40:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/09/19/112994479-0-image-m-11_1796843774029.jpg"
+        },
+        {
+          "id": "1fea25e65306",
+          "outlet_id": "dailymail",
+          "headline": "New Yorkers say they're on edge after subway stomping murder... as extra police who flooded system are seen playing with their phones",
+          "snippet": "New York's subway system has recorded 10 homicides in 2026, compared with just four throughout last year, as a succession of brutal attacks leaves passengers increasingly concerned.",
+          "url": "https://www.dailymail.com/news/article-16354867/New-Yorkers-say-edge-subway-stomping-police-playing-phones.html",
+          "published_at": "2026-12-09T19:42:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/09/16/112989985-0-image-m-22_1796832983836.jpg"
+        },
+        {
+          "id": "092f80df5462",
+          "outlet_id": "scmp",
+          "headline": "Jacky Liang’s death revives Stop Asian Hate pain: 6 years on, has anything changed?",
+          "snippet": "Six years after the Stop Asian Hate movement emerged in the US, another violent attack on an Asian-American has reignited a national outpouring of grief and calls for safety and justice. Jacky Jie…",
+          "url": "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
+          "published_at": "2026-12-09T20:16:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/4a09126b-af63-47d6-a846-222af60245b6_f7dad4a0.jpg?itok=i9x4NOId&v=1796847413"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Jacky Liang, a Chinese chef and immigrant, died after being beaten on the New York City subway.",
+          "sources": [
+            "e5bd8991ac34",
+            "b1a161c1cd73",
+            "b6a16335308c",
+            "2f327246b061",
+            "a9857898581e",
+            "5d8e47a071ed",
+            "013d782b80ce",
+            "7cc6cf6731b9",
+            "710ad26ec914",
+            "1f972dbc7ed5",
+            "924d17cf3149",
+            "092f80df5462",
+            "79daa6325628"
+          ]
+        },
+        {
+          "text": "Teenagers have been charged with or accused of the killing.",
+          "sources": [
+            "79daa6325628",
+            "e5bd8991ac34",
+            "b6a16335308c",
+            "7cc6cf6731b9",
+            "710ad26ec914",
+            "1f972dbc7ed5",
+            "924d17cf3149"
+          ]
+        },
+        {
+          "text": "Police presence in the subway was increased after the attack.",
+          "sources": [
+            "b1a161c1cd73",
+            "013d782b80ce",
+            "1fea25e65306"
+          ]
+        },
+        {
+          "text": "Celebrities have responded to the killing, including tributes and donations.",
+          "sources": [
+            "b6a16335308c",
+            "2f327246b061",
+            "5d8e47a071ed",
+            "1f972dbc7ed5"
+          ]
+        },
+        {
+          "text": "The killing prompted demonstrations and calls for justice.",
+          "sources": [
+            "710ad26ec914",
+            "2f327246b061",
+            "092f80df5462",
+            "013d782b80ce"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "b1a161c1cd73",
+              "quote": "NYPD deploying 100 more officers to the subway after deadly attack on Jacky Liang",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the NYPD's deployment of 100 more officers and notes the attack came the day before Thanksgiving.",
+              "sources": [
+                "b1a161c1cd73"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "e5bd8991ac34",
+              "quote": "What we know about New York subway killing of chef Liang Jie Cai",
+              "field": "headline"
+            },
+            {
+              "article_id": "013d782b80ce",
+              "quote": "Local community rattled by deadly attack",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the charges against three teenagers and the community's reaction.",
+              "sources": [
+                "e5bd8991ac34",
+                "013d782b80ce"
+              ]
+            },
+            {
+              "text": "Notes expanded police and National Guard presence amid anger and sympathy.",
+              "sources": [
+                "013d782b80ce"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "7cc6cf6731b9",
+              "quote": "should be given therapy not jail",
+              "field": "headline"
+            },
+            {
+              "article_id": "710ad26ec914",
+              "quote": "Poet accuses Asians of attention seeking",
+              "field": "headline"
+            },
+            {
+              "article_id": "924d17cf3149",
+              "quote": "Appallingly violent past of boy, 17",
+              "field": "headline"
+            },
+            {
+              "article_id": "1fea25e65306",
+              "quote": "New Yorkers say they're on edge after subway stomping murder",
+              "field": "headline"
+            },
+            {
+              "article_id": "1f972dbc7ed5",
+              "quote": "could rival George Floyd’s as celeb donors dig deep",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds reactions from a streamer and a poet that it reports as contentious.",
+              "sources": [
+                "7cc6cf6731b9",
+                "710ad26ec914"
+              ]
+            },
+            {
+              "text": "Details a 17-year-old suspect's prior arrest record.",
+              "sources": [
+                "924d17cf3149"
+              ]
+            },
+            {
+              "text": "Reports 10 subway homicides in 2026 versus four last year, and extra police seen on their phones.",
+              "sources": [
+                "1fea25e65306"
+              ]
+            },
+            {
+              "text": "Highlights the fundraiser nearing $10 million with celebrity donors.",
+              "sources": [
+                "1f972dbc7ed5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that suspects have been charged.",
+          "sources": [
+            "e5bd8991ac34",
+            "924d17cf3149",
+            "7cc6cf6731b9"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the fundraiser or celebrity donations.",
+          "sources": [
+            "1f972dbc7ed5"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the fundraiser or celebrity donations.",
+          "sources": [
+            "1f972dbc7ed5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "e5bd8991ac34",
+              "quote": "What we know about New York subway killing of chef Liang Jie Cai",
+              "field": "headline"
+            },
+            {
+              "article_id": "b1a161c1cd73",
+              "quote": "NYPD deploying 100 more officers to the subway",
+              "field": "headline"
+            },
+            {
+              "article_id": "924d17cf3149",
+              "quote": "Appallingly violent past of boy, 17",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with policing, the suspects and charges, protests and the fundraiser.",
+              "sources": [
+                "e5bd8991ac34",
+                "b1a161c1cd73",
+                "013d782b80ce",
+                "924d17cf3149",
+                "710ad26ec914",
+                "1f972dbc7ed5",
+                "1fea25e65306"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "79daa6325628",
+              "quote": "Two teens face murder charges in Chinese chef’s death in NYC",
+              "field": "headline"
+            },
+            {
+              "article_id": "2f327246b061",
+              "quote": "Asian-American stars face pressure to speak out",
+              "field": "headline"
+            },
+            {
+              "article_id": "a9857898581e",
+              "quote": "turns focus on Enping’s overseas diaspora",
+              "field": "headline"
+            },
+            {
+              "article_id": "092f80df5462",
+              "quote": "Jacky Liang’s death revives Stop Asian Hate pain",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises celebrity responses, including BTS's RM and Chinese and Chinese American stars.",
+              "sources": [
+                "b6a16335308c",
+                "2f327246b061",
+                "5d8e47a071ed"
+              ]
+            },
+            {
+              "text": "Focuses on Liang's hometown of Enping and its diaspora, and links the killing to the Stop Asian Hate movement.",
+              "sources": [
+                "a9857898581e",
+                "092f80df5462"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Jacky Liang (Liang Jie Cai), a Chinese immigrant chef, died after being beaten on a New York subway platform, and teenagers have been charged. Police added officers to the subway, and the killing drew protests, celebrity tributes and a fundraiser of nearly $10 million.",
+        "sources": [
+          "e5bd8991ac34",
+          "79daa6325628",
+          "b1a161c1cd73",
+          "013d782b80ce",
+          "1f972dbc7ed5",
+          "710ad26ec914",
+          "b6a16335308c",
+          "5d8e47a071ed"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Chinese chef Jacky Liang died after a beating on the New York subway and that teenagers were charged. Western coverage leads with policing, the suspects, protests and fundraising, while Eastern coverage leads with celebrity responses, Liang's hometown diaspora and Stop Asian Hate.",
+        "sources": [
+          "e5bd8991ac34",
+          "b1a161c1cd73",
+          "924d17cf3149",
+          "1f972dbc7ed5",
+          "79daa6325628",
+          "5d8e47a071ed",
+          "a9857898581e",
+          "092f80df5462"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "214418b1f089",
+      "title": "US Federal Reserve raises interest rates despite Trump pressure",
+      "rank": 4,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "a16d64094133",
+          "outlet_id": "sky",
+          "headline": "Federal Reserve defies Trump by hiking rates",
+          "snippet": "The US Federal Reserve has revealed an interest rate rise to combat rising inflation, in defiance of an extraordinary demand for a cut by the Trump administration.",
+          "url": "https://news.sky.com/story/federal-reserve-hikes-interest-rates-in-defiance-of-trump-13621933",
+          "published_at": "2026-12-09T14:33:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-dollar-george-washington_7429159.jpg?20261209200921"
+        },
+        {
+          "id": "5d7931b736e8",
+          "outlet_id": "nbc",
+          "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+          "snippet": "The Federal Reserve on Wednesday raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
+          "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+          "published_at": "2026-12-09T19:01:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-10/261028-kevin-warsh-ew-318p-d23699.jpg"
+        },
+        {
+          "id": "891705150a40",
+          "outlet_id": "thenational",
+          "headline": "US Fed raises interest rates by 25 basis points and signals two more next year",
+          "snippet": "The US Federal Reserve raised interest rates by 25 basis points on Wednesday and signalled two more rate increases next year, as officials appeared split over how aggressive they need to be to fight…",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/09/federal-reserve-rate-decision/",
+          "published_at": "2026-12-09T19:03:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/FMZRYQHYILTPZLOCT5STBGJR6Q.jpg?auth=5f71674eb78cc0cab285dc5efdd7dabab8a988e044213921a6e786393ed2edf8&smart=true&width=4869&height=3249"
+        },
+        {
+          "id": "303963ef2db9",
+          "outlet_id": "npr",
+          "headline": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "snippet": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+          "published_at": "2026-12-09T19:05:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "52b5ca902221",
+          "outlet_id": "aljazeera",
+          "headline": "US Federal Reserve raises interest rates in final meeting of the year",
+          "snippet": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+          "published_at": "2026-12-09T19:07:51Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f4436f20e2d5",
+          "outlet_id": "nbc",
+          "headline": "Federal Reserve hikes interest rates for second time this year",
+          "snippet": "The Federal Reserve announced that it is hiking interest rates for the second time this year. The U.S. central bank ignored President Donald Trump’s demands for a cut, as inflation remains high.",
+          "url": "https://www.nbcnews.com/now/video/federal-reserve-hikes-interest-rates-for-second-time-this-year-274967109779",
+          "published_at": "2026-12-09T19:09:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796843364389_now_daily_b_federal_reserve_rates_261209_S3_1920x1080-65p9td.jpg"
+        },
+        {
+          "id": "a781bc3f30d7",
+          "outlet_id": "thenational",
+          "headline": "UAE Central Bank raises interest rates by 25 basis points",
+          "snippet": "The UAE Central Bank on Wednesday raised its benchmark interest rate by 25 basis points after the US Federal Reserve announced a similar decision and signalled more increases next year. The central…",
+          "url": "https://www.thenationalnews.com/business/2026/12/09/uae-central-bank-raises-interest-rates-by-25-basis-points/",
+          "published_at": "2026-12-09T19:10:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/ZC2YKTOEI5UHBF4SX64OV5XYSA.jpg?auth=518fc167f674fafc82bada4f1cadd6e5b364e1661ac273aa4205afe2bff45abd&smart=true&width=5284&height=3523"
+        },
+        {
+          "id": "b8d3525baf2d",
+          "outlet_id": "independent",
+          "headline": "Federal Reserve ignores Trump’s pressure campaign and raises interest rates",
+          "snippet": "The Fed, led by Chairman Kevin Warsh, voted unanimously to raise its rate a quarter-point",
+          "url": "https://www.independent.co.uk/us/money/fed-interest-rate-increase-multiple-hikes-trump-b3099899.html",
+          "published_at": "2026-12-09T19:16:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/09/19/56/GettyImages-2301532592-(1).jpg?width=1200&auto=webp&trim=0%2C9%2C6%2C0"
+        },
+        {
+          "id": "729b47593956",
+          "outlet_id": "scmp",
+          "headline": "US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027",
+          "snippet": "The US Federal Reserve increased interest rates ⁠by a quarter of a percentage point on Wednesday and signalled borrowing costs will rise further in 2027, as US central bank policymakers ignored…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027",
+          "published_at": "2026-12-09T19:26:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/bff93044-664e-40bb-b14a-5863126bbb5b_42ad2343.jpg?itok=KdSznGkL&v=1796844400"
+        },
+        {
+          "id": "868b5459515f",
+          "outlet_id": "independent",
+          "headline": "Fed hikes interest rates and signals more increases to come in 2027",
+          "snippet": "",
+          "url": "https://www.independent.co.uk/bulletin/news/fed-rate-decision-hike-increase-b3099910.html",
+          "published_at": "2026-12-09T19:36:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/09/19/11/GettyImages-2272388349.jpg?width=1200&auto=webp&trim=0%2C9%2C6%2C0"
+        },
+        {
+          "id": "85fb7ccdb709",
+          "outlet_id": "guardian",
+          "headline": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "snippet": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and…",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "published_at": "2026-12-09T19:38:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3af3ebf31961d0a276ba6f6c92ac9a4479cb3f35/596_0_6802_5443/master/6802.jpg?width=460&quality=85&auto=format&fit=max&s=032d5d9d25b772b23ec8bed95a74074b"
+        },
+        {
+          "id": "687c37de84c4",
+          "outlet_id": "independent",
+          "headline": "Trump insisted there’s ‘no inflation’ - but the Fed ignored him and hiked rates anyway. Here’s what the data says",
+          "snippet": "Trump’s stunning claim that inflation doesn’t exist in America comes as his displeasure with Federal Reserve rate hike grows",
+          "url": "https://www.independent.co.uk/us/money/trump-inflation-economy-federal-reserve-fight-b3099702.html",
+          "published_at": "2026-12-09T19:53:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/09/15/610603372..?width=1200&auto=webp&trim=83%2C0%2C83%2C0"
+        },
+        {
+          "id": "1479a48027d5",
+          "outlet_id": "independent",
+          "headline": "Fed rate hike could be a ‘tipping point’ for Americans struggling with credit card debt",
+          "snippet": "Households are increasingly relying on credit and loans to pay for groceries, gas, utilities, housing and transportation",
+          "url": "https://www.independent.co.uk/us/money/fed-rate-hike-credit-card-interest-debt-b3099917.html",
+          "published_at": "2026-12-09T20:05:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/09/19/01/iStock-2087154330.jpg?width=1200&auto=webp&trim=0%2C9%2C7%2C0"
+        },
+        {
+          "id": "a861b7e47ff9",
+          "outlet_id": "thehindu",
+          "headline": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+          "snippet": "The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a…",
+          "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+          "published_at": "2026-12-09T20:05:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gaaxq7/article71797189.ece/alternates/LANDSCAPE_1200/2026-12-09T110117Z_1774884396_RC2TTGA28OWR_RTRMADP_3_USA-FED.JPG"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Federal Reserve raised interest rates.",
+          "sources": [
+            "a16d64094133",
+            "5d7931b736e8",
+            "891705150a40",
+            "303963ef2db9",
+            "52b5ca902221",
+            "f4436f20e2d5",
+            "b8d3525baf2d",
+            "729b47593956",
+            "868b5459515f",
+            "85fb7ccdb709",
+            "687c37de84c4",
+            "a861b7e47ff9"
+          ]
+        },
+        {
+          "text": "The rise was a quarter percentage point, or 25 basis points.",
+          "sources": [
+            "303963ef2db9",
+            "891705150a40",
+            "b8d3525baf2d",
+            "729b47593956",
+            "85fb7ccdb709"
+          ]
+        },
+        {
+          "text": "The decision went against pressure or demands from Trump or the White House for a rate cut.",
+          "sources": [
+            "a16d64094133",
+            "5d7931b736e8",
+            "303963ef2db9",
+            "52b5ca902221",
+            "f4436f20e2d5",
+            "b8d3525baf2d",
+            "85fb7ccdb709",
+            "687c37de84c4",
+            "a861b7e47ff9"
+          ]
+        },
+        {
+          "text": "The rise is linked to high or rising inflation.",
+          "sources": [
+            "a16d64094133",
+            "5d7931b736e8",
+            "303963ef2db9",
+            "f4436f20e2d5",
+            "85fb7ccdb709",
+            "a861b7e47ff9"
+          ]
+        },
+        {
+          "text": "The Fed signalled further rate increases next year, in 2027.",
+          "sources": [
+            "891705150a40",
+            "a781bc3f30d7",
+            "729b47593956",
+            "868b5459515f",
+            "85fb7ccdb709"
+          ]
+        },
+        {
+          "text": "The vote was unanimous.",
+          "sources": [
+            "5d7931b736e8",
+            "b8d3525baf2d",
+            "a861b7e47ff9"
+          ]
+        },
+        {
+          "text": "It was the second rate rise this year.",
+          "sources": [
+            "5d7931b736e8",
+            "f4436f20e2d5",
+            "85fb7ccdb709"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "5d7931b736e8",
+              "quote": "Federal Reserve ignores Trump’s demands",
+              "field": "headline"
+            },
+            {
+              "article_id": "b8d3525baf2d",
+              "quote": "Federal Reserve ignores Trump’s pressure campaign and raises interest rates",
+              "field": "headline"
+            },
+            {
+              "article_id": "687c37de84c4",
+              "quote": "Trump insisted there’s ‘no inflation’",
+              "field": "headline"
+            },
+            {
+              "article_id": "1479a48027d5",
+              "quote": "‘tipping point’ for Americans struggling with credit card debt",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Fed ignoring Trump's demands and pressure campaign.",
+              "sources": [
+                "5d7931b736e8",
+                "f4436f20e2d5",
+                "b8d3525baf2d",
+                "687c37de84c4"
+              ]
+            },
+            {
+              "text": "Reports Trump's claim that there is no inflation and his growing displeasure with the rate hike.",
+              "sources": [
+                "687c37de84c4"
+              ]
+            },
+            {
+              "text": "Highlights the effect on households relying on credit and loans for essentials.",
+              "sources": [
+                "1479a48027d5"
+              ]
+            },
+            {
+              "text": "Names Chairman Kevin Warsh as leading the Fed.",
+              "sources": [
+                "b8d3525baf2d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "a16d64094133",
+              "quote": "Federal Reserve defies Trump by hiking rates",
+              "field": "headline"
+            },
+            {
+              "article_id": "a16d64094133",
+              "quote": "extraordinary demand for a cut by the Trump administration",
+              "field": "snippet"
+            },
+            {
+              "article_id": "303963ef2db9",
+              "quote": "despite pressure from Trump to cut",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the rise as defiance of a Trump administration demand for a cut.",
+              "sources": [
+                "a16d64094133",
+                "303963ef2db9"
+              ]
+            },
+            {
+              "text": "Presents the rise as aimed at bringing rising prices under control.",
+              "sources": [
+                "a16d64094133",
+                "303963ef2db9"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the vote was unanimous.",
+          "sources": [
+            "5d7931b736e8",
+            "b8d3525baf2d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the Fed signalled more increases next year.",
+          "sources": [
+            "868b5459515f",
+            "85fb7ccdb709"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that this was the second rise this year.",
+          "sources": [
+            "5d7931b736e8",
+            "f4436f20e2d5",
+            "85fb7ccdb709"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "a16d64094133",
+              "quote": "Federal Reserve defies Trump by hiking rates",
+              "field": "headline"
+            },
+            {
+              "article_id": "5d7931b736e8",
+              "quote": "Federal Reserve ignores Trump’s demands",
+              "field": "headline"
+            },
+            {
+              "article_id": "1479a48027d5",
+              "quote": "Americans struggling with credit card debt",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Fed acting against Trump's demands.",
+              "sources": [
+                "a16d64094133",
+                "5d7931b736e8",
+                "303963ef2db9",
+                "f4436f20e2d5",
+                "b8d3525baf2d"
+              ]
+            },
+            {
+              "text": "Covers Trump's claim of no inflation and the impact on indebted households.",
+              "sources": [
+                "687c37de84c4",
+                "1479a48027d5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "891705150a40",
+              "quote": "signals two more next year",
+              "field": "headline"
+            },
+            {
+              "article_id": "729b47593956",
+              "quote": "sees multiple hikes in 2027",
+              "field": "headline"
+            },
+            {
+              "article_id": "52b5ca902221",
+              "quote": "growing rhetorical pressure from the White House",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a861b7e47ff9",
+              "quote": "despite extraordinary Trump pressure",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the size of the rise and the signal of further hikes next year.",
+              "sources": [
+                "891705150a40",
+                "729b47593956"
+              ]
+            },
+            {
+              "text": "Reports the UAE Central Bank raising its rate by 25 basis points after the Fed.",
+              "sources": [
+                "a781bc3f30d7"
+              ]
+            },
+            {
+              "text": "Notes officials appeared split over how aggressive to be.",
+              "sources": [
+                "891705150a40"
+              ]
+            },
+            {
+              "text": "Gives the new target range of 4.00 to 4.25% set by the 12-member FOMC.",
+              "sources": [
+                "a861b7e47ff9"
+              ]
+            },
+            {
+              "text": "Notes it was the final meeting of the year.",
+              "sources": [
+                "52b5ca902221"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US Federal Reserve raised its benchmark interest rate by a quarter percentage point on Wednesday, citing high inflation, despite demands from President Trump for a cut. The vote was unanimous, the second rise this year, and the Fed signalled more increases next year.",
+        "sources": [
+          "303963ef2db9",
+          "5d7931b736e8",
+          "b8d3525baf2d",
+          "85fb7ccdb709",
+          "a861b7e47ff9",
+          "891705150a40",
+          "729b47593956",
+          "a16d64094133"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree the Fed raised rates by a quarter point against Trump's calls for a cut, citing inflation. Left outlets add Trump's no-inflation claim and household debt; centre outlets stress defiance of Trump; East outlets stress forward guidance and the UAE following suit. No claims are contested.",
+        "sources": [
+          "303963ef2db9",
+          "a16d64094133",
+          "687c37de84c4",
+          "1479a48027d5",
+          "891705150a40",
+          "729b47593956",
+          "a781bc3f30d7",
+          "a861b7e47ff9"
+        ]
+      },
+      "validation": {
+        "kept": 39,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "b06f83cb4e65",
+      "title": "Eisenkot reaches coalition deal with ultra-Orthodox party ahead of Knesset vote",
+      "rank": 5,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "ba1390771ff0",
+          "outlet_id": "nyt",
+          "headline": "Why Israel’s Emerging Government Appears Fragile",
+          "snippet": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader…",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+          "published_at": "2026-12-08T16:04:26Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "58ed2a918905",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "snippet": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "published_at": "2026-12-08T19:04:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "00d27003e8f4",
+          "outlet_id": "nyt",
+          "headline": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+          "snippet": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+          "published_at": "2026-12-08T20:59:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "4c281804ee94",
+          "outlet_id": "thehindu",
+          "headline": "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign",
+          "snippet": "Benjamin Netanyahu, Israel's longest-serving Prime Minister, made clear he would not leave without a fight",
+          "url": "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+          "published_at": "2026-12-09T12:10:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ayo6hl/article71795110.ece/alternates/LANDSCAPE_1200/2026-12-06T191746Z_1173542945_RC270MAB8L1U_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "882361bb64f0",
+          "outlet_id": "thenational",
+          "headline": "Eisenkot on brink of power in Israel after deal with ultra-Orthodox party",
+          "snippet": "Israel is one step closer to a new government after Gadi Eisenkot brought a major ultra-Orthodox party into his coalition, in a major blow to Prime Minister Benjamin Netanyahu the day before…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/09/eisenkot-on-brink-of-ruling-israel-after-deal-with-ultra-orthodox-party/",
+          "published_at": "2026-12-09T13:09:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/2YQQPTODADZYZXANVCUZDCZ2TA.jpg?auth=124599207ff4ab1b5986283686e02e31aab308b2ae0ac3699227eafe916aba21&smart=true&width=7876&height=5251"
+        },
+        {
+          "id": "df1068a0a1e6",
+          "outlet_id": "scmp",
+          "headline": "Israel’s Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
+          "snippet": "Israeli opposition leader Gadi Eisenkot struck a deal with an ultra-Orthodox party that significantly increases the odds that his bid to become prime minister succeeds. Eisenkot plans to ask the…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+          "published_at": "2026-12-09T13:27:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/dce3bbdb-8039-4b92-aa73-85413dd213ad_b7296f9c.jpg?itok=kpXjXQqZ&v=1796822851"
+        },
+        {
+          "id": "d6c8c50a4356",
+          "outlet_id": "timesofisrael",
+          "headline": "Prime Minister Gadi Eisenkot? Almost, though not quite there yet",
+          "snippet": "The Yashar leader played the cards the electorate dealt him as best he could. But not even finalized coalition agreements guarantee how MKs will vote when push comes to shove",
+          "url": "https://www.timesofisrael.com/prime-minister-gadi-eisenkot-almost-though-not-quite-there-yet/",
+          "published_at": "2026-12-09T14:16:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0614a90aa5ae",
+          "outlet_id": "france24",
+          "headline": "Israel parliament repeals key parts of Netanyahu's judicial overhaul",
+          "snippet": "Israel's parliament has repealed one of Benjamin Netanyahu's signature, and highly divisive, legislative moves - a reform to the judiciary. This comes before a key vote in the Knesset to oust…",
+          "url": "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
+          "published_at": "2026-12-09T14:57:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/cfe545c6-f3d9-11f1-a576-79671445f994/w:1024/p:16x9/EN-20261209-143637-143815-CS.jpg"
+        },
+        {
+          "id": "cc5f61e44a36",
+          "outlet_id": "france24",
+          "headline": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+          "snippet": "Israel's ​ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition deal on Wednesday with an…",
+          "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+          "published_at": "2026-12-09T14:59:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e558923a-f3e0-11f1-85f1-79671445f994/w:1024/p:16x9/capture-9c38e400.jpg"
+        },
+        {
+          "id": "48d1821d73a6",
+          "outlet_id": "timesofisrael",
+          "headline": "Yashar coalition deal pledges Haredi draft exemption law, Oct. 7 state inquiry, ‘all legal means’ to thwart settler violence",
+          "snippet": "Text of agreement vows to expand IDF enlistment while protecting full-time Torah study, limit PMs to two terms, prevent Iranian nukes, commit to Trump's Gaza plan, and amend controversial…",
+          "url": "https://www.timesofisrael.com/yashar-coalition-deal-pledges-haredi-draft-exemption-legislation-oct-7-state-inquiry/",
+          "published_at": "2026-12-09T16:16:31Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4ebd5c3de4ed",
+          "outlet_id": "timesofisrael",
+          "headline": "Full text: The basic guidelines of the 38th government",
+          "snippet": "From fixing damage wrought by October 7 to recognizing a 'unique status' for Torah learners, these are the legislative principles and aims agreed to by the members of the incoming government led by…",
+          "url": "https://www.timesofisrael.com/full-text-the-basic-guidelines-of-the-38th-government/",
+          "published_at": "2026-12-09T16:19:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0c28fdc89848",
+          "outlet_id": "timesofisrael",
+          "headline": "Eisenkot’s Yashar inks coalition deal with UTJ, breaking its longtime alliance with Netanyahu",
+          "snippet": "Haredi party secures some $700 million in funding, sweeping legislative veto powers; coalition pledges to give yeshiva students special status regarding conscription; party to helm Housing Ministry…",
+          "url": "https://www.timesofisrael.com/eisenkots-yashar-inks-coalition-deal-with-utj-breaking-its-longtime-alliance-with-netanyahu/",
+          "published_at": "2026-12-09T16:32:51Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "760a867ba782",
+          "outlet_id": "timesofisrael",
+          "headline": "Pro-Netanyahu MKs pan incoming coalition deals, point to flip-flops on past policies",
+          "snippet": "Outgoing education minister slams funding increase for Haredi schools as 'unbelievable low'; Democrats party lauds policies to 'restore the rule of law, safeguard democracy'",
+          "url": "https://www.timesofisrael.com/pro-netanyahu-mks-pan-incoming-coalition-deals-point-to-flip-flops-on-past-policies/",
+          "published_at": "2026-12-09T17:20:50Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "25f99d13b686",
+          "outlet_id": "guardian",
+          "headline": "Knesset to vote on installing new Israeli government on Thursday",
+          "snippet": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the…",
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+          "published_at": "2026-12-09T17:28:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d8858c9bafa76923999f03c7f18a91a30bd510da/421_70_2782_2226/master/2782.jpg?width=460&quality=85&auto=format&fit=max&s=e6ce427755aff25d7f583aabeae832cd"
+        },
+        {
+          "id": "7705a526d7c7",
+          "outlet_id": "timesofisrael",
+          "headline": "After judicial overhaul strife, Eisenkot’s government set to prioritize constitutional reform",
+          "snippet": "Coalition agreement says parties will pass new Basic Law to formalize relations between branches of government, 'respect decision of majority' while protecting civil rights",
+          "url": "https://www.timesofisrael.com/after-judicial-overhaul-strife-eisenkots-government-set-to-prioritize-constitutional-reform/",
+          "published_at": "2026-12-09T18:18:01Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f32bc08dc04f",
+          "outlet_id": "bbc",
+          "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "snippet": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+          "published_at": "2026-12-09T18:53:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "dac9aeb2f900",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+          "snippet": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "published_at": "2026-12-09T19:38:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Eisenkot struck a coalition deal with an ultra-Orthodox party.",
+          "sources": [
+            "58ed2a918905",
+            "882361bb64f0",
+            "df1068a0a1e6",
+            "cc5f61e44a36",
+            "0c28fdc89848",
+            "f32bc08dc04f",
+            "dac9aeb2f900"
+          ]
+        },
+        {
+          "text": "Eisenkot's aim is to replace or oust Prime Minister Benjamin Netanyahu.",
+          "sources": [
+            "ba1390771ff0",
+            "58ed2a918905",
+            "4c281804ee94",
+            "882361bb64f0",
+            "cc5f61e44a36",
+            "f32bc08dc04f",
+            "dac9aeb2f900"
+          ]
+        },
+        {
+          "text": "A parliamentary vote on forming the new government is set for Thursday; The Hindu gives the date as December 10.",
+          "sources": [
+            "58ed2a918905",
+            "25f99d13b686",
+            "f32bc08dc04f",
+            "dac9aeb2f900",
+            "4c281804ee94"
+          ]
+        },
+        {
+          "text": "Israel's parliament repealed key parts of Netanyahu's judicial overhaul ahead of the vote.",
+          "sources": [
+            "0614a90aa5ae",
+            "25f99d13b686"
+          ]
+        },
+        {
+          "text": "Military conscription of ultra-Orthodox religious students is a central issue in the deal.",
+          "sources": [
+            "58ed2a918905",
+            "00d27003e8f4",
+            "48d1821d73a6",
+            "0c28fdc89848"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ba1390771ff0",
+              "quote": "Why Israel’s Emerging Government Appears Fragile",
+              "field": "headline"
+            },
+            {
+              "article_id": "58ed2a918905",
+              "quote": "prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men",
+              "field": "snippet"
+            },
+            {
+              "article_id": "25f99d13b686",
+              "quote": "Benjamin Netanyahu’s attack on the",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the trade-off between replacing Netanyahu and the military drafting of ultra-Orthodox men.",
+              "sources": [
+                "58ed2a918905",
+                "00d27003e8f4"
+              ]
+            },
+            {
+              "text": "Describes the emerging government as appearing fragile.",
+              "sources": [
+                "ba1390771ff0"
+              ]
+            },
+            {
+              "text": "Describes Netanyahu's judicial policies as undermining an independent judiciary.",
+              "sources": [
+                "25f99d13b686"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "cc5f61e44a36",
+              "quote": "Israel's Eisenkot set to oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "0614a90aa5ae",
+              "quote": "signature, and highly divisive, legislative moves",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f32bc08dc04f",
+              "quote": "needs a simple majority in a confidence vote",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Eisenkot, described as an ex-military chief, being set to oust Netanyahu.",
+              "sources": [
+                "cc5f61e44a36"
+              ]
+            },
+            {
+              "text": "Emphasises the repeal of Netanyahu's judicial reform before the vote.",
+              "sources": [
+                "0614a90aa5ae"
+              ]
+            },
+            {
+              "text": "Notes Eisenkot needs a simple majority in Thursday's confidence vote.",
+              "sources": [
+                "f32bc08dc04f"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the ultra-Orthodox conscription exemption issue.",
+          "sources": [
+            "58ed2a918905",
+            "00d27003e8f4"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A New York Times reporter's explanation of why Israel's emerging government appears fragile.",
+          "sources": [
+            "ba1390771ff0"
+          ]
+        },
+        {
+          "text": "Times of Israel analysis says Eisenkot is almost but not quite prime minister, as coalition agreements do not guarantee how MKs will vote.",
+          "sources": [
+            "d6c8c50a4356"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "58ed2a918905",
+              "quote": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+              "field": "headline"
+            },
+            {
+              "article_id": "cc5f61e44a36",
+              "quote": "Israel's Eisenkot set to oust Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "0614a90aa5ae",
+              "quote": "Israel parliament repeals key parts of Netanyahu's judicial overhaul",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the conscription trade-off and the government's possible fragility.",
+              "sources": [
+                "ba1390771ff0",
+                "58ed2a918905",
+                "00d27003e8f4"
+              ]
+            },
+            {
+              "text": "Emphasises the repeal of Netanyahu's judicial overhaul.",
+              "sources": [
+                "0614a90aa5ae",
+                "25f99d13b686"
+              ]
+            },
+            {
+              "text": "Leads with the scheduled Thursday vote to replace Netanyahu.",
+              "sources": [
+                "cc5f61e44a36",
+                "f32bc08dc04f",
+                "dac9aeb2f900"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "882361bb64f0",
+              "quote": "in a major blow to Prime Minister Benjamin Netanyahu",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0c28fdc89848",
+              "quote": "Haredi party secures some $700 million in funding, sweeping legislative veto powers",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4c281804ee94",
+              "quote": "made clear he would not leave without a fight",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d6c8c50a4356",
+              "quote": "not even finalized coalition agreements guarantee how MKs will vote",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Details the deal's terms, including funding, veto powers, Torah-study status, an Oct. 7 state inquiry and constitutional reform.",
+              "sources": [
+                "48d1821d73a6",
+                "4ebd5c3de4ed",
+                "0c28fdc89848",
+                "7705a526d7c7"
+              ]
+            },
+            {
+              "text": "Reports criticism of the coalition deals by pro-Netanyahu MKs.",
+              "sources": [
+                "760a867ba782"
+              ]
+            },
+            {
+              "text": "Notes Netanyahu said he would not leave without a fight and that the outcome is not guaranteed.",
+              "sources": [
+                "4c281804ee94",
+                "d6c8c50a4356"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Gadi Eisenkot reached a coalition deal with an ultra-Orthodox party, strengthening his bid to replace Benjamin Netanyahu as Israel's prime minister. A Knesset vote on the new government is scheduled for Thursday. Parliament has also repealed key parts of Netanyahu's judicial overhaul.",
+        "sources": [
+          "58ed2a918905",
+          "882361bb64f0",
+          "df1068a0a1e6",
+          "cc5f61e44a36",
+          "f32bc08dc04f",
+          "dac9aeb2f900",
+          "25f99d13b686",
+          "0614a90aa5ae",
+          "0c28fdc89848"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Eisenkot sealed a deal with an ultra-Orthodox party ahead of a Thursday vote to replace Netanyahu. Left outlets foreground conscription and fragility, centre outlets the ousting and judicial repeal, and East-bloc outlets the deal's terms and critics. No factual contradictions appear.",
+        "sources": [
+          "58ed2a918905",
+          "ba1390771ff0",
+          "cc5f61e44a36",
+          "0614a90aa5ae",
+          "0c28fdc89848",
+          "760a867ba782",
+          "f32bc08dc04f"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "01ffd2b0db52",
+      "title": "Iran declares one-day shutdown to conserve energy amid shortages",
+      "rank": 6,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "049db9f318d0",
+          "outlet_id": "thehindu",
+          "headline": "Iran declares December 9 a public holiday to conserve fuel",
+          "snippet": "The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities",
+          "url": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece",
+          "published_at": "2026-12-08T17:33:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/h12g7d/article71792912.ece/alternates/LANDSCAPE_1200/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH.JPG"
+        },
+        {
+          "id": "2c7393562dbb",
+          "outlet_id": "scmp",
+          "headline": "Iran shuts government to conserve fuel as war strains energy supplies",
+          "snippet": "Iran declared a one-day government shutdown on Wednesday to conserve fuel as the Middle East war strains energy supplies, with US officials claiming Tehran had been brought “to the brink” by…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies",
+          "published_at": "2026-12-09T12:31:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/fe36b6ae-5a6b-468d-9012-41e4260958a4_9f51f5bc.jpg?itok=D554YD8D&v=1796819492"
+        },
+        {
+          "id": "8b831624471f",
+          "outlet_id": "guardian",
+          "headline": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+          "snippet": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the…",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+          "published_at": "2026-12-09T12:32:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/091011c070cc5eaad1e0622d575c62ed77854d8a/426_0_4373_3499/master/4373.jpg?width=460&quality=85&auto=format&fit=max&s=b81c7fa626e970a358356135f7c72d0b"
+        },
+        {
+          "id": "41a946f83eb0",
+          "outlet_id": "bbc",
+          "headline": "Iran in public shutdown over flu outbreak and gas shortages",
+          "snippet": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+          "published_at": "2026-12-09T12:49:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "c02c5a122340",
+          "outlet_id": "france24",
+          "headline": "Iran declares public holiday, govt shutdown amid energy shortages",
+          "snippet": "Iran declared a one-day government shutdown and a public holiday on Wednesday to conserve fuel as the Middle East war strains energy supplies, prompting US officials to claim Tehran had been brought…",
+          "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
+          "published_at": "2026-12-09T12:58:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7fd0bcc0-f3c3-11f1-bc89-6f4f4903fd92/w:1024/p:16x9/EN-20261209-120543-120951-CS.jpg"
+        },
+        {
+          "id": "636dde5a03d2",
+          "outlet_id": "france24",
+          "headline": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+          "snippet": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country, the US has…",
+          "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+          "published_at": "2026-12-09T15:49:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3ae0b0d8-f3e7-11f1-a05d-79671445f994/w:1024/p:16x9/EN-20261209-163357-163544-CS.jpg"
+        },
+        {
+          "id": "64d9978d768f",
+          "outlet_id": "france24",
+          "headline": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
+          "snippet": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than…",
+          "url": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
+          "published_at": "2026-12-09T16:27:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/d5a6ce1e-f3eb-11f1-8c04-f7e012e49acf/w:1024/p:16x9/EN-20261209-160350-161146-CS.jpg"
+        },
+        {
+          "id": "ba862fb84de3",
+          "outlet_id": "nyt",
+          "headline": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "snippet": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+          "published_at": "2026-12-09T16:46:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "a3ce62682e5b",
+          "outlet_id": "examiner",
+          "headline": "Iran mandates shutdown to save energy after US economic warfare campaign",
+          "snippet": "Iran on Wednesday instituted a nationwide shutdown to conserve energy, indicating President Donald Trump’s campaign aimed at winning the war against Tehran by targeting its economy is striking a…",
+          "url": "https://www.washingtonexaminer.com/news/world/4828373/iran-shutdown-energy-economic-warfare/",
+          "published_at": "2026-12-09T18:58:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/06/AP26166352615440.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Iran declared a one-day shutdown, reported as a government shutdown or public holiday.",
+          "sources": [
+            "049db9f318d0",
+            "2c7393562dbb",
+            "8b831624471f",
+            "c02c5a122340",
+            "636dde5a03d2",
+            "ba862fb84de3",
+            "a3ce62682e5b"
+          ]
+        },
+        {
+          "text": "The shutdown took place on Wednesday.",
+          "sources": [
+            "2c7393562dbb",
+            "c02c5a122340",
+            "636dde5a03d2",
+            "a3ce62682e5b"
+          ]
+        },
+        {
+          "text": "The stated purpose was to conserve fuel or energy amid shortages.",
+          "sources": [
+            "049db9f318d0",
+            "2c7393562dbb",
+            "8b831624471f",
+            "41a946f83eb0",
+            "c02c5a122340",
+            "636dde5a03d2",
+            "a3ce62682e5b"
+          ]
+        },
+        {
+          "text": "The war is described as straining Iran's energy supplies.",
+          "sources": [
+            "049db9f318d0",
+            "2c7393562dbb",
+            "8b831624471f",
+            "c02c5a122340"
+          ]
+        },
+        {
+          "text": "US or US-Israeli attacks hit Iran's gas infrastructure.",
+          "sources": [
+            "049db9f318d0",
+            "41a946f83eb0"
+          ]
+        },
+        {
+          "text": "A flu outbreak is cited alongside energy problems as a reason for the shutdown.",
+          "sources": [
+            "41a946f83eb0",
+            "ba862fb84de3"
+          ]
+        },
+        {
+          "text": "US officials claimed Tehran had been brought to the brink.",
+          "sources": [
+            "2c7393562dbb",
+            "c02c5a122340"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8b831624471f",
+              "quote": "President ridiculed for sleeping in his clothes to set an example",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8b831624471f",
+              "quote": "exposes lack of refining capability",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ba862fb84de3",
+              "quote": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+              "field": "headline"
+            },
+            {
+              "article_id": "ba862fb84de3",
+              "quote": "underscored the challenges the country faces heading into winter",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with domestic conditions: ridicule of the president and the country's limited refining capability.",
+              "sources": [
+                "8b831624471f"
+              ]
+            },
+            {
+              "text": "Describes the shutdown as impromptu and tied to flu and the challenges of winter.",
+              "sources": [
+                "ba862fb84de3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "41a946f83eb0",
+              "quote": "Iran in public shutdown over flu outbreak and gas shortages",
+              "field": "headline"
+            },
+            {
+              "article_id": "636dde5a03d2",
+              "quote": "'Economic asphyxiation'",
+              "field": "headline"
+            },
+            {
+              "article_id": "c02c5a122340",
+              "quote": "prompting US officials to claim Tehran had been brought",
+              "field": "snippet"
+            },
+            {
+              "article_id": "636dde5a03d2",
+              "quote": "While this is not an uncommon occurence in the country",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the worsening winter outlook to US attacks on gas infrastructure, citing Iranian leaders.",
+              "sources": [
+                "41a946f83eb0"
+              ]
+            },
+            {
+              "text": "Reports US officials' claim that Tehran had been brought to the brink.",
+              "sources": [
+                "c02c5a122340"
+              ]
+            },
+            {
+              "text": "Notes that such shutdowns are not uncommon in Iran.",
+              "sources": [
+                "636dde5a03d2"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "a3ce62682e5b",
+              "quote": "after US economic warfare campaign",
+              "field": "headline"
+            },
+            {
+              "article_id": "a3ce62682e5b",
+              "quote": "indicating President Donald Trump’s campaign aimed at winning the war against Tehran by targeting its economy",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the shutdown as a sign that the Trump administration's campaign targeting Iran's economy is having an effect.",
+              "sources": [
+                "a3ce62682e5b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the flu outbreak cited as a reason for the shutdown.",
+          "sources": [
+            "41a946f83eb0",
+            "ba862fb84de3"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention attacks on Iran's gas infrastructure.",
+          "sources": [
+            "41a946f83eb0"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention US officials' claim that Tehran had been brought to the brink.",
+          "sources": [
+            "c02c5a122340"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Iran's lack of refining capability or ridicule of the president.",
+          "sources": [
+            "8b831624471f"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Crisis Group's Ali Vaez argues dealing with Iran would require political compromises Trump is not willing to make.",
+          "sources": [
+            "64d9978d768f"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "a3ce62682e5b",
+              "quote": "Iran mandates shutdown to save energy after US economic warfare campaign",
+              "field": "headline"
+            },
+            {
+              "article_id": "ba862fb84de3",
+              "quote": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+              "field": "headline"
+            },
+            {
+              "article_id": "8b831624471f",
+              "quote": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Cites flu alongside energy shortages as a reason for the shutdown.",
+              "sources": [
+                "41a946f83eb0",
+                "ba862fb84de3"
+              ]
+            },
+            {
+              "text": "Links the shutdown to US policy, including attacks on gas infrastructure and an economic campaign.",
+              "sources": [
+                "41a946f83eb0",
+                "a3ce62682e5b"
+              ]
+            },
+            {
+              "text": "Reports domestic reaction and structural weaknesses such as refining capability.",
+              "sources": [
+                "8b831624471f"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "049db9f318d0",
+              "quote": "Iran declares December 9 a public holiday to conserve fuel",
+              "field": "headline"
+            },
+            {
+              "article_id": "049db9f318d0",
+              "quote": "U.S.-Israeli strikes hit key infrastructure, including natural gas facilities",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2c7393562dbb",
+              "quote": "as war strains energy supplies",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the gas shortage to the war that began in February and US-Israeli strikes on natural gas facilities.",
+              "sources": [
+                "049db9f318d0"
+              ]
+            },
+            {
+              "text": "Reports US officials' claim that Tehran had been brought to the brink.",
+              "sources": [
+                "2c7393562dbb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Iran declared a one-day government shutdown and public holiday on Wednesday, 9 December, to conserve fuel amid energy shortages. Several outlets link the shortages to the war and US strikes on gas infrastructure, and the BBC and The New York Times also cite a flu outbreak.",
+        "sources": [
+          "049db9f318d0",
+          "2c7393562dbb",
+          "8b831624471f",
+          "41a946f83eb0",
+          "c02c5a122340",
+          "636dde5a03d2",
+          "ba862fb84de3",
+          "a3ce62682e5b"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Iran's one-day shutdown to conserve fuel amid shortages. Left outlets foreground domestic strains and flu, centre and East outlets the war, gas-infrastructure strikes and US officials' claims, and the right outlet a US economic campaign. No direct contradictions appear between blocs.",
+        "sources": [
+          "049db9f318d0",
+          "2c7393562dbb",
+          "8b831624471f",
+          "41a946f83eb0",
+          "c02c5a122340",
+          "ba862fb84de3",
+          "a3ce62682e5b"
+        ]
+      },
+      "validation": {
+        "kept": 41,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "0f85ddd3f0b2",
+      "title": "Andrew Tate charged in UK with four counts of sexual activity with a minor",
+      "rank": 7,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f5fd5e378023",
+          "outlet_id": "sky",
+          "headline": "Andrew Tate charged with four counts of sexual activity with a child",
+          "snippet": "Andrew Tate has been charged with four counts of sexual activity with a child, prosecutors said.",
+          "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+          "published_at": "2026-12-09T15:08:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/25/09/1920x1080/skynews-andrew-tate-tate_7027330.jpg?20250921114351"
+        },
+        {
+          "id": "24da30a33690",
+          "outlet_id": "thesun",
+          "headline": "Andrew Tate charged with four counts of sexual activity with child in UK – on top of 42 other offences including rape",
+          "snippet": "ANDREW Tate has been charged with four counts of sexual activity with a child in the UK. The controversial influencer, 40, allegedly targeted the 15-year-old girl in 2012. Tate is currently facing…",
+          "url": "https://www.thesun.co.uk/news/41324790/andrew-tate-charged-child-sex-offences-uk/",
+          "published_at": "2026-12-09T15:45:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41325004.jpg?quality%3D90%26"
+        },
+        {
+          "id": "8fa40b086f08",
+          "outlet_id": "france24",
+          "headline": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+          "snippet": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate…",
+          "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+          "published_at": "2026-12-09T16:21:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ea55ee58-f3eb-11f1-a3b2-af8654021c81/w:1024/p:16x9/AP26334573348662.jpg"
+        },
+        {
+          "id": "631f8f7e6358",
+          "outlet_id": "scmp",
+          "headline": "Andrew Tate charged in UK with 4 new counts of sexual activity with girl, 15",
+          "snippet": "British prosecutors charged social media manosphere influencer Andrew Tate on Wednesday with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
+          "published_at": "2026-12-09T16:47:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/ed0c12c9-d800-4eef-9242-c5a89bbb5579_8e063d74.jpg?itok=l93xKONP&v=1796846304"
+        },
+        {
+          "id": "b40f7c59b586",
+          "outlet_id": "aljazeera",
+          "headline": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+          "snippet": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges",
+          "published_at": "2026-12-09T17:57:44Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3adb65e850ad",
+          "outlet_id": "nyt",
+          "headline": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+          "snippet": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+          "published_at": "2026-12-09T19:35:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-tate-cjpl/09xp-tate-cjpl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "50d3ac771b53",
+          "outlet_id": "examiner",
+          "headline": "UK charges Andrew Tate with sexual activity with a 15-year-old girl",
+          "snippet": "British prosecutors charged internet personality Andrew Tate with four new counts of sexual activity with a minor as he awaits extradition to the United Kingdom on multiple rape and sex trafficking…",
+          "url": "https://www.washingtonexaminer.com/news/crime/4828310/uk-charge-andrew-tate-sexual-activity-15-year-old-girl/",
+          "published_at": "2026-12-09T19:49:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/07/AP26199846673323-e1796845135467.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Andrew Tate has been charged in the UK with four counts of sexual activity with a child or minor.",
+          "sources": [
+            "f5fd5e378023",
+            "24da30a33690",
+            "8fa40b086f08",
+            "631f8f7e6358",
+            "b40f7c59b586",
+            "50d3ac771b53"
+          ]
+        },
+        {
+          "text": "The new charges relate to a 15-year-old girl.",
+          "sources": [
+            "24da30a33690",
+            "8fa40b086f08",
+            "631f8f7e6358",
+            "3adb65e850ad",
+            "50d3ac771b53"
+          ]
+        },
+        {
+          "text": "Tate already faces other charges, including rape.",
+          "sources": [
+            "24da30a33690",
+            "631f8f7e6358",
+            "b40f7c59b586",
+            "50d3ac771b53"
+          ]
+        },
+        {
+          "text": "Tate is held in the US and faces extradition to the UK.",
+          "sources": [
+            "b40f7c59b586",
+            "3adb65e850ad",
+            "50d3ac771b53"
+          ]
+        },
+        {
+          "text": "The alleged offences date from 2012.",
+          "sources": [
+            "24da30a33690",
+            "3adb65e850ad"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "3adb65e850ad",
+              "quote": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+              "field": "headline"
+            },
+            {
+              "article_id": "3adb65e850ad",
+              "quote": "Mr. Tate is being held in federal detention in Florida and faces extradition",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds that Tate is held in federal detention in Florida and faces extradition.",
+              "sources": [
+                "3adb65e850ad"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "f5fd5e378023",
+              "quote": "Andrew Tate charged with four counts of sexual activity with a child",
+              "field": "headline"
+            },
+            {
+              "article_id": "8fa40b086f08",
+              "quote": "self-described misogynist influencer Andrew Tate",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the prosecutors' charging decision, with France 24 describing Tate as a self-described misogynist influencer.",
+              "sources": [
+                "f5fd5e378023",
+                "8fa40b086f08"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "24da30a33690",
+              "quote": "on top of 42 other offences including rape",
+              "field": "headline"
+            },
+            {
+              "article_id": "50d3ac771b53",
+              "quote": "awaits extradition to the United Kingdom on multiple rape and sex trafficking",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the existing charges against Tate, with The Sun citing 42 other offences including rape.",
+              "sources": [
+                "24da30a33690",
+                "50d3ac771b53"
+              ]
+            },
+            {
+              "text": "The Sun gives Tate's age as 40 and calls him a controversial influencer.",
+              "sources": [
+                "24da30a33690"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Tate's detention in the US or the pending extradition.",
+          "sources": [
+            "3adb65e850ad",
+            "50d3ac771b53"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the existing rape charges Tate faces.",
+          "sources": [
+            "24da30a33690",
+            "50d3ac771b53"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "24da30a33690",
+              "quote": "on top of 42 other offences including rape",
+              "field": "headline"
+            },
+            {
+              "article_id": "8fa40b086f08",
+              "quote": "self-described misogynist influencer Andrew Tate",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the four counts and the 15-year-old girl, with some outlets noting the 2012 date and Florida detention.",
+              "sources": [
+                "f5fd5e378023",
+                "24da30a33690",
+                "8fa40b086f08",
+                "3adb65e850ad",
+                "50d3ac771b53"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b40f7c59b586",
+              "quote": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+              "field": "headline"
+            },
+            {
+              "article_id": "631f8f7e6358",
+              "quote": "social media manosphere influencer Andrew Tate",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Tate as a manosphere influencer.",
+              "sources": [
+                "631f8f7e6358",
+                "b40f7c59b586"
+              ]
+            },
+            {
+              "text": "Al Jazeera notes his brother Tristan is also jailed in the US, fighting extradition to the UK.",
+              "sources": [
+                "b40f7c59b586"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "UK prosecutors charged Andrew Tate with four counts of sexual activity with a 15-year-old girl, relating to 2012. He already faces charges including rape and is held in US detention, facing extradition to the UK.",
+        "sources": [
+          "f5fd5e378023",
+          "24da30a33690",
+          "8fa40b086f08",
+          "631f8f7e6358",
+          "b40f7c59b586",
+          "3adb65e850ad",
+          "50d3ac771b53"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "175c4aa39881",
+      "title": "US charges Chinese executive over diverting Nvidia chips via Megaspeed",
+      "rank": 8,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c4fc428ed6ee",
+          "outlet_id": "bbc",
+          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "snippet": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "published_at": "2026-12-08T18:58:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png"
+        },
+        {
+          "id": "4d7fba6f3a68",
+          "outlet_id": "guardian",
+          "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "snippet": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it…",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "published_at": "2026-12-08T20:05:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=460&quality=85&auto=format&fit=max&s=a4fff21e19227b86dc52bb32c0365081"
+        },
+        {
+          "id": "9ba024eb9b8e",
+          "outlet_id": "thehindu",
+          "headline": "U.S. indictment alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "snippet": "The Jensen Huang scandal has drawn attention to how China obtained restricted AI chips, widely viewed as a linchpin in the U.S.-China AI race",
+          "url": "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+          "published_at": "2026-12-09T06:41:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/xrcrwm/article71793976.ece/alternates/LANDSCAPE_1200/2026-12-01T080508Z_471478271_RC2NFGAS318X_RTRMADP_3_NVIDIA-CEO-MEGASPEED.JPG"
+        },
+        {
+          "id": "dc59a703dc59",
+          "outlet_id": "npr",
+          "headline": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "snippet": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "published_at": "2026-12-09T12:10:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "44a1a2ab8685",
+          "outlet_id": "nbc",
+          "headline": "US Accuses Chinese CEO of Smuggling Nvidia AI Chips to China",
+          "snippet": "An indictment unsealed by the Justice Department alleges that a businessman with ties to the Chinese military conspired to help Megaspeed get hold of Nvidia’s high powered chips and divert them to…",
+          "url": "https://www.today.com/video/chinese-ceo-charged-in-nvidia-chip-smuggling-scheme-274934853611",
+          "published_at": "2026-12-09T12:13:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796818428697_tdy_news_7a_cheung_nvidia_chip_scandal_261209_S3_1920x1080-5chbw6.jpg"
+        },
+        {
+          "id": "63e1fbd292aa",
+          "outlet_id": "nyt",
+          "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "snippet": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese…",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "published_at": "2026-12-09T13:54:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "a41c151606a5",
+          "outlet_id": "nbc",
+          "headline": "Megaspeed denies working with Chinese national charged with smuggling Nvidia chips",
+          "snippet": "Megaspeed International said Wednesday that a Chinese executive who was charged with conspiring to divert Nvidia’s AI chips to China has never been an employee of the Singapore-based company or been…",
+          "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+          "published_at": "2026-12-09T14:05:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261209-Shao-Liaw-rs-5e6b40.jpg"
+        },
+        {
+          "id": "1de16c1dee09",
+          "outlet_id": "scmp",
+          "headline": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
+          "snippet": "Megaspeed said on Wednesday that it never authorised Chinese businessman ⁠Shuwei Shao, whom the ⁠US Justice Department has accused of ⁠working with the Singaporean firm to divert Nvidia technology…",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+          "published_at": "2026-12-09T17:24:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/d016fbe1-bea5-4b02-abbb-15b53f6b1681_24f602f6.jpg?itok=pylsEhaP&v=1796847167"
+        },
+        {
+          "id": "b6eda416918c",
+          "outlet_id": "thehindu",
+          "headline": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
+          "snippet": "James Tan Yong Pong, CEO of Megaspeed International said Shuwei “Sam” Shao, a Chinese executive named in U.S. Department of Justice criminal case over smuggled chips, “is not, and has never been, an…",
+          "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
+          "published_at": "2026-12-09T18:17:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/tbt3v1/article71797136.ece/alternates/LANDSCAPE_1200/2026-12-01T082159Z_726399115_RC2SKOAMR4IS_RTRMADP_3_NVIDIA-CEO-MEGASPEED.JPG"
+        }
+      ],
+      "agreed_facts": [],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "44a1a2ab8685",
+              "quote": "US Accuses Chinese CEO of Smuggling Nvidia AI Chips to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "44a1a2ab8685",
+              "quote": "a businessman with ties to the Chinese military",
+              "field": "snippet"
+            },
+            {
+              "article_id": "63e1fbd292aa",
+              "quote": "the first criminal charges since revelations",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a41c151606a5",
+              "quote": "Megaspeed denies working with Chinese national",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that the Justice Department charged three people with conspiring to illegally divert servers with Nvidia technology.",
+              "sources": [
+                "4d7fba6f3a68"
+              ]
+            },
+            {
+              "text": "Describes the accused businessman as having ties to the Chinese military.",
+              "sources": [
+                "44a1a2ab8685"
+              ]
+            },
+            {
+              "text": "Places the charges as the first criminal case since revelations about Nvidia's chief executive's affair.",
+              "sources": [
+                "63e1fbd292aa"
+              ]
+            },
+            {
+              "text": "Carries Megaspeed's denial that the executive was ever its employee.",
+              "sources": [
+                "a41c151606a5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c4fc428ed6ee",
+              "quote": "charged with diverting Nvidia chips worth billions to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "dc59a703dc59",
+              "quote": "CEO accused of helping Megaspeed",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the value of the chips, described as worth billions.",
+              "sources": [
+                "c4fc428ed6ee"
+              ]
+            },
+            {
+              "text": "Describes Megaspeed as at the heart of an ongoing scandal surrounding Nvidia.",
+              "sources": [
+                "c4fc428ed6ee"
+              ]
+            },
+            {
+              "text": "Reports the indictment alongside an unrelated Supreme Court deportation case.",
+              "sources": [
+                "dc59a703dc59"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Megaspeed's denial of links to the charged executive.",
+          "sources": [
+            "a41c151606a5"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the businessman's alleged ties to the Chinese military.",
+          "sources": [
+            "44a1a2ab8685"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the value of the chips, which centre coverage puts at billions.",
+          "sources": [
+            "c4fc428ed6ee"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c4fc428ed6ee",
+              "quote": "charged with diverting Nvidia chips worth billions to China",
+              "field": "headline"
+            },
+            {
+              "article_id": "44a1a2ab8685",
+              "quote": "a businessman with ties to the Chinese military",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a41c151606a5",
+              "quote": "Megaspeed denies working with Chinese national",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the US charges and indictment against the executive.",
+              "sources": [
+                "c4fc428ed6ee",
+                "4d7fba6f3a68",
+                "dc59a703dc59",
+                "44a1a2ab8685",
+                "63e1fbd292aa"
+              ]
+            },
+            {
+              "text": "Mentions the chips' value in billions and the businessman's alleged military ties.",
+              "sources": [
+                "c4fc428ed6ee",
+                "44a1a2ab8685"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b6eda416918c",
+              "quote": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
+              "field": "headline"
+            },
+            {
+              "article_id": "9ba024eb9b8e",
+              "quote": "widely viewed as a linchpin in the U.S.-China AI race",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames restricted AI chips as central to the US-China AI race, in the context of the Jensen Huang scandal.",
+              "sources": [
+                "9ba024eb9b8e"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": null,
+      "conclusion": null,
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {
+          "unknown_id": 9
+        }
+      }
+    },
+    {
+      "id": "8067742f31fe",
+      "title": "US House passes stopgap funding bill ahead of shutdown deadline",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "7e1aad560597",
+          "outlet_id": "axios",
+          "headline": "Why the shutdown no one wants could still happen",
+          "snippet": "Congress is racing to avert a government shutdown Friday amid disagreements over the scope of a funding package and whether to rein in President Trump's war in Iran. Why it matters: Neither party…",
+          "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
+          "published_at": "2026-12-08T10:10:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/qNsSihzptcoNXgM41WWOeB5qzYg=/0x0:1920x1080/1366x768/2026/12/03/1796332165394.jpeg"
+        },
+        {
+          "id": "aa69422378b2",
+          "outlet_id": "npr",
+          "headline": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "snippet": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "published_at": "2026-12-09T18:20:36Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e521f12f1fee",
+          "outlet_id": "axios",
+          "headline": "House passes bill to avert government shutdown",
+          "snippet": "The House passed a short-term government funding bill Wednesday, moving ahead with its own plan to avert a shutdown ahead of Friday's deadline. Why it matters: House and Senate Republican leaders…",
+          "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill",
+          "published_at": "2026-12-09T18:40:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/CczJPkcaxWiN8R2q3MOtkvaZbls=/0x0:7420x4174/1366x768/2026/12/09/1796834633437.jpeg"
+        },
+        {
+          "id": "bc91ed8d2791",
+          "outlet_id": "independent",
+          "headline": "The House passes a short-term government funding bill to avoid a looming shutdown",
+          "snippet": "The House has passed legislation to continue funding the vast majority of the federal government into late March",
+          "url": "https://www.independent.co.uk/news/washington-senate-b3099887.html",
+          "published_at": "2026-12-09T18:40:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/09/18/Congress__22_1.jpg?width=1200&auto=webp&crop=3%3A2"
+        },
+        {
+          "id": "2ccec7392295",
+          "outlet_id": "examiner",
+          "headline": "House passes bipartisan funding plan as Senate megabill stalls ahead of Friday shutdown",
+          "snippet": "House lawmakers passed funding legislation Wednesday as Republican leadership tries to avert a government shutdown on Friday despite diverging plans on how to do so between Speaker Mike Johnson…",
+          "url": "https://www.washingtonexaminer.com/news/house/4828345/house-passes-funding-plan-senate-megabill-stalls-friday-shutdown/",
+          "published_at": "2026-12-09T18:51:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/09/AP26131664265984.jpg?w=1024"
+        },
+        {
+          "id": "6b26485078b2",
+          "outlet_id": "guardian",
+          "headline": "US House approves stopgap funding measure to avert government shutdown",
+          "snippet": "Measure passes in House of Representatives by a bipartisan 344-74 vote but its fate in Senate remains unclear The US House of Representatives on Wednesday approved a stopgap funding measure that…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+          "published_at": "2026-12-09T19:02:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/928f0df7308c1d9f158c8dab67109fae92bd5d31/0_54_4517_3613/master/4517.jpg?width=460&quality=85&auto=format&fit=max&s=fe01281113cd327436634d9942905806"
+        },
+        {
+          "id": "c627411948f3",
+          "outlet_id": "guardian",
+          "headline": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
+          "snippet": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure Sign up…",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+          "published_at": "2026-12-09T19:42:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=2a16e40c671a3f16e034e5488e979472"
+        },
+        {
+          "id": "e2493ef5b779",
+          "outlet_id": "aljazeera",
+          "headline": "US House passes stopgap funding bill as government shutdown looms",
+          "snippet": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+          "published_at": "2026-12-09T20:02:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The House passed a short-term government funding bill on Wednesday to avert a shutdown.",
+          "sources": [
+            "e521f12f1fee",
+            "bc91ed8d2791",
+            "2ccec7392295",
+            "6b26485078b2",
+            "c627411948f3",
+            "e2493ef5b779"
+          ]
+        },
+        {
+          "text": "The shutdown deadline is Friday.",
+          "sources": [
+            "7e1aad560597",
+            "e521f12f1fee",
+            "2ccec7392295",
+            "e2493ef5b779"
+          ]
+        },
+        {
+          "text": "Republican leaders in the House and Senate are pursuing different plans to fund the government.",
+          "sources": [
+            "aa69422378b2",
+            "e521f12f1fee",
+            "2ccec7392295"
+          ]
+        },
+        {
+          "text": "The House measure passed with bipartisan support.",
+          "sources": [
+            "2ccec7392295",
+            "6b26485078b2"
+          ]
+        },
+        {
+          "text": "It is unclear whether the measure will proceed in the Senate.",
+          "sources": [
+            "6b26485078b2",
+            "e2493ef5b779"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6b26485078b2",
+              "quote": "bipartisan 344-74 vote but its fate in Senate remains unclear",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c627411948f3",
+              "quote": "Rubio says White House prefers rival Senate proposal",
+              "field": "headline"
+            },
+            {
+              "article_id": "bc91ed8d2791",
+              "quote": "continue funding the vast majority of the federal government into late March",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives the 344-74 vote tally and the uncertainty in the Senate.",
+              "sources": [
+                "6b26485078b2"
+              ]
+            },
+            {
+              "text": "Reports Secretary of State Rubio saying the White House prefers the Senate effort to bundle several legislative priorities into the package.",
+              "sources": [
+                "c627411948f3"
+              ]
+            },
+            {
+              "text": "Notes the bill funds most of the federal government into late March.",
+              "sources": [
+                "bc91ed8d2791"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "7e1aad560597",
+              "quote": "Why the shutdown no one wants could still happen",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa69422378b2",
+              "quote": "Republicans are on divergent paths",
+              "field": "headline"
+            },
+            {
+              "article_id": "e521f12f1fee",
+              "quote": "moving ahead with its own plan to avert a shutdown",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the risk that a shutdown could still happen and divisions among Republican leaders.",
+              "sources": [
+                "7e1aad560597",
+                "aa69422378b2",
+                "e521f12f1fee"
+              ]
+            },
+            {
+              "text": "Cites disagreements over the package's scope and whether to rein in President Trump's war in Iran.",
+              "sources": [
+                "7e1aad560597"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "2ccec7392295",
+              "quote": "House passes bipartisan funding plan as Senate megabill stalls",
+              "field": "headline"
+            },
+            {
+              "article_id": "2ccec7392295",
+              "quote": "diverging plans on how to do so between Speaker Mike Johnson",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the House bill as bipartisan and contrasts it with a stalled Senate megabill.",
+              "sources": [
+                "2ccec7392295"
+              ]
+            },
+            {
+              "text": "Names Speaker Mike Johnson amid diverging Republican plans.",
+              "sources": [
+                "2ccec7392295"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the dispute over Iran war funding or limits on it.",
+          "sources": [
+            "7e1aad560597"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention the dispute over Iran war funding or limits on it.",
+          "sources": [
+            "7e1aad560597"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the vote tally or Rubio's statement on the White House preferring the Senate proposal.",
+          "sources": [
+            "6b26485078b2",
+            "c627411948f3"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6b26485078b2",
+              "quote": "US House approves stopgap funding measure to avert government shutdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "2ccec7392295",
+              "quote": "Senate megabill stalls ahead of Friday shutdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa69422378b2",
+              "quote": "Republicans are on divergent paths",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the House vote, Republican divisions between chambers and the Senate's competing plan.",
+              "sources": [
+                "6b26485078b2",
+                "2ccec7392295",
+                "aa69422378b2",
+                "e521f12f1fee",
+                "c627411948f3"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e2493ef5b779",
+              "quote": "which does not include limits on Iran war funding",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights that the measure does not include limits on Iran war funding and that its Senate prospects are unclear.",
+              "sources": [
+                "e2493ef5b779"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US House passed a short-term stopgap funding bill on Wednesday to avert a government shutdown ahead of a Friday deadline. The Guardian reports a bipartisan 344-74 vote, and several outlets say the bill's fate in the Senate is unclear, with Republican leaders in the two chambers pursuing different plans.",
+        "sources": [
+          "e521f12f1fee",
+          "bc91ed8d2791",
+          "2ccec7392295",
+          "6b26485078b2",
+          "e2493ef5b779",
+          "aa69422378b2"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees the House passed a bipartisan stopgap bill ahead of Friday's deadline, with its Senate fate unclear. Left outlets add the vote tally and Rubio's remarks, centre outlets stress Republican divisions, the right outlet a stalled Senate megabill, and Al Jazeera and Axios raise Iran war funding.",
+        "sources": [
+          "e521f12f1fee",
+          "6b26485078b2",
+          "c627411948f3",
+          "aa69422378b2",
+          "2ccec7392295",
+          "e2493ef5b779",
+          "7e1aad560597"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "21899c396b68",
+      "title": "Princess Diana's 'revenge dress' sells for record sum at New York auction",
+      "rank": 10,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "060228289771",
+          "outlet_id": "sky",
+          "headline": "Princess Diana's 'revenge' dress auctioned for world record price",
+          "snippet": "Princess Diana’s famous black evening dress, widely known as the \"revenge dress\", has sold at auction for a world record fee.",
+          "url": "https://news.sky.com/story/princess-dianas-revenge-dress-sells-for-58m-13621874",
+          "published_at": "2026-12-09T11:47:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/09/1920x1080/skynews-diana-dress-revenge_7346770.jpg?20260910073600"
+        },
+        {
+          "id": "41f1938ff38c",
+          "outlet_id": "bbc",
+          "headline": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "snippet": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+          "published_at": "2026-12-09T16:55:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "5074e7d433f6",
+          "outlet_id": "nypost",
+          "headline": "Princess Di’s revenge dress selling for $5.8M at NYC auction, setting world record",
+          "snippet": "The sale was the most expensive item of clothing ever to hit the auction block.",
+          "url": "https://nypost.com/2026/12/09/us-news/princess-dianas-revenge-dress-selling-for-5-8m-at-nyc-auction-setting-world-record/",
+          "published_at": "2026-12-09T17:34:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fdiana-comp.jpg?quality%3D90%26"
+        },
+        {
+          "id": "347d96f6dd85",
+          "outlet_id": "scmp",
+          "headline": "Princess Diana’s iconic ‘revenge dress’ sells for US$7.2 million at auction",
+          "snippet": "Princess Diana’s striking “revenge dress” has sold at auction for nearly US$7.2 million. The little black dress was worn by the late Princess of Wales on the day her estranged husband publicly…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
+          "published_at": "2026-12-09T17:42:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/dcec9364-62ad-4e7a-8aa4-b100622bd2bf_f93e8bbc.jpg?itok=x7xb0Bp4&v=1796838158"
+        },
+        {
+          "id": "9f566fe2609d",
+          "outlet_id": "thehindu",
+          "headline": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+          "snippet": "Diana wore the dress on June 29, 1994, the broadcast date of an interview in which the then-Prince Charles acknowledged infidelity.",
+          "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+          "published_at": "2026-12-09T17:47:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/rzc3qe/article71797061.ece/alternates/LANDSCAPE_1200/Princess_Diana_Dress_Auction_55398.jpg"
+        },
+        {
+          "id": "89162fca36e1",
+          "outlet_id": "dailymail",
+          "headline": "Princess Diana's iconic 'revenge dress' sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it",
+          "snippet": "Princess Diana famously wore the 'revenge dress' to London's Serpentine Gallery back on June 29, 1994, hours after then-Prince Charles admitted to having an affair on her in a TV interview.",
+          "url": "https://www.dailymail.com/news/article-16357345/Princess-Diana-revenge-dress-auction.html",
+          "published_at": "2026-12-09T19:27:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/09/16/112991489-0-image-m-38_1796832600137.jpg"
+        },
+        {
+          "id": "8b7b51310c02",
+          "outlet_id": "bbc",
+          "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "snippet": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
+          "published_at": "2026-12-09T19:29:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Princess Diana's 'revenge dress' has been sold at auction.",
+          "sources": [
+            "060228289771",
+            "41f1938ff38c",
+            "5074e7d433f6",
+            "347d96f6dd85",
+            "9f566fe2609d",
+            "89162fca36e1",
+            "8b7b51310c02"
+          ]
+        },
+        {
+          "text": "The sale set a record, described as a world record price.",
+          "sources": [
+            "060228289771",
+            "5074e7d433f6",
+            "8b7b51310c02"
+          ]
+        },
+        {
+          "text": "The auction took place in New York.",
+          "sources": [
+            "5074e7d433f6",
+            "89162fca36e1",
+            "8b7b51310c02"
+          ]
+        },
+        {
+          "text": "The dress is a black evening dress.",
+          "sources": [
+            "060228289771",
+            "347d96f6dd85",
+            "9f566fe2609d",
+            "41f1938ff38c"
+          ]
+        },
+        {
+          "text": "Diana wore it in 1994 on the day then-Prince Charles publicly admitted to an affair.",
+          "sources": [
+            "41f1938ff38c",
+            "9f566fe2609d",
+            "89162fca36e1",
+            "8b7b51310c02",
+            "347d96f6dd85"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "060228289771",
+              "quote": "auctioned for world record price",
+              "field": "headline"
+            },
+            {
+              "article_id": "41f1938ff38c",
+              "quote": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+              "field": "headline"
+            },
+            {
+              "article_id": "8b7b51310c02",
+              "quote": "Its auction just broke a record.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the world record nature of the sale.",
+              "sources": [
+                "060228289771",
+                "8b7b51310c02"
+              ]
+            },
+            {
+              "text": "Reports the price as $5.8m and offers footage of the moment of sale.",
+              "sources": [
+                "41f1938ff38c",
+                "8b7b51310c02"
+              ]
+            },
+            {
+              "text": "Places the dress in the context of Charles's admission of an affair during the marriage.",
+              "sources": [
+                "41f1938ff38c",
+                "8b7b51310c02"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "5074e7d433f6",
+              "quote": "the most expensive item of clothing ever to hit the auction block",
+              "field": "snippet"
+            },
+            {
+              "article_id": "89162fca36e1",
+              "quote": "far above $300,000 estimate",
+              "field": "headline"
+            },
+            {
+              "article_id": "89162fca36e1",
+              "quote": "as world waits to learn whether Kim Kardashian has bought it",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the sale as the most expensive item of clothing ever auctioned.",
+              "sources": [
+                "5074e7d433f6"
+              ]
+            },
+            {
+              "text": "Compares the price with a $300,000 estimate and raises whether Kim Kardashian is the buyer.",
+              "sources": [
+                "89162fca36e1"
+              ]
+            },
+            {
+              "text": "Names London's Serpentine Gallery and 29 June 1994 as where and when Diana wore it.",
+              "sources": [
+                "89162fca36e1"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the $300,000 pre-sale estimate.",
+          "sources": [
+            "89162fca36e1"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention speculation about whether Kim Kardashian bought the dress.",
+          "sources": [
+            "89162fca36e1"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not give the date of 29 June 1994 or name the Serpentine Gallery.",
+          "sources": [
+            "89162fca36e1"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The dress sold for $5.8m.",
+          "asserted_by": [
+            "41f1938ff38c",
+            "8b7b51310c02",
+            "5074e7d433f6"
+          ],
+          "disputed_by": [
+            "347d96f6dd85",
+            "9f566fe2609d",
+            "89162fca36e1"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "060228289771",
+              "quote": "world record price",
+              "field": "headline"
+            },
+            {
+              "article_id": "5074e7d433f6",
+              "quote": "selling for $5.8M at NYC auction, setting world record",
+              "field": "headline"
+            },
+            {
+              "article_id": "89162fca36e1",
+              "quote": "sells for $7.2m at NYC auction",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the record-setting sale in New York.",
+              "sources": [
+                "060228289771",
+                "5074e7d433f6",
+                "8b7b51310c02"
+              ]
+            },
+            {
+              "text": "Reports differing figures of $5.8m and $7.2m within the bloc.",
+              "sources": [
+                "41f1938ff38c",
+                "5074e7d433f6",
+                "89162fca36e1",
+                "8b7b51310c02"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "347d96f6dd85",
+              "quote": "sells for US$7.2 million at auction",
+              "field": "headline"
+            },
+            {
+              "article_id": "9f566fe2609d",
+              "quote": "the then-Prince Charles acknowledged infidelity",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the price as about $7.2m.",
+              "sources": [
+                "347d96f6dd85",
+                "9f566fe2609d"
+              ]
+            },
+            {
+              "text": "Links the dress to the date of a broadcast interview in which Charles acknowledged infidelity.",
+              "sources": [
+                "9f566fe2609d",
+                "347d96f6dd85"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Princess Diana's black evening dress, known as the 'revenge dress', has sold at auction in New York for what several outlets call a world record price. Reported figures differ between $5.8m and $7.2m. She wore it in 1994 on the day then-Prince Charles admitted to an affair.",
+        "sources": [
+          "060228289771",
+          "41f1938ff38c",
+          "5074e7d433f6",
+          "347d96f6dd85",
+          "9f566fe2609d",
+          "89162fca36e1",
+          "8b7b51310c02"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the 'revenge dress' sold at auction, and most tie it to Charles's 1994 admission of an affair. Centre outlets stress the record, while right outlets add the estimate and buyer speculation. The sale price stays contested: $5.8m in some reports, $7.2m in others.",
+        "sources": [
+          "060228289771",
+          "41f1938ff38c",
+          "5074e7d433f6",
+          "347d96f6dd85",
+          "9f566fe2609d",
+          "89162fca36e1",
+          "8b7b51310c02"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
