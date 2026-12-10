@@ -1,0 +1,4301 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10T22:15:05.324846Z",
+  "date": "2026-12-10",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.70152,
+    "outlets_polled": 29,
+    "articles_collected": 680,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "1 feed item(s) dropped at collect (link_off_domain=1)"
+    ],
+    "validation": {
+      "kept": 302,
+      "dropped_by_reason": {}
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "730475d5c73f",
+      "title": "Gadi Eisenkot wins Knesset confidence vote and replaces Netanyahu as Israel's prime…",
+      "rank": 1,
+      "outlet_count": 16,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 3,
+          "right": 3
+        },
+        "bloc": {
+          "west": 10,
+          "east": 6
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e5b16c546187",
+          "outlet_id": "thehindu",
+          "headline": "Israel’s Eisenkot names Liberman, centrist Lapid as Ministers",
+          "snippet": "Mr. Eisenkot rejected accusations by Netanyahu that he was forming a government with Israel’s “enemies”.",
+          "url": "https://www.thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
+          "published_at": "2026-12-09T23:20:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/4zzg43/article71797397.ece/alternates/LANDSCAPE_1200/Israel_Politics_71613.jpg"
+        },
+        {
+          "id": "6d0efe72d5d5",
+          "outlet_id": "japantimes",
+          "headline": "The challenges awaiting Israel’s Eisenkot if he ousts Netanyahu",
+          "snippet": "Among those challenges are those related to the Gaza Strip and Iran, in matters of politics and diplomacy.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-challenges-netanyahu/",
+          "published_at": "2026-12-10T07:30:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/thumbs/400x400/578589.jpg"
+        },
+        {
+          "id": "0cee2962d38b",
+          "outlet_id": "axios",
+          "headline": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+          "snippet": "Israel's incoming government led by Gadi Eisenkot is pledging major shifts in foreign policy and national security — from its approach to Iran and the occupied West Bank to Israel's relations with…",
+          "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+          "published_at": "2026-12-10T10:15:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/mifcERfQe8R4g9kG8cC0SRPLTBI=/0x0:4500x2531/1366x768/2026/12/09/1796858608328.jpeg"
+        },
+        {
+          "id": "eeb33cb708ef",
+          "outlet_id": "thenational",
+          "headline": "Israel’s new government - who’s in, who’s out and what to expect",
+          "snippet": "By the end of Thursday, Israel could have a new government led by Gadi Eisenkot. In Israel’s notoriously volatile political system, the make-up of his proposed coalition is only now becoming clear…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/israels-new-government-whos-in-whos-out-and-what-to-expect/",
+          "published_at": "2026-12-10T11:00:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/B5ZOMVYL66STECEA32X2CHNRFA.jpg?auth=adcce5708ff8b3169f2aeff0af227b89f107e8e4bed7dac5218ef812b9f37246&smart=true&width=6389&height=4259"
+        },
+        {
+          "id": "c121021c6dc2",
+          "outlet_id": "thehindu",
+          "headline": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+          "snippet": "After inconclusive elections on October 27, Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from…",
+          "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+          "published_at": "2026-12-10T12:56:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/tvejaa/article71799771.ece/alternates/LANDSCAPE_1200/2026-12-10T101008Z_104620576_RC270MAIQOPW_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "3b391d1a71bc",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot faces the daunting challenge of repairing ties with the United States.",
+          "snippet": "Gadi Eisenkot in November in Jerusalem.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
+          "published_at": "2026-12-10T13:54:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/11/13/multimedia/00israel-blog-us-version/13int-Israel-US-Challenge-cfgw-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "0ad7d8d11659",
+          "outlet_id": "timesofisrael",
+          "headline": "Gadi Eisenkot, the stern ex-IDF chief from humble roots set to oust Netanyahu",
+          "snippet": "Eisenkot was born to Moroccan immigrants and grew up in remote Eilat; he has pledged to restore Israel's ties with the US and West, but opposes Palestinian statehood",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-the-stern-ex-idf-chief-from-humble-roots-set-to-oust-netanyahu/",
+          "published_at": "2026-12-10T14:33:05Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "43fbf4caabbd",
+          "outlet_id": "timesofisrael",
+          "headline": "Eisenkot readies government for swearing-in; wavering MKs seen unable to prevent Netanyahu’s ouster",
+          "snippet": "As PM's aides said to turn up the heat, a few Eisenkot bloc lawmakers may oppose or abstain, though not enough to threaten Eisenkot's victory; Bennett says he'll vote no",
+          "url": "https://www.timesofisrael.com/eisenkot-readies-government-for-swearing-in-even-as-some-mks-waver-under-pressure/",
+          "published_at": "2026-12-10T14:43:55Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7c9b0c6256e1",
+          "outlet_id": "france24",
+          "headline": "Israel: 'Strange coalition of different ideologies and political outlooks across political spectrum'",
+          "snippet": "Can the desire to oust Benjamin Netanyahu provide a sufficient basis for governing Israel? As Gadi Eisenkot prepares to lead a minority government, FRANCE 24's Charles Pellegrin welcomes Simon…",
+          "url": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
+          "published_at": "2026-12-10T15:55:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/c02b39ba-f4a6-11f1-8189-af8654021c81/w:1024/p:16x9/EN-20261210-130419-130928-CS.jpg"
+        },
+        {
+          "id": "db9936ff4da4",
+          "outlet_id": "france24",
+          "headline": "Israel: 'Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together'",
+          "snippet": "As Gadi Eisenkot prepares to present his government to the Knesset, how did a relative political novice succeed in breaking Benjamin Netanyahu’s political bloc and assembling such an ideologically…",
+          "url": "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+          "published_at": "2026-12-10T16:04:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3de1f9ae-f4af-11f1-8fad-efe0e62d6892/w:1024/p:16x9/EN-20261210-150436-151709-CS.jpg"
+        },
+        {
+          "id": "9e0ed6674cec",
+          "outlet_id": "timesofisrael",
+          "headline": "Barkat calls on Netanyahu to quit as Likud chief in last-minute push for unity",
+          "snippet": "MK draws fury from fellow Likud lawmakers after calling on premier to take responsibility for election results; says he has yet to decide whether to attend confidence vote on Eisenkot government",
+          "url": "https://www.timesofisrael.com/barkat-calls-on-netanyahu-to-quit-as-likud-chief-in-last-minute-push-for-unity/",
+          "published_at": "2026-12-10T16:42:16Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "83410a78e8e9",
+          "outlet_id": "aljazeera",
+          "headline": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+          "snippet": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote",
+          "published_at": "2026-12-10T16:52:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "402d69bfc513",
+          "outlet_id": "france24",
+          "headline": "REPLAY: Israel’s Eisenkot addresses Knesset ahead of vote on new govt",
+          "snippet": "Israeli lawmakers expressed sharply contrasting views in the Knesset on Thursday, December 10, as parliament prepared to vote on a new government led by Gadi Eisenkot, with supporters expressing…",
+          "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
+          "published_at": "2026-12-10T16:55:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7fdccdfc-f4b9-11f1-83ff-efe0e62d6892/w:1024/p:16x9/EN-20261210-163801-170302-CS.jpg"
+        },
+        {
+          "id": "ecc9dea93b29",
+          "outlet_id": "aljazeera",
+          "headline": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+          "snippet": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu",
+          "published_at": "2026-12-10T17:09:07Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3c545871b8f3",
+          "outlet_id": "timesofisrael",
+          "headline": "‘A new chapter… of repair, healing and strengthening unity’: Eisenkot’s speech ahead of Knesset vote to approve his government",
+          "snippet": "PM-designate vows to form a state commission of inquiry into Oct. 7, protect democracy, mend ties with Diaspora Jews and Western allies; leaves door open to more MKs to join his coalition",
+          "url": "https://www.timesofisrael.com/a-new-chapter-of-repair-healing-and-strengthening-unity-eisenkots-speech-ahead-of-knesset-vote-to-approve-his-government/",
+          "published_at": "2026-12-10T17:50:15Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6f25fcc0748b",
+          "outlet_id": "nyt",
+          "headline": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
+          "snippet": "Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+          "published_at": "2026-12-10T18:51:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-barkat-gfvb/10israel-blog-barkat-gfvb-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "388951fe1a61",
+          "outlet_id": "examiner",
+          "headline": "Eisenkot issues message to US in speech vote to cement coalition: ‘Judge us by our actions’",
+          "snippet": "Israeli opposition leader Gadi Eisenkot issued a message to the United States while making his case to Israel’s parliament on Thursday, asking that his new government be judged by its actions…",
+          "url": "https://www.washingtonexaminer.com/news/world/4830111/eisenkot-message-speech-vote-israel/",
+          "published_at": "2026-12-10T19:16:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/AP26314586138425.jpg?w=1024"
+        },
+        {
+          "id": "f9f3a82234f5",
+          "outlet_id": "nyt",
+          "headline": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+          "snippet": "Benjamin Netanyahu described the incoming government as one that was self-destructive and full of “deceit,” “fraud” and “lies.”",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+          "published_at": "2026-12-10T19:37:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-netanyahu-speech-pgkl/10israel-blog-netanyahu-speech-pgkl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "185f57d23580",
+          "outlet_id": "france24",
+          "headline": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
+          "snippet": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the…",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
+          "published_at": "2026-12-10T19:50:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9e4fcf1a-f4cc-11f1-8caf-79671445f994/w:1024/p:16x9/2026-12-10T183620Z-1183868886-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg"
+        },
+        {
+          "id": "7e6e49fd1b9e",
+          "outlet_id": "fox",
+          "headline": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+          "snippet": "Gadi Eisenkot's coalition has ended Benjamin Netanyahu's tenure as Israel prime minister, and United Torah Judaism concession tested his fragile alliance.",
+          "url": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+          "published_at": "2026-12-10T20:15:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi_Eisenkot.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "ac45937ebd92",
+          "outlet_id": "aljazeera",
+          "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "snippet": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's rule.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "published_at": "2026-12-10T20:21:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fd0ab47c92b1",
+          "outlet_id": "thenational",
+          "headline": "Gadi Eisenkot is new Israeli PM after winning vote in parliament",
+          "snippet": "Gadi Eisenkot was voted in as Israel’s new Prime Minister on Thursday, ending Benjamin Netanyahu’s third stint in power and putting the fate of the Middle East’s restless conflicts in the hands of a…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/10/gadi-eisenkot-is-new-israeli-pm-after-winning-vote-in-parliament/",
+          "published_at": "2026-12-10T20:21:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/32MEOCRQQRGOPKFLCBR5U5AJBQ.jpg?auth=c9a718fadac152391a88529ea98fe801694eb8c97a3e62697967f6569328a28b&smart=true&width=4115&height=2743"
+        },
+        {
+          "id": "0a4d5c59e7f8",
+          "outlet_id": "aljazeera",
+          "headline": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "snippet": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot",
+          "published_at": "2026-12-10T20:22:42Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7dba365dbe83",
+          "outlet_id": "mirror",
+          "headline": "Gadi Eisenkot confirmed as Israel's new Prime Minister after ousting Benjamin Netanyahu in vote",
+          "snippet": "Gadi Eisenkot has been voted in as Israel's new prime minister - the 66-year-old former military chief negotiated with allies to form a majority government in order to oust Benjamin Netanyahu",
+          "url": "https://www.mirror.co.uk/news/world-news/eisenkot-israel-new-prime-minister-37951173",
+          "published_at": "2026-12-10T20:23:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37950778.ece/ALTERNATES/s615/0_Israel-Politics-26336494786112.jpg"
+        },
+        {
+          "id": "641466a11804",
+          "outlet_id": "guardian",
+          "headline": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "snippet": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister…",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published_at": "2026-12-10T20:24:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/a87c2c37fbac121ece3ebec0f020dce17b2e4b83/246_0_2456_1965/master/2456.jpg?width=460&quality=85&auto=format&fit=max&s=3f80d43f9c4d48bd38c1fde40304e1cf"
+        },
+        {
+          "id": "b8d70b2f6438",
+          "outlet_id": "mirror",
+          "headline": "Gadi Eisenkot: Everything to know about Israel's new Prime Minister who lost son in Gaza war",
+          "snippet": "Ex-army chief Gadi Eisenkot, 66, has completed his rise to power after ousting Benjamin Netanyahu - but will face challenges home and abroad as Israel's new Prime Minister",
+          "url": "https://www.mirror.co.uk/news/world-news/israel-new-prime-minister-eisenkot-37951554",
+          "published_at": "2026-12-10T20:26:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37953686.ece/ALTERNATES/s615/0_ISRAEL-POLITICS-PARLIAMENT.jpg"
+        },
+        {
+          "id": "29ddd88152bb",
+          "outlet_id": "guardian",
+          "headline": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "snippet": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national…",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "published_at": "2026-12-10T20:28:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/9bf231ed755eb2b877f7485db696b92922a221b8/290_137_3447_2758/master/3447.jpg?width=460&quality=85&auto=format&fit=max&s=9560ebc27b4ffaf720d71562487bdc62"
+        },
+        {
+          "id": "c926478b81cb",
+          "outlet_id": "examiner",
+          "headline": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister after winning confidence vote to form new government",
+          "snippet": "Gadi Eisenkot ousted Benjamin Netanyahu from the Israeli premiership after winning a confidence vote to form a new government. The final vote was 58 votes in favor and 50 against, with 12…",
+          "url": "https://www.washingtonexaminer.com/news/world/4830361/eisenkot-ousts-netanyahu-israel-prime-minister/",
+          "published_at": "2026-12-10T20:30:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344588262007.jpg?w=1024"
+        },
+        {
+          "id": "10de6ec2ccfb",
+          "outlet_id": "axios",
+          "headline": "Eisenkot unseats Netanyahu to become Israeli prime minister",
+          "snippet": "Gadi Eisenkot was sworn in as Israel's prime minister Thursday — capping weeks of contentious negotiations and bringing Benjamin Netanyahu's tumultuous tenure to an end. Why it matters: Eisenkot, a…",
+          "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+          "published_at": "2026-12-10T20:32:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/WDTKgFpEsrhJZknJgGKRvg6Xo5I=/0x0:3298x1855/1366x768/2026/12/10/1796921083576.jpeg"
+        },
+        {
+          "id": "71ded0aa54e1",
+          "outlet_id": "france24",
+          "headline": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
+          "snippet": "Benjamin Netanyahu survived for three decades on and off at the top of Israeli politics, making him the country's longest serving prime minister. The eternal political survivor finally lost his bid…",
+          "url": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
+          "published_at": "2026-12-10T20:43:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f44317c4-ced9-11f1-8dca-5b4a75578ebb/w:1024/p:16x9/b0a0f33718c60b34c4df95bac6e7e1c8ed2b9ac9.jpg"
+        },
+        {
+          "id": "d2dc2a58b45b",
+          "outlet_id": "scmp",
+          "headline": "Israel’s Gadi Eisenkot ousts Netanyahu, takes power with fragile new government",
+          "snippet": "Former Israeli army chief Gadi Eisenkot ousted Benjamin Netanyahu ⁠as prime minister on Thursday, winning parliamentary approval for a fragile minority government that ends the veteran leader’s grip…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government",
+          "published_at": "2026-12-10T20:43:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/add5b2ba-2afd-4a50-853a-e6ab6aba8a55_adae085b.jpg?itok=ZAN3FOWj&v=1796935299"
+        },
+        {
+          "id": "ceb6886b855b",
+          "outlet_id": "nbc",
+          "headline": "Gadi Eisenkot becomes Israel’s new prime minister after coalition wins confidence vote",
+          "snippet": "Gadi Eisenkot, leader of the Yashar party, is voted in as Israel’s new prime minister after a coalition was approved by the country’s parliament. Eisenkot’s win means the end of Benjamin Netanyahu’s…",
+          "url": "https://www.nbcnews.com/now/video/gadi-eisenkot-becomes-israel-s-new-prime-minister-275054661519",
+          "published_at": "2026-12-10T20:43:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796935429740_now_daily_b_gadi_eisenkot_win_261210_S3_1920x1080-nxdqcq.jpg"
+        },
+        {
+          "id": "4ab6cdde9956",
+          "outlet_id": "thehindu",
+          "headline": "Israel parliament approves Eisenkot as Prime Minister, ousting Netanyahu",
+          "snippet": "Eisenkot takes oath to become Israel’s new Prime Minister; 58 lawmakers voted in favour and 50 against Mr. Eisenkot's government, with 12 lawmakers abstaining or absent",
+          "url": "https://www.thehindu.com/news/international/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu/article71801511.ece",
+          "published_at": "2026-12-10T20:51:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ynf6e3/article71801517.ece/alternates/LANDSCAPE_1200/2026-12-10T203029Z_481397680_RC235PA8GZ1G_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "5060cae5d326",
+          "outlet_id": "france24",
+          "headline": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "snippet": "Israeli lawmakers voted on Thursday to approve the government of former general Gadi Eisenkot, making him the country's next prime minister and replacing veteran leader Benjamin Netanyahu…",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+          "published_at": "2026-12-10T20:54:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/aebf26f0-f4d8-11f1-8e2b-f11af202405b/w:1024/p:16x9/0e2767eb900087a52eebef506efb373c3faaead6.jpg"
+        },
+        {
+          "id": "fcadbdef2b00",
+          "outlet_id": "timesofisrael",
+          "headline": "Netanyahu’s office denies he’s sick after he says he doesn’t know how much time he has left on Earth",
+          "snippet": "Outgoing prime minister, 77, made comment in break from prepared remarks after MK heckled his description of family's 'suffering and pain' ahead of Eisenkot government's swearing-in",
+          "url": "https://www.timesofisrael.com/netanyahus-office-denies-hes-sick-after-he-says-he-doesnt-know-how-much-time-he-has-left-on-earth/",
+          "published_at": "2026-12-10T21:06:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "a311912c2da3",
+          "outlet_id": "aljazeera",
+          "headline": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "snippet": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel",
+          "published_at": "2026-12-10T21:08:34Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b1ff6c3c3c57",
+          "outlet_id": "nyt",
+          "headline": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+          "snippet": "The coalition partners assuming positions in Gadi Eisenkot’s government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid and Yair Golan.",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+          "published_at": "2026-12-10T21:41:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-whos-in-1-cvlt/00israel-blog-whos-in-1-cvlt-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "fe1696ea7a2e",
+          "outlet_id": "france24",
+          "headline": "Israel's economy poised for post-Netanyahu era",
+          "snippet": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the…",
+          "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
+          "published_at": "2026-12-10T21:43:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/a984e6e4-f4e1-11f1-9bd6-efe0e62d6892/w:1024/p:16x9/capture-32b9907d.jpg"
+        },
+        {
+          "id": "8e7d4d360884",
+          "outlet_id": "aljazeera",
+          "headline": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "snippet": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister",
+          "published_at": "2026-12-10T21:44:43Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "30f440c403ae",
+          "outlet_id": "bbc",
+          "headline": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "snippet": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+          "published_at": "2026-12-10T21:51:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5e0/live/664f9c50-f4d9-11f1-8217-1bce93877980.jpg"
+        },
+        {
+          "id": "d80f3420f251",
+          "outlet_id": "nyt",
+          "headline": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+          "snippet": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+          "published_at": "2026-12-10T21:54:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-eisenkot-speech-lqjm/10israel-blog-eisenkot-speech-lqjm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "b0293095a732",
+          "outlet_id": "nyt",
+          "headline": "Here are some of the challenges Eisenkot’s minority government will face.",
+          "snippet": "Gadi Eisenkot is Israel’s new prime minister, with a government that may be challenging to keep together.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face",
+          "published_at": "2026-12-10T22:02:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-minority-government-topart-wflp/10israel-blog-minority-government-topart-wflp-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "0d67c1e11fbb",
+          "outlet_id": "nyt",
+          "headline": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
+          "snippet": "Benjam",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
+          "published_at": "2026-12-10T22:03:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-netanyahu1-vbmj/10israel-blog-netanyahu1-vbmj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "7e708ef8dd13",
+          "outlet_id": "dailymail",
+          "headline": "Netanyahu is OUSTED: Long-serving Israeli Prime Minister loses power to rival Eisenkot",
+          "snippet": "Benjamin Netanyahu, Israel's longest-serving Prime Minister, has been ousted from power after his rival Gadi Eisenkot won a vote of confidence to form a new minority government.",
+          "url": "https://www.dailymail.com/news/article-16360729/Netanyahu-OUSTED-Long-serving-Israeli-Prime-Minister-Eisenkot.html",
+          "published_at": "2026-12-10T22:05:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/10/20/113020401-0-image-a-5_1796934145158.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Gadi Eisenkot won a parliamentary confidence vote and became Israel's prime minister, ousting Benjamin Netanyahu.",
+          "sources": [
+            "ac45937ebd92",
+            "fd0ab47c92b1",
+            "7dba365dbe83",
+            "29ddd88152bb",
+            "c926478b81cb",
+            "10de6ec2ccfb",
+            "71ded0aa54e1",
+            "d2dc2a58b45b",
+            "ceb6886b855b",
+            "4ab6cdde9956",
+            "5060cae5d326",
+            "a311912c2da3",
+            "30f440c403ae",
+            "7e708ef8dd13",
+            "7e6e49fd1b9e"
+          ]
+        },
+        {
+          "text": "The vote was 58 in favour and 50 against, with 12 lawmakers abstaining or absent.",
+          "sources": [
+            "ac45937ebd92",
+            "c926478b81cb",
+            "4ab6cdde9956"
+          ]
+        },
+        {
+          "text": "Eisenkot was sworn in as prime minister on Thursday.",
+          "sources": [
+            "29ddd88152bb",
+            "10de6ec2ccfb",
+            "8e7d4d360884",
+            "4ab6cdde9956"
+          ]
+        },
+        {
+          "text": "Eisenkot is a former military chief, aged 66, and leads the Yashar party.",
+          "sources": [
+            "7dba365dbe83",
+            "b8d70b2f6438",
+            "8e7d4d360884",
+            "ceb6886b855b",
+            "a311912c2da3",
+            "0a4d5c59e7f8",
+            "d2dc2a58b45b",
+            "30f440c403ae"
+          ]
+        },
+        {
+          "text": "Netanyahu was Israel's longest-serving prime minister.",
+          "sources": [
+            "71ded0aa54e1",
+            "30f440c403ae",
+            "7e708ef8dd13"
+          ]
+        },
+        {
+          "text": "The coalition spans left to right and includes secular, religious, ultra-Orthodox and Arab participants.",
+          "sources": [
+            "c121021c6dc2",
+            "db9936ff4da4",
+            "185f57d23580",
+            "7c9b0c6256e1"
+          ]
+        },
+        {
+          "text": "Eisenkot pledged a break from Netanyahu's policies and to restore ties with the United States and Western allies.",
+          "sources": [
+            "0cee2962d38b",
+            "d80f3420f251",
+            "0ad7d8d11659",
+            "3c545871b8f3",
+            "388951fe1a61",
+            "3b391d1a71bc",
+            "30f440c403ae"
+          ]
+        },
+        {
+          "text": "Likud lawmaker Nir Barkat called on Netanyahu to step down before the vote.",
+          "sources": [
+            "6f25fcc0748b",
+            "9e0ed6674cec"
+          ]
+        },
+        {
+          "text": "Avigdor Liberman and Yair Lapid are among those taking posts in Eisenkot's government.",
+          "sources": [
+            "e5b16c546187",
+            "b1ff6c3c3c57"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0d67c1e11fbb",
+              "quote": "His Campaign to Return Has Already Started",
+              "field": "headline"
+            },
+            {
+              "article_id": "29ddd88152bb",
+              "quote": "after years of far-right government",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3b391d1a71bc",
+              "quote": "the daunting challenge of repairing ties with the United States",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's possible return and his legal situation, including a corruption trial and an ICC warrant.",
+              "sources": [
+                "641466a11804",
+                "0d67c1e11fbb"
+              ]
+            },
+            {
+              "text": "Foregrounds the challenges facing the new government, including keeping the coalition together and repairing US ties.",
+              "sources": [
+                "b0293095a732",
+                "3b391d1a71bc",
+                "b8d70b2f6438"
+              ]
+            },
+            {
+              "text": "Reports Netanyahu's final speech describing the incoming government with words such as \"deceit\" and \"lies\".",
+              "sources": [
+                "f9f3a82234f5"
+              ]
+            },
+            {
+              "text": "Notes Eisenkot lost a son in the Gaza war.",
+              "sources": [
+                "b8d70b2f6438"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "185f57d23580",
+              "quote": "New era for Israel?",
+              "field": "headline"
+            },
+            {
+              "article_id": "db9936ff4da4",
+              "quote": "Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together",
+              "field": "headline"
+            },
+            {
+              "article_id": "0cee2962d38b",
+              "quote": "vows major break from Netanyahu's policies",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the ideological breadth of the coalition and whether ousting Netanyahu is a sufficient basis to govern.",
+              "sources": [
+                "7c9b0c6256e1",
+                "db9936ff4da4",
+                "185f57d23580"
+              ]
+            },
+            {
+              "text": "Foregrounds planned shifts in foreign and security policy, including on Iran and the West Bank.",
+              "sources": [
+                "0cee2962d38b",
+                "30f440c403ae"
+              ]
+            },
+            {
+              "text": "Covers the economic outlook after Netanyahu.",
+              "sources": [
+                "fe1696ea7a2e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "7e708ef8dd13",
+              "quote": "Netanyahu is OUSTED",
+              "field": "headline"
+            },
+            {
+              "article_id": "388951fe1a61",
+              "quote": "Judge us by our actions",
+              "field": "headline"
+            },
+            {
+              "article_id": "7e6e49fd1b9e",
+              "quote": "tested his fragile alliance",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's ouster and the vote tally.",
+              "sources": [
+                "7e708ef8dd13",
+                "c926478b81cb",
+                "7e6e49fd1b9e"
+              ]
+            },
+            {
+              "text": "Highlights Eisenkot's message to the United States asking to be judged by actions.",
+              "sources": [
+                "388951fe1a61"
+              ]
+            },
+            {
+              "text": "Notes a United Torah Judaism concession testing the coalition.",
+              "sources": [
+                "7e6e49fd1b9e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the coalition's span across secular, religious, Arab and Jewish parties.",
+          "sources": [
+            "db9936ff4da4",
+            "185f57d23580"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Netanyahu's corruption trial or ICC warrant.",
+          "sources": [
+            "641466a11804"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not give the 58-50 vote tally.",
+          "sources": [
+            "c926478b81cb"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not give the 58-50 vote tally.",
+          "sources": [
+            "c926478b81cb"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Whether Eisenkot formed a majority or a minority government.",
+          "asserted_by": [
+            "7dba365dbe83"
+          ],
+          "disputed_by": [
+            "d2dc2a58b45b",
+            "7e708ef8dd13",
+            "b0293095a732",
+            "7c9b0c6256e1"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "A France 24 guest describes the coalition as a 'strange coalition of different ideologies and political outlooks'.",
+          "sources": [
+            "7c9b0c6256e1"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0cee2962d38b",
+              "quote": "vows major break from Netanyahu's policies",
+              "field": "headline"
+            },
+            {
+              "article_id": "0d67c1e11fbb",
+              "quote": "His Campaign to Return Has Already Started",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the end of the Netanyahu era, his possible comeback and US relations.",
+              "sources": [
+                "641466a11804",
+                "0d67c1e11fbb",
+                "71ded0aa54e1",
+                "3b391d1a71bc",
+                "388951fe1a61"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ac45937ebd92",
+              "quote": "in rebuke of Netanyahu's rule",
+              "field": "snippet"
+            },
+            {
+              "article_id": "83410a78e8e9",
+              "quote": "Trump says Eisenkot will ‘be excellent’",
+              "field": "headline"
+            },
+            {
+              "article_id": "0ad7d8d11659",
+              "quote": "but opposes Palestinian statehood",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Trump's endorsement before the vote and Eisenkot's opposition to Palestinian statehood.",
+              "sources": [
+                "83410a78e8e9",
+                "0ad7d8d11659"
+              ]
+            },
+            {
+              "text": "Foregrounds regional stakes including Gaza, Iran and Middle East conflicts.",
+              "sources": [
+                "6d0efe72d5d5",
+                "fd0ab47c92b1"
+              ]
+            },
+            {
+              "text": "Covers Eisenkot's pledge of a state inquiry into Oct. 7 and Netanyahu's 'enemies' accusation.",
+              "sources": [
+                "3c545871b8f3",
+                "e5b16c546187"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israel's Knesset voted 58-50 to approve a government led by former military chief Gadi Eisenkot, making him prime minister and ending Benjamin Netanyahu's tenure. Eisenkot was sworn in at the head of a coalition spanning left and right that several outlets call a fragile minority government.",
+        "sources": [
+          "ac45937ebd92",
+          "c926478b81cb",
+          "4ab6cdde9956",
+          "29ddd88152bb",
+          "10de6ec2ccfb",
+          "d2dc2a58b45b",
+          "7e708ef8dd13",
+          "c121021c6dc2",
+          "185f57d23580"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Eisenkot winning the vote and replacing Netanyahu. Left outlets stress Netanyahu's possible return, centre the coalition's breadth and policy break, right the ouster and message to the US; East outlets add Trump's praise and regional stakes. The Mirror's 'majority government' differs from others' 'minority government'.",
+        "sources": [
+          "ac45937ebd92",
+          "29ddd88152bb",
+          "0d67c1e11fbb",
+          "185f57d23580",
+          "388951fe1a61",
+          "83410a78e8e9",
+          "6d0efe72d5d5",
+          "7dba365dbe83",
+          "d2dc2a58b45b"
+        ]
+      },
+      "validation": {
+        "kept": 45,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "4910073a2f24",
+      "title": "Putin holds annual year-end news conference, restating Ukraine war aims",
+      "rank": 2,
+      "outlet_count": 12,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 7
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "6dd2d6fa44c9",
+          "outlet_id": "mirror",
+          "headline": "Putin calls on Burnham and Macron to 'personally' deny involvement in fake phone call",
+          "snippet": "Vladimir Putin called on Andy Burnham and Emmanuel Macron to 'personally' deny their involvement in a phone call which the UK and France have both dismissed as fake",
+          "url": "https://www.mirror.co.uk/news/world-news/vladimir-putin-conference-burnham-macron-37962703",
+          "published_at": "2026-12-10T10:19:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article37962775.ece/ALTERNATES/s615/1_GettyImages-2308553531.jpg"
+        },
+        {
+          "id": "a52bc991bd86",
+          "outlet_id": "japantimes",
+          "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+          "snippet": "Speaking during his annual question-and-answer session with the Russian people, Putin talked up what he said was Russia's battlefield success.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
+          "published_at": "2026-12-10T12:38:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/thumbs/400x400/578727.jpg"
+        },
+        {
+          "id": "7ab5bbdd8fb5",
+          "outlet_id": "npr",
+          "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "snippet": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "published_at": "2026-12-10T13:18:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "957773032601",
+          "outlet_id": "bbc",
+          "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "snippet": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+          "published_at": "2026-12-10T13:44:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "65edf6212072",
+          "outlet_id": "thenational",
+          "headline": "Putin bolsters Kaliningrad defences to confront UK and France",
+          "snippet": "President Vladimir Putin said Russia is planning to increase the defence of Kaliningrad as it presses for UK and French leaders to make a statement on the exclave. A report on a Japanese website…",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/10/putin-bolsters-kaliningrad-defences-to-confront-uk-and-france/",
+          "published_at": "2026-12-10T13:45:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/LYDL6LYDV6CJSCGRV4MT3BKGZ4.jpg?auth=fac2d043a4b77f93ec039f4989a2d100e715d2051ac9684ba6712f3dd5e9e721&smart=true&width=6400&height=4280"
+        },
+        {
+          "id": "8c4e4eb80dd9",
+          "outlet_id": "toi",
+          "headline": "Putin invites Zelenskyy to Moscow for talks, guarantees safety",
+          "snippet": "Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelenskyy to Moscow for a potential meeting. Putin assured Zelenskyy of his security should he decide to accept the…",
+          "url": "https://timesofindia.indiatimes.com/world/europe/if-you-want-to-come-putin-invites-zelenskyy-to-moscow-for-talks-guarantees-safety/articleshow/136626189.cms",
+          "published_at": "2026-12-10T13:47:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136626282,imgsize-64782.cms"
+        },
+        {
+          "id": "c1cbf1cde66d",
+          "outlet_id": "scmp",
+          "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+          "snippet": "President Vladimir Putin doubled down on Thursday on his war aims in Ukraine, saying it was inevitable that his forces would take the rest of the eastern Donetsk region and that Moscow would see…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end",
+          "published_at": "2026-12-10T14:54:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/ee0efcac-f66f-48d7-94de-a469b78240d2_97ed906b.jpg?itok=rQWEJD0W&v=1796914444"
+        },
+        {
+          "id": "8d8d6068c280",
+          "outlet_id": "france24",
+          "headline": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+          "snippet": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine…",
+          "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+          "published_at": "2026-12-10T16:00:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/8ac17088-f4af-11f1-908a-f7e012e49acf/w:1024/p:16x9/EN-20261210-151849-152057-CS.jpg"
+        },
+        {
+          "id": "f87c8d0bf6aa",
+          "outlet_id": "france24",
+          "headline": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+          "snippet": "Russian President Vladimir Putin declined to give a timeline on ending the Ukraine war during his yearly marathon news conference on Thursday. Asked by reporters on the end of the conflict, he spoke…",
+          "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+          "published_at": "2026-12-10T16:11:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/28ef8326-f4b0-11f1-af96-79671445f994/w:1024/p:16x9/AP26344486764164.jpg"
+        },
+        {
+          "id": "25caa52f6ac3",
+          "outlet_id": "moscowtimes",
+          "headline": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
+          "snippet": "Few of the Russian president’s answers to questions this year offered fresh insight into his thinking on the conflict and larger issues facing the country.",
+          "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
+          "published_at": "2026-12-10T16:40:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "abeed4271666",
+          "outlet_id": "thehindu",
+          "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in his year-end news conference",
+          "snippet": "Putin sought to portray Russia's position as strong; he declared it was “inevitable” that his troops would take the parts of the eastern region of Donetsk still under Kyiv's control",
+          "url": "https://www.thehindu.com/news/international/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-his-year-end-news-conference/article71801223.ece",
+          "published_at": "2026-12-10T17:35:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/jm0cyk/article71801250.ece/alternates/LANDSCAPE_1200/2026-12-10T164714Z_941318952_RC2Z4PA3X3DC_RTRMADP_3_RUSSIA-PUTIN.JPG"
+        },
+        {
+          "id": "0301ab4529e4",
+          "outlet_id": "aljazeera",
+          "headline": "Putin’s year-end news conference: What are the key takeaways?",
+          "snippet": "Putin claims Moscow advancing in Ukraine's Donetsk, with spring set as a target for full control.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+          "published_at": "2026-12-10T20:00:35Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5d310d1ef8b4",
+          "outlet_id": "nyt",
+          "headline": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+          "snippet": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+          "published_at": "2026-12-10T20:40:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "f4889d5b81a2",
+          "outlet_id": "france24",
+          "headline": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
+          "snippet": "François Picard is pleased to welcome Fabrice Pothier, CEO at the Rasmussen Global think tank, former NATO director of policy planning. “There is some discontent simmering at the surface.” Pothier…",
+          "url": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
+          "published_at": "2026-12-10T21:33:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e58e5324-f4e0-11f1-932b-af8654021c81/w:1024/p:16x9/EN-20261210-180838-181725-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Putin took questions at his annual year-end news conference and phone-in.",
+          "sources": [
+            "7ab5bbdd8fb5",
+            "957773032601",
+            "8d8d6068c280",
+            "f87c8d0bf6aa",
+            "25caa52f6ac3",
+            "abeed4271666",
+            "0301ab4529e4",
+            "5d310d1ef8b4",
+            "a52bc991bd86"
+          ]
+        },
+        {
+          "text": "Putin said it was inevitable that Russian forces would take the parts of eastern Ukraine's Donetsk region still under Kyiv's control.",
+          "sources": [
+            "957773032601",
+            "c1cbf1cde66d",
+            "abeed4271666"
+          ]
+        },
+        {
+          "text": "Putin claimed Russian forces are making gains or advancing in Ukraine.",
+          "sources": [
+            "7ab5bbdd8fb5",
+            "8d8d6068c280",
+            "a52bc991bd86",
+            "0301ab4529e4"
+          ]
+        },
+        {
+          "text": "Putin boasted about Russia's nuclear arsenal, saying it has far more battlefield nuclear weapons than NATO.",
+          "sources": [
+            "7ab5bbdd8fb5",
+            "8d8d6068c280",
+            "abeed4271666",
+            "5d310d1ef8b4"
+          ]
+        },
+        {
+          "text": "Russians asked when the war will end, and Putin gave no timeline for ending it.",
+          "sources": [
+            "957773032601",
+            "a52bc991bd86",
+            "c1cbf1cde66d",
+            "f87c8d0bf6aa"
+          ]
+        },
+        {
+          "text": "Putin doubled down on his war aims or demands in Ukraine.",
+          "sources": [
+            "a52bc991bd86",
+            "c1cbf1cde66d",
+            "25caa52f6ac3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6dd2d6fa44c9",
+              "quote": "Putin calls on Burnham and Macron to 'personally' deny involvement in fake phone call",
+              "field": "headline"
+            },
+            {
+              "article_id": "5d310d1ef8b4",
+              "quote": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Putin's demand that Andy Burnham and Emmanuel Macron personally deny involvement in a phone call the UK and France call fake.",
+              "sources": [
+                "6dd2d6fa44c9"
+              ]
+            },
+            {
+              "text": "Foregrounds Putin's nuclear might and his warning to Ukraine's European allies of the risks of a wider war.",
+              "sources": [
+                "5d310d1ef8b4"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "7ab5bbdd8fb5",
+              "quote": "Putin boasts about Russia's position in Ukraine, nuclear arsenal",
+              "field": "headline"
+            },
+            {
+              "article_id": "957773032601",
+              "quote": "Putin says conquest of east Ukraine 'inevitable'",
+              "field": "headline"
+            },
+            {
+              "article_id": "f87c8d0bf6aa",
+              "quote": "Putin declines to give timeline to end Ukraine war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Putin's claims of battlefield gains and nuclear superiority over NATO.",
+              "sources": [
+                "7ab5bbdd8fb5",
+                "8d8d6068c280"
+              ]
+            },
+            {
+              "text": "Notes Putin's vow to continue the war until victory and his refusal to give a timeline for ending it.",
+              "sources": [
+                "957773032601",
+                "f87c8d0bf6aa"
+              ]
+            },
+            {
+              "text": "Highlights the increasing toll on the Russian economy and pressure on Putin at home.",
+              "sources": [
+                "7ab5bbdd8fb5",
+                "f4889d5b81a2"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Putin's statement that taking the rest of eastern Ukraine is inevitable.",
+          "sources": [
+            "957773032601"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the war's toll on the Russian economy.",
+          "sources": [
+            "7ab5bbdd8fb5",
+            "f4889d5b81a2"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Putin's call for Burnham and Macron to personally deny involvement in a phone call dismissed as fake.",
+          "sources": [
+            "6dd2d6fa44c9"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Fabrice Pothier, a former NATO policy planning director, says Putin is under fiscal, political, social and economic pressure at home, with discontent simmering.",
+          "sources": [
+            "f4889d5b81a2"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "5d310d1ef8b4",
+              "quote": "Putin Warns Europe of Risks of Wider War",
+              "field": "headline"
+            },
+            {
+              "article_id": "7ab5bbdd8fb5",
+              "quote": "nuclear arsenal in year-end news conference",
+              "field": "headline"
+            },
+            {
+              "article_id": "957773032601",
+              "quote": "vows to continue the war until victory",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Putin's nuclear boasts and warnings to Europe.",
+              "sources": [
+                "5d310d1ef8b4",
+                "7ab5bbdd8fb5",
+                "8d8d6068c280"
+              ]
+            },
+            {
+              "text": "Highlights economic and domestic pressure on Russia from the war.",
+              "sources": [
+                "7ab5bbdd8fb5",
+                "f4889d5b81a2"
+              ]
+            },
+            {
+              "text": "Reports Putin's demand that Burnham and Macron deny involvement in a phone call the UK and France call fake.",
+              "sources": [
+                "6dd2d6fa44c9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "8c4e4eb80dd9",
+              "quote": "Putin invites Zelenskyy to Moscow for talks, guarantees safety",
+              "field": "headline"
+            },
+            {
+              "article_id": "65edf6212072",
+              "quote": "Putin bolsters Kaliningrad defences to confront UK and France",
+              "field": "headline"
+            },
+            {
+              "article_id": "0301ab4529e4",
+              "quote": "spring set as a target for full control",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Putin's invitation to Zelenskyy to hold talks in Moscow with a guarantee of his safety.",
+              "sources": [
+                "8c4e4eb80dd9"
+              ]
+            },
+            {
+              "text": "Reports plans to increase the defence of Kaliningrad as Putin presses UK and French leaders for a statement on the exclave.",
+              "sources": [
+                "65edf6212072"
+              ]
+            },
+            {
+              "text": "Notes spring was set as a target for full control of Donetsk.",
+              "sources": [
+                "0301ab4529e4"
+              ]
+            },
+            {
+              "text": "States few of Putin's answers offered fresh insight into his thinking.",
+              "sources": [
+                "25caa52f6ac3"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Vladimir Putin held his annual year-end news conference and phone-in on Thursday, restating his Ukraine war aims. He said it was inevitable his forces would take the rest of Donetsk, claimed battlefield gains and boasted Russia has more battlefield nuclear weapons than NATO. He declined to give a timeline for ending the war.",
+        "sources": [
+          "957773032601",
+          "c1cbf1cde66d",
+          "abeed4271666",
+          "7ab5bbdd8fb5",
+          "8d8d6068c280",
+          "f87c8d0bf6aa",
+          "a52bc991bd86",
+          "25caa52f6ac3"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage across leans and blocs agrees Putin restated his war aims, called taking Donetsk inevitable and boasted of nuclear strength. Western outlets add warnings to Europe, economic pressure and the fake-call dispute; Eastern outlets add a Zelenskyy invitation and Kaliningrad defences. No claims are disputed between sides.",
+        "sources": [
+          "957773032601",
+          "c1cbf1cde66d",
+          "abeed4271666",
+          "7ab5bbdd8fb5",
+          "5d310d1ef8b4",
+          "f4889d5b81a2",
+          "6dd2d6fa44c9",
+          "8c4e4eb80dd9",
+          "65edf6212072"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "5410b6e4db57",
+      "title": "Federal Reserve raises interest rates by a quarter point and signals more hikes",
+      "rank": 3,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "5d7931b736e8",
+          "outlet_id": "nbc",
+          "headline": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+          "snippet": "The Federal Reserve raised interest rates for the second time this year, ignoring President Donald Trump’s demands for a cut, as inflation remains high.",
+          "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372",
+          "published_at": "2026-12-09T19:01:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-10/261028-kevin-warsh-ew-318p-d23699.jpg"
+        },
+        {
+          "id": "c7636c55ace6",
+          "outlet_id": "bbc",
+          "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+          "published_at": "2026-12-09T21:02:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
+        },
+        {
+          "id": "41af6e93ddca",
+          "outlet_id": "axios",
+          "headline": "Fed raises rates, sees more to come in '27",
+          "snippet": "The Federal Reserve raised its target interest rate a quarter point Wednesday and released projections showing nearly all of the central bank's top leaders think at least two more rate hikes will be…",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+          "published_at": "2026-12-09T21:45:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/ZGhtSTv5pQXiKiS5Esa09HQMtLI=/0x0:5273x2966/1366x768/2026/12/09/1796846037726.jpg"
+        },
+        {
+          "id": "a5908fee6853",
+          "outlet_id": "thehindu",
+          "headline": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+          "snippet": "Mr. Warsh said that he did not see inflation in the United States worsening, despite data showing that prices have been rising.",
+          "url": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+          "published_at": "2026-12-10T00:31:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/5mzosc/article71797211.ece/alternates/LANDSCAPE_1200/2026-12-09T201755Z_806832508_RC2K4PAGWXIG_RTRMADP_3_USA-FED.JPG"
+        },
+        {
+          "id": "a861b7e47ff9",
+          "outlet_id": "thehindu",
+          "headline": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+          "snippet": "The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a…",
+          "url": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece",
+          "published_at": "2026-12-10T01:17:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gaaxq7/article71797189.ece/alternates/LANDSCAPE_1200/2026-12-09T110117Z_1774884396_RC2TTGA28OWR_RTRMADP_3_USA-FED.JPG"
+        },
+        {
+          "id": "70ffce70a43d",
+          "outlet_id": "japantimes",
+          "headline": "Yen reaches weakest level since July as Fed hikes interest rates",
+          "snippet": "The U.S. Federal Reserve also signaled that further monetary-policy tightening is likely next year.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
+          "published_at": "2026-12-10T03:50:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/thumbs/400x400/578636.jpg"
+        },
+        {
+          "id": "d03080328ada",
+          "outlet_id": "koreaherald",
+          "headline": "US Fed&apos;s rate hike puts Korea in a tighter spot",
+          "snippet": "The Bank of Korea is likely to face mounting pressure to continue its tightening cycle after the US Federal Reserve resumed its interest rate increases Wednesday, widening the gap between the two…",
+          "url": "https://www.koreaherald.com/article/10965709",
+          "published_at": "2026-12-10T05:53:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.93f2c87c48724a41804869ec10547420_T1.png"
+        },
+        {
+          "id": "48e7e4662aa8",
+          "outlet_id": "nbc",
+          "headline": "Stocks tank after Fed hikes rates and signals more are on the way",
+          "snippet": "Technology shares and the broad S&P 500 stock index tumbled a day after the Federal Reserve raised its benchmark interest rate by a quarter point.",
+          "url": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+          "published_at": "2026-12-10T18:29:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261210-new-york-stock-exchange-ew-1253p-579f33.jpg"
+        },
+        {
+          "id": "fabb3abe25c7",
+          "outlet_id": "examiner",
+          "headline": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike",
+          "snippet": "President Donald Trump is holding the Federal Reserve Board responsible for a plummet in the stock market, contending it was prompted by its interest rate policy. The Dow Jones Industrial Average…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4830276/trump-says-almost-as-though-federal-reserve-wants-to-see-country-do-badly-after-interest-rate-hike/",
+          "published_at": "2026-12-10T20:16:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344581809523.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Federal Reserve raised US interest rates.",
+          "sources": [
+            "5d7931b736e8",
+            "c7636c55ace6",
+            "41af6e93ddca",
+            "a5908fee6853",
+            "a861b7e47ff9",
+            "70ffce70a43d",
+            "d03080328ada",
+            "48e7e4662aa8",
+            "fabb3abe25c7"
+          ]
+        },
+        {
+          "text": "The increase was a quarter point.",
+          "sources": [
+            "41af6e93ddca",
+            "48e7e4662aa8"
+          ]
+        },
+        {
+          "text": "The Fed signalled that further rate rises are likely next year.",
+          "sources": [
+            "c7636c55ace6",
+            "41af6e93ddca",
+            "70ffce70a43d",
+            "48e7e4662aa8"
+          ]
+        },
+        {
+          "text": "The rate-setting committee voted unanimously.",
+          "sources": [
+            "5d7931b736e8",
+            "a861b7e47ff9"
+          ]
+        },
+        {
+          "text": "The decision went against pressure or demands from President Trump.",
+          "sources": [
+            "5d7931b736e8",
+            "c7636c55ace6",
+            "a861b7e47ff9",
+            "fabb3abe25c7"
+          ]
+        },
+        {
+          "text": "Inflation was cited as the backdrop to the hike.",
+          "sources": [
+            "5d7931b736e8",
+            "a861b7e47ff9",
+            "a5908fee6853"
+          ]
+        },
+        {
+          "text": "The stock market fell after the hike.",
+          "sources": [
+            "48e7e4662aa8",
+            "fabb3abe25c7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "5d7931b736e8",
+              "quote": "Federal Reserve ignores Trump’s demands",
+              "field": "headline"
+            },
+            {
+              "article_id": "48e7e4662aa8",
+              "quote": "Stocks tank after Fed hikes rates",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Fed acting against Trump's demands for a rate cut.",
+              "sources": [
+                "5d7931b736e8"
+              ]
+            },
+            {
+              "text": "Emphasises the fall in technology shares and the S&P 500 after the hike.",
+              "sources": [
+                "48e7e4662aa8"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c7636c55ace6",
+              "quote": "signals further rises likely in 2027",
+              "field": "headline"
+            },
+            {
+              "article_id": "41af6e93ddca",
+              "quote": "sees more to come in '27",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the outlook for more rate rises in 2027, including projections from Fed leaders.",
+              "sources": [
+                "c7636c55ace6",
+                "41af6e93ddca"
+              ]
+            },
+            {
+              "text": "Notes Trump called higher rates \"very unfair\" and said lower rates would help pay down debt.",
+              "sources": [
+                "c7636c55ace6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "fabb3abe25c7",
+              "quote": "holding the Federal Reserve Board responsible for a plummet in the stock market",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's criticism of the Fed and his attribution of the stock market fall to its rate policy.",
+              "sources": [
+                "fabb3abe25c7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the Fed signalled further rate rises.",
+          "sources": [
+            "c7636c55ace6",
+            "41af6e93ddca",
+            "48e7e4662aa8"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the stock market fall after the hike.",
+          "sources": [
+            "48e7e4662aa8",
+            "fabb3abe25c7"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the vote was unanimous.",
+          "sources": [
+            "5d7931b736e8"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "5d7931b736e8",
+              "quote": "ignoring President Donald Trump’s demands for a cut",
+              "field": "snippet"
+            },
+            {
+              "article_id": "48e7e4662aa8",
+              "quote": "Stocks tank",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the dispute between the Fed and Trump.",
+              "sources": [
+                "5d7931b736e8",
+                "c7636c55ace6",
+                "fabb3abe25c7"
+              ]
+            },
+            {
+              "text": "Emphasises the US stock market reaction and the outlook for more hikes.",
+              "sources": [
+                "48e7e4662aa8",
+                "41af6e93ddca",
+                "c7636c55ace6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "70ffce70a43d",
+              "quote": "Yen reaches weakest level since July",
+              "field": "headline"
+            },
+            {
+              "article_id": "d03080328ada",
+              "quote": "puts Korea in a tighter spot",
+              "field": "headline"
+            },
+            {
+              "article_id": "a861b7e47ff9",
+              "quote": "despite extraordinary Trump pressure",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises effects on Asian economies, including a weaker yen and pressure on the Bank of Korea.",
+              "sources": [
+                "70ffce70a43d",
+                "d03080328ada"
+              ]
+            },
+            {
+              "text": "Reports Fed chair Warsh saying the Fed was not late and that he did not see inflation worsening.",
+              "sources": [
+                "a5908fee6853"
+              ]
+            },
+            {
+              "text": "Gives the new 4.00–4.25% target range and the committee's citing of \"elevated\" inflation.",
+              "sources": [
+                "a861b7e47ff9"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US Federal Reserve voted unanimously to raise its benchmark interest rate by a quarter point, to a target range of 4.00–4.25%, and signalled further hikes likely in 2027. The move came despite President Trump's demands for a cut. Stocks fell the next day, and Trump blamed the Fed.",
+        "sources": [
+          "41af6e93ddca",
+          "48e7e4662aa8",
+          "5d7931b736e8",
+          "a861b7e47ff9",
+          "c7636c55ace6",
+          "70ffce70a43d",
+          "fabb3abe25c7"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the Fed's rate hike, with many noting signals of more to come and Trump's opposition. Western coverage centres the clash with Trump and the stock fall, the right-leaning article leading with Trump's blame of the Fed. Eastern coverage adds effects on the yen and Korea. No contradictions appear.",
+        "sources": [
+          "5d7931b736e8",
+          "c7636c55ace6",
+          "41af6e93ddca",
+          "48e7e4662aa8",
+          "fabb3abe25c7",
+          "a861b7e47ff9",
+          "70ffce70a43d",
+          "d03080328ada"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "4ae4a8c7202f",
+      "title": "Colombian president says drone attack in Pasto targeted his helicopter, killing a woman",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f3e864deba0d",
+          "outlet_id": "fox",
+          "headline": "Colombian president survives suspected assassination attempt as drone strike kills one",
+          "snippet": "Colombian President Abelardo de la Espriella says a Pasto drone blast killed one woman and critically injured a man in a suspected assassination attempt.",
+          "url": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+          "published_at": "2026-12-09T23:21:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Colombian-President-Abelardo-De-LaEspriella_001.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "69d88dbc9c1a",
+          "outlet_id": "guardian",
+          "headline": "Colombia president says his helicopter targeted in drone attack",
+          "snippet": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter…",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "published_at": "2026-12-09T23:29:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/94d7856fa401ad97ee38c3b43a900bfb01b2f396/581_0_3769_3016/master/3769.jpg?width=460&quality=85&auto=format&fit=max&s=14fe92240ea17d38a090b2258e201fa0"
+        },
+        {
+          "id": "6aa1256db0ee",
+          "outlet_id": "huffpost",
+          "headline": "Colombia President Says He Was Target In Attack Which Killed One Person",
+          "snippet": "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
+          "url": "https://www.huffpost.com/entry/colombia-president-says-he-was-target-in-attackwhich-killed-one-person_n_6b19f325e4b0d3b4e9382016",
+          "published_at": "2026-12-10T00:38:17Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "50da45b2b66c",
+          "outlet_id": "thehindu",
+          "headline": "Colombian President says his helicopter targeted by drone strike, one dead",
+          "snippet": "'Prison or grave'",
+          "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
+          "published_at": "2026-12-10T01:11:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/od579d/article71798148.ece/alternates/LANDSCAPE_1200/2026-12-09T224344Z_942954463_RC2L4PAZO891_RTRMADP_3_COLOMBIA-POLITICS-ATTACK.JPG"
+        },
+        {
+          "id": "2f65763bcab8",
+          "outlet_id": "dw",
+          "headline": "Colombia president says he was targeted by drone strike",
+          "snippet": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another…",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-10T04:04:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "01fb19edd9c2",
+          "outlet_id": "bbc",
+          "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "snippet": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+          "published_at": "2026-12-10T06:07:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg"
+        },
+        {
+          "id": "f0c41491f8fb",
+          "outlet_id": "nyt",
+          "headline": "Colombia’s President Says He Was Targeted in a Drone Attack",
+          "snippet": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+          "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+          "published_at": "2026-12-10T08:24:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "fe16a5153295",
+          "outlet_id": "nyt",
+          "headline": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+          "snippet": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
+          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+          "published_at": "2026-12-10T21:05:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-colombia-drones-01-flpq/10int-colombia-drones-01-flpq-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "President Abelardo de la Espriella said he or his helicopter was the target of a drone attack.",
+          "sources": [
+            "f3e864deba0d",
+            "69d88dbc9c1a",
+            "6aa1256db0ee",
+            "50da45b2b66c",
+            "2f65763bcab8",
+            "01fb19edd9c2",
+            "f0c41491f8fb"
+          ]
+        },
+        {
+          "text": "One person was killed in the attack.",
+          "sources": [
+            "f3e864deba0d",
+            "69d88dbc9c1a",
+            "6aa1256db0ee",
+            "50da45b2b66c",
+            "2f65763bcab8",
+            "01fb19edd9c2",
+            "f0c41491f8fb"
+          ]
+        },
+        {
+          "text": "The person killed was a woman.",
+          "sources": [
+            "f3e864deba0d",
+            "69d88dbc9c1a",
+            "01fb19edd9c2",
+            "f0c41491f8fb"
+          ]
+        },
+        {
+          "text": "The incident took place in Pasto.",
+          "sources": [
+            "f3e864deba0d",
+            "69d88dbc9c1a",
+            "2f65763bcab8",
+            "01fb19edd9c2"
+          ]
+        },
+        {
+          "text": "The president called the incident a \"terrorist attack\".",
+          "sources": [
+            "69d88dbc9c1a",
+            "2f65763bcab8",
+            "01fb19edd9c2"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "69d88dbc9c1a",
+              "quote": "claimed on Wednesday that his helicopter",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f0c41491f8fb",
+              "quote": "Instead, it killed a woman blocks from the landing pad.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6aa1256db0ee",
+              "quote": "Some 500 drone attacks have taken place in Colombia since the beginning of 2024.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fe16a5153295",
+              "quote": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the targeting account to the president's own statements.",
+              "sources": [
+                "69d88dbc9c1a",
+                "6aa1256db0ee",
+                "f0c41491f8fb"
+              ]
+            },
+            {
+              "text": "Places the attack within a wider pattern of drone attacks in Colombia, increasingly affecting cities and civilians.",
+              "sources": [
+                "6aa1256db0ee",
+                "fe16a5153295"
+              ]
+            },
+            {
+              "text": "Notes the drone killed a woman blocks from the landing pad rather than hitting the helicopter.",
+              "sources": [
+                "f0c41491f8fb"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2f65763bcab8",
+              "quote": "with US Secretary of State Marco Rubio expressing his concern",
+              "field": "snippet"
+            },
+            {
+              "article_id": "01fb19edd9c2",
+              "quote": "a drone crashed into a house",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports US Secretary of State Marco Rubio expressing concern.",
+              "sources": [
+                "2f65763bcab8"
+              ]
+            },
+            {
+              "text": "Describes the drone crashing into a house, killing a woman.",
+              "sources": [
+                "01fb19edd9c2"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "f3e864deba0d",
+              "quote": "Colombian president survives suspected assassination attempt",
+              "field": "headline"
+            },
+            {
+              "article_id": "f3e864deba0d",
+              "quote": "critically injured a man",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the president surviving a suspected assassination attempt.",
+              "sources": [
+                "f3e864deba0d"
+              ]
+            },
+            {
+              "text": "Reports that a man was critically injured as well as a woman killed.",
+              "sources": [
+                "f3e864deba0d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the president calling the incident a \"terrorist attack\".",
+          "sources": [
+            "69d88dbc9c1a",
+            "2f65763bcab8",
+            "01fb19edd9c2"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the wider pattern of drone attacks in Colombia.",
+          "sources": [
+            "6aa1256db0ee",
+            "fe16a5153295"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention US Secretary of State Marco Rubio's expression of concern.",
+          "sources": [
+            "2f65763bcab8"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention a man being critically injured.",
+          "sources": [
+            "f3e864deba0d"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "f3e864deba0d",
+              "quote": "suspected assassination attempt",
+              "field": "headline"
+            },
+            {
+              "article_id": "01fb19edd9c2",
+              "quote": "called a \"terrorist attack\"",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fe16a5153295",
+              "quote": "Signal Growing Targeting of Cities",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the president's \"terrorist attack\" label and the woman's death in Pasto.",
+              "sources": [
+                "69d88dbc9c1a",
+                "2f65763bcab8",
+                "01fb19edd9c2"
+              ]
+            },
+            {
+              "text": "Includes context on rising drone attacks and US concern.",
+              "sources": [
+                "6aa1256db0ee",
+                "fe16a5153295",
+                "2f65763bcab8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "50da45b2b66c",
+              "quote": "Colombian President says his helicopter targeted by drone strike, one dead",
+              "field": "headline"
+            },
+            {
+              "article_id": "50da45b2b66c",
+              "quote": "'Prison or grave'",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the president's account that his helicopter was targeted and one person died, with the quoted phrase 'Prison or grave'.",
+              "sources": [
+                "50da45b2b66c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Colombian President Abelardo de la Espriella said a drone attack in the city of Pasto targeted his helicopter. One woman was killed, and he called the incident a \"terrorist attack\".",
+        "sources": [
+          "f3e864deba0d",
+          "69d88dbc9c1a",
+          "6aa1256db0ee",
+          "50da45b2b66c",
+          "2f65763bcab8",
+          "01fb19edd9c2",
+          "f0c41491f8fb"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage reports the president's account that a drone attack targeted him or his helicopter and killed one person. The right-leaning outlet leads with a suspected assassination attempt, left-leaning outlets add context on rising drone attacks, and a centre outlet notes US concern. No outlets or blocs contradict each other.",
+        "sources": [
+          "f3e864deba0d",
+          "69d88dbc9c1a",
+          "6aa1256db0ee",
+          "50da45b2b66c",
+          "2f65763bcab8",
+          "01fb19edd9c2",
+          "f0c41491f8fb",
+          "fe16a5153295"
+        ]
+      },
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "15d3632aa68e",
+      "title": "Jensen Huang testifies to House intelligence committee, pledges chip diversion controls",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e331b83bb8cb",
+          "outlet_id": "npr",
+          "headline": "How Nvidia has tried to influence congressional regulation",
+          "snippet": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+          "published_at": "2026-12-10T14:13:46Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "058243bfee44",
+          "outlet_id": "scmp",
+          "headline": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
+          "snippet": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+          "published_at": "2026-12-10T16:42:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/1fc3f8de-df1b-41ae-9337-4415df926935_e41af1db.jpg?itok=1dviKbdj&v=1796933101"
+        },
+        {
+          "id": "9167b7015dfe",
+          "outlet_id": "thenational",
+          "headline": "Jensen Huang 'takes responsibility' for controversy surrounding Nvidia and export laws",
+          "snippet": "Nvidia chief executive Jensen Huang began his congressional testimony on Thursday by accepting responsibility for the scandal that has engulfed his company over its products ending up in China…",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/10/jensen-huang-statement-hearing-congress/",
+          "published_at": "2026-12-10T18:45:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/OABTUFNTZJEQFCZQBUVCAG3WYU?auth=c57b897e62c27868b8a86913900343eb78723ae5a7b56064a15ff4ac6eebf3b4&smart=true&width=3128&height=1760"
+        },
+        {
+          "id": "74334f80c372",
+          "outlet_id": "axios",
+          "headline": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "snippet": "CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a…",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+          "published_at": "2026-12-10T19:17:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/7r2l7yro0P7zHOWxc-2_XWDAVxQ=/0x159:6501x3816/1366x768/2026/12/10/1796929884295.jpg"
+        },
+        {
+          "id": "7163aa674bb9",
+          "outlet_id": "mirror",
+          "headline": "Nvidia CEO Jensen Huang says 'sorry' for security judgement after affair with 'Chinese spy'",
+          "snippet": "Nvidia CEO Jensen Huang has apologised for his \"poor judgment about security\", after he had an affair with an alleged Chinese spy.",
+          "url": "https://www.mirror.co.uk/news/us-news/nvidia-jensen-huang-affair-trump-37966105",
+          "published_at": "2026-12-10T20:02:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/news/us-news/article37966103.ece/ALTERNATES/s615/0_NVIDIA-Senate-Banking-TW.jpg"
+        },
+        {
+          "id": "baf376ed624c",
+          "outlet_id": "npr",
+          "headline": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+          "snippet": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "published_at": "2026-12-10T20:19:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "aaac869bdc98",
+          "outlet_id": "guardian",
+          "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+          "snippet": "For the first time, Nvidia CEO confirms he held security clearances in the past, and lawmakers want to understand whether he had access to national security secrets Nvidia CEO Jensen Huang expressed…",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+          "published_at": "2026-12-10T20:24:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/c20d4ee566b6b36094da3b19c25fd73d05092d37/1176_133_3904_3123/master/3904.jpg?width=460&quality=85&auto=format&fit=max&s=e1dd6c60d51bacff3f305fddca1d1857"
+        },
+        {
+          "id": "ec3feb696083",
+          "outlet_id": "examiner",
+          "headline": "Huang to discuss Nvidia’s new export controls with House intelligence committee",
+          "snippet": "Nvidia CEO Jensen Huang is expected to reaffirm his commitment to comply with U.S. export controls during his opening statement in his closed-door testimony before the House Permanent Select…",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4830325/huang-nvidia-export-controls-house-intelligence-committee/",
+          "published_at": "2026-12-10T22:08:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26337580286360_6dabf5.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Huang gave testimony in Congress before the House intelligence committee.",
+          "sources": [
+            "e331b83bb8cb",
+            "aaac869bdc98",
+            "ec3feb696083",
+            "9167b7015dfe",
+            "058243bfee44"
+          ]
+        },
+        {
+          "text": "The hearing was closed-door.",
+          "sources": [
+            "e331b83bb8cb",
+            "ec3feb696083"
+          ]
+        },
+        {
+          "text": "Huang apologised, expressed regret or accepted responsibility during his testimony.",
+          "sources": [
+            "058243bfee44",
+            "9167b7015dfe",
+            "7163aa674bb9",
+            "aaac869bdc98"
+          ]
+        },
+        {
+          "text": "Nvidia announced changes to its overseas chip business aimed at preventing diversion and complying with US export controls.",
+          "sources": [
+            "74334f80c372",
+            "baf376ed624c",
+            "ec3feb696083"
+          ]
+        },
+        {
+          "text": "Scrutiny of Nvidia concerns US export controls and its chips ending up in China.",
+          "sources": [
+            "058243bfee44",
+            "9167b7015dfe",
+            "baf376ed624c"
+          ]
+        },
+        {
+          "text": "The controversy includes Huang's relationship with a woman alleged to be a Chinese spy.",
+          "sources": [
+            "058243bfee44",
+            "7163aa674bb9"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "7163aa674bb9",
+              "quote": "says 'sorry' for security judgement after affair with 'Chinese spy'",
+              "field": "headline"
+            },
+            {
+              "article_id": "aaac869bdc98",
+              "quote": "confirms he held security clearances in the past",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Huang's apology for his judgement about security after an affair with an alleged Chinese spy.",
+              "sources": [
+                "7163aa674bb9"
+              ]
+            },
+            {
+              "text": "Highlights Huang confirming past security clearances and lawmakers asking whether he had access to national security secrets.",
+              "sources": [
+                "aaac869bdc98"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "74334f80c372",
+              "quote": "sweeping plan to combat Nvidia chip diversion",
+              "field": "headline"
+            },
+            {
+              "article_id": "baf376ed624c",
+              "quote": "Nvidia will overhaul chip sales outside the U.S.",
+              "field": "headline"
+            },
+            {
+              "article_id": "e331b83bb8cb",
+              "quote": "How Nvidia has tried to influence congressional regulation",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Nvidia's plan to retain ownership of and track AI systems supplied to regional cloud providers.",
+              "sources": [
+                "74334f80c372"
+              ]
+            },
+            {
+              "text": "Describes a significant change in how Nvidia does business overseas amid scrutiny of export-law compliance.",
+              "sources": [
+                "baf376ed624c"
+              ]
+            },
+            {
+              "text": "Examines Nvidia's efforts to influence congressional regulation.",
+              "sources": [
+                "e331b83bb8cb"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "ec3feb696083",
+              "quote": "reaffirm his commitment to comply with U.S. export controls",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Huang's expected reaffirmation of compliance with US export controls and Nvidia's new export controls.",
+              "sources": [
+                "ec3feb696083"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Huang's apology or expression of regret.",
+          "sources": [
+            "7163aa674bb9",
+            "aaac869bdc98"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the alleged Chinese spy.",
+          "sources": [
+            "7163aa674bb9"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Huang's apology or the affair with an alleged Chinese spy.",
+          "sources": [
+            "7163aa674bb9",
+            "aaac869bdc98"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Nvidia's plans to change overseas chip sales or track its AI systems.",
+          "sources": [
+            "74334f80c372",
+            "baf376ed624c",
+            "ec3feb696083"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "74334f80c372",
+              "quote": "sweeping plan to combat Nvidia chip diversion",
+              "field": "headline"
+            },
+            {
+              "article_id": "7163aa674bb9",
+              "quote": "says 'sorry' for security judgement after affair with 'Chinese spy'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers both Nvidia's anti-diversion and overseas sales changes and Huang's apology over security judgement.",
+              "sources": [
+                "74334f80c372",
+                "baf376ed624c",
+                "ec3feb696083",
+                "7163aa674bb9",
+                "aaac869bdc98"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "058243bfee44",
+              "quote": "strikes apologetic tone in third Capitol Hill appearance",
+              "field": "headline"
+            },
+            {
+              "article_id": "9167b7015dfe",
+              "quote": "accepting responsibility for the scandal that has engulfed his company",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Huang's apologetic tone and acceptance of responsibility over Nvidia products ending up in China.",
+              "sources": [
+                "058243bfee44",
+                "9167b7015dfe"
+              ]
+            },
+            {
+              "text": "Notes this is Huang's third Capitol Hill appearance.",
+              "sources": [
+                "058243bfee44"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Nvidia CEO Jensen Huang testified on Thursday in a closed-door hearing before the House intelligence committee and apologised or took responsibility over the controversy surrounding his company. He set out changes to how Nvidia sells chips abroad, including plans to retain ownership of and track its newest AI systems.",
+        "sources": [
+          "e331b83bb8cb",
+          "ec3feb696083",
+          "aaac869bdc98",
+          "9167b7015dfe",
+          "058243bfee44",
+          "7163aa674bb9",
+          "74334f80c372",
+          "baf376ed624c"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Huang testifying to Congress and expressing regret or responsibility. Centre and right coverage leads with Nvidia's export-control and chip-tracking changes, left coverage with his security judgement and clearances, and East-bloc coverage with his apology over chips reaching China. No claims are disputed between them.",
+        "sources": [
+          "e331b83bb8cb",
+          "74334f80c372",
+          "baf376ed624c",
+          "ec3feb696083",
+          "7163aa674bb9",
+          "aaac869bdc98",
+          "058243bfee44",
+          "9167b7015dfe"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e37c882e8025",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible export-law fines",
+      "rank": 6,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 4,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2dcb45e05043",
+          "outlet_id": "axios",
+          "headline": "Nvidia just filed its delayed quarterly financial report",
+          "snippet": "AI chip behemoth Nvidia filed its eagerly awaited quarterly financials report Wednesday less than an hour before it was due. Why it matters: Investors are looking to the filing, known as a 10-Q, to…",
+          "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+          "published_at": "2026-12-09T21:59:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/2LBYBULP6bEqEOJpUYoxkWhnZ04=/0x230:5280x3200/1366x768/2026/12/09/1796828169946.jpg"
+        },
+        {
+          "id": "6faadbadaf86",
+          "outlet_id": "sky",
+          "headline": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+          "snippet": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
+          "url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+          "published_at": "2026-12-10T02:04:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
+        },
+        {
+          "id": "1cb5a3dea0ca",
+          "outlet_id": "mirror",
+          "headline": "Nvidia cuts Jensen Huang's salary to 77p after Chinese spy scandal",
+          "snippet": "Jensen Huang resigned from the company last month, but was shortly reinstated. He has agreed to have his base salary cut down from $1.5m and receive no bonuses until 2028.",
+          "url": "https://www.mirror.co.uk/news/world-news/jensen-hunag-nvidia-salary-cut-37962217",
+          "published_at": "2026-12-10T03:37:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.irishstar.com/incoming/article37943295.ece/ALTERNATES/s615/0_DC-NVIDIA-President-and-CEO-Jensen-Huang-Testifies-on-AI-Washington-District-of-Columbia-USA-0.jpg"
+        },
+        {
+          "id": "947ae3121f7f",
+          "outlet_id": "dw",
+          "headline": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "snippet": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-10T06:44:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1ba64b796c0f",
+          "outlet_id": "japantimes",
+          "headline": "Nvidia warns of ‘material’ fines tied to Taiwan chip flows",
+          "snippet": "The world's leading AI chipmaker is reviewing \"certain Taiwan deliveries of controlled products involving one customer,\" it said.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/",
+          "published_at": "2026-12-10T07:12:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/thumbs/400x400/578580.jpg"
+        },
+        {
+          "id": "9608a10a94b5",
+          "outlet_id": "bbc",
+          "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "snippet": "Huang's conduct has led to several investigations into Nvidia's operations.",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "published_at": "2026-12-10T10:10:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "2d21a51de33e",
+          "outlet_id": "thehindu",
+          "headline": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+          "snippet": "",
+          "url": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+          "published_at": "2026-12-10T11:32:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/591szl/article71798144.ece/alternates/LANDSCAPE_1200/2026-12-09T120014Z_1767563631_RC2E0PASX06X_RTRMADP_3_SUSTAINABLE-FINANCE.JPG"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Nvidia has cut Jensen Huang's annual base salary to $1 (77p).",
+          "sources": [
+            "6faadbadaf86",
+            "1cb5a3dea0ca",
+            "947ae3121f7f",
+            "9608a10a94b5",
+            "2d21a51de33e"
+          ]
+        },
+        {
+          "text": "Huang was reinstated as chief executive before the pay cut.",
+          "sources": [
+            "6faadbadaf86",
+            "1cb5a3dea0ca",
+            "947ae3121f7f"
+          ]
+        },
+        {
+          "text": "Huang will receive no bonuses until 2028.",
+          "sources": [
+            "1cb5a3dea0ca",
+            "947ae3121f7f"
+          ]
+        },
+        {
+          "text": "Nvidia warned it could face fines or penalties linked to potential export-law breaches or controlled chip deliveries.",
+          "sources": [
+            "6faadbadaf86",
+            "9608a10a94b5",
+            "1ba64b796c0f"
+          ]
+        },
+        {
+          "text": "The pay cut follows a China spy scandal, which the BBC describes as alleged.",
+          "sources": [
+            "1cb5a3dea0ca",
+            "9608a10a94b5"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "1cb5a3dea0ca",
+              "quote": "Nvidia cuts Jensen Huang's salary to 77p after Chinese spy scandal",
+              "field": "headline"
+            },
+            {
+              "article_id": "1cb5a3dea0ca",
+              "quote": "Jensen Huang resigned from the company last month, but was shortly reinstated.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the pay cut as following a Chinese spy scandal.",
+              "sources": [
+                "1cb5a3dea0ca"
+              ]
+            },
+            {
+              "text": "Notes Huang's resignation last month, his reinstatement and the cut from a $1.5m base salary.",
+              "sources": [
+                "1cb5a3dea0ca"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6faadbadaf86",
+              "quote": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+              "field": "headline"
+            },
+            {
+              "article_id": "9608a10a94b5",
+              "quote": "warns of potential fines after alleged China spy scandal",
+              "field": "headline"
+            },
+            {
+              "article_id": "947ae3121f7f",
+              "quote": "he will get to testify before US lawmakers again",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2dcb45e05043",
+              "quote": "Nvidia just filed its delayed quarterly financial report",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Pairs the pay cut with Nvidia's warning of possible penalties for US export-law breaches.",
+              "sources": [
+                "6faadbadaf86",
+                "9608a10a94b5"
+              ]
+            },
+            {
+              "text": "Mentions investigations into Nvidia's operations and Huang testifying before US lawmakers again.",
+              "sources": [
+                "9608a10a94b5",
+                "947ae3121f7f"
+              ]
+            },
+            {
+              "text": "Axios focuses on the delayed quarterly 10-Q filing, submitted less than an hour before its deadline.",
+              "sources": [
+                "2dcb45e05043"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Nvidia's warning of possible penalties for breaches of US export laws.",
+          "sources": [
+            "6faadbadaf86",
+            "9608a10a94b5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "1cb5a3dea0ca",
+              "quote": "after Chinese spy scandal",
+              "field": "headline"
+            },
+            {
+              "article_id": "6faadbadaf86",
+              "quote": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+              "field": "headline"
+            },
+            {
+              "article_id": "947ae3121f7f",
+              "quote": "Jensen Huang's salary slashed to $1",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the salary cut and links it to a China spy scandal, Huang's reinstatement and investigations.",
+              "sources": [
+                "1cb5a3dea0ca",
+                "9608a10a94b5",
+                "947ae3121f7f",
+                "6faadbadaf86"
+              ]
+            },
+            {
+              "text": "Notes the timing of the delayed quarterly report.",
+              "sources": [
+                "2dcb45e05043"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1ba64b796c0f",
+              "quote": "Nvidia warns of ‘material’ fines tied to Taiwan chip flows",
+              "field": "headline"
+            },
+            {
+              "article_id": "2d21a51de33e",
+              "quote": "forfeits $189 million in stock",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The Japan Times leads with possible fines linked to a review of Taiwan deliveries of controlled products involving one customer.",
+              "sources": [
+                "1ba64b796c0f"
+              ]
+            },
+            {
+              "text": "The Hindu reports Huang forfeits $189 million in stock alongside the $1 salary.",
+              "sources": [
+                "2d21a51de33e"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Nvidia has cut the annual base salary of its reinstated chief executive, Jensen Huang, to $1, and he will receive no bonuses until 2028. The company also warned it could face penalties over potential breaches of US export laws, in a delayed quarterly filing.",
+        "sources": [
+          "6faadbadaf86",
+          "1cb5a3dea0ca",
+          "947ae3121f7f",
+          "9608a10a94b5",
+          "2d21a51de33e",
+          "1ba64b796c0f",
+          "2dcb45e05043"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Huang's base salary cut to $1, and several report Nvidia's warning of possible fines. Western outlets link the cut to a China spy scandal and investigations, while Eastern outlets lead with Taiwan chip deliveries and a $189 million stock forfeiture. No direct contradictions appear between the reports.",
+        "sources": [
+          "6faadbadaf86",
+          "1cb5a3dea0ca",
+          "947ae3121f7f",
+          "9608a10a94b5",
+          "1ba64b796c0f",
+          "2d21a51de33e"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "35fc93abec3e",
+      "title": "Navi Pillay receives Nobel Peace Prize and criticises US sanctions on the ICC",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e0a03fd60b16",
+          "outlet_id": "thehindu",
+          "headline": "Nobel Prize 2026: Full list of this year’s winners",
+          "snippet": "Navanethem “Navi” Pillay, a South African judge of Indian origin, won the Nobel Peace Prize",
+          "url": "https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece",
+          "published_at": "2026-12-10T06:59:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/8isja6/article71546210.ece/alternates/LANDSCAPE_1200/image.jpeg"
+        },
+        {
+          "id": "7dab12410115",
+          "outlet_id": "thehindu",
+          "headline": "Navi Pillay | The jurist and a redemption",
+          "snippet": "The Nobel Peace Prize for 2026 is as much a recognition of the South African jurist’s lifelong commitment to justice for the oppressed and the powerless as it is a rebuke to the idea that might is…",
+          "url": "https://www.thehindu.com/news/international/navi-pillay-the-jurist-and-a-redemption/article71569258.ece",
+          "published_at": "2026-12-10T07:13:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/national/mcpd8s/article71569251.ece/alternates/LANDSCAPE_1200/Navi_pillay_Art.jpg"
+        },
+        {
+          "id": "5c7552ba4262",
+          "outlet_id": "thehindu",
+          "headline": "Navanethem ‘Navi’ Pillay: 5 facts about 2026 Nobel Peace Prize winner",
+          "snippet": "Justice Pillay has been a judge on several international courts, including the International Criminal Court and ​the International Criminal Tribunal for Rwanda.",
+          "url": "https://www.thehindu.com/news/international/navanethem-navi-pillay-facts-about-2026-nobel-peace-prize-winner/article71564112.ece",
+          "published_at": "2026-12-10T07:16:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/wiys8e/article71567341.ece/alternates/LANDSCAPE_1200/Nobel_Peace_2_872.jpg"
+        },
+        {
+          "id": "fae1ab66c40a",
+          "outlet_id": "scmp",
+          "headline": "Nobel Peace Prize winner Pillay urges Europe support for ICC facing US sanctions",
+          "snippet": "Nobel Peace Prize laureate Navi Pillay called on nations supporting the International Criminal Court in The Hague to give practical support to the court as it faces US sanctions. They should provide…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377630/nobel-peace-prize-winner-pillay-urges-europe-support-icc-facing-us-sanctions",
+          "published_at": "2026-12-10T13:45:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/702d9f16-04b6-4cd1-9874-e3c900708944_b2f70fb2.jpg?itok=EthrV3aZ&v=1796910319"
+        },
+        {
+          "id": "c2a81eb4de9c",
+          "outlet_id": "thenational",
+          "headline": "Nobel laureate Navi Pillay urges Europe to help ICC overcome Trump sanctions",
+          "snippet": "Nobel Peace Prize laureate Navi Pillay has called on nations supporting ‌the International Criminal Court in The Hague to give practical backing to the court as it faces US sanctions. They should…",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/10/nobel-laureate-navi-pillay-urges-europe-to-help-icc-overcome-trump-sanctions/",
+          "published_at": "2026-12-10T14:45:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/KAHSOKHT2S24QLJYTBYZOOVEVI.jpg?auth=896c9e1a57263c090585bf0461b1bc044f27aac4062dabffc17b4e2c76bb7f84&smart=true&width=6252&height=4296"
+        },
+        {
+          "id": "32806d5aa309",
+          "outlet_id": "france24",
+          "headline": "REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo",
+          "snippet": "Veteran jurist and international law advocate Navi Pillay received her Nobel Peace Prize in Oslo on Thursday at a ceremony snubbed by Israel. Pillay, who chaired a UN commission that found Israel…",
+          "url": "https://www.france24.com/en/video/20261210-replay-s-african-judge-navi-pillay-receives-nobel-peace-prize-in-oslo",
+          "published_at": "2026-12-10T15:32:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/019d18d6-f4a8-11f1-9fbd-f7e012e49acf/w:1024/p:16x9/EN-20261210-130929-141922-CS.jpg"
+        },
+        {
+          "id": "03d3aa33ade1",
+          "outlet_id": "thehindu",
+          "headline": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+          "snippet": "“I grew up in a country where simply because of ‌the colour of my skin I was treated as a lesser human being. Growing up I never ‌thought ⁠that apartheid would end in my lifetime,” she said in her…",
+          "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+          "published_at": "2026-12-10T15:46:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/68nm85/article71800942.ece/alternates/LANDSCAPE_1200/2026-12-10T125457Z_1492480612_RC205PA3OPXL_RTRMADP_3_NOBEL-PRIZE-PEACE.JPG"
+        },
+        {
+          "id": "954a0929bef6",
+          "outlet_id": "france24",
+          "headline": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+          "snippet": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world…",
+          "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+          "published_at": "2026-12-10T16:05:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7431a43e-f4b2-11f1-b160-79671445f994/w:1024/p:16x9/EN-20261210-162336-162541-CS.jpg"
+        },
+        {
+          "id": "0dc0d42b2e76",
+          "outlet_id": "nyt",
+          "headline": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+          "snippet": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+          "published_at": "2026-12-10T16:43:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10INT-NORWAY-NOBEL-01-kqzc/10INT-NORWAY-NOBEL-01-kqzc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "004def2429c4",
+          "outlet_id": "thehindu",
+          "headline": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
+          "snippet": "On December 7, the ICC's 125 member states unanimously approved a resolution setting out terms for diplomatic contacts ​with the U.S. as the ICC tries ‌to mitigate or delay U.S. sanctions against it",
+          "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece",
+          "published_at": "2026-12-10T17:20:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/fkdyon/article71799683.ece/alternates/LANDSCAPE_1200/2026-12-10T111755Z_692544728_RC2Y4PAW9SPY_RTRMADP_3_NOBEL-PRIZE-PEACE.JPG"
+        },
+        {
+          "id": "73aadd2f2037",
+          "outlet_id": "timesofisrael",
+          "headline": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
+          "snippet": "South African judge, Navi Pillay, stands by UN commission's Gaza genocide allegations; Israel accuses the winner of ‘relentless anti-Israel bias’ and of 'whitewashing antisemitism'",
+          "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
+          "published_at": "2026-12-10T18:21:22Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Navi Pillay, a South African judge, won and received the 2026 Nobel Peace Prize.",
+          "sources": [
+            "e0a03fd60b16",
+            "7dab12410115",
+            "5c7552ba4262",
+            "fae1ab66c40a",
+            "c2a81eb4de9c",
+            "32806d5aa309",
+            "03d3aa33ade1",
+            "954a0929bef6",
+            "0dc0d42b2e76",
+            "004def2429c4",
+            "73aadd2f2037"
+          ]
+        },
+        {
+          "text": "Pillay criticised US sanctions on, or attacks against, the International Criminal Court.",
+          "sources": [
+            "fae1ab66c40a",
+            "c2a81eb4de9c",
+            "0dc0d42b2e76",
+            "004def2429c4",
+            "73aadd2f2037"
+          ]
+        },
+        {
+          "text": "Pillay said living through apartheid in South Africa taught her that change is possible.",
+          "sources": [
+            "03d3aa33ade1",
+            "954a0929bef6"
+          ]
+        },
+        {
+          "text": "Pillay chaired or stands by a UN commission's findings on Israel, and Israel objected to her award.",
+          "sources": [
+            "32806d5aa309",
+            "73aadd2f2037"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0dc0d42b2e76",
+              "quote": "Condemns U.S. Sanctions on I.C.C.",
+              "field": "headline"
+            },
+            {
+              "article_id": "0dc0d42b2e76",
+              "quote": "the United States, like Russia, was attacking institutions",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Pillay's condemnation of US sanctions on the ICC and her comparison of the United States with Russia.",
+              "sources": [
+                "0dc0d42b2e76"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "32806d5aa309",
+              "quote": "at a ceremony snubbed by Israel",
+              "field": "snippet"
+            },
+            {
+              "article_id": "954a0929bef6",
+              "quote": "living through apartheid taught her change is possible",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the Oslo ceremony, Israel's absence from it and Pillay's chairing of a UN commission on Israel.",
+              "sources": [
+                "32806d5aa309"
+              ]
+            },
+            {
+              "text": "Emphasises Pillay's remarks on apartheid's defeat as a source of hope.",
+              "sources": [
+                "954a0929bef6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention Pillay's remarks on apartheid teaching her change is possible.",
+          "sources": [
+            "954a0929bef6"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention that the ceremony was snubbed by Israel.",
+          "sources": [
+            "32806d5aa309"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention Pillay's criticism of US sanctions on the International Criminal Court.",
+          "sources": [
+            "0dc0d42b2e76"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0dc0d42b2e76",
+              "quote": "Condemns U.S. Sanctions on I.C.C.",
+              "field": "headline"
+            },
+            {
+              "article_id": "32806d5aa309",
+              "quote": "at a ceremony snubbed by Israel",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the condemnation of US sanctions, the ceremony in Oslo, Israel's snub and Pillay's apartheid remarks.",
+              "sources": [
+                "0dc0d42b2e76",
+                "32806d5aa309",
+                "954a0929bef6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c2a81eb4de9c",
+              "quote": "urges Europe to help ICC overcome Trump sanctions",
+              "field": "headline"
+            },
+            {
+              "article_id": "e0a03fd60b16",
+              "quote": "a South African judge of Indian origin",
+              "field": "snippet"
+            },
+            {
+              "article_id": "73aadd2f2037",
+              "quote": "urges new Israeli government to heed world court",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Pillay's call for Europe and ICC-supporting nations to give the court practical support against US sanctions.",
+              "sources": [
+                "fae1ab66c40a",
+                "c2a81eb4de9c",
+                "004def2429c4"
+              ]
+            },
+            {
+              "text": "Notes the ICC member states' 7 December resolution on diplomatic contacts with the US.",
+              "sources": [
+                "004def2429c4"
+              ]
+            },
+            {
+              "text": "Highlights Pillay's Indian origin and her career on international courts.",
+              "sources": [
+                "e0a03fd60b16",
+                "5c7552ba4262"
+              ]
+            },
+            {
+              "text": "Reports Israel's accusation of anti-Israel bias and Pillay's call on a new Israeli government to heed the world court.",
+              "sources": [
+                "73aadd2f2037"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "South African jurist Navi Pillay received the Nobel Peace Prize in Oslo on Thursday. In her acceptance speech she criticised US sanctions on the International Criminal Court and urged nations supporting it to give practical support. She also said living through apartheid taught her change is possible.",
+        "sources": [
+          "32806d5aa309",
+          "0dc0d42b2e76",
+          "fae1ab66c40a",
+          "c2a81eb4de9c",
+          "004def2429c4",
+          "73aadd2f2037",
+          "954a0929bef6",
+          "03d3aa33ade1"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Pillay received the Nobel Peace Prize and criticised pressure on the ICC. The left leads with her US–Russia comparison, the centre with apartheid and Israel's snub; Eastern outlets foreground her appeal to Europe, her Indian origin and Israeli objections. No contradictions appear.",
+        "sources": [
+          "0dc0d42b2e76",
+          "32806d5aa309",
+          "954a0929bef6",
+          "fae1ab66c40a",
+          "c2a81eb4de9c",
+          "e0a03fd60b16",
+          "73aadd2f2037"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "168087a3469b",
+      "title": "New York judge allows state murder case against Luigi Mangione to proceed",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d518ab4a37d6",
+          "outlet_id": "sky",
+          "headline": "Murder case against Luigi Mangione gets go ahead",
+          "snippet": "Luigi Mangione, a gunman who shot an American healthcare executive dead, will face a murder charge after a judge ruled the case could proceed.",
+          "url": "https://news.sky.com/story/luigi-mangione-faces-state-murder-charge-after-judge-declined-to-drop-case-13622404",
+          "published_at": "2026-12-10T14:53:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-luigi-mangione-manhattan_7429703.jpg?20261210144319"
+        },
+        {
+          "id": "a24a657e96e8",
+          "outlet_id": "axios",
+          "headline": "Luigi Mangione state murder case can proceed, judge rules",
+          "snippet": "State prosecutors can pursue a murder case against Luigi Mangione alongside his federal case, a New York judge decided Thursday, according to multiple reports. The big picture: Judge Gregory Carro's…",
+          "url": "https://www.axios.com/2026/12/10/luigi-mangione-judge-decides-state-murder-case",
+          "published_at": "2026-12-10T15:01:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/C40wVLHz28RFrzlQxyaog6-yCUM=/0x0:2689x1513/1366x768/2026/12/10/1796911175065.jpeg"
+        },
+        {
+          "id": "e8a068935486",
+          "outlet_id": "nbc",
+          "headline": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+          "snippet": "A New York judge ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson. NBC News’ Stephanie Gosk, Misty Marris, and…",
+          "url": "https://www.nbcnews.com/video/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopardy-argument-275028037972",
+          "published_at": "2026-12-10T15:18:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1796915886135_now_current_luigi_mangione_doublej_261210_S3_1920x1080-b6cqie.jpg"
+        },
+        {
+          "id": "e4629a3ef08f",
+          "outlet_id": "toi",
+          "headline": "Luigi Mangione to face state murder trial over UnitedHealthcare CEO killing",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/luigi-mangione-to-face-state-murder-trial-over-unitedhealthcare-ceo-killing-after-judge-rejects-double-jeopardy-claim/articleshow/136631464.cms",
+          "published_at": "2026-12-10T16:42:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136631464,imgsize-1770331.cms"
+        },
+        {
+          "id": "6174531a5070",
+          "outlet_id": "dailymail",
+          "headline": "Deranged logic of Luigi Mangione's fanatics: Their staggering excuses for CEO's murder and audacious demand he walk free after just two years: 'He's a victim'",
+          "snippet": "Luigi Mangione's legion of fans quickly defended his alleged crimes after a judge ruled on Thursday that his New York murder trial can still move forward despite his guilty plea to separate federal…",
+          "url": "https://www.dailymail.com/news/article-16360553/Luigi-Mangione-fans-accused-killer-tyrannicide.html",
+          "published_at": "2026-12-10T21:25:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/10/17/113017951-0-image-a-12_1796925417971.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A New York judge ruled that the state murder case against Luigi Mangione can proceed.",
+          "sources": [
+            "d518ab4a37d6",
+            "a24a657e96e8",
+            "e8a068935486",
+            "e4629a3ef08f",
+            "6174531a5070"
+          ]
+        },
+        {
+          "text": "The case concerns the killing of a healthcare company chief executive, identified as the UnitedHealthcare CEO.",
+          "sources": [
+            "d518ab4a37d6",
+            "e8a068935486",
+            "e4629a3ef08f",
+            "6174531a5070"
+          ]
+        },
+        {
+          "text": "Mangione also faces a separate federal case.",
+          "sources": [
+            "a24a657e96e8",
+            "6174531a5070"
+          ]
+        },
+        {
+          "text": "The ruling was made on Thursday.",
+          "sources": [
+            "a24a657e96e8",
+            "6174531a5070"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "e8a068935486",
+              "quote": "N.Y. judge rejects double jeopardy argument",
+              "field": "headline"
+            },
+            {
+              "article_id": "e8a068935486",
+              "quote": "state murder and weapons charges",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the judge rejecting a double jeopardy argument and names the victim as Brian Thompson.",
+              "sources": [
+                "e8a068935486"
+              ]
+            },
+            {
+              "text": "Notes that the charges include weapons charges as well as murder.",
+              "sources": [
+                "e8a068935486"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d518ab4a37d6",
+              "quote": "Murder case against Luigi Mangione gets go ahead",
+              "field": "headline"
+            },
+            {
+              "article_id": "a24a657e96e8",
+              "quote": "alongside his federal case",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises that state prosecutors can pursue their case in parallel with the federal case, and names Judge Gregory Carro.",
+              "sources": [
+                "a24a657e96e8"
+              ]
+            },
+            {
+              "text": "Describes Mangione as the gunman who shot a healthcare executive dead.",
+              "sources": [
+                "d518ab4a37d6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "6174531a5070",
+              "quote": "Deranged logic of Luigi Mangione's fanatics",
+              "field": "headline"
+            },
+            {
+              "article_id": "6174531a5070",
+              "quote": "audacious demand he walk free after just two years: 'He's a victim'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the reaction of Mangione's supporters, who defended him and called for his release after the ruling.",
+              "sources": [
+                "6174531a5070"
+              ]
+            },
+            {
+              "text": "States that the trial proceeds despite his guilty plea to separate federal charges.",
+              "sources": [
+                "6174531a5070"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not name the victim, Brian Thompson, or the company UnitedHealthcare.",
+          "sources": [
+            "e8a068935486"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Mangione's separate federal case.",
+          "sources": [
+            "a24a657e96e8",
+            "6174531a5070"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the double jeopardy argument rejected by the judge.",
+          "sources": [
+            "e8a068935486"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Mangione is described outright as the gunman who shot the executive dead, rather than as the subject of alleged crimes.",
+          "asserted_by": [
+            "d518ab4a37d6"
+          ],
+          "disputed_by": [
+            "6174531a5070"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "a24a657e96e8",
+              "quote": "Luigi Mangione state murder case can proceed, judge rules",
+              "field": "headline"
+            },
+            {
+              "article_id": "e8a068935486",
+              "quote": "N.Y. judge rejects double jeopardy argument",
+              "field": "headline"
+            },
+            {
+              "article_id": "6174531a5070",
+              "quote": "Deranged logic of Luigi Mangione's fanatics",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Western coverage covers the legal ruling, its relation to the federal case and the double jeopardy argument.",
+              "sources": [
+                "a24a657e96e8",
+                "e8a068935486",
+                "6174531a5070"
+              ]
+            },
+            {
+              "text": "One Western outlet foregrounds supporters' calls for Mangione to be freed.",
+              "sources": [
+                "6174531a5070"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e4629a3ef08f",
+              "quote": "Luigi Mangione to face state murder trial over UnitedHealthcare CEO killing",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the state murder trial and links it to the UnitedHealthcare CEO killing.",
+              "sources": [
+                "e4629a3ef08f"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A New York judge ruled on Thursday that Luigi Mangione can face a state murder case over the killing of UnitedHealthcare CEO Brian Thompson. The state case proceeds alongside a separate federal case, to which one outlet reports he has pleaded guilty.",
+        "sources": [
+          "d518ab4a37d6",
+          "a24a657e96e8",
+          "e8a068935486",
+          "e4629a3ef08f",
+          "6174531a5070"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that a New York judge let the state murder case against Mangione proceed. Left coverage leads with the rejected double jeopardy argument, centre with the parallel federal case, and right with supporters' reactions. Sky calls him the gunman while the Daily Mail refers to alleged crimes.",
+        "sources": [
+          "d518ab4a37d6",
+          "a24a657e96e8",
+          "e8a068935486",
+          "e4629a3ef08f",
+          "6174531a5070"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2cbc32f91970",
+      "title": "Canada's Carney announces country's first foreign intelligence service",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "70fdd04c115f",
+          "outlet_id": "bbc",
+          "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "snippet": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
+          "published_at": "2026-12-10T18:01:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg"
+        },
+        {
+          "id": "3b4da62f30a4",
+          "outlet_id": "aljazeera",
+          "headline": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+          "snippet": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
+          "published_at": "2026-12-10T18:20:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "491ef7d87929",
+          "outlet_id": "guardian",
+          "headline": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "snippet": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical…",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "published_at": "2026-12-10T20:12:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d61f22e00f5eff25540aa5df96f091acb3e0cf69/682_0_6818_5455/master/6818.jpg?width=460&quality=85&auto=format&fit=max&s=f57d9ad7d7ceb1f5b2ff5486ebbc394d"
+        },
+        {
+          "id": "19c3e63d9c72",
+          "outlet_id": "nyt",
+          "headline": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "snippet": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+          "published_at": "2026-12-10T20:36:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/10/world/10int-canada-intelligence/10int-canada-intelligence-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "36a8c172aa80",
+          "outlet_id": "scmp",
+          "headline": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
+          "snippet": "For the past 18 months, Canadian intelligence officials have been secretly recruiting agents and deploying them to countries around the world, where they are now operating. The secret operation…",
+          "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+          "published_at": "2026-12-10T21:37:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/7c88744d-e141-4ab4-b381-96fba5404163_ead7c58a.jpg?itok=An1HsgGY&v=1796939037"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Carney says Canada is setting up its first foreign spy service or agency.",
+          "sources": [
+            "70fdd04c115f",
+            "3b4da62f30a4",
+            "491ef7d87929",
+            "19c3e63d9c72",
+            "36a8c172aa80"
+          ]
+        },
+        {
+          "text": "The service is compared to the UK's MI6.",
+          "sources": [
+            "70fdd04c115f",
+            "491ef7d87929"
+          ]
+        },
+        {
+          "text": "Canada has until now relied on intelligence collected by allies, including the US.",
+          "sources": [
+            "70fdd04c115f",
+            "491ef7d87929"
+          ]
+        },
+        {
+          "text": "Carney says the move will help Canada determine its 'own destiny'.",
+          "sources": [
+            "3b4da62f30a4",
+            "491ef7d87929"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "491ef7d87929",
+              "quote": "‘greater strategic autonomy’ after decades relying on US",
+              "field": "snippet"
+            },
+            {
+              "article_id": "19c3e63d9c72",
+              "quote": "as its relationship with the United States sours",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the agency in the context of Canada's relationship with the United States and a wish for strategic autonomy.",
+              "sources": [
+                "491ef7d87929",
+                "19c3e63d9c72"
+              ]
+            },
+            {
+              "text": "Describes the move as part of a plan to modernise intelligence collection at home and abroad.",
+              "sources": [
+                "19c3e63d9c72"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "70fdd04c115f",
+              "quote": "Canada has been quietly building its first ever foreign spy service",
+              "field": "headline"
+            },
+            {
+              "article_id": "70fdd04c115f",
+              "quote": "the only G7 nation without its own dedicate foreign spy service",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the service having been built quietly and with Canada being the only G7 nation without one.",
+              "sources": [
+                "70fdd04c115f"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that Canada is the only G7 nation without a dedicated foreign spy service.",
+          "sources": [
+            "70fdd04c115f"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Canada's relationship with the United States as context for the move.",
+          "sources": [
+            "491ef7d87929",
+            "19c3e63d9c72"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The foreign spy service is already built and operating, with agents deployed abroad.",
+          "asserted_by": [
+            "36a8c172aa80",
+            "70fdd04c115f"
+          ],
+          "disputed_by": [
+            "19c3e63d9c72",
+            "491ef7d87929",
+            "3b4da62f30a4"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "491ef7d87929",
+              "quote": "Canada launches first foreign spy agency ‘to determine own destiny’",
+              "field": "headline"
+            },
+            {
+              "article_id": "19c3e63d9c72",
+              "quote": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Compares the agency to MI6 and the CIA and links it to reliance on allies and the US.",
+              "sources": [
+                "70fdd04c115f",
+                "491ef7d87929",
+                "19c3e63d9c72"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "3b4da62f30a4",
+              "quote": "‘Gap is being filled’",
+              "field": "headline"
+            },
+            {
+              "article_id": "36a8c172aa80",
+              "quote": "Canada has secretly launched its own overseas spy service",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that officials have secretly recruited and deployed agents abroad over the past 18 months.",
+              "sources": [
+                "36a8c172aa80"
+              ]
+            },
+            {
+              "text": "Highlights expanded intelligence on foreign diplomacy and trade.",
+              "sources": [
+                "3b4da62f30a4"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Canadian Prime Minister Mark Carney says Canada is establishing its first foreign spy service, which outlets compare to the UK's MI6. Carney says it will help Canada determine its 'own destiny' after relying on intelligence from allies, including the US.",
+        "sources": [
+          "70fdd04c115f",
+          "3b4da62f30a4",
+          "491ef7d87929",
+          "19c3e63d9c72",
+          "36a8c172aa80"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Carney announcing Canada's first foreign spy service. Left-leaning outlets frame it around relations with the US and autonomy; the centre outlet stresses the G7 gap. Outlets differ on whether it is already operating or still to be launched.",
+        "sources": [
+          "70fdd04c115f",
+          "3b4da62f30a4",
+          "491ef7d87929",
+          "19c3e63d9c72",
+          "36a8c172aa80"
+        ]
+      },
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "169122a35036",
+      "title": "US ends Temporary Protected Status for Lebanese nationals",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 0
+        },
+        "bloc": {
+          "west": 1,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": "left",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "08ab404d7663",
+          "outlet_id": "timesofisrael",
+          "headline": "US ends deportation protections for Lebanese nationals, citing eased conflict",
+          "snippet": "Some 11,000 Lebanese nationals affected by decision set to take effect in 60 days; homeland security chief says allowing beneficiaries to stay is ‘contrary to our national interest’",
+          "url": "https://www.timesofisrael.com/us-ends-deportation-protections-for-lebanese-nationals-citing-eased-conflict/",
+          "published_at": "2026-12-10T19:25:19Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b86c2f5a0f6f",
+          "outlet_id": "toi",
+          "headline": "Trump administration ends Lebanon's TPS despite ongoing armed conflict, gives immigrants 60 days to leave US",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/trump-administration-ends-lebanons-tps-despite-ongoing-armed-conflict-gives-immigrants-60-days-to-leave-us/articleshow/136635575.cms",
+          "published_at": "2026-12-10T19:40:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136635610,imgsize-66368.cms"
+        },
+        {
+          "id": "631a44777aab",
+          "outlet_id": "guardian",
+          "headline": "US ends temporary protected status for eligible Lebanese people",
+          "snippet": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+          "published_at": "2026-12-10T19:50:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/56c9a747076c49a204d1d242bc5a7c4103aaa7d7/559_0_5593_4474/master/5593.jpg?width=460&quality=85&auto=format&fit=max&s=a1187646e00b85577de672e2a3f18230"
+        },
+        {
+          "id": "9b7672a59040",
+          "outlet_id": "thenational",
+          "headline": "US ends Temporary Protected Status designation for Lebanese nationals",
+          "snippet": "The administration of US President Donald Trump on Thursday said it is ending deportation protection for Lebanese nationals in the US, saying conditions in Lebanon have improved enough to enable…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/10/us-ends-temporary-protected-status-designation-for-lebanese-nationals/",
+          "published_at": "2026-12-10T20:21:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/BAS2XJT55WVASX7RHJ3I4M37NA.jpg?auth=75e21811aa61bb37d628b715404573084974ea95836998638c24c9a8eef2f3a0&smart=true&width=5749&height=3827"
+        },
+        {
+          "id": "5a1bbb6e50f9",
+          "outlet_id": "aljazeera",
+          "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "snippet": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion",
+          "published_at": "2026-12-10T21:23:28Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The US is ending Temporary Protected Status, or deportation protections, for Lebanese nationals.",
+          "sources": [
+            "08ab404d7663",
+            "b86c2f5a0f6f",
+            "631a44777aab",
+            "9b7672a59040",
+            "5a1bbb6e50f9"
+          ]
+        },
+        {
+          "text": "The decision comes from the Trump administration.",
+          "sources": [
+            "b86c2f5a0f6f",
+            "9b7672a59040",
+            "5a1bbb6e50f9"
+          ]
+        },
+        {
+          "text": "Those affected have 60 days before the decision takes effect.",
+          "sources": [
+            "08ab404d7663",
+            "b86c2f5a0f6f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "631a44777aab",
+              "quote": "US ends temporary protected status for eligible Lebanese people",
+              "field": "headline"
+            },
+            {
+              "article_id": "631a44777aab",
+              "quote": "‘Do not travel to Lebanon for any reason’",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Sets the announcement alongside a US State Department warning to American citizens not to travel to Lebanon for any reason.",
+              "sources": [
+                "631a44777aab"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [
+        {
+          "claim": "Conditions in Lebanon have improved or the conflict has eased enough to end the protections.",
+          "asserted_by": [
+            "08ab404d7663",
+            "9b7672a59040"
+          ],
+          "disputed_by": [
+            "b86c2f5a0f6f",
+            "5a1bbb6e50f9"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "631a44777aab",
+              "quote": "US ends temporary protected status for eligible Lebanese people",
+              "field": "headline"
+            },
+            {
+              "article_id": "631a44777aab",
+              "quote": "‘Do not travel to Lebanon for any reason’",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Pairs the decision with the State Department's warning against all travel to Lebanon.",
+              "sources": [
+                "631a44777aab"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5a1bbb6e50f9",
+              "quote": "despite ongoing Israeli invasion",
+              "field": "headline"
+            },
+            {
+              "article_id": "b86c2f5a0f6f",
+              "quote": "despite ongoing armed conflict",
+              "field": "headline"
+            },
+            {
+              "article_id": "08ab404d7663",
+              "quote": "citing eased conflict",
+              "field": "headline"
+            },
+            {
+              "article_id": "9b7672a59040",
+              "quote": "conditions in Lebanon have improved enough",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Some articles lead with the administration's stated reasoning that the conflict has eased or conditions have improved.",
+              "sources": [
+                "08ab404d7663",
+                "9b7672a59040"
+              ]
+            },
+            {
+              "text": "Other articles lead with ongoing armed conflict or an Israeli invasion in Lebanon.",
+              "sources": [
+                "b86c2f5a0f6f",
+                "5a1bbb6e50f9"
+              ]
+            },
+            {
+              "text": "Reports that some 11,000 Lebanese nationals are affected and quotes the homeland security chief citing the national interest.",
+              "sources": [
+                "08ab404d7663"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The Trump administration is ending Temporary Protected Status for Lebanese nationals in the US, which had shielded them from deportation. One report says about 11,000 people are affected and the decision takes effect in 60 days. The administration cites improved conditions in Lebanon, while some outlets stress ongoing conflict there.",
+        "sources": [
+          "08ab404d7663",
+          "b86c2f5a0f6f",
+          "631a44777aab",
+          "9b7672a59040",
+          "5a1bbb6e50f9"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the US ending TPS for Lebanese nationals. The Guardian, the only West and left-leaning outlet, sets it beside a State Department travel warning. East-bloc outlets split between leading with the administration's claim of improved conditions and stressing ongoing conflict or invasion.",
+        "sources": [
+          "08ab404d7663",
+          "b86c2f5a0f6f",
+          "631a44777aab",
+          "9b7672a59040",
+          "5a1bbb6e50f9"
+        ]
+      },
+      "validation": {
+        "kept": 19,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
