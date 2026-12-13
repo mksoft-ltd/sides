@@ -1,0 +1,4505 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T21:09:55.983687Z",
+  "date": "2026-12-13",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.682232,
+    "outlets_polled": 29,
+    "articles_collected": 546,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "6 feed item(s) dropped at collect (link_off_domain=6)"
+    ],
+    "validation": {
+      "kept": 330,
+      "dropped_by_reason": {
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "b631f6102e0d",
+      "title": "Explosions at Prva Iskra explosives factory near Belgrade kill at least 14, injure 1,700+",
+      "rank": 1,
+      "outlet_count": 18,
+      "coverage": {
+        "lean": {
+          "left": 5,
+          "centre": 3,
+          "right": 4
+        },
+        "bloc": {
+          "west": 12,
+          "east": 6
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "a978dbf1958f",
+          "outlet_id": "cgtn",
+          "headline": "Over 1,000 injured in blast at Serbian defense plant",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-12/news-1SOLE4skH60/p.html",
+          "published_at": "2026-12-12T11:06:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/resource/default/img/breaking.png"
+        },
+        {
+          "id": "e02fa2d3a5cf",
+          "outlet_id": "bbc",
+          "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "snippet": "A number of people are dead and hundreds injured, local officials say.",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "published_at": "2026-12-12T11:33:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "b28352ccafa8",
+          "outlet_id": "cgtn",
+          "headline": "Seven people killed in explosives plant blast in Serbia: police",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-12/news-1SOQVavXv5S/p.html",
+          "published_at": "2026-12-12T12:20:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/resource/default/img/breaking.png"
+        },
+        {
+          "id": "d42e79963a0a",
+          "outlet_id": "huffpost",
+          "headline": "Huge Blast Levels Serbian Explosives Factory, Killing At Least 11 And Injuring More Than 1,770",
+          "snippet": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,770.",
+          "url": "https://www.huffpost.com/entry/ap-eu-serbia-blast-explosives-factory_n_6b1d41ade4b09299d34a542a",
+          "published_at": "2026-12-12T12:50:09Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7abac833bff7",
+          "outlet_id": "cgtn",
+          "headline": "14 Chinese nationals hospitalized after blast at Serbian defense plant",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-12/14-Chinese-nationals-hospitalized-after-blast-at-Serbian-defense-plant-1SOSEBnocco/p.html",
+          "published_at": "2026-12-12T12:56:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/resource/default/img/breaking.png"
+        },
+        {
+          "id": "fdd45d16e727",
+          "outlet_id": "cgtn",
+          "headline": "11 killed, over 1,640 injured in blasts at Serbian defense plant",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-12/news-1SOUcWCGGDm/p.html",
+          "published_at": "2026-12-12T13:06:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-12/news-1SOUcWCGGDm/img/78d29672f0a647869fdd9dced1e6c6e6/78d29672f0a647869fdd9dced1e6c6e6-1280.jpeg"
+        },
+        {
+          "id": "6e237a4bd39e",
+          "outlet_id": "mirror",
+          "headline": "Sabotage 'not ruled out' as Serbian explosives factory blast 'like nuclear attack' kills 11 and injures 1,600",
+          "snippet": "The explosion at a Prva Iskra Baric factory took place in Baric, a town just 18 miles from the Serbian capital, Belgrade - now the country will observe three days of mourning",
+          "url": "https://www.mirror.co.uk/news/world-news/sabotage-not-ruled-out-serbian-37971501",
+          "published_at": "2026-12-12T14:17:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37971040.ece/ALTERNATES/s615/1_Serbia-MAIN.jpg"
+        },
+        {
+          "id": "fa6b3377c1f9",
+          "outlet_id": "nyt",
+          "headline": "Deadly Explosion Comes as Serbia Awaits a New Government",
+          "snippet": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+          "published_at": "2026-12-12T14:18:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-politics-zgkc/12serbia-explosion-politics-zgkc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "3c2d3237e9b7",
+          "outlet_id": "fox",
+          "headline": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+          "snippet": "The Prva Iskra Barič factory explosion killed 11 and injured more than 1,600, with the defense minister not ruling out sabotage as a possible cause.",
+          "url": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+          "published_at": "2026-12-12T14:52:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/serbia-blast-2.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "1372116b65ce",
+          "outlet_id": "thenational",
+          "headline": "Eleven people killed and hundreds injured in explosives factory blast in Serbia",
+          "snippet": "Eleven ​people ⁠were confirmed dead ⁠on ​Saturday after a massive blast ripped through ⁠an area housing an explosives factory near Serbia's capital Belgrade. At least 1,600 people had sought medical…",
+          "url": "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
+          "published_at": "2026-12-12T14:58:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/UACZT52W4I6BA5HDYCWAWUY4DA.jpg?auth=687a7716c1bfff999fe44990bbb53bae442d4db214c9ad3d262a1d97768294a2&smart=true&width=5000&height=3333"
+        },
+        {
+          "id": "14b0e38ce3a8",
+          "outlet_id": "nyt",
+          "headline": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+          "snippet": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+          "published_at": "2026-12-12T15:32:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "ddcfae922367",
+          "outlet_id": "nyt",
+          "headline": "Residents described scenes ‘straight out of an American movie.’",
+          "snippet": "Damaged buildings in Baric, Serbia, on Saturday.",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+          "published_at": "2026-12-12T16:16:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-scene-ctpg/12serbia-explosion-scene-ctpg-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "da2b01078d82",
+          "outlet_id": "dw",
+          "headline": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+          "snippet": "The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?",
+          "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-12T19:03:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "aab13305e5b7",
+          "outlet_id": "bbc",
+          "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "snippet": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+          "published_at": "2026-12-12T19:36:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "09464f0b4bd5",
+          "outlet_id": "nyt",
+          "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "snippet": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+          "published_at": "2026-12-12T19:41:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "7ab58e2b1e1b",
+          "outlet_id": "mirror",
+          "headline": "In pictures: 'Apocalyptic' scenes following huge explosion at factory in Serbia",
+          "snippet": "Buildings were flattened by the force of the blast and survivors have told of being thrown into the air",
+          "url": "https://www.mirror.co.uk/news/world-news/gallery/serbia-belgrade-explosion-blast-factory-37972273",
+          "published_at": "2026-12-12T20:48:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37972283.ece/ALTERNATES/s615/0_11-killed-over-1600-injured-in-massive-blast-at-Serbian-explosives-factory.jpg"
+        },
+        {
+          "id": "719618911d6b",
+          "outlet_id": "nbc",
+          "headline": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+          "snippet": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials…",
+          "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
+          "published_at": "2026-12-12T23:38:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797118733467_wnn_hgo_1000_injured_serbia_explosions_261212_S3_1920x1080-hk3iqq.jpg"
+        },
+        {
+          "id": "f32afe00f250",
+          "outlet_id": "bbc",
+          "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "snippet": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
+          "published_at": "2026-12-13T00:02:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg"
+        },
+        {
+          "id": "687f95bde967",
+          "outlet_id": "cgtn",
+          "headline": "Serbia munitions plant explosions: What we know so far",
+          "snippet": "Eleven people were killed, and 1,772 sought medical attention after a series of explosions at a munitions plant outside Belgrade in the early hours of December 12, Serbian authorities said. Here's…",
+          "url": "https://news.cgtn.com/news/2026-12-13/Serbia-munitions-plant-explosions-What-we-know-so-far-1SPD5Vdv6Pm/p.html",
+          "published_at": "2026-12-13T02:18:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-13/Serbia-munitions-plant-explosions-What-we-know-so-far-1SPD5Vdv6Pm/img/4c41bea235184eb6a7da75ed1b9cc8a8/4c41bea235184eb6a7da75ed1b9cc8a8-1920.png"
+        },
+        {
+          "id": "4209cbb45529",
+          "outlet_id": "koreaherald",
+          "headline": "Serbia holds national mourning for victims",
+          "snippet": "Serbia began three days of national mourning Sunday for the victims of massive blasts at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. The pre-dawn explosions…",
+          "url": "https://www.koreaherald.com/article/10967807",
+          "published_at": "2026-12-13T03:41:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261213.PEP20261213003101009_T1.jpg"
+        },
+        {
+          "id": "76d775e3ad94",
+          "outlet_id": "bbc",
+          "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "snippet": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+          "published_at": "2026-12-13T10:38:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "684e7a7e4758",
+          "outlet_id": "nyt",
+          "headline": "Death Toll Rises to 13 in Serbia Explosions",
+          "snippet": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+          "published_at": "2026-12-13T10:59:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosion-WTK-01-ljhm/13int-serbia-explosion-WTK-01-ljhm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "fd68172026b0",
+          "outlet_id": "thehindu",
+          "headline": "Serbia explosives factory blast: Rescuers find more bodies, raising death toll to 13",
+          "snippet": "Authorities declared three days of mourning following the massive explosions at the Prva Iskra plant in the town of Baric, some 29 kilometres (18 miles) from the capital, Belgrade",
+          "url": "https://www.thehindu.com/news/international/serbia-explosives-factory-blast-death-toll-rises/article71810491.ece",
+          "published_at": "2026-12-13T11:00:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/lazox6/article71810512.ece/alternates/LANDSCAPE_1200/2026-12-13T101714Z_89896535_RC2W6PAO2A64_RTRMADP_3_SERBIA-BLAST.JPG"
+        },
+        {
+          "id": "cca36bbee615",
+          "outlet_id": "mirror",
+          "headline": "Serbia beefs up security at military sites after explosives factory blast kills 13 and injures 1700",
+          "snippet": "The explosions completely destroyed the town of Baric, located not far from Belgrade, the capital, leading to a full evacuation",
+          "url": "https://www.mirror.co.uk/news/world-news/serbias-top-security-officials-meet-37972854",
+          "published_at": "2026-12-13T11:50:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37972963.ece/ALTERNATES/s615/0_SERBIA-EXPLOSION-FACTORY-WEAPONRY.jpg"
+        },
+        {
+          "id": "5ea5ef4ab0b7",
+          "outlet_id": "scmp",
+          "headline": "Death toll in Serbia explosives factory blast rises to 13",
+          "snippet": "Serbian rescuers recovered two more bodies on Sunday as the number of confirmed fatalities from a series of blasts that ripped through an explosives plant and the surrounding town rose to 13. The…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+          "published_at": "2026-12-13T11:58:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/b0e80e6e-eb06-4904-92a9-e357c7565d25_345cc443.jpg?itok=pMj7-k-l&v=1797163113"
+        },
+        {
+          "id": "681a1fcf2387",
+          "outlet_id": "nbc",
+          "headline": "Serbia mourns victims of devastating blasts that killed 13 and injured 1,700",
+          "snippet": "Serbia began three days of national mourning on Sunday after a series of huge blasts at an explosives factory killed at least 14 people and injured more than 1,700, a tragedy that has rattled the…",
+          "url": "https://www.nbcnews.com/world/europe/serbia-mourns-victims-giant-blasts-ripped-buildings-rcna614291",
+          "published_at": "2026-12-13T12:10:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261213-serbia-3-nd-c5f12b.jpg"
+        },
+        {
+          "id": "a13218d54176",
+          "outlet_id": "koreaherald",
+          "headline": "Death toll from Serbian blasts rises to 13, government seeks cause",
+          "snippet": "BARIC, Serbia -- Serbian authorities were investigating on Sunday the cause of a series of blasts at an explosives factory in a Belgrade suburb that killed 13 people, injured more than 1,700, and…",
+          "url": "https://www.koreaherald.com/article/10967986",
+          "published_at": "2026-12-13T12:13:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261212.PRU20261212218401009_T1.jpg"
+        },
+        {
+          "id": "4b506e9c5c46",
+          "outlet_id": "france24",
+          "headline": "Serbia: Death toll from factory blast rises to 13",
+          "snippet": "Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800…",
+          "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+          "published_at": "2026-12-13T13:43:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/67bc69b4-f6f1-11f1-97ca-af8654021c81/w:1024/p:16x9/EN-20261213-130137-130336-CS.jpg"
+        },
+        {
+          "id": "eb028aab4d71",
+          "outlet_id": "examiner",
+          "headline": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 14",
+          "snippet": "BELGRADE, Serbia (AP) — Serbian rescuers recovered two more bodies Sunday as the number of confirmed fatalities from a series of blasts that ripped through an explosives plant and the surrounding…",
+          "url": "https://www.washingtonexaminer.com/news/world/4832844/serbia-explosives-factory-explosion-death-toll/",
+          "published_at": "2026-12-13T14:19:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26347445764067.jpg?w=1024"
+        },
+        {
+          "id": "a9f720ed7071",
+          "outlet_id": "guardian",
+          "headline": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+          "snippet": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "published_at": "2026-12-13T15:59:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/c9846e2d49630040d09a0210d26fc3c43727ba0c/232_0_3703_2962/master/3703.jpg?width=460&quality=85&auto=format&fit=max&s=d0617c7efa0e97c5df5c311243c9457f"
+        },
+        {
+          "id": "48ad023b1b5d",
+          "outlet_id": "guardian",
+          "headline": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "snippet": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three…",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "published_at": "2026-12-13T17:15:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/124c8a0a50a35a4b28cf7f5bc0d8ceb31e980824/333_0_3327_2662/master/3327.jpg?width=460&quality=85&auto=format&fit=max&s=f8e5ace2332ad0bce1791a4057d2cb73"
+        },
+        {
+          "id": "6ddf1e47cc5b",
+          "outlet_id": "aljazeera",
+          "headline": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+          "snippet": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts",
+          "published_at": "2026-12-13T18:21:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2bb664a3f2ca",
+          "outlet_id": "france24",
+          "headline": "Silence after the disaster: Looking for clues",
+          "snippet": "Details cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions factory, which has…",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
+          "published_at": "2026-12-13T19:16:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/49f820c6-f728-11f1-8090-79671445f994/w:1024/p:16x9/Serbia-Blast-AP26347431355504.jpg"
+        },
+        {
+          "id": "afd79973f368",
+          "outlet_id": "aljazeera",
+          "headline": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+          "snippet": "At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade",
+          "published_at": "2026-12-13T19:38:50Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b7f9d6d0e828",
+          "outlet_id": "thesun",
+          "headline": "Russian agents may have triggered ‘suspicious’ blast at Serbia explosives factory that killed 15 and left 1,800 injured",
+          "snippet": "RUSSIAN agents may have triggered the earthquake-scale blast at an explosives factory in Serbia which left at least 15 dead and 1,800 injured. A series of enormous detonations at the giant plant in…",
+          "url": "https://www.thesun.co.uk/news/41379866/russian-agents-suspected-serbia-blast/",
+          "published_at": "2026-12-13T19:48:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fdrone-view-shows-smoke-fire-1129148826_51b2f0.jpg?quality%3D90%26"
+        },
+        {
+          "id": "485b93a244a6",
+          "outlet_id": "bbc",
+          "headline": "What we know about the deadly Serbia factory blast",
+          "snippet": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+          "published_at": "2026-12-13T20:26:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "340ae1838e38",
+          "outlet_id": "nyt",
+          "headline": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+          "snippet": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+          "published_at": "2026-12-13T20:42:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13SERBIA-SCENE-01-ljwf/13SERBIA-SCENE-01-ljwf-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "4a0316afc6a1",
+          "outlet_id": "nyt",
+          "headline": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "snippet": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+          "published_at": "2026-12-13T20:46:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "aab8941d87f5",
+          "outlet_id": "bbc",
+          "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "snippet": "The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "published_at": "2026-12-13T20:59:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg"
+        },
+        {
+          "id": "b58281d5168b",
+          "outlet_id": "dailymail",
+          "headline": "Serbia is boosting security at military facilities in wake of deadly blast as it refuses to rule out sabotage after 14 died and 1770 were injured",
+          "snippet": "At least 14 people were killed and more than 1,770 injured after a giant explosion tore through the suburbs of the capital Belgrade in apocalyptic scenes on Saturday.",
+          "url": "https://www.dailymail.com/news/article-16365903/Serbia-deadly-blast-Russian-ally-sabotage-Chinese.html",
+          "published_at": "2026-12-13T21:05:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/13/09/113059061-0-image-a-24_1797155401621.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A series of powerful blasts hit an explosives factory near Belgrade early on Saturday.",
+          "sources": [
+            "d42e79963a0a",
+            "719618911d6b",
+            "1372116b65ce",
+            "687f95bde967",
+            "4209cbb45529",
+            "a13218d54176",
+            "4b506e9c5c46"
+          ]
+        },
+        {
+          "text": "The death toll rose to 13 on Sunday as rescuers recovered more bodies.",
+          "sources": [
+            "684e7a7e4758",
+            "fd68172026b0",
+            "5ea5ef4ab0b7",
+            "a9f720ed7071",
+            "48ad023b1b5d",
+            "76d775e3ad94",
+            "4b506e9c5c46",
+            "a13218d54176",
+            "afd79973f368"
+          ]
+        },
+        {
+          "text": "Later reports put the death toll at 14.",
+          "sources": [
+            "485b93a244a6",
+            "aab8941d87f5",
+            "eb028aab4d71",
+            "b58281d5168b",
+            "681a1fcf2387"
+          ]
+        },
+        {
+          "text": "More than 1,700 people were injured or sought medical attention.",
+          "sources": [
+            "d42e79963a0a",
+            "719618911d6b",
+            "687f95bde967",
+            "4209cbb45529",
+            "a13218d54176",
+            "a9f720ed7071",
+            "aab8941d87f5",
+            "b58281d5168b",
+            "3c2d3237e9b7"
+          ]
+        },
+        {
+          "text": "Serbia declared three days of national mourning.",
+          "sources": [
+            "6e237a4bd39e",
+            "aab13305e5b7",
+            "4209cbb45529",
+            "fd68172026b0",
+            "681a1fcf2387",
+            "4b506e9c5c46",
+            "a9f720ed7071",
+            "48ad023b1b5d"
+          ]
+        },
+        {
+          "text": "Officials have not ruled out sabotage and the cause of the blasts remains unclear.",
+          "sources": [
+            "6e237a4bd39e",
+            "14b0e38ce3a8",
+            "09464f0b4bd5",
+            "3c2d3237e9b7",
+            "485b93a244a6",
+            "b58281d5168b",
+            "76d775e3ad94",
+            "aab8941d87f5",
+            "a13218d54176"
+          ]
+        },
+        {
+          "text": "Thousands of residents were evacuated and could not return to their homes.",
+          "sources": [
+            "f32afe00f250",
+            "aab8941d87f5",
+            "76d775e3ad94",
+            "719618911d6b",
+            "cca36bbee615"
+          ]
+        },
+        {
+          "text": "Serbia increased security at military sites after the blast.",
+          "sources": [
+            "cca36bbee615",
+            "b58281d5168b"
+          ]
+        },
+        {
+          "text": "A community relief effort is providing food and supplies to those displaced.",
+          "sources": [
+            "f32afe00f250",
+            "6ddf1e47cc5b"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6e237a4bd39e",
+              "quote": "Sabotage 'not ruled out'",
+              "field": "headline"
+            },
+            {
+              "article_id": "6e237a4bd39e",
+              "quote": "blast 'like nuclear attack'",
+              "field": "headline"
+            },
+            {
+              "article_id": "fa6b3377c1f9",
+              "quote": "Deadly Explosion Comes as Serbia Awaits a New Government",
+              "field": "headline"
+            },
+            {
+              "article_id": "4a0316afc6a1",
+              "quote": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with officials not ruling out sabotage as a cause.",
+              "sources": [
+                "6e237a4bd39e",
+                "14b0e38ce3a8",
+                "09464f0b4bd5"
+              ]
+            },
+            {
+              "text": "Places the blast in Serbia's political context, with a new government not yet formed and an outgoing health minister.",
+              "sources": [
+                "fa6b3377c1f9",
+                "a9f720ed7071"
+              ]
+            },
+            {
+              "text": "Foregrounds residents' descriptions of apocalyptic scenes and flattened buildings.",
+              "sources": [
+                "ddcfae922367",
+                "340ae1838e38",
+                "7ab58e2b1e1b"
+              ]
+            },
+            {
+              "text": "Links the blasts to a fire at a military vehicle plant, with no answers yet on either cause.",
+              "sources": [
+                "4a0316afc6a1"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "e02fa2d3a5cf",
+              "quote": "'It's a catastrophe'",
+              "field": "headline"
+            },
+            {
+              "article_id": "da2b01078d82",
+              "quote": "Is the Balkans' arms powerhouse in trouble?",
+              "field": "headline"
+            },
+            {
+              "article_id": "2bb664a3f2ca",
+              "quote": "Details cannot be disclosed.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "aab8941d87f5",
+              "quote": "officials have warned against speculation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds survivors' accounts and the thousands still displaced.",
+              "sources": [
+                "aab13305e5b7",
+                "f32afe00f250",
+                "aab8941d87f5"
+              ]
+            },
+            {
+              "text": "Emphasises that the cause remains unclear.",
+              "sources": [
+                "76d775e3ad94",
+                "aab8941d87f5",
+                "485b93a244a6"
+              ]
+            },
+            {
+              "text": "Examines the impact on Serbia's defence industry.",
+              "sources": [
+                "da2b01078d82"
+              ]
+            },
+            {
+              "text": "Reports the interim president declining to say whether security services were warned of a threat.",
+              "sources": [
+                "2bb664a3f2ca"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3c2d3237e9b7",
+              "quote": "officials refuse to rule out 'sabotage'",
+              "field": "headline"
+            },
+            {
+              "article_id": "b7f9d6d0e828",
+              "quote": "Russian agents may have triggered ‘suspicious’ blast",
+              "field": "headline"
+            },
+            {
+              "article_id": "b58281d5168b",
+              "quote": "Serbia is boosting security at military facilities",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with officials not ruling out sabotage.",
+              "sources": [
+                "3c2d3237e9b7",
+                "b58281d5168b"
+              ]
+            },
+            {
+              "text": "Reports the possibility that Russian agents triggered the blast.",
+              "sources": [
+                "b7f9d6d0e828"
+              ]
+            },
+            {
+              "text": "Highlights increased security at military facilities and the rising death toll.",
+              "sources": [
+                "b58281d5168b",
+                "eb028aab4d71"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the three days of national mourning.",
+          "sources": [
+            "6e237a4bd39e",
+            "aab13305e5b7",
+            "681a1fcf2387",
+            "4b506e9c5c46",
+            "48ad023b1b5d"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention officials warning against speculation about the cause.",
+          "sources": [
+            "aab8941d87f5",
+            "48ad023b1b5d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention increased security at military sites.",
+          "sources": [
+            "cca36bbee615",
+            "b58281d5168b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the suggestion that Russian agents may have triggered the blast.",
+          "sources": [
+            "b7f9d6d0e828"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the suggestion that Russian agents may have triggered the blast.",
+          "sources": [
+            "b7f9d6d0e828"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "At least 15 people died in the blasts.",
+          "asserted_by": [
+            "b7f9d6d0e828"
+          ],
+          "disputed_by": [
+            "aab8941d87f5",
+            "485b93a244a6",
+            "b58281d5168b"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6e237a4bd39e",
+              "quote": "Sabotage 'not ruled out'",
+              "field": "headline"
+            },
+            {
+              "article_id": "fa6b3377c1f9",
+              "quote": "Deadly Explosion Comes as Serbia Awaits a New Government",
+              "field": "headline"
+            },
+            {
+              "article_id": "b7f9d6d0e828",
+              "quote": "Russian agents may have triggered ‘suspicious’ blast",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the possibility of sabotage and the unclear cause.",
+              "sources": [
+                "6e237a4bd39e",
+                "14b0e38ce3a8",
+                "3c2d3237e9b7",
+                "485b93a244a6",
+                "b58281d5168b"
+              ]
+            },
+            {
+              "text": "Covers Serbia's political transition and security questions.",
+              "sources": [
+                "fa6b3377c1f9",
+                "2bb664a3f2ca",
+                "cca36bbee615"
+              ]
+            },
+            {
+              "text": "Features survivors' and residents' accounts.",
+              "sources": [
+                "aab13305e5b7",
+                "340ae1838e38",
+                "ddcfae922367"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "7abac833bff7",
+              "quote": "14 Chinese nationals hospitalized after blast at Serbian defense plant",
+              "field": "headline"
+            },
+            {
+              "article_id": "afd79973f368",
+              "quote": "What drives Serbia’s arms trade?",
+              "field": "headline"
+            },
+            {
+              "article_id": "6ddf1e47cc5b",
+              "quote": "Aid pours in for survivors",
+              "field": "headline"
+            },
+            {
+              "article_id": "a13218d54176",
+              "quote": "government seeks cause",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with casualty figures and the rising death toll.",
+              "sources": [
+                "a978dbf1958f",
+                "b28352ccafa8",
+                "fdd45d16e727",
+                "687f95bde967",
+                "5ea5ef4ab0b7",
+                "fd68172026b0"
+              ]
+            },
+            {
+              "text": "Reports that 14 Chinese nationals were hospitalised.",
+              "sources": [
+                "7abac833bff7"
+              ]
+            },
+            {
+              "text": "Describes the site as a defence plant and examines Serbia's arms trade.",
+              "sources": [
+                "a978dbf1958f",
+                "fdd45d16e727",
+                "afd79973f368"
+              ]
+            },
+            {
+              "text": "Covers national mourning and the community relief effort.",
+              "sources": [
+                "4209cbb45529",
+                "fd68172026b0",
+                "6ddf1e47cc5b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A series of explosions at the Prva Iskra explosives factory in Barič, near Belgrade, early on Saturday killed at least 14 people as the toll rose, and injured more than 1,700. Serbia declared three days of national mourning. The cause remains unclear and officials have not ruled out sabotage.",
+        "sources": [
+          "fd68172026b0",
+          "6e237a4bd39e",
+          "d42e79963a0a",
+          "719618911d6b",
+          "b58281d5168b",
+          "aab8941d87f5",
+          "485b93a244a6",
+          "4b506e9c5c46"
+        ]
+      },
+      "conclusion": {
+        "text": "Outlets across leans and blocs agree on the blasts near Belgrade, a toll rising to 13–14, over 1,700 injured and national mourning. Western outlets stress possible sabotage and political context; Eastern outlets lead with casualties, Chinese nationals and the arms trade. The Sun reports 15 dead and possible Russian involvement, while others report 14 and an unclear cause.",
+        "sources": [
+          "a13218d54176",
+          "aab8941d87f5",
+          "4b506e9c5c46",
+          "6e237a4bd39e",
+          "fa6b3377c1f9",
+          "7abac833bff7",
+          "afd79973f368",
+          "b7f9d6d0e828",
+          "b58281d5168b"
+        ]
+      },
+      "validation": {
+        "kept": 53,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "795bbe4332a9",
+      "title": "Netanyahu backs Tel Aviv protests against Eisenkot government as rival rallies held",
+      "rank": 2,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 3
+        },
+        "bloc": {
+          "west": 8,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d7504d57c02e",
+          "outlet_id": "nyt",
+          "headline": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+          "snippet": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "published_at": "2026-12-12T15:46:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "46bbb5496215",
+          "outlet_id": "fox",
+          "headline": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+          "snippet": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
+          "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+          "published_at": "2026-12-12T23:47:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/benjamin-netanyahu-october.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "2695b0af38d6",
+          "outlet_id": "japantimes",
+          "headline": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "snippet": "The demonstrations took place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+          "published_at": "2026-12-13T01:52:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578957.jpg"
+        },
+        {
+          "id": "493a6cdb98fb",
+          "outlet_id": "koreaherald",
+          "headline": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "snippet": "TEL AVIV, Israel (AFP) -- Thousand of Israelis gathered in Tel Aviv on Saturday for rival rallies in support of and against the new government of Prime Minister Gadi Eisenkot, with ousted leader…",
+          "url": "https://www.koreaherald.com/article/10967804",
+          "published_at": "2026-12-13T03:37:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261213.PAP20261213155501009_T1.jpg"
+        },
+        {
+          "id": "ab35a0df62e8",
+          "outlet_id": "thenational",
+          "headline": "Netanyahu declares start of 'struggle' against new Israeli government amid rival protests",
+          "snippet": "Former Israeli leader Benjamin Netanyahu declared the start of a \"struggle\" against the newly formed government of Prime Minister Gadi Eisenkot, as his supporters and opponents held rival…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/netanyahu-declares-start-of-struggle-against-new-israeli-government-amid-rival-protests/",
+          "published_at": "2026-12-13T05:08:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/EBSWOGKRFELL4I646LQ7A4KR4E.jpg?auth=52201681909a450a488b0a243d7f0a74522cd27fef5ddbea50bb5d411aa7818b&smart=true&width=6158&height=4107"
+        },
+        {
+          "id": "a99173ad58d2",
+          "outlet_id": "japantimes",
+          "headline": "Netanyahu vows to fight Israel’s new government. It might be his last stand.",
+          "snippet": "Now 77, Netanyahu is well known for his tenacity and the formidable political skills that have kept him in power for 16 of the past 17 years.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/netanyahu-israel-new-government/",
+          "published_at": "2026-12-13T05:47:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578966.jpg"
+        },
+        {
+          "id": "c08322f6d33a",
+          "outlet_id": "france24",
+          "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+          "snippet": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at…",
+          "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+          "published_at": "2026-12-13T06:43:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/183e6f8a-f67a-11f1-9d2a-af8654021c81/w:1024/p:16x9/e3107933798e6b9ae439e1c2e4d75e8d88f1a117.jpg"
+        },
+        {
+          "id": "d2657a6e3c01",
+          "outlet_id": "nyt",
+          "headline": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "snippet": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "published_at": "2026-12-13T10:01:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-protest-topart-01-lqvp/12int-israel-protest-topart-01-lqvp-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "a19dcf0ab81c",
+          "outlet_id": "npr",
+          "headline": "Protest against Israel's new government leads to arrests",
+          "snippet": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "published_at": "2026-12-13T11:52:27Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1fbdc96428c2",
+          "outlet_id": "sky",
+          "headline": "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'",
+          "snippet": "Former prime minister Benjamin Netanyahu praised the thousands of supporters who rallied in Tel Aviv against Israel's new government last night, saying \"we've only just begun\".",
+          "url": "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301",
+          "published_at": "2026-12-13T12:24:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-benjamin-netanyahu_7429676.jpg?20261210141429"
+        },
+        {
+          "id": "ec914be9d3a5",
+          "outlet_id": "thehindu",
+          "headline": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "snippet": "Netanyahu had called on his supporters to gather at Tel Aviv's Kaplan Street, a particularly symbolic choice given that in 2023 it saw some of Israel's largest-ever protests against his plan to…",
+          "url": "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+          "published_at": "2026-12-13T12:45:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/heu7r3/article71810791.ece/alternates/LANDSCAPE_1200/AP12_13_2026_000045B.jpg"
+        },
+        {
+          "id": "6f14ef0817fa",
+          "outlet_id": "examiner",
+          "headline": "Netanyahu vows ‘struggle’ against new Israeli government after violent protests",
+          "snippet": "Former Israeli Prime Minister Benjamin Netanyahu vowed to continue opposing Israel’s new government after violent protests erupted in Tel Aviv late Saturday. “We have only just begun,” Netanyahu…",
+          "url": "https://www.washingtonexaminer.com/news/world/4832891/netanyahu-eisenkot-israel-government-violent-protests/",
+          "published_at": "2026-12-13T15:16:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26346849270413.jpg?w=1024"
+        },
+        {
+          "id": "701be2f51983",
+          "outlet_id": "guardian",
+          "headline": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+          "snippet": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday…",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "published_at": "2026-12-13T15:54:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=460&quality=85&auto=format&fit=max&s=5e63ab40ce242c0b64e14a7f9599fd57"
+        },
+        {
+          "id": "bcb43c10362d",
+          "outlet_id": "aljazeera",
+          "headline": "Jerusalem Daily: Israelis protest new government",
+          "snippet": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government",
+          "published_at": "2026-12-13T16:32:36Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5c53018b1b44",
+          "outlet_id": "dailymail",
+          "headline": "Israel protests descend into chaos: Netanyahu urges supporters to 'rise up and make voices heard' after election defeat as more than 30 arrested and thousands march through streets",
+          "snippet": "The ousted leader has held power in the country intermittently for almost three decades, but was defeated by rival Gadi Eisenkot in October's elections.",
+          "url": "https://www.dailymail.com/news/article-16366027/Israel-protests-arrested-march-streets-Netanyahu-election.html",
+          "published_at": "2026-12-13T18:26:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/13/11/113059935-0-image-a-10_1797163016796.jpg"
+        },
+        {
+          "id": "2dc7941f4489",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+          "snippet": "The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+          "published_at": "2026-12-13T19:47:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Thousands of Israelis rallied in Tel Aviv against the new government.",
+          "sources": [
+            "46bbb5496215",
+            "2695b0af38d6",
+            "493a6cdb98fb",
+            "ab35a0df62e8",
+            "c08322f6d33a",
+            "d2657a6e3c01",
+            "a19dcf0ab81c",
+            "1fbdc96428c2",
+            "ec914be9d3a5",
+            "701be2f51983",
+            "2dc7941f4489",
+            "5c53018b1b44"
+          ]
+        },
+        {
+          "text": "Rival rallies in support of the new government were also held in Tel Aviv.",
+          "sources": [
+            "2695b0af38d6",
+            "493a6cdb98fb",
+            "ab35a0df62e8",
+            "c08322f6d33a",
+            "d2657a6e3c01",
+            "a19dcf0ab81c",
+            "ec914be9d3a5"
+          ]
+        },
+        {
+          "text": "Gadi Eisenkot is Israel's new prime minister, replacing Benjamin Netanyahu.",
+          "sources": [
+            "2695b0af38d6",
+            "493a6cdb98fb",
+            "ab35a0df62e8",
+            "c08322f6d33a",
+            "a19dcf0ab81c",
+            "5c53018b1b44",
+            "bcb43c10362d",
+            "2dc7941f4489"
+          ]
+        },
+        {
+          "text": "Netanyahu vowed to fight or continue opposing the new government.",
+          "sources": [
+            "d7504d57c02e",
+            "46bbb5496215",
+            "ab35a0df62e8",
+            "a99173ad58d2",
+            "6f14ef0817fa",
+            "1fbdc96428c2"
+          ]
+        },
+        {
+          "text": "Netanyahu had called on his supporters to protest.",
+          "sources": [
+            "d2657a6e3c01",
+            "ec914be9d3a5",
+            "5c53018b1b44"
+          ]
+        },
+        {
+          "text": "Protesters clashed with police, and arrests were made.",
+          "sources": [
+            "c08322f6d33a",
+            "d2657a6e3c01",
+            "a19dcf0ab81c",
+            "1fbdc96428c2",
+            "5c53018b1b44",
+            "701be2f51983"
+          ]
+        },
+        {
+          "text": "Netanyahu said \"we've only just begun\" after the protests.",
+          "sources": [
+            "1fbdc96428c2",
+            "6f14ef0817fa"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d7504d57c02e",
+              "quote": "It Might Be His Last Stand",
+              "field": "headline"
+            },
+            {
+              "article_id": "701be2f51983",
+              "quote": "endorses violent, racist Israeli anti-government protest",
+              "field": "headline"
+            },
+            {
+              "article_id": "d2657a6e3c01",
+              "quote": "shouted anti-Arab slogans",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the anti-government protest as violent and racist, with anti-Arab slogans, attacks on journalists and threats to a Palestinian-Israeli politician.",
+              "sources": [
+                "701be2f51983",
+                "d2657a6e3c01"
+              ]
+            },
+            {
+              "text": "Asks whether Netanyahu's ouster marks the end of his political career.",
+              "sources": [
+                "d7504d57c02e"
+              ]
+            },
+            {
+              "text": "Notes Eisenkot's vow to repair the country's internal divisions.",
+              "sources": [
+                "2dc7941f4489"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c08322f6d33a",
+              "quote": "Netanyahu supporters clash with police",
+              "field": "headline"
+            },
+            {
+              "article_id": "a19dcf0ab81c",
+              "quote": "Protest against Israel's new government leads to arrests",
+              "field": "headline"
+            },
+            {
+              "article_id": "1fbdc96428c2",
+              "quote": "praised the thousands of supporters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with clashes and arrests, including people blocking Tel Aviv's main highway.",
+              "sources": [
+                "c08322f6d33a",
+                "a19dcf0ab81c",
+                "1fbdc96428c2"
+              ]
+            },
+            {
+              "text": "Reports pro-government rallies celebrating Eisenkot and expressing relief at Netanyahu's departure.",
+              "sources": [
+                "c08322f6d33a",
+                "a19dcf0ab81c"
+              ]
+            },
+            {
+              "text": "Describes Netanyahu's supporters as far-right.",
+              "sources": [
+                "c08322f6d33a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "46bbb5496215",
+              "quote": "We will return",
+              "field": "headline"
+            },
+            {
+              "article_id": "6f14ef0817fa",
+              "quote": "after violent protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "5c53018b1b44",
+              "quote": "Israel protests descend into chaos",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Netanyahu's vow of a political comeback and struggle against the government.",
+              "sources": [
+                "46bbb5496215",
+                "6f14ef0817fa"
+              ]
+            },
+            {
+              "text": "Reports violent protests, chaos and more than 30 arrests.",
+              "sources": [
+                "6f14ef0817fa",
+                "5c53018b1b44"
+              ]
+            },
+            {
+              "text": "Notes Netanyahu was defeated by Eisenkot in October's elections.",
+              "sources": [
+                "5c53018b1b44"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the rallies held in support of the new government.",
+          "sources": [
+            "c08322f6d33a",
+            "a19dcf0ab81c",
+            "d2657a6e3c01"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention anti-Arab or racist slogans by protesters.",
+          "sources": [
+            "d2657a6e3c01",
+            "701be2f51983"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention anti-Arab or racist slogans by protesters.",
+          "sources": [
+            "d2657a6e3c01",
+            "701be2f51983"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention arrests of protesters.",
+          "sources": [
+            "a19dcf0ab81c",
+            "5c53018b1b44"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "701be2f51983",
+              "quote": "endorses violent, racist Israeli anti-government protest",
+              "field": "headline"
+            },
+            {
+              "article_id": "5c53018b1b44",
+              "quote": "Israel protests descend into chaos",
+              "field": "headline"
+            },
+            {
+              "article_id": "a19dcf0ab81c",
+              "quote": "Protest against Israel's new government leads to arrests",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with violence, clashes with police and arrests at the anti-government protests.",
+              "sources": [
+                "701be2f51983",
+                "5c53018b1b44",
+                "a19dcf0ab81c",
+                "c08322f6d33a",
+                "d2657a6e3c01",
+                "6f14ef0817fa"
+              ]
+            },
+            {
+              "text": "Foregrounds Netanyahu's vow of a comeback.",
+              "sources": [
+                "46bbb5496215",
+                "d7504d57c02e",
+                "1fbdc96428c2"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "2695b0af38d6",
+              "quote": "Thousands join Tel Aviv rallies for and against new Israeli government",
+              "field": "headline"
+            },
+            {
+              "article_id": "ab35a0df62e8",
+              "quote": "Netanyahu declares start of 'struggle'",
+              "field": "headline"
+            },
+            {
+              "article_id": "bcb43c10362d",
+              "quote": "Ousted politician Itamar Ben-Gvir was among Israelis protesting",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with rival rallies for and against the government rather than with clashes.",
+              "sources": [
+                "2695b0af38d6",
+                "493a6cdb98fb",
+                "ec914be9d3a5",
+                "ab35a0df62e8"
+              ]
+            },
+            {
+              "text": "Notes the symbolism of Kaplan Street, site of large 2023 protests against Netanyahu.",
+              "sources": [
+                "ec914be9d3a5"
+              ]
+            },
+            {
+              "text": "Reports Itamar Ben-Gvir among the protesters.",
+              "sources": [
+                "bcb43c10362d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Thousands rallied in Tel Aviv on Saturday in rival demonstrations for and against the new government of Prime Minister Gadi Eisenkot, after Benjamin Netanyahu called on supporters to protest. Netanyahu vowed to fight the new government, and protests saw clashes with police and arrests.",
+        "sources": [
+          "2695b0af38d6",
+          "493a6cdb98fb",
+          "ab35a0df62e8",
+          "c08322f6d33a",
+          "d2657a6e3c01",
+          "a19dcf0ab81c",
+          "ec914be9d3a5",
+          "46bbb5496215",
+          "6f14ef0817fa",
+          "5c53018b1b44",
+          "1fbdc96428c2",
+          "701be2f51983"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report rival Tel Aviv rallies and Netanyahu's vow to fight Eisenkot's new government. Left outlets stress racist and violent conduct, centre outlets clashes and arrests, right outlets Netanyahu's comeback and chaos, while East-bloc outlets lead with rallies for and against. No contradictions appear.",
+        "sources": [
+          "701be2f51983",
+          "d2657a6e3c01",
+          "a19dcf0ab81c",
+          "c08322f6d33a",
+          "46bbb5496215",
+          "5c53018b1b44",
+          "2695b0af38d6",
+          "493a6cdb98fb"
+        ]
+      },
+      "validation": {
+        "kept": 42,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "9fef2745f6db",
+      "title": "Deadly shooting at Milwaukee mosque and reactions",
+      "rank": 3,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 3
+        },
+        "bloc": {
+          "west": 6,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "528cb0c896ac",
+          "outlet_id": "bbc",
+          "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "snippet": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "published_at": "2026-12-12T14:21:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
+        },
+        {
+          "id": "140bef58971c",
+          "outlet_id": "thehindu",
+          "headline": "Milwaukee mosque urges members not to give in to fear as it opens doors day after deadly attack",
+          "snippet": "Speaking at a news conference at the Milwaukee Islamic Dawah Center, leaders called for law enforcement and elected officials to characterize the attack as an act of terrorism and to create stronger…",
+          "url": "https://www.thehindu.com/news/international/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-day-after-deadly-attack/article71809008.ece",
+          "published_at": "2026-12-12T22:15:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/o6hcog/article71809010.ece/alternates/LANDSCAPE_1200/Milwaukee_Mosque_Shooting_4859_.jpg"
+        },
+        {
+          "id": "a7587e7a722e",
+          "outlet_id": "npr",
+          "headline": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+          "snippet": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+          "published_at": "2026-12-13T03:02:46Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ed47c5495672",
+          "outlet_id": "thesun",
+          "headline": "Gunman, 19, who carried out mosque ‘terror attack’ blasted Britain’s grooming gang crisis in ‘anti-Muslim manifesto’",
+          "snippet": "A TEEN gunman who opened fire at a mosque claimed he was inspired to carry out the deadly rampage because of Britain’s grooming gang crisis. Kaiden Fitterer, 19, is accused of storming an Islamic…",
+          "url": "https://www.thesun.co.uk/news/41377947/gunman-mosque-shooting-grooming-gangs-khan/",
+          "published_at": "2026-12-13T15:58:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-kalib4gq9-1797177023709.jpg?quality%3D90%26"
+        },
+        {
+          "id": "b0b4aa922a3f",
+          "outlet_id": "guardian",
+          "headline": "Mamdani calls out ‘normalization of bigotry’ in wake of Milwaukee mosque shooting",
+          "snippet": "New York City mayor says prominent Republican figures have created a ‘permission structure’ for violence towards Muslims Zohran Mamdani has accused Republican leaders of fomenting the “normalization…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting",
+          "published_at": "2026-12-13T16:32:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/52b16cdf716b842f3767906e72c3d714a705786a/655_0_6553_5242/master/6553.jpg?width=460&quality=85&auto=format&fit=max&s=1f378d4e7247c512f5eadf2ff4da35d7"
+        },
+        {
+          "id": "d4bceaad6561",
+          "outlet_id": "dailymail",
+          "headline": "US teen gunman who attacked Milwaukee mosque cited British rape gangs in a manifesto and dedicated attack to Piers Morgan",
+          "snippet": "Kaiden Fitterer, 19, opened fire on the Islamic Dawah Center following the mosque's Friday afternoon prayer service in the Wisconsin city, killing a security guard and injuring one other.",
+          "url": "https://www.dailymail.com/news/article-16366241/Milwaukee-gunman-railed-against-British-rape-gangs-anti-Muslim-manifesto-rampage-blasted-Khan-Mamdani-destroying-cities.html",
+          "published_at": "2026-12-13T17:30:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/13/14/113042209-0-Drone_footage_captured_a_massive_police_presence_following_the_g-a-7_1797172142598.jpg"
+        },
+        {
+          "id": "4949ce94f4ae",
+          "outlet_id": "examiner",
+          "headline": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks after Milwaukee shooting",
+          "snippet": "New York City Mayor Zohran Mamdani commented on the recent rise in attacks on Islamic places of worship following Friday’s targeted shooting at a Milwaukee mosque. Speaking with NBC News’s Meet the…",
+          "url": "https://www.washingtonexaminer.com/news/crime/4832934/mamdani-bigotry-mosque-attacks-milwaukee-shooting/",
+          "published_at": "2026-12-13T17:37:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26282121062879-1.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "One person was killed in a shooting at a Milwaukee mosque.",
+          "sources": [
+            "528cb0c896ac",
+            "a7587e7a722e",
+            "d4bceaad6561",
+            "140bef58971c"
+          ]
+        },
+        {
+          "text": "The person killed was a security guard at the mosque.",
+          "sources": [
+            "a7587e7a722e",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "text": "The suspected gunman was 19 years old.",
+          "sources": [
+            "528cb0c896ac",
+            "ed47c5495672",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "text": "The suspect is named as Kaiden Fitterer.",
+          "sources": [
+            "ed47c5495672",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "text": "The mosque is the Islamic Dawah Center.",
+          "sources": [
+            "140bef58971c",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "text": "The attack took place on a Friday.",
+          "sources": [
+            "a7587e7a722e",
+            "d4bceaad6561",
+            "4949ce94f4ae"
+          ]
+        },
+        {
+          "text": "The attack is described as targeted.",
+          "sources": [
+            "528cb0c896ac",
+            "a7587e7a722e",
+            "4949ce94f4ae"
+          ]
+        },
+        {
+          "text": "The suspect's manifesto cited Britain's grooming or rape gangs.",
+          "sources": [
+            "ed47c5495672",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "text": "Zohran Mamdani linked the shooting to a 'normalization of bigotry'.",
+          "sources": [
+            "b0b4aa922a3f",
+            "4949ce94f4ae"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "b0b4aa922a3f",
+              "quote": "Mamdani calls out ‘normalization of bigotry’",
+              "field": "headline"
+            },
+            {
+              "article_id": "b0b4aa922a3f",
+              "quote": "a ‘permission structure’ for violence towards Muslims",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Mamdani's accusation that prominent Republican figures fostered bigotry and a 'permission structure' for violence towards Muslims.",
+              "sources": [
+                "b0b4aa922a3f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "528cb0c896ac",
+              "quote": "'targeted attack on Muslim community'",
+              "field": "headline"
+            },
+            {
+              "article_id": "a7587e7a722e",
+              "quote": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the attack as targeted at the Muslim community and the suspect's body armour bearing a swastika.",
+              "sources": [
+                "528cb0c896ac"
+              ]
+            },
+            {
+              "text": "Foregrounds the volunteer security guard who mosque leaders said saved lives by sacrificing himself.",
+              "sources": [
+                "a7587e7a722e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "ed47c5495672",
+              "quote": "blasted Britain’s grooming gang crisis in ‘anti-Muslim manifesto’",
+              "field": "headline"
+            },
+            {
+              "article_id": "d4bceaad6561",
+              "quote": "cited British rape gangs in a manifesto and dedicated attack to Piers Morgan",
+              "field": "headline"
+            },
+            {
+              "article_id": "4949ce94f4ae",
+              "quote": "Mamdani blames ‘normalization of bigotry’ for rise in mosque attacks",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the suspect's manifesto citing Britain's grooming gang crisis as his inspiration.",
+              "sources": [
+                "ed47c5495672",
+                "d4bceaad6561"
+              ]
+            },
+            {
+              "text": "Reports the attack was dedicated to Piers Morgan.",
+              "sources": [
+                "d4bceaad6561"
+              ]
+            },
+            {
+              "text": "Reports Mamdani's comments on a rise in attacks on Islamic places of worship.",
+              "sources": [
+                "4949ce94f4ae"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "The left-leaning coverage does not mention the killed security guard or the suspect's age.",
+          "sources": [
+            "a7587e7a722e",
+            "d4bceaad6561",
+            "528cb0c896ac",
+            "ed47c5495672"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "The centre coverage does not mention the suspect's manifesto citing British grooming gangs.",
+          "sources": [
+            "ed47c5495672",
+            "d4bceaad6561"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "The centre coverage does not mention Mamdani's remarks on a 'normalization of bigotry'.",
+          "sources": [
+            "b0b4aa922a3f",
+            "4949ce94f4ae"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "The right-leaning coverage does not mention the swastika on the suspect's body armour or that he was fatally shot.",
+          "sources": [
+            "528cb0c896ac"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "The right-leaning coverage does not mention that Mamdani directed his accusation at Republican leaders.",
+          "sources": [
+            "b0b4aa922a3f"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "528cb0c896ac",
+              "quote": "'targeted attack on Muslim community'",
+              "field": "headline"
+            },
+            {
+              "article_id": "ed47c5495672",
+              "quote": "blasted Britain’s grooming gang crisis in ‘anti-Muslim manifesto’",
+              "field": "headline"
+            },
+            {
+              "article_id": "b0b4aa922a3f",
+              "quote": "Mamdani calls out ‘normalization of bigotry’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "West-bloc coverage covers the victim, the suspect's manifesto and Mamdani's political remarks.",
+              "sources": [
+                "528cb0c896ac",
+                "a7587e7a722e",
+                "ed47c5495672",
+                "d4bceaad6561",
+                "b0b4aa922a3f",
+                "4949ce94f4ae"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "140bef58971c",
+              "quote": "urges members not to give in to fear",
+              "field": "headline"
+            },
+            {
+              "article_id": "140bef58971c",
+              "quote": "characterize the attack as an act of terrorism",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the mosque reopening and leaders urging members not to give in to fear.",
+              "sources": [
+                "140bef58971c"
+              ]
+            },
+            {
+              "text": "Reports leaders calling on law enforcement and officials to characterise the attack as terrorism.",
+              "sources": [
+                "140bef58971c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A 19-year-old gunman opened fire at the Islamic Dawah Center mosque in Milwaukee after Friday prayers, killing a 21-year-old volunteer security guard and injuring one other. The suspect, named as Kaiden Fitterer, was fatally shot by an armed individual. Mosque leaders and New York mayor Zohran Mamdani responded publicly.",
+        "sources": [
+          "528cb0c896ac",
+          "a7587e7a722e",
+          "d4bceaad6561",
+          "ed47c5495672",
+          "140bef58971c",
+          "b0b4aa922a3f",
+          "4949ce94f4ae"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage reports a deadly targeted shooting at a Milwaukee mosque. Right-leaning outlets lead with the suspect's manifesto citing British grooming gangs, the left-leaning outlet with Mamdani blaming Republican figures, centre outlets with the victim, and the East-bloc outlet with calls to call it terrorism. No claims are directly contested.",
+        "sources": [
+          "528cb0c896ac",
+          "a7587e7a722e",
+          "ed47c5495672",
+          "d4bceaad6561",
+          "b0b4aa922a3f",
+          "4949ce94f4ae",
+          "140bef58971c"
+        ]
+      },
+      "validation": {
+        "kept": 37,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a76e944dac52",
+      "title": "Pope Leo XIV names his first seven new cardinals, including New York archbishop",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8f1d9c508a2b",
+          "outlet_id": "scmp",
+          "headline": "Pope Leo to appoint first 7 cardinals of his papacy, including New York archbishop",
+          "snippet": "Pope Leo announced on Sunday he will appoint new Catholic cardinals for the first time in his papacy, naming seven clerics, including New ‌York Archbishop Ronald Hicks, to join the powerful group of…",
+          "url": "https://www.scmp.com/news/world/europe/article/3377904/pope-leo-appoint-first-7-cardinals-his-papacy-including-new-york-archbishop",
+          "published_at": "2026-12-13T12:51:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/e0ac32e2-968b-4cf1-8026-5bae9d2ab87f_63a0d53a.jpg?itok=pJ6zNflW&v=1797166258"
+        },
+        {
+          "id": "fdc431a83140",
+          "outlet_id": "france24",
+          "headline": "Pope Leo announces his first new cardinals, including Paris archbishop",
+          "snippet": "Pope Leo XIV on Sunday announced the first cardinal picks of his papacy, naming seven clerics, including Archbishop of Paris Laurent Ulrich and New York's Archbishop Ronald Hicks, to join ⁠the…",
+          "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop",
+          "published_at": "2026-12-13T13:11:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f1ca0dec-f6f0-11f1-8c92-2733bb4eb9ba/w:1024/p:16x9/AP26347415943758.jpg"
+        },
+        {
+          "id": "a30ee1e882bb",
+          "outlet_id": "examiner",
+          "headline": "Pope Leo XIV announces his first new cardinals, adding seven new ‘princes’ of the church",
+          "snippet": "ROME (AP) — Pope Leo XIV on Sunday announced his first new cardinals, saying he would add seven new “princes” of the church to the group of churchmen who will eventually elect his successor. They…",
+          "url": "https://www.washingtonexaminer.com/news/world/4832824/pope-leo-xiv-seven-new-cardinals/",
+          "published_at": "2026-12-13T14:09:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26347415943758.jpg?w=1024"
+        },
+        {
+          "id": "2ba45d08b10f",
+          "outlet_id": "thehindu",
+          "headline": "Pope Leo XIV announces his first new cardinals, adding 7 new 'princes' of the church",
+          "snippet": "Pope Leo, who was elected in a conclave on May 8, 2025, had surprised many Vatican watchers by letting more than a year pass before naming new cardinals. In that period, several cardinals have…",
+          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church/article71810970.ece",
+          "published_at": "2026-12-13T14:35:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/vj7feo/article71811194.ece/alternates/LANDSCAPE_1200/Vatican_Pope_43758.jpg"
+        },
+        {
+          "id": "18e0eb7f8486",
+          "outlet_id": "npr",
+          "headline": "New York Archbishop named among Pope Leo's first new cardinals",
+          "snippet": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+          "published_at": "2026-12-13T17:58:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "85b6b0069901",
+          "outlet_id": "nypost",
+          "headline": "NY Archbishop Ronald Hicks named cardinal by Pope Leo XIV",
+          "snippet": "Pope Leo XIV on Sunday announced he will elevate fellow Illinois native and New York Archbishop Ronald Hicks to cardinal, boosting the influence of the archdiocese’s 2.5 million Catholics at the…",
+          "url": "https://nypost.com/2026/12/13/us-news/ny-archbishop-ronald-hicks-named-cardinal-by-pope-leo-xiv/",
+          "published_at": "2026-12-13T19:53:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-pope-leo-xiv-announced-152031452.jpg?quality%3D90%26"
+        },
+        {
+          "id": "0a9e25789526",
+          "outlet_id": "nyt",
+          "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+          "snippet": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+          "published_at": "2026-12-13T20:17:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-pope-cardinals-pbqm/13int-pope-cardinals-pbqm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Pope Leo XIV announced on Sunday his first new cardinals.",
+          "sources": [
+            "8f1d9c508a2b",
+            "fdc431a83140",
+            "a30ee1e882bb",
+            "2ba45d08b10f",
+            "18e0eb7f8486",
+            "0a9e25789526"
+          ]
+        },
+        {
+          "text": "Seven clerics are to be made cardinals.",
+          "sources": [
+            "8f1d9c508a2b",
+            "fdc431a83140",
+            "a30ee1e882bb",
+            "2ba45d08b10f",
+            "18e0eb7f8486",
+            "0a9e25789526"
+          ]
+        },
+        {
+          "text": "New York Archbishop Ronald Hicks is among those named cardinal.",
+          "sources": [
+            "8f1d9c508a2b",
+            "fdc431a83140",
+            "18e0eb7f8486",
+            "85b6b0069901",
+            "0a9e25789526"
+          ]
+        },
+        {
+          "text": "The new cardinals are described as \"princes\" of the church.",
+          "sources": [
+            "a30ee1e882bb",
+            "2ba45d08b10f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0a9e25789526",
+              "quote": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Ronald A. Hicks of New York being among the first seven cardinals appointed by Leo.",
+              "sources": [
+                "0a9e25789526"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "fdc431a83140",
+              "quote": "including Paris archbishop",
+              "field": "headline"
+            },
+            {
+              "article_id": "18e0eb7f8486",
+              "quote": "New York Archbishop named among Pope Leo's first new cardinals",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "France 24 leads with Archbishop of Paris Laurent Ulrich being among the picks.",
+              "sources": [
+                "fdc431a83140"
+              ]
+            },
+            {
+              "text": "NPR leads with Hicks and states the seven will be made cardinals in February.",
+              "sources": [
+                "18e0eb7f8486"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "a30ee1e882bb",
+              "quote": "adding seven new ‘princes’ of the church",
+              "field": "headline"
+            },
+            {
+              "article_id": "85b6b0069901",
+              "quote": "NY Archbishop Ronald Hicks named cardinal by Pope Leo XIV",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes the new cardinals join the group that will eventually elect the pope's successor.",
+              "sources": [
+                "a30ee1e882bb"
+              ]
+            },
+            {
+              "text": "Describes Hicks as a fellow Illinois native and says the appointment boosts the influence of the archdiocese's 2.5 million Catholics.",
+              "sources": [
+                "85b6b0069901"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention that the new cardinals will be made in February.",
+          "sources": [
+            "18e0eb7f8486"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention that the cardinals will eventually elect the pope's successor.",
+          "sources": [
+            "a30ee1e882bb"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention Archbishop of Paris Laurent Ulrich among the new cardinals.",
+          "sources": [
+            "fdc431a83140"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention Archbishop of Paris Laurent Ulrich among the new cardinals.",
+          "sources": [
+            "fdc431a83140"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "85b6b0069901",
+              "quote": "NY Archbishop Ronald Hicks named cardinal by Pope Leo XIV",
+              "field": "headline"
+            },
+            {
+              "article_id": "fdc431a83140",
+              "quote": "including Paris archbishop",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with New York Archbishop Ronald Hicks, with local detail on his Illinois roots and the archdiocese.",
+              "sources": [
+                "85b6b0069901",
+                "0a9e25789526",
+                "18e0eb7f8486"
+              ]
+            },
+            {
+              "text": "Notes the Paris archbishop and the February timing of the appointments.",
+              "sources": [
+                "fdc431a83140",
+                "18e0eb7f8486"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "2ba45d08b10f",
+              "quote": "had surprised many Vatican watchers by letting more than a year pass before naming new cardinals",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8f1d9c508a2b",
+              "quote": "Pope Leo to appoint first 7 cardinals of his papacy",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes Leo let more than a year pass after his May 2025 election before naming cardinals, surprising Vatican watchers.",
+              "sources": [
+                "2ba45d08b10f"
+              ]
+            },
+            {
+              "text": "Describes the cardinals as a powerful group that the seven clerics will join.",
+              "sources": [
+                "8f1d9c508a2b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Pope Leo XIV announced on Sunday the first new cardinals of his papacy, naming seven clerics. They include New York Archbishop Ronald Hicks and, according to one report, Archbishop of Paris Laurent Ulrich. NPR reports that the seven will be made cardinals in February.",
+        "sources": [
+          "8f1d9c508a2b",
+          "fdc431a83140",
+          "a30ee1e882bb",
+          "2ba45d08b10f",
+          "18e0eb7f8486",
+          "85b6b0069901",
+          "0a9e25789526"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree Pope Leo XIV announced seven new cardinals on Sunday, his first, including New York's Ronald Hicks. Western outlets lead with Hicks or the Paris archbishop, while The Hindu notes the year-long wait before the appointments. No claims are contested between outlets.",
+        "sources": [
+          "8f1d9c508a2b",
+          "fdc431a83140",
+          "a30ee1e882bb",
+          "2ba45d08b10f",
+          "18e0eb7f8486",
+          "85b6b0069901",
+          "0a9e25789526"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "76e8141a49e6",
+      "title": "Federal judge blocks Trump plan to redevelop East Potomac golf course",
+      "rank": 5,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "4dcfb1e59f3d",
+          "outlet_id": "nbc",
+          "headline": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+          "snippet": "A federal judge on Saturday night ordered the government to keep East Potomac Park and its golf courses open indefinitely, putting a damper on President Donald Trump’s plans to swiftly transform it…",
+          "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+          "published_at": "2026-12-13T05:09:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg"
+        },
+        {
+          "id": "5600263134dc",
+          "outlet_id": "scmp",
+          "headline": "US court nixes Trump’s plan to turn Washington park into elite golf course",
+          "snippet": "A federal judge on Saturday indefinitely blocked US President Donald Trump’s plan to close a recreation area near the White House so he can turn it into a championship-style golf course, the latest…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course",
+          "published_at": "2026-12-13T06:02:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/2acfa426-23ce-45d8-886c-2a4a8dd37d51_c07af806.jpg?itok=uta6VM0E&v=1797141725"
+        },
+        {
+          "id": "ea559150385b",
+          "outlet_id": "thehindu",
+          "headline": "Judge blocks U.S. President Trump's DC golf course redo, in latest setback for his Washington revamp",
+          "snippet": "President Trump has been personally involved in plans to revamp the three courses that make up the East Potomac Park Golf Links into a world-class professional site",
+          "url": "https://www.thehindu.com/news/international/judge-blocks-us-president-trumps-dc-golf-course-redo-in-latest-setback-for-his-washington-revamp/article71810150.ece",
+          "published_at": "2026-12-13T07:28:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/xbckqd/article71810166.ece/alternates/LANDSCAPE_1200/2019-05-26T035610Z_299221307_RC11A6322B40_RTRMADP_3_JAPAN-USA-TRUMP-GOLF.JPG"
+        },
+        {
+          "id": "304ca084fe2b",
+          "outlet_id": "npr",
+          "headline": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+          "snippet": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+          "published_at": "2026-12-13T12:04:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6f9111c22a9b",
+          "outlet_id": "examiner",
+          "headline": "Federal judge halts Trump’s planned renovation of DC golf course",
+          "snippet": "A federal judge handed down a preliminary injunction late Saturday to block President Donald Trump’s planned 51-month renovation of a public Washington, D.C., golf course. U.S. District Judge Ana…",
+          "url": "https://www.washingtonexaminer.com/news/justice/4832821/federal-judge-halts-trump-renovation-dc-golf-course/",
+          "published_at": "2026-12-13T14:32:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26345695326508.jpg?w=1024"
+        },
+        {
+          "id": "8eb6574031d7",
+          "outlet_id": "aljazeera",
+          "headline": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
+          "snippet": "The order is the latest hurdle to the US president's efforts to reimagine the capital through construction projects.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course",
+          "published_at": "2026-12-13T20:30:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A federal judge blocked Trump's plan to renovate or redevelop the Washington, D.C., golf course at East Potomac Park.",
+          "sources": [
+            "4dcfb1e59f3d",
+            "5600263134dc",
+            "ea559150385b",
+            "304ca084fe2b",
+            "6f9111c22a9b",
+            "8eb6574031d7"
+          ]
+        },
+        {
+          "text": "The ruling came on Saturday night.",
+          "sources": [
+            "4dcfb1e59f3d",
+            "5600263134dc",
+            "6f9111c22a9b"
+          ]
+        },
+        {
+          "text": "The order was a preliminary injunction.",
+          "sources": [
+            "304ca084fe2b",
+            "6f9111c22a9b"
+          ]
+        },
+        {
+          "text": "The block applies indefinitely.",
+          "sources": [
+            "4dcfb1e59f3d",
+            "5600263134dc"
+          ]
+        },
+        {
+          "text": "The ruling is described as the latest setback or hurdle for Trump's wider plans to revamp Washington.",
+          "sources": [
+            "ea559150385b",
+            "304ca084fe2b",
+            "8eb6574031d7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4dcfb1e59f3d",
+              "quote": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+              "field": "headline"
+            },
+            {
+              "article_id": "4dcfb1e59f3d",
+              "quote": "putting a damper on President Donald Trump’s plans to swiftly transform it",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the order keeping East Potomac Park and its golf courses open indefinitely, and its effect on Trump's plan for a swift transformation.",
+              "sources": [
+                "4dcfb1e59f3d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "304ca084fe2b",
+              "quote": "in latest setback for the president's Washington revamp",
+              "field": "headline"
+            },
+            {
+              "article_id": "304ca084fe2b",
+              "quote": "citing recent administration actions",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the ruling within a series of setbacks for Trump's Washington revamp and notes the judge cited recent administration actions.",
+              "sources": [
+                "304ca084fe2b"
+              ]
+            },
+            {
+              "text": "Describes the course as historic.",
+              "sources": [
+                "304ca084fe2b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "6f9111c22a9b",
+              "quote": "Federal judge halts Trump’s planned renovation of DC golf course",
+              "field": "headline"
+            },
+            {
+              "article_id": "6f9111c22a9b",
+              "quote": "planned 51-month renovation of a public Washington, D.C., golf course",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Specifies the planned renovation's 51-month duration and describes the course as public.",
+              "sources": [
+                "6f9111c22a9b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention that the order was a preliminary injunction.",
+          "sources": [
+            "304ca084fe2b",
+            "6f9111c22a9b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not describe the ruling as the latest setback for Trump's wider Washington revamp.",
+          "sources": [
+            "304ca084fe2b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not describe the ruling as the latest setback for Trump's wider Washington revamp.",
+          "sources": [
+            "304ca084fe2b"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4dcfb1e59f3d",
+              "quote": "keep East Potomac Park and its golf courses open indefinitely",
+              "field": "snippet"
+            },
+            {
+              "article_id": "304ca084fe2b",
+              "quote": "issued a preliminary injunction",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6f9111c22a9b",
+              "quote": "planned 51-month renovation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the legal form of the order, the park staying open and details of the planned renovation.",
+              "sources": [
+                "4dcfb1e59f3d",
+                "304ca084fe2b",
+                "6f9111c22a9b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5600263134dc",
+              "quote": "turn Washington park into elite golf course",
+              "field": "headline"
+            },
+            {
+              "article_id": "ea559150385b",
+              "quote": "President Trump has been personally involved",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8eb6574031d7",
+              "quote": "efforts to reimagine the capital through construction projects",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the plan's goal as an elite, championship-style or world-class professional golf site.",
+              "sources": [
+                "5600263134dc",
+                "ea559150385b"
+              ]
+            },
+            {
+              "text": "Highlights Trump's personal involvement and his broader construction efforts in the capital.",
+              "sources": [
+                "ea559150385b",
+                "8eb6574031d7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A federal judge on Saturday blocked President Donald Trump's plan to redevelop the East Potomac Park golf course in Washington, issuing a preliminary injunction that keeps the park and its courses open indefinitely. Several outlets describe it as the latest setback to Trump's efforts to revamp the capital.",
+        "sources": [
+          "4dcfb1e59f3d",
+          "5600263134dc",
+          "ea559150385b",
+          "304ca084fe2b",
+          "6f9111c22a9b",
+          "8eb6574031d7"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "2f0ba7554229",
+      "title": "India and Canada conclude trade deal during Modi visit",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "67f411117ba9",
+          "outlet_id": "dw",
+          "headline": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+          "snippet": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security…",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-12T14:06:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "389a7fe8f33e",
+          "outlet_id": "thehindu",
+          "headline": "India and Canada share dream and way forward: Modi in Toronto",
+          "snippet": "Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the…",
+          "url": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
+          "published_at": "2026-12-12T14:43:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/i75bjw/article71806788.ece/alternates/LANDSCAPE_1200/2026-12-12T022000Z_1016662174_RC206PA0TDJK_RTRMADP_3_CANADA-INDIA.JPG"
+        },
+        {
+          "id": "f701c2f36725",
+          "outlet_id": "nyt",
+          "headline": "Canada and India Reach Sweeping Trade Deal",
+          "snippet": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published_at": "2026-12-12T23:22:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "648674c008b5",
+          "outlet_id": "thehindu",
+          "headline": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
+          "snippet": "PM Modi is visiting Canada as part of a four-nation tour that also includes the Czech Republic, the U.S. and Belgium",
+          "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation/article71809016.ece",
+          "published_at": "2026-12-12T23:34:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/e3egpt/article71809300.ece/alternates/LANDSCAPE_1200/Canada_India_31118.jpg"
+        },
+        {
+          "id": "9046e7686b64",
+          "outlet_id": "thehindu",
+          "headline": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+          "snippet": "The two countries announced the closure of negotiations for the CEPA during Prime Minister Narendra Modi's visit to Ottawa",
+          "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+          "published_at": "2026-12-13T00:33:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/y22nzo/article71809866.ece/alternates/LANDSCAPE_1200/Canada_India_Modi_332_2.jpg"
+        },
+        {
+          "id": "9d40ab0e36f2",
+          "outlet_id": "thehindu",
+          "headline": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
+          "snippet": "The remarks assume significance amid New Delhi's continuing concerns over the activities of pro-Khalistani elements on Canadian soil",
+          "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+          "published_at": "2026-12-13T01:16:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/n1gfgi/article71809412.ece/alternates/LANDSCAPE_1200/Canada_India_25387.jpg"
+        },
+        {
+          "id": "e6ae709a86f4",
+          "outlet_id": "japantimes",
+          "headline": "Carney and Modi agree to trade and defense pacts in Canada-India reset",
+          "snippet": "The agreement will reduce or eliminate tariffs on more than 95% of trade, according to Carney.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
+          "published_at": "2026-12-13T01:49:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578949.jpg"
+        },
+        {
+          "id": "e208a1eca99c",
+          "outlet_id": "thehindu",
+          "headline": "PM Modi four-nation tour highlights: Modi, Carney witness declaration on India-Canada trade pact",
+          "snippet": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome in Ottawa",
+          "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+          "published_at": "2026-12-13T01:54:37Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0d55546d61d6",
+          "outlet_id": "bbc",
+          "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "snippet": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
+          "published_at": "2026-12-13T03:36:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg"
+        },
+        {
+          "id": "9ff118e2370e",
+          "outlet_id": "thehindu",
+          "headline": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+          "snippet": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”",
+          "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+          "published_at": "2026-12-13T12:31:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qx8jez/article71809013.ece/alternates/LANDSCAPE_1200/2026-12-12T225738Z_1991879286_RC2L6PAMLMHN_RTRMADP_3_CANADA-INDIA.JPG"
+        },
+        {
+          "id": "5a6cd1e4dd60",
+          "outlet_id": "thehindu",
+          "headline": "India, Canada announce task force on transnational crime, annual summit meeting",
+          "snippet": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+          "url": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece",
+          "published_at": "2026-12-13T13:08:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/l89lmd/article71810873.ece/alternates/LANDSCAPE_1200/20261213260L.jpg"
+        },
+        {
+          "id": "4ff998d3fab8",
+          "outlet_id": "aljazeera",
+          "headline": "India and Canada strike landmark trade deal after years of tensions",
+          "snippet": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions",
+          "published_at": "2026-12-13T16:55:58Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "India and Canada concluded negotiations on a trade deal during Modi's visit to Canada.",
+          "sources": [
+            "f701c2f36725",
+            "0d55546d61d6",
+            "9046e7686b64",
+            "e6ae709a86f4",
+            "e208a1eca99c",
+            "9ff118e2370e",
+            "4ff998d3fab8"
+          ]
+        },
+        {
+          "text": "According to Carney, the deal will reduce or eliminate tariffs on most bilateral trade, put at 95% or more.",
+          "sources": [
+            "f701c2f36725",
+            "0d55546d61d6",
+            "e6ae709a86f4"
+          ]
+        },
+        {
+          "text": "The visit is described as a reset of ties following a period of tensions between the two countries.",
+          "sources": [
+            "67f411117ba9",
+            "e6ae709a86f4",
+            "4ff998d3fab8"
+          ]
+        },
+        {
+          "text": "The two governments also agreed on cooperation in security and defence alongside trade.",
+          "sources": [
+            "e6ae709a86f4",
+            "9d40ab0e36f2",
+            "5a6cd1e4dd60"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f701c2f36725",
+              "quote": "Canada and India Reach Sweeping Trade Deal",
+              "field": "headline"
+            },
+            {
+              "article_id": "f701c2f36725",
+              "quote": "the “historic” trade agreement",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the scale of the deal and Carney's description of it as historic, with tariff cuts on 95 percent of mutual trade.",
+              "sources": [
+                "f701c2f36725"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "67f411117ba9",
+              "quote": "seek to rebuild ties after 2023 killing, diplomatic spat",
+              "field": "headline"
+            },
+            {
+              "article_id": "0d55546d61d6",
+              "quote": "will cut or eliminate most bilateral tariffs",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds remaining tensions after the 2023 killing of a Sikh separatist.",
+              "sources": [
+                "67f411117ba9"
+              ]
+            },
+            {
+              "text": "Reports Carney's statement that most bilateral tariffs will be cut or eliminated.",
+              "sources": [
+                "0d55546d61d6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the 2023 killing of a Sikh separatist or the resulting diplomatic dispute.",
+          "sources": [
+            "67f411117ba9"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "f701c2f36725",
+              "quote": "Canada and India Reach Sweeping Trade Deal",
+              "field": "headline"
+            },
+            {
+              "article_id": "67f411117ba9",
+              "quote": "signals an effort to reset ties",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Carney's account of the tariff cuts.",
+              "sources": [
+                "f701c2f36725",
+                "0d55546d61d6"
+              ]
+            },
+            {
+              "text": "Notes tensions that remain after the 2023 killing of a Sikh separatist.",
+              "sources": [
+                "67f411117ba9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "9046e7686b64",
+              "quote": "It is a done deal",
+              "field": "headline"
+            },
+            {
+              "article_id": "9ff118e2370e",
+              "quote": "a new era in ties",
+              "field": "headline"
+            },
+            {
+              "article_id": "4ff998d3fab8",
+              "quote": "landmark trade deal after years of tensions",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Quotes Commerce Minister Piyush Goyal, who led India's negotiations, saying the deal will be operational within four to five months.",
+              "sources": [
+                "9046e7686b64",
+                "9ff118e2370e"
+              ]
+            },
+            {
+              "text": "Highlights cooperation against terrorism and a task force on transnational crime, citing Indian concerns over pro-Khalistani elements in Canada.",
+              "sources": [
+                "9d40ab0e36f2",
+                "5a6cd1e4dd60"
+              ]
+            },
+            {
+              "text": "Reports plans to deepen energy partnership and nuclear cooperation, and an aim to double bilateral trade by 2030.",
+              "sources": [
+                "648674c008b5",
+                "4ff998d3fab8"
+              ]
+            },
+            {
+              "text": "Covers Modi's diaspora events, including Canadian media criticism of a public rally addressed by a foreign leader.",
+              "sources": [
+                "389a7fe8f33e",
+                "e208a1eca99c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "India and Canada concluded negotiations on a trade deal during Indian Prime Minister Narendra Modi's visit to Canada. Canadian Prime Minister Mark Carney said it would cut or remove tariffs on about 95% of bilateral trade. The two sides also announced security cooperation, including a task force on transnational crime.",
+        "sources": [
+          "f701c2f36725",
+          "0d55546d61d6",
+          "e6ae709a86f4",
+          "9046e7686b64",
+          "9ff118e2370e",
+          "5a6cd1e4dd60",
+          "9d40ab0e36f2"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that India and Canada concluded a trade deal cutting most bilateral tariffs. West-bloc coverage leads with Carney's tariff figures and, in one centre outlet, the 2023 killing; East-bloc coverage adds Goyal's timeline, energy and security cooperation. No incompatible claims appear between leans or blocs.",
+        "sources": [
+          "f701c2f36725",
+          "0d55546d61d6",
+          "67f411117ba9",
+          "e6ae709a86f4",
+          "9ff118e2370e",
+          "648674c008b5",
+          "5a6cd1e4dd60"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "bd27dd9e9214",
+      "title": "Trump hosts G20 summit in Miami with Putin joining by video and dinner with Xi",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8fed9e175c00",
+          "outlet_id": "japantimes",
+          "headline": "Trump to host G20 and Xi dinner at his golf club",
+          "snippet": "Weakened at home by the Democratic rout of the Republicans in the U.S. midterms, Trump will be seeking to show he is still a force to be reckoned with on the world stage.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-g20-xi-dinner-golf-club/",
+          "published_at": "2026-12-13T01:46:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578946.jpg"
+        },
+        {
+          "id": "fe5b6bb11655",
+          "outlet_id": "koreaherald",
+          "headline": "Trump to host Xi for dinner at end of G20 summit",
+          "snippet": "WASHINGTON (Reuters) -- US President Donald Trump will have dinner with Chinese President Xi Jinping Tuesday night at ‌the end of the Group of 20 summit in Miami, the White House said Saturday…",
+          "url": "https://www.koreaherald.com/article/10967806",
+          "published_at": "2026-12-13T03:39:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261210.PRU20261210260901009_T1.jpg"
+        },
+        {
+          "id": "df527514aabd",
+          "outlet_id": "thenational",
+          "headline": "Trump’s G20 summit to focus on pageantry, China ties and Iran",
+          "snippet": "US President Donald Trump will head to Miami, Florida, on Monday to host the G20 Leaders' Summit, a gathering he has expressed scepticism towards, but which offers the high-profile pageantry he…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+          "published_at": "2026-12-13T04:30:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/EDBHWJ6432NAUMPDHYUCYOXBTU.jpg?auth=98b97f53d18177455547aa3ebb230820a363521bbf7004ab95e420cfd684eaf4&smart=true&width=4246&height=2830"
+        },
+        {
+          "id": "4e461f0d0ab7",
+          "outlet_id": "japantimes",
+          "headline": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
+          "snippet": "Trump pledged to end the war in Ukraine on his first day in office, but nearly five years after Russia's full-scale invasion, the carnage continues.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/",
+          "published_at": "2026-12-13T09:34:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578990.jpg"
+        },
+        {
+          "id": "55131d164ab6",
+          "outlet_id": "thehindu",
+          "headline": "Trump’s G20 to feature Putin on Zoom, dinner with Xi",
+          "snippet": "Donald Trump is hosting the G20 at his Doral National club, where visiting leaders will be able to see a supersized golden statue of the 80-year-old that was installed earlier this year",
+          "url": "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
+          "published_at": "2026-12-13T09:53:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/oyd5xc/article71810054.ece/alternates/LANDSCAPE_1200/2026-12-12T010014Z_1312601960_RC207X91ZNOM_RTRMADP_3_CHINA-POLITICS-XI.JPG"
+        },
+        {
+          "id": "a11ba4b432fc",
+          "outlet_id": "koreaherald",
+          "headline": "Trump&apos;s G20 to feature Putin on Zoom, dinner with Xi",
+          "snippet": "DORAL, United States -- US President Donald Trump prepared on Sunday to host G20 leaders for a summit expected to feature Ukraine talks, trade tensions and dinner with China's leader, with Russia's…",
+          "url": "https://www.koreaherald.com/article/10967982",
+          "published_at": "2026-12-13T12:07:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/13/rcv.YNA.20261213.PAP20261213201801009_T1.jpg"
+        },
+        {
+          "id": "284b7482a62a",
+          "outlet_id": "guardian",
+          "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+          "snippet": "US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’ Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as…",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "published_at": "2026-12-13T12:11:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/4711ed9aee5fc8ac7bcd109b38928c9dd8926fc9/376_10_4391_3513/master/4391.jpg?width=460&quality=85&auto=format&fit=max&s=b603aaf05e39174562a1578cf19ccb44"
+        },
+        {
+          "id": "3770cd759cae",
+          "outlet_id": "france24",
+          "headline": "Trump to host G20 in Florida on Monday",
+          "snippet": "US President Donald Trump is hosting this year’s G20 summit at his own golf resort in Florida, with world leaders arriving in Miami this Sunday. Trump says Russian President Vladimir Putin will take…",
+          "url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
+          "published_at": "2026-12-13T13:39:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/52e40d1c-f6f1-11f1-b205-efe0e62d6892/w:1024/p:16x9/EN-20261213-120857-121050-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump is hosting the G20 summit in Miami, Florida.",
+          "sources": [
+            "fe5b6bb11655",
+            "df527514aabd",
+            "a11ba4b432fc",
+            "284b7482a62a",
+            "3770cd759cae"
+          ]
+        },
+        {
+          "text": "The summit is being held at Trump's own golf club or resort, Doral.",
+          "sources": [
+            "8fed9e175c00",
+            "55131d164ab6",
+            "a11ba4b432fc",
+            "3770cd759cae"
+          ]
+        },
+        {
+          "text": "Putin will take part in the G20 by video link or Zoom.",
+          "sources": [
+            "4e461f0d0ab7",
+            "55131d164ab6",
+            "a11ba4b432fc",
+            "284b7482a62a"
+          ]
+        },
+        {
+          "text": "Trump will have dinner with Chinese President Xi Jinping during or at the end of the summit.",
+          "sources": [
+            "8fed9e175c00",
+            "fe5b6bb11655",
+            "55131d164ab6",
+            "a11ba4b432fc"
+          ]
+        },
+        {
+          "text": "Ukraine's President Zelenskyy is not taking part in the summit.",
+          "sources": [
+            "4e461f0d0ab7",
+            "284b7482a62a"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "284b7482a62a",
+              "quote": "Putin to join G20 by video link, says Kremlin",
+              "field": "headline"
+            },
+            {
+              "article_id": "284b7482a62a",
+              "quote": "‘Russia’s a member of the G20, Zelenskyy’s not’",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Kremlin's confirmation that Putin will attend by video link.",
+              "sources": [
+                "284b7482a62a"
+              ]
+            },
+            {
+              "text": "Quotes Trump explaining why Zelenskyy was not invited.",
+              "sources": [
+                "284b7482a62a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3770cd759cae",
+              "quote": "Trump to host G20 in Florida on Monday",
+              "field": "headline"
+            },
+            {
+              "article_id": "3770cd759cae",
+              "quote": "at his own golf resort in Florida",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the timing and the venue being Trump's own golf resort.",
+              "sources": [
+                "3770cd759cae"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Zelenskyy not being invited to the summit.",
+          "sources": [
+            "284b7482a62a"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the summit is held at Trump's own golf resort.",
+          "sources": [
+            "3770cd759cae"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "284b7482a62a",
+              "quote": "Putin to join G20 by video link, says Kremlin",
+              "field": "headline"
+            },
+            {
+              "article_id": "3770cd759cae",
+              "quote": "Trump to host G20 in Florida on Monday",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Putin's remote participation and Zelenskyy's absence.",
+              "sources": [
+                "284b7482a62a"
+              ]
+            },
+            {
+              "text": "Notes the summit is at Trump's own golf resort.",
+              "sources": [
+                "3770cd759cae"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "4e461f0d0ab7",
+              "quote": "Trump says Putin will ‘Zoom’ into G20, sidelining Zelenskyy",
+              "field": "headline"
+            },
+            {
+              "article_id": "fe5b6bb11655",
+              "quote": "Trump to host Xi for dinner at end of G20 summit",
+              "field": "headline"
+            },
+            {
+              "article_id": "8fed9e175c00",
+              "quote": "Weakened at home by the Democratic rout of the Republicans in the U.S. midterms",
+              "field": "snippet"
+            },
+            {
+              "article_id": "55131d164ab6",
+              "quote": "supersized golden statue of the 80-year-old",
+              "field": "snippet"
+            },
+            {
+              "article_id": "df527514aabd",
+              "quote": "Trump’s G20 summit to focus on pageantry, China ties and Iran",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's dinner with Xi Jinping.",
+              "sources": [
+                "8fed9e175c00",
+                "fe5b6bb11655",
+                "55131d164ab6",
+                "a11ba4b432fc"
+              ]
+            },
+            {
+              "text": "Links the summit to Trump's domestic position after Republican midterm losses.",
+              "sources": [
+                "8fed9e175c00"
+              ]
+            },
+            {
+              "text": "Highlights pageantry, including a golden statue of Trump at the venue, and Trump's scepticism towards the G20.",
+              "sources": [
+                "df527514aabd",
+                "55131d164ab6"
+              ]
+            },
+            {
+              "text": "Notes the war in Ukraine continues despite Trump's pledge to end it on his first day.",
+              "sources": [
+                "4e461f0d0ab7"
+              ]
+            },
+            {
+              "text": "Mentions expected Ukraine talks, trade tensions and Iran on the agenda.",
+              "sources": [
+                "a11ba4b432fc",
+                "df527514aabd"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Donald Trump is hosting the G20 summit at his Doral golf club in Miami, Florida. Vladimir Putin will join by video link while Ukraine's Zelenskyy was not invited, and Trump will dine with China's Xi Jinping at the end of the summit.",
+        "sources": [
+          "8fed9e175c00",
+          "fe5b6bb11655",
+          "55131d164ab6",
+          "a11ba4b432fc",
+          "284b7482a62a",
+          "3770cd759cae",
+          "4e461f0d0ab7"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees Trump hosts the G20 at his Florida golf club with Putin joining remotely. Western outlets lead with Putin's video link and Zelenskyy's exclusion, while Eastern outlets also foreground the Xi dinner, Trump's midterm setback and summit pageantry. No claims are contradicted.",
+        "sources": [
+          "284b7482a62a",
+          "3770cd759cae",
+          "4e461f0d0ab7",
+          "55131d164ab6",
+          "fe5b6bb11655",
+          "8fed9e175c00",
+          "df527514aabd",
+          "a11ba4b432fc"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "bb4c78615b49",
+      "title": "Israel's new foreign minister Lapid outlines diplomatic reset, rules out Palestinian…",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "5839f9a7dd3b",
+          "outlet_id": "thenational",
+          "headline": "Israel's new Foreign Minister Yair Lapid rules out Palestinian state 'in coming years'",
+          "snippet": "No Palestinian state will be established \"in the coming years\", Israel's Foreign Minister Yair Lapid has said, dampening peace hopes under the new government even as he acknowledged Israeli excesses…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/",
+          "published_at": "2026-12-13T12:45:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/F7BI4UALZ5GIBBOYUCAPIP7454.JPG?auth=16c3c820e8866426bf7d3e005b7ac6311213343f2997d9794f71045b88b4ac63&smart=true&width=8192&height=5464"
+        },
+        {
+          "id": "b2add970479d",
+          "outlet_id": "france24",
+          "headline": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+          "snippet": "Israel's new Foreign Minister Yair Lapid pledged Sunday to address his country's “catastrophic” handling of diplomacy, with the goal of restoring Israel's image abroad. The new top diplomat also…",
+          "url": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+          "published_at": "2026-12-13T12:47:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/592c6c62-f6f3-11f1-b935-af8654021c81/w:1024/p:16x9/5ced86acdde3613af584cc83dd4899aac394f9c4.jpg"
+        },
+        {
+          "id": "4a2bb97015c2",
+          "outlet_id": "aljazeera",
+          "headline": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+          "snippet": "Israel's foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security",
+          "published_at": "2026-12-13T14:41:10Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c1addb962b04",
+          "outlet_id": "nbc",
+          "headline": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+          "snippet": "Israel’s new foreign minister has signaled a major diplomatic reset with its Western allies and prominent critics, just days after Prime Minister Gadi Eisenkot took power.",
+          "url": "https://www.nbcnews.com/world/israel/israel-seeks-diplomatic-reset-west-eisenkot-continues-gaza-strikes-rcna614297",
+          "published_at": "2026-12-13T15:44:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261213-gaza-strike-victim-vl-954a-0e3535.jpg"
+        },
+        {
+          "id": "f13362e1f5a0",
+          "outlet_id": "aljazeera",
+          "headline": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+          "snippet": "The foreign minister also denied Israeli apartheid, genocide and the establishment of a Palestinian state.",
+          "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
+          "published_at": "2026-12-13T16:39:22Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8f0eccddcf8f",
+          "outlet_id": "thehindu",
+          "headline": "New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years",
+          "snippet": "He added that Israel would continue fighting Hamas, Hezbollah and Iran but should ultimately seek peaceful relations with its neighbours, including Lebanon, Syria and the Palestinians",
+          "url": "https://www.thehindu.com/news/international/new-israel-fm-vows-to-address-palestinian-suffering-pm-eisenkot-launches-probe-on-october-7-attacks/article71810850.ece",
+          "published_at": "2026-12-13T17:54:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/t8rl3o/article71810912.ece/alternates/LANDSCAPE_1200/Israel_Politics_19_72.jpg"
+        },
+        {
+          "id": "4006fb3b24ed",
+          "outlet_id": "timesofisrael",
+          "headline": "Lapid speaks with Jordanian FM; allies praise new direction in foreign policy",
+          "snippet": "Egypt, Jordan express hope pledge to improve conditions for Palestinians will lead to action; Ireland welcomes plan to reopen embassy in Dublin, shuttered under Netanyahu",
+          "url": "https://www.timesofisrael.com/lapid-speaks-with-jordanian-fm-allies-praise-new-direction-in-foreign-policy/",
+          "published_at": "2026-12-13T20:09:36Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Yair Lapid is Israel's new foreign minister.",
+          "sources": [
+            "5839f9a7dd3b",
+            "b2add970479d",
+            "c1addb962b04",
+            "4a2bb97015c2",
+            "f13362e1f5a0",
+            "8f0eccddcf8f",
+            "4006fb3b24ed"
+          ]
+        },
+        {
+          "text": "Lapid signalled a change of course in Israel's diplomacy, aimed at restoring relations abroad.",
+          "sources": [
+            "b2add970479d",
+            "c1addb962b04",
+            "4006fb3b24ed"
+          ]
+        },
+        {
+          "text": "Lapid ruled out or called unlikely a Palestinian state in the coming years.",
+          "sources": [
+            "5839f9a7dd3b",
+            "4a2bb97015c2",
+            "f13362e1f5a0",
+            "8f0eccddcf8f"
+          ]
+        },
+        {
+          "text": "Lapid spoke of addressing Palestinian suffering or improving conditions for Palestinians.",
+          "sources": [
+            "b2add970479d",
+            "4a2bb97015c2",
+            "4006fb3b24ed"
+          ]
+        },
+        {
+          "text": "Lapid described violent West Bank settlers as terrorists.",
+          "sources": [
+            "f13362e1f5a0",
+            "8f0eccddcf8f"
+          ]
+        },
+        {
+          "text": "Lapid set out a goal of peaceful relations with Palestinians and neighbours.",
+          "sources": [
+            "4a2bb97015c2",
+            "8f0eccddcf8f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c1addb962b04",
+              "quote": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "c1addb962b04",
+              "quote": "just days after Prime Minister Gadi Eisenkot took power",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the diplomatic reset with Western allies and critics, set alongside continuing Gaza strikes.",
+              "sources": [
+                "c1addb962b04"
+              ]
+            },
+            {
+              "text": "Places the shift in the context of Prime Minister Gadi Eisenkot taking power days earlier.",
+              "sources": [
+                "c1addb962b04"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b2add970479d",
+              "quote": "vows to restore diplomatic relations and address Palestinian suffering",
+              "field": "headline"
+            },
+            {
+              "article_id": "b2add970479d",
+              "quote": "his country's “catastrophic” handling of diplomacy",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Lapid's pledge to fix Israel's handling of diplomacy and restore its image abroad.",
+              "sources": [
+                "b2add970479d"
+              ]
+            },
+            {
+              "text": "Foregrounds his vow to address Palestinian suffering.",
+              "sources": [
+                "b2add970479d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Lapid's pledge to address Palestinian suffering.",
+          "sources": [
+            "b2add970479d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention continuing Gaza strikes or Eisenkot's taking power.",
+          "sources": [
+            "c1addb962b04"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c1addb962b04",
+              "quote": "major diplomatic reset with its Western allies and prominent critics",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b2add970479d",
+              "quote": "restoring Israel's image abroad",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the diplomatic reset and restoring Israel's standing abroad.",
+              "sources": [
+                "c1addb962b04",
+                "b2add970479d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5839f9a7dd3b",
+              "quote": "rules out Palestinian state 'in coming years'",
+              "field": "headline"
+            },
+            {
+              "article_id": "f13362e1f5a0",
+              "quote": "violent West Bank settlers are ‘terrorists’",
+              "field": "headline"
+            },
+            {
+              "article_id": "4006fb3b24ed",
+              "quote": "allies praise new direction in foreign policy",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Lapid ruling out a Palestinian state in the coming years.",
+              "sources": [
+                "5839f9a7dd3b",
+                "4a2bb97015c2",
+                "f13362e1f5a0",
+                "8f0eccddcf8f"
+              ]
+            },
+            {
+              "text": "Highlights his labelling of violent settlers as terrorists and his denial of apartheid and genocide.",
+              "sources": [
+                "f13362e1f5a0",
+                "8f0eccddcf8f"
+              ]
+            },
+            {
+              "text": "Reports reactions from Egypt, Jordan and Ireland, including Ireland welcoming a plan to reopen the Dublin embassy.",
+              "sources": [
+                "4006fb3b24ed"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israel's new Foreign Minister Yair Lapid pledged a diplomatic reset to restore relations and Israel's image abroad, days after Prime Minister Gadi Eisenkot took power. He said no Palestinian state would be established in the coming years and called violent West Bank settlers 'terrorists'.",
+        "sources": [
+          "b2add970479d",
+          "c1addb962b04",
+          "5839f9a7dd3b",
+          "f13362e1f5a0",
+          "8f0eccddcf8f",
+          "4a2bb97015c2"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage reports Lapid as new foreign minister signalling a diplomatic change. West-bloc outlets lead with the reset and Israel's image abroad, the left one noting continued Gaza strikes; East-bloc outlets lead with his ruling out a Palestinian state and calling violent settlers terrorists. No direct contradictions appear.",
+        "sources": [
+          "b2add970479d",
+          "c1addb962b04",
+          "5839f9a7dd3b",
+          "4a2bb97015c2",
+          "f13362e1f5a0",
+          "8f0eccddcf8f",
+          "4006fb3b24ed"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8618acd291a4",
+      "title": "Gaza doctors deliver baby by caesarean after Israeli strike kills mother",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e64faa5177d5",
+          "outlet_id": "bbc",
+          "headline": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "snippet": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+          "published_at": "2026-12-12T12:44:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"
+        },
+        {
+          "id": "98dfc48b89af",
+          "outlet_id": "guardian",
+          "headline": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "snippet": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him…",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+          "published_at": "2026-12-12T16:35:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/4ea42197112e783afa2f67d1606ed086568e92c7/391_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=22b8ce2e8b1e0d7766b98c30693dcdac"
+        },
+        {
+          "id": "590801665499",
+          "outlet_id": "thehindu",
+          "headline": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+          "snippet": "The infant, a ‌boy ⁠who has not yet been given a name, suffered a penetrating wound to his back ⁠from shrapnel that pierced his mother’s abdomen, Abu Gharara said.",
+          "url": "https://www.thehindu.com/news/international/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say/article71808630.ece",
+          "published_at": "2026-12-12T16:54:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/x4g59i/article71808704.ece/alternates/LANDSCAPE_1200/Israel_Palestinians_Gaza_66_6_.jpg"
+        },
+        {
+          "id": "e2567e684758",
+          "outlet_id": "huffpost",
+          "headline": "A Baby In Gaza Is Delivered Alive But In Critical Condition After An Israeli Strike Kills His Mother",
+          "snippet": "Health officials in Gaza say a newborn is in critical condition with shrapnel near his heart after an emergency delivery operation on his mother, who was killed by an Israeli strike.",
+          "url": "https://www.huffpost.com/entry/gaza-israel-strike-newborn-critical_n_6b1daa34e4b0ae36ddeb55d1",
+          "published_at": "2026-12-12T20:15:18Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c6e07ed14b9f",
+          "outlet_id": "sky",
+          "headline": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+          "snippet": "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
+          "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+          "published_at": "2026-12-13T02:13:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-gaza-israel_7431798.jpg?20261213022710"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The baby's mother was killed in an Israeli strike in Gaza.",
+          "sources": [
+            "e64faa5177d5",
+            "98dfc48b89af",
+            "590801665499",
+            "e2567e684758",
+            "c6e07ed14b9f"
+          ]
+        },
+        {
+          "text": "Doctors delivered the baby alive, by caesarean section or emergency operation.",
+          "sources": [
+            "e64faa5177d5",
+            "98dfc48b89af",
+            "590801665499",
+            "e2567e684758",
+            "c6e07ed14b9f"
+          ]
+        },
+        {
+          "text": "The baby is a boy.",
+          "sources": [
+            "98dfc48b89af",
+            "590801665499",
+            "e2567e684758",
+            "c6e07ed14b9f"
+          ]
+        },
+        {
+          "text": "The baby's father was also killed in the attack.",
+          "sources": [
+            "98dfc48b89af",
+            "c6e07ed14b9f"
+          ]
+        },
+        {
+          "text": "The newborn was injured by shrapnel.",
+          "sources": [
+            "590801665499",
+            "e2567e684758"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "98dfc48b89af",
+              "quote": "whose father was also killed in the attack",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e2567e684758",
+              "quote": "Delivered Alive But In Critical Condition",
+              "field": "headline"
+            },
+            {
+              "article_id": "e2567e684758",
+              "quote": "shrapnel near his heart",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the newborn's critical condition and shrapnel lodged near his heart.",
+              "sources": [
+                "e2567e684758"
+              ]
+            },
+            {
+              "text": "Notes that doctors operated after detecting vital signs from the baby and that the father was also killed.",
+              "sources": [
+                "98dfc48b89af"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "e64faa5177d5",
+              "quote": "shattered a sense of cautious optimism",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e64faa5177d5",
+              "quote": "Israel's new prime minister Gadi Eisenkot",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c6e07ed14b9f",
+              "quote": "Doctors save baby in Gaza by C-section",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the strike in the political context of the arrival of Israel's new prime minister, Gadi Eisenkot.",
+              "sources": [
+                "e64faa5177d5"
+              ]
+            },
+            {
+              "text": "Leads with doctors saving the baby by caesarean at a Gaza hospital overnight.",
+              "sources": [
+                "c6e07ed14b9f"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the baby's shrapnel injuries or critical condition.",
+          "sources": [
+            "e2567e684758"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Israel's new prime minister Gadi Eisenkot or the shattered sense of cautious optimism.",
+          "sources": [
+            "e64faa5177d5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "e64faa5177d5",
+              "quote": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+              "field": "headline"
+            },
+            {
+              "article_id": "e2567e684758",
+              "quote": "In Critical Condition",
+              "field": "headline"
+            },
+            {
+              "article_id": "c6e07ed14b9f",
+              "quote": "after his parents were killed in an Israeli airstrike",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with doctors saving the baby, with some reports adding that the father was also killed.",
+              "sources": [
+                "e64faa5177d5",
+                "98dfc48b89af",
+                "c6e07ed14b9f"
+              ]
+            },
+            {
+              "text": "Includes the political context of Israel's new prime minister.",
+              "sources": [
+                "e64faa5177d5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "590801665499",
+              "quote": "medics say",
+              "field": "headline"
+            },
+            {
+              "article_id": "590801665499",
+              "quote": "a ‌boy ⁠who has not yet been given a name",
+              "field": "snippet"
+            },
+            {
+              "article_id": "590801665499",
+              "quote": "penetrating wound to his back",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes details to medics, citing Abu Gharara on a shrapnel wound to the unnamed boy's back.",
+              "sources": [
+                "590801665499"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Doctors in Gaza delivered a baby boy by emergency caesarean after his mother was killed in an Israeli strike. Some reports say the father was also killed and that the newborn suffered shrapnel wounds. One report links the attacks to the arrival of Israel's new prime minister, Gadi Eisenkot.",
+        "sources": [
+          "e64faa5177d5",
+          "98dfc48b89af",
+          "590801665499",
+          "e2567e684758",
+          "c6e07ed14b9f"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees that doctors in Gaza delivered a baby boy alive after an Israeli strike killed his mother. Left coverage and The Hindu stress the baby's shrapnel injuries, while the BBC adds the context of Israel's new prime minister. No claims are contested between leans or blocs.",
+        "sources": [
+          "e64faa5177d5",
+          "98dfc48b89af",
+          "590801665499",
+          "e2567e684758",
+          "c6e07ed14b9f"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "d8570303a2ce",
+      "title": "Australia marks first anniversary of Bondi Beach mass shooting",
+      "rank": 10,
+      "outlet_count": 4,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 0
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": "west"
+      },
+      "articles": [
+        {
+          "id": "ea5d0551024b",
+          "outlet_id": "nyt",
+          "headline": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "snippet": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "published_at": "2026-12-13T07:05:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-oz-anniversary-gzqk/13int-oz-anniversary-gzqk-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "f650ac44fc36",
+          "outlet_id": "nyt",
+          "headline": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+          "snippet": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+          "published_at": "2026-12-13T07:06:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Oz-Bondi-teen-02-zvwl/12int-Oz-Bondi-teen-02-zvwl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "061809bed2f5",
+          "outlet_id": "france24",
+          "headline": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
+          "snippet": "A young girl and Holocaust survivors were among 15 people shot and killed when gunmen opened fire on a Jewish Hanukkah festival gathering on Australia's Bondi Beach one year ago on Monday.",
+          "url": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
+          "published_at": "2026-12-13T16:05:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/df9a479a-f70e-11f1-a1e5-79671445f994/w:1024/p:16x9/dc8ffc42f8ca934f17cd3a3dc20d5c3f12e8a88f.jpg"
+        },
+        {
+          "id": "3a2e273693ff",
+          "outlet_id": "dailymail",
+          "headline": "Father of Matilda Britvan, 10, shot dead at Bondi Beach reveals heartbreaking details a year on: 'I can't bear to wash the blood-soaked shirt I tried to save my daughter with'",
+          "snippet": "Michael Britvan has kept the shirt. It sits in a box at the family home in Sydney, among the other things he cannot bear to throw out and cannot bear to look at.",
+          "url": "https://www.dailymail.com/news/article-16289567/father-matilda-britvan-shot-dead-10-bondi-massacre-one-year-anniversary.html",
+          "published_at": "2026-12-13T20:01:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/11/27/08/112718507-0-image-m-41_1795769474610.jpg"
+        },
+        {
+          "id": "6c65616fd2da",
+          "outlet_id": "guardian",
+          "headline": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+          "snippet": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor…",
+          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+          "published_at": "2026-12-13T20:57:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/b03f9750515e402a55ad320d2410d4c979db92cf/613_0_6110_4891/master/6110.jpg?width=460&quality=85&auto=format&fit=max&s=c75089ec558dc47be338b469998a2ed9"
+        },
+        {
+          "id": "185d13ca5729",
+          "outlet_id": "dailymail",
+          "headline": "How Ahmed Al Ahmed became a hero to his wife long before Bondi with another act of beach courage",
+          "snippet": "When it came to the Bondi hero's first great act of saving a life at a beach, years before his act of bravery in the 2025 shooting massacre, he almost died alongside his wife.",
+          "url": "https://www.dailymail.com/news/article-16320169/bondi-hero-ahmed-al-ahmed-book-saved-wife-alsu-gold-coast-rip.html",
+          "published_at": "2026-12-13T21:03:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/11/02/113025699-0-image-a-2_1796954942457.jpg"
+        },
+        {
+          "id": "9d04b76f92b9",
+          "outlet_id": "dailymail",
+          "headline": "Sister's moving tribute at Bondi one year after her brother was shot on his 21st birthday in Australia's deadliest terror attack",
+          "snippet": "The first anniversary of the Bondi shootings, the worst terrorist attack on Australian soil, began at dawn today.",
+          "url": "https://www.dailymail.com/news/article-16366591/Sisters-moving-tribute-Bondi-one-year-brother-shot-21st-birthday-Australias-deadliest-terror-attack.html",
+          "published_at": "2026-12-13T21:04:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/13/19/113064379-0-image-m-12_1797189952531.jpg"
+        },
+        {
+          "id": "b740039f2f2d",
+          "outlet_id": "dailymail",
+          "headline": "At least one hundred children were at the Bondi massacre. Now the survivors are asking questions no little boy or girl should ever have to ask",
+          "snippet": "On December 14 last year, Jessica Chapnik Kahn took her five-year-old daughter Shemi to Bondi Beach to mark the start of Hanukkah, the Jewish celebration known as the Festival of Lights.",
+          "url": "https://www.dailymail.com/news/article-16358419/jessica-chapnik-kahn-bondi-massacre.html",
+          "published_at": "2026-12-13T21:05:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/11/02/113025967-0-image-a-26_1796956484246.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The anniversary marks one year since the mass shooting at Bondi Beach in Australia.",
+          "sources": [
+            "ea5d0551024b",
+            "061809bed2f5",
+            "6c65616fd2da",
+            "9d04b76f92b9",
+            "3a2e273693ff"
+          ]
+        },
+        {
+          "text": "The shooting targeted people gathered at Bondi Beach to mark the start of Hanukkah.",
+          "sources": [
+            "061809bed2f5",
+            "b740039f2f2d"
+          ]
+        },
+        {
+          "text": "The shooting is described as a terrorist attack.",
+          "sources": [
+            "f650ac44fc36",
+            "9d04b76f92b9"
+          ]
+        },
+        {
+          "text": "A ten-year-old girl was among those killed.",
+          "sources": [
+            "061809bed2f5",
+            "3a2e273693ff"
+          ]
+        },
+        {
+          "text": "Commemorative events were held at Bondi and in Sydney on the anniversary.",
+          "sources": [
+            "6c65616fd2da",
+            "9d04b76f92b9"
+          ]
+        },
+        {
+          "text": "Individuals who acted to save others during the attack are described as heroes or as showing courage.",
+          "sources": [
+            "f650ac44fc36",
+            "6c65616fd2da",
+            "185d13ca5729"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ea5d0551024b",
+              "quote": "Australia Struggles for Unity",
+              "field": "headline"
+            },
+            {
+              "article_id": "f650ac44fc36",
+              "quote": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+              "field": "headline"
+            },
+            {
+              "article_id": "6c65616fd2da",
+              "quote": "hundreds gather on beach to commemorate attack",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with whether Australia has become more unified since the shooting, describing those efforts as a work in progress.",
+              "sources": [
+                "ea5d0551024b"
+              ]
+            },
+            {
+              "text": "Profiles a 15-year-old, Chaya Dadon, who ran to save young children during the attack.",
+              "sources": [
+                "f650ac44fc36"
+              ]
+            },
+            {
+              "text": "Reports the commemoration live, including the governor general's praise for surf lifesavers.",
+              "sources": [
+                "6c65616fd2da"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "061809bed2f5",
+              "quote": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
+              "field": "headline"
+            },
+            {
+              "article_id": "061809bed2f5",
+              "quote": "opened fire on a Jewish Hanukkah festival gathering",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the victims, giving a toll of 15 killed, including a young girl and Holocaust survivors.",
+              "sources": [
+                "061809bed2f5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3a2e273693ff",
+              "quote": "I can't bear to wash the blood-soaked shirt I tried to save my daughter with",
+              "field": "headline"
+            },
+            {
+              "article_id": "9d04b76f92b9",
+              "quote": "Australia's deadliest terror attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "b740039f2f2d",
+              "quote": "At least one hundred children were at the Bondi massacre",
+              "field": "headline"
+            },
+            {
+              "article_id": "185d13ca5729",
+              "quote": "became a hero to his wife long before Bondi",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with personal accounts from victims' families, including the father of 10-year-old Matilda Britvan and a sister's tribute.",
+              "sources": [
+                "3a2e273693ff",
+                "9d04b76f92b9"
+              ]
+            },
+            {
+              "text": "Describes the shooting as the worst terrorist attack on Australian soil.",
+              "sources": [
+                "9d04b76f92b9"
+              ]
+            },
+            {
+              "text": "Highlights children present at the attack and a profile of Ahmed Al Ahmed, described as a Bondi hero.",
+              "sources": [
+                "b740039f2f2d",
+                "185d13ca5729"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that the attack targeted a Hanukkah gathering.",
+          "sources": [
+            "061809bed2f5",
+            "b740039f2f2d"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not give the death toll of 15.",
+          "sources": [
+            "061809bed2f5"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not give the death toll of 15.",
+          "sources": [
+            "061809bed2f5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ea5d0551024b",
+              "quote": "A Year After Bondi Massacre, Australia Struggles for Unity",
+              "field": "headline"
+            },
+            {
+              "article_id": "061809bed2f5",
+              "quote": "the Bondi Beach victims",
+              "field": "headline"
+            },
+            {
+              "article_id": "9d04b76f92b9",
+              "quote": "Australia's deadliest terror attack",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on victims, survivors, families and people described as heroes, alongside the anniversary commemorations.",
+              "sources": [
+                "061809bed2f5",
+                "3a2e273693ff",
+                "f650ac44fc36",
+                "185d13ca5729",
+                "6c65616fd2da",
+                "9d04b76f92b9",
+                "b740039f2f2d"
+              ]
+            },
+            {
+              "text": "Raises the question of national unity a year after the attack.",
+              "sources": [
+                "ea5d0551024b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Australia marked the first anniversary of the Bondi Beach shooting, in which gunmen opened fire on a Jewish Hanukkah gathering and killed 15 people, including a ten-year-old girl and Holocaust survivors. Commemorations were held in Sydney, and coverage focused on victims, survivors and people described as heroes.",
+        "sources": [
+          "061809bed2f5",
+          "6c65616fd2da",
+          "9d04b76f92b9",
+          "3a2e273693ff",
+          "f650ac44fc36",
+          "185d13ca5729",
+          "b740039f2f2d"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets present the anniversary as a commemoration of a deadly attack, with no contested facts. Left-leaning coverage adds national unity and a teenage hero, the centre outlet lists the victims, and right-leaning coverage leads with family accounts and calls it Australia's deadliest terror attack.",
+        "sources": [
+          "ea5d0551024b",
+          "f650ac44fc36",
+          "061809bed2f5",
+          "3a2e273693ff",
+          "9d04b76f92b9",
+          "6c65616fd2da"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
