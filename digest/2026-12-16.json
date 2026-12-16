@@ -1,0 +1,3336 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T02:07:24.035643Z",
+  "date": "2026-12-16",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.588286,
+    "outlets_polled": 29,
+    "articles_collected": 637,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 253,
+      "dropped_by_reason": {
+        "untrusted_text": 2
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "d7557b40b22b",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war in Belarus",
+      "rank": 1,
+      "outlet_count": 11,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "bc8f2d9b1978",
+          "outlet_id": "moscowtimes",
+          "headline": "Russia and Ukraine Begin Major Prisoner Exchange",
+          "snippet": "The initiative will take place on both Tuesday and Wednesday, and it is expected to involve the release of more than 3,000 prisoners of war.",
+          "url": "https://www.themoscowtimes.com/2026/12/15/russia-and-ukraine-begin-major-prisoner-exchange-a812524",
+          "published_at": "2026-12-15T08:37:37Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0c5321336811",
+          "outlet_id": "france24",
+          "headline": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+          "snippet": "Ukraine and Russia on Tuesday both confirmed they had exchanged 500 prisoners of war each in the largest ever prisoner swap since the start of the almost five-year ⁠war. US President Donald Trump…",
+          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+          "published_at": "2026-12-15T14:38:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/bd2bcf0a-f89c-11f1-bc2c-c96e65c7c051/w:1024/p:16x9/2026-12-15T151359Z-904365081-RC2F8PAZCR34-RTRMADP-3-UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg"
+        },
+        {
+          "id": "ffb514a82b1b",
+          "outlet_id": "scmp",
+          "headline": "Russia and Ukraine undertake major prisoner swap in Belarus",
+          "snippet": "Russia and Ukraine exchanged at least 500 prisoners of war each on Tuesday, the defence ministry in Moscow said. Ukrainian authorities did not immediately confirm the swap, which was agreed at…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+          "published_at": "2026-12-15T15:07:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/ed1c6985-6096-431d-8215-1a6819961291_055ce0d1.jpg?itok=dsR01zXc&v=1797347228"
+        },
+        {
+          "id": "348bd54e0d4e",
+          "outlet_id": "huffpost",
+          "headline": "Russia And Ukraine Say Major Prisoner Swap Is Underway",
+          "snippet": "The Russian Defense Ministry said 500 servicemen from each side were exchanged in a border region of Belarus.",
+          "url": "https://www.huffpost.com/entry/russia-ukraine-prisoner-exchange_n_6b215d05e4b0a3b641e9cff4",
+          "published_at": "2026-12-15T15:37:02Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1cf4ad1f456d",
+          "outlet_id": "thenational",
+          "headline": "UAE and US mediation secures release of 1,000 prisoners in Russia-Ukraine swap",
+          "snippet": "The UAE and the US have brokered the exchange of 500 prisoners from each side in the latest Russia-Ukraine swap, bringing the total to 1,000 in the current round. The joint mediation, announced by…",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/15/uae-and-us-mediation-secures-release-of-1000-prisoners-in-russia-ukraine-swap/",
+          "published_at": "2026-12-15T16:55:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/GFHP5XMWDDJ5TXAV3G37AWBCP4.jpg?auth=21ef39d36311bddee648c01f66b52ff0d6f7a9e08b599dd7f0b5b245466018ee&smart=true&width=2080&height=1560"
+        },
+        {
+          "id": "75a5418fd7bf",
+          "outlet_id": "bbc",
+          "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "snippet": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
+          "published_at": "2026-12-15T17:42:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "fbafc09ab064",
+          "outlet_id": "mirror",
+          "headline": "Hundreds of prisoners of war exchanged by Russia and Ukraine - but attempts to end conflict stall",
+          "snippet": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, and is believed to be the largest swap since the start of the war in 2022",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-prisoners-war-swap-37981613",
+          "published_at": "2026-12-15T19:34:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37981624.ece/ALTERNATES/s615/0_APTOPIX-Russia-Ukraine-War-Prisoners-26349583162463.jpg"
+        },
+        {
+          "id": "d567f5ea4610",
+          "outlet_id": "aljazeera",
+          "headline": "Russia and Ukraine free 1,000 prisoners of war",
+          "snippet": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war",
+          "published_at": "2026-12-15T19:58:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d07560a0dde6",
+          "outlet_id": "bbc",
+          "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "snippet": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "published_at": "2026-12-15T21:32:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "40d3805ae326",
+          "outlet_id": "thehindu",
+          "headline": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+          "snippet": "A total of 1,002 prisoners from each side will be exchanged",
+          "url": "https://www.thehindu.com/news/international/trump-envoys-to-travel-to-belarus-on-december-16-for-russia-ukraine-prisoner-swap/article71819905.ece",
+          "published_at": "2026-12-15T21:38:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1oxvu7/article71820026.ece/alternates/LANDSCAPE_1200/Trump_21944.jpg"
+        },
+        {
+          "id": "7c4a37c5c98e",
+          "outlet_id": "nyt",
+          "headline": "Russia and Ukraine Swap Record Number of POWs",
+          "snippet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published_at": "2026-12-15T21:50:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "36d44b6d2604",
+          "outlet_id": "dailymail",
+          "headline": "Russia and Ukraine begin biggest prisoner exchange since their war began, which will see more than 3,000 returned",
+          "snippet": "Russia and Ukraine have begun their biggest prisoner exchange since the outbreak of war in 2022, which will see more than 3,000 people returned.",
+          "url": "https://www.dailymail.com/news/article-16371147/Russia-Ukraine-begin-biggest-prisoner-exchange-war-began-3-000-returned.html",
+          "published_at": "2026-12-16T01:33:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/15/15/113101735-0-image-a-9_1797349024802.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia and Ukraine exchanged 500 prisoners of war each on Tuesday, around 1,000 in total.",
+          "sources": [
+            "0c5321336811",
+            "ffb514a82b1b",
+            "348bd54e0d4e",
+            "1cf4ad1f456d",
+            "75a5418fd7bf",
+            "d567f5ea4610"
+          ]
+        },
+        {
+          "text": "The exchange took place in Belarus.",
+          "sources": [
+            "ffb514a82b1b",
+            "348bd54e0d4e",
+            "fbafc09ab064",
+            "d567f5ea4610",
+            "d07560a0dde6",
+            "40d3805ae326"
+          ]
+        },
+        {
+          "text": "The swap is described as the largest or a record prisoner exchange since the war began.",
+          "sources": [
+            "0c5321336811",
+            "fbafc09ab064",
+            "d07560a0dde6",
+            "7c4a37c5c98e",
+            "36d44b6d2604"
+          ]
+        },
+        {
+          "text": "Tuesday's exchange is the first part of a larger swap, with more releases expected.",
+          "sources": [
+            "0c5321336811",
+            "75a5418fd7bf",
+            "d07560a0dde6",
+            "bc8f2d9b1978",
+            "40d3805ae326"
+          ]
+        },
+        {
+          "text": "The United States is reported as involved in brokering or mediating the exchange.",
+          "sources": [
+            "1cf4ad1f456d",
+            "d567f5ea4610",
+            "7c4a37c5c98e",
+            "40d3805ae326"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "fbafc09ab064",
+              "quote": "but attempts to end conflict stall",
+              "field": "headline"
+            },
+            {
+              "article_id": "7c4a37c5c98e",
+              "quote": "Swap Record Number of POWs",
+              "field": "headline"
+            },
+            {
+              "article_id": "348bd54e0d4e",
+              "quote": "Major Prisoner Swap Is Underway",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that attempts to end the conflict have stalled.",
+              "sources": [
+                "fbafc09ab064"
+              ]
+            },
+            {
+              "text": "Attributes brokering of the exchange to the United States.",
+              "sources": [
+                "7c4a37c5c98e"
+              ]
+            },
+            {
+              "text": "Cites the Russian Defence Ministry for the figure of 500 servicemen per side.",
+              "sources": [
+                "348bd54e0d4e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d07560a0dde6",
+              "quote": "begin largest prisoner exchange of the war",
+              "field": "headline"
+            },
+            {
+              "article_id": "75a5418fd7bf",
+              "quote": "Crowds cross border",
+              "field": "headline"
+            },
+            {
+              "article_id": "0c5321336811",
+              "quote": "first leg of major swap",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the exchange as the first stage of a larger swap.",
+              "sources": [
+                "0c5321336811",
+                "d07560a0dde6",
+                "75a5418fd7bf"
+              ]
+            },
+            {
+              "text": "Notes the swap was agreed during talks in Abu Dhabi last month.",
+              "sources": [
+                "d07560a0dde6"
+              ]
+            },
+            {
+              "text": "States that both Ukraine and Russia confirmed the exchange.",
+              "sources": [
+                "0c5321336811"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "36d44b6d2604",
+              "quote": "biggest prisoner exchange since their war began",
+              "field": "headline"
+            },
+            {
+              "article_id": "36d44b6d2604",
+              "quote": "which will see more than 3,000 returned",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the scale of the exchange and the expected total of more than 3,000 returned.",
+              "sources": [
+                "36d44b6d2604"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention that the exchange took place in Belarus.",
+          "sources": [
+            "348bd54e0d4e",
+            "fbafc09ab064",
+            "d07560a0dde6"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention US involvement in brokering the exchange.",
+          "sources": [
+            "7c4a37c5c98e"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the figure of 500 prisoners exchanged per side on Tuesday.",
+          "sources": [
+            "0c5321336811",
+            "348bd54e0d4e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention the expected total of more than 3,000 prisoners.",
+          "sources": [
+            "7c4a37c5c98e",
+            "36d44b6d2604"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The full exchange is expected to involve more than 3,000 prisoners.",
+          "asserted_by": [
+            "bc8f2d9b1978",
+            "7c4a37c5c98e",
+            "36d44b6d2604"
+          ],
+          "disputed_by": [
+            "40d3805ae326"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d07560a0dde6",
+              "quote": "begin largest prisoner exchange of the war",
+              "field": "headline"
+            },
+            {
+              "article_id": "fbafc09ab064",
+              "quote": "but attempts to end conflict stall",
+              "field": "headline"
+            },
+            {
+              "article_id": "75a5418fd7bf",
+              "quote": "Crowds cross border",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the swap as the largest or a record exchange of the war.",
+              "sources": [
+                "0c5321336811",
+                "fbafc09ab064",
+                "d07560a0dde6",
+                "7c4a37c5c98e",
+                "36d44b6d2604"
+              ]
+            },
+            {
+              "text": "Notes stalled attempts to end the conflict.",
+              "sources": [
+                "fbafc09ab064"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1cf4ad1f456d",
+              "quote": "UAE and US mediation secures release of 1,000 prisoners",
+              "field": "headline"
+            },
+            {
+              "article_id": "40d3805ae326",
+              "quote": "Trump envoys to travel to Belarus on December 16",
+              "field": "headline"
+            },
+            {
+              "article_id": "d567f5ea4610",
+              "quote": "following mediation by the US and the UAE",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises joint mediation by the UAE and the US.",
+              "sources": [
+                "1cf4ad1f456d",
+                "d567f5ea4610"
+              ]
+            },
+            {
+              "text": "Reports Trump envoys travelling to Belarus for the swap.",
+              "sources": [
+                "40d3805ae326"
+              ]
+            },
+            {
+              "text": "Cites the Moscow defence ministry and notes Ukraine had not immediately confirmed the swap.",
+              "sources": [
+                "ffb514a82b1b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russia and Ukraine began what outlets call the largest prisoner exchange of the war, swapping 500 prisoners of war each in Belarus on Tuesday. More releases are expected, with some reports citing over 3,000 in total, and several outlets say the US, alongside the UAE, mediated the swap.",
+        "sources": [
+          "0c5321336811",
+          "ffb514a82b1b",
+          "348bd54e0d4e",
+          "d07560a0dde6",
+          "bc8f2d9b1978",
+          "7c4a37c5c98e",
+          "36d44b6d2604",
+          "1cf4ad1f456d",
+          "d567f5ea4610",
+          "75a5418fd7bf"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that 500 prisoners per side were exchanged in Belarus on Tuesday as the first part of the war's largest swap. West-bloc outlets lead with its scale and stalled peace efforts, while East-bloc outlets emphasise UAE and US mediation. The expected total differs: over 3,000 in some reports, 1,002 per side in another.",
+        "sources": [
+          "0c5321336811",
+          "348bd54e0d4e",
+          "ffb514a82b1b",
+          "d07560a0dde6",
+          "fbafc09ab064",
+          "1cf4ad1f456d",
+          "d567f5ea4610",
+          "7c4a37c5c98e",
+          "36d44b6d2604",
+          "bc8f2d9b1978",
+          "40d3805ae326"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "b88833eaa174",
+      "title": "Venezuela's interim government pardons more than 1,000 detainees",
+      "rank": 2,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c0226a3e8bd6",
+          "outlet_id": "france24",
+          "headline": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+          "snippet": "Venezuela’s Interim President Delcy Rodriguez pardoned about 1,200 people on Monday – including hundreds held in custody – in what she called the largest amnesty in the country’s history. The move…",
+          "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+          "published_at": "2026-12-15T03:05:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/61398e4c-f82b-11f1-8c5f-85715af6f68d/w:1024/p:16x9/AP26335792620583.jpg"
+        },
+        {
+          "id": "1fc8046cc3dc",
+          "outlet_id": "thehindu",
+          "headline": "Venezuela releases some prisoners after Rodriguez announces pardons for more than 1,000 people",
+          "snippet": "Acting President Delcy Rodriguez said about 300 of those covered were in custody, while Foro Penal said about 321 people remained held for political reasons",
+          "url": "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece",
+          "published_at": "2026-12-15T06:07:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/fzzq9/article71816729.ece/alternates/LANDSCAPE_1200/YE_LatAm_Top_2_26_Photo_Gallery_61684.jpg"
+        },
+        {
+          "id": "cfc5ab09c11d",
+          "outlet_id": "bbc",
+          "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+          "snippet": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+          "published_at": "2026-12-15T11:21:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "6697ee94dde1",
+          "outlet_id": "guardian",
+          "headline": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+          "snippet": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000…",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "published_at": "2026-12-15T13:52:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d11df97b63982787a6ea7d37e78a6dd83d9879ca/780_0_4611_3689/master/4611.jpg?width=460&quality=85&auto=format&fit=max&s=c54b348fe4a9642e8bc2dc2e99b020ec"
+        },
+        {
+          "id": "88e0be2acb72",
+          "outlet_id": "nyt",
+          "headline": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "snippet": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+          "published_at": "2026-12-15T16:20:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15venezuela-rights-01-gmqf/15venezuela-rights-01-gmqf-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "96c44f8a6f57",
+          "outlet_id": "fox",
+          "headline": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
+          "snippet": "The former Vice President of Nicolás Maduro announced a blanket pardon for over 1,000 political prisoners on Monday, a step towards ending Venezuela's history persecution.",
+          "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+          "published_at": "2026-12-15T22:27:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/rodriguez-venezuela-hugo-chavez.jpg?ve=1&tl=1"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Venezuela pardoned more than 1,000 people.",
+          "sources": [
+            "c0226a3e8bd6",
+            "1fc8046cc3dc",
+            "cfc5ab09c11d",
+            "6697ee94dde1",
+            "88e0be2acb72",
+            "96c44f8a6f57"
+          ]
+        },
+        {
+          "text": "The pardon was announced by interim or acting president Delcy Rodriguez, who put the figure at about 1,200.",
+          "sources": [
+            "c0226a3e8bd6",
+            "1fc8046cc3dc",
+            "6697ee94dde1"
+          ]
+        },
+        {
+          "text": "Detainees began to be released after the pardon was announced.",
+          "sources": [
+            "1fc8046cc3dc",
+            "cfc5ab09c11d",
+            "88e0be2acb72"
+          ]
+        },
+        {
+          "text": "Hundreds of those covered were in custody, about 300 according to Rodriguez.",
+          "sources": [
+            "c0226a3e8bd6",
+            "1fc8046cc3dc",
+            "88e0be2acb72"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6697ee94dde1",
+              "quote": "Marco Rubio hails releases",
+              "field": "snippet"
+            },
+            {
+              "article_id": "88e0be2acb72",
+              "quote": "rights advocates warn that the state’s repressive system remains intact",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with US Secretary of State Marco Rubio welcoming the releases.",
+              "sources": [
+                "6697ee94dde1"
+              ]
+            },
+            {
+              "text": "Notes the releases came ahead of Christmas and reports rights advocates' warning that the repressive system remains intact.",
+              "sources": [
+                "88e0be2acb72"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c0226a3e8bd6",
+              "quote": "the largest amnesty in the country’s history",
+              "field": "snippet"
+            },
+            {
+              "article_id": "cfc5ab09c11d",
+              "quote": "More than 141 political prisoners were released",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Rodriguez's description of the pardon as the largest amnesty in Venezuela's history.",
+              "sources": [
+                "c0226a3e8bd6"
+              ]
+            },
+            {
+              "text": "Describes those pardoned as detained over political protests and cites an advocacy group's count of releases.",
+              "sources": [
+                "cfc5ab09c11d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "96c44f8a6f57",
+              "quote": "declares ‘infinite victory’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with opposition figure María Corina Machado's reaction and describes the pardon as a step towards ending persecution.",
+              "sources": [
+                "96c44f8a6f57"
+              ]
+            },
+            {
+              "text": "Identifies the announcer as Nicolás Maduro's former vice president.",
+              "sources": [
+                "96c44f8a6f57"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention advocacy groups' figures on releases or warnings that the repressive system remains in place.",
+          "sources": [
+            "cfc5ab09c11d",
+            "88e0be2acb72"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6697ee94dde1",
+              "quote": "Marco Rubio hails releases",
+              "field": "snippet"
+            },
+            {
+              "article_id": "96c44f8a6f57",
+              "quote": "declares ‘infinite victory’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds reactions from Marco Rubio and María Corina Machado, alongside Rodriguez's description of the largest amnesty in the country's history.",
+              "sources": [
+                "6697ee94dde1",
+                "96c44f8a6f57",
+                "c0226a3e8bd6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1fc8046cc3dc",
+              "quote": "Foro Penal said about 321 people remained held for political reasons",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Sets Rodriguez's figure of about 300 in custody against Foro Penal's count of about 321 still held for political reasons.",
+              "sources": [
+                "1fc8046cc3dc"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Venezuela's interim president Delcy Rodriguez pardoned more than 1,000 people, about 1,200 by her account, including hundreds held in custody. Some detainees were freed after the decree, and an advocacy group confirmed more than 141 political prisoners were released.",
+        "sources": [
+          "c0226a3e8bd6",
+          "1fc8046cc3dc",
+          "cfc5ab09c11d",
+          "6697ee94dde1",
+          "88e0be2acb72",
+          "96c44f8a6f57"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that Venezuela pardoned more than 1,000 people, with some detainees released. Left outlets add Rubio's welcome and rights warnings, centre outlets the scale and release counts, the right outlet Machado's reaction, and the East-bloc outlet Foro Penal's count of those still held.",
+        "sources": [
+          "c0226a3e8bd6",
+          "1fc8046cc3dc",
+          "cfc5ab09c11d",
+          "6697ee94dde1",
+          "88e0be2acb72",
+          "96c44f8a6f57"
+        ]
+      },
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "441336524e0b",
+      "title": "Putin defends Ukraine war in G20 video address as European leaders push back",
+      "rank": 3,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d229629b499d",
+          "outlet_id": "france24",
+          "headline": "European leaders confront Putin over Ukraine war at G20 summit",
+          "snippet": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video…",
+          "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+          "published_at": "2026-12-15T00:55:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg"
+        },
+        {
+          "id": "3a2854f8a6be",
+          "outlet_id": "japantimes",
+          "headline": "Putin’s defense of Ukraine war gets heavy pushback at G20",
+          "snippet": "Russian President Vladimir Putin challenged the legitimacy of Ukraine's leadership and cast the 2022 invasion as a defense of self-determination.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/",
+          "published_at": "2026-12-15T05:29:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/15/thumbs/400x400/579200.jpg"
+        },
+        {
+          "id": "b79400766afd",
+          "outlet_id": "npr",
+          "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "snippet": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "published_at": "2026-12-15T10:16:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "336aadd631af",
+          "outlet_id": "moscowtimes",
+          "headline": "Kremlin Says Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+          "snippet": "Officials in Moscow said the criticism of Putin was unsurprising and only reinforced the impression that Europe had no interest in peace talks.",
+          "url": "https://www.themoscowtimes.com/2026/12/15/kremlin-says-europes-criticism-of-putin-at-g20-shows-its-refusal-to-compromise-a812528",
+          "published_at": "2026-12-15T11:37:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f6412f941fcd",
+          "outlet_id": "huffpost",
+          "headline": "Putin Tells G20 That Russia Is Open To Peace With Ukraine, But European Leaders Hit Back Hard",
+          "snippet": "Trump brushed off the criticism of the Russian dictator, whom he has called a “friend.”",
+          "url": "https://www.huffpost.com/entry/g20-summit-putin-war_n_6b2125a9e4b0a3b641e9a897",
+          "published_at": "2026-12-15T11:41:44Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e2ee59049be5",
+          "outlet_id": "aljazeera",
+          "headline": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+          "snippet": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+          "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20",
+          "published_at": "2026-12-15T20:04:26Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "1c95bf04c997",
+          "outlet_id": "aljazeera",
+          "headline": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+          "snippet": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks",
+          "published_at": "2026-12-15T21:45:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Putin addressed the G20 summit by video.",
+          "sources": [
+            "d229629b499d",
+            "b79400766afd"
+          ]
+        },
+        {
+          "text": "Putin defended Russia's war in Ukraine in his address.",
+          "sources": [
+            "d229629b499d",
+            "3a2854f8a6be"
+          ]
+        },
+        {
+          "text": "European leaders criticised or pushed back against Putin at the G20.",
+          "sources": [
+            "d229629b499d",
+            "b79400766afd",
+            "f6412f941fcd",
+            "3a2854f8a6be",
+            "336aadd631af",
+            "e2ee59049be5",
+            "1c95bf04c997"
+          ]
+        },
+        {
+          "text": "Putin told the G20 that Russia is open to peace with Ukraine.",
+          "sources": [
+            "b79400766afd",
+            "f6412f941fcd"
+          ]
+        },
+        {
+          "text": "The G20 summit took place in Miami.",
+          "sources": [
+            "d229629b499d",
+            "1c95bf04c997"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f6412f941fcd",
+              "quote": "European Leaders Hit Back Hard",
+              "field": "headline"
+            },
+            {
+              "article_id": "f6412f941fcd",
+              "quote": "Trump brushed off the criticism of the Russian dictator",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Putin's openness to peace alongside strong European pushback, and highlights Trump dismissing the criticism and having called Putin a friend.",
+              "sources": [
+                "f6412f941fcd"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d229629b499d",
+              "quote": "European leaders confront Putin over Ukraine war",
+              "field": "headline"
+            },
+            {
+              "article_id": "b79400766afd",
+              "quote": "the Russian leader's defiance of international pressure to halt the fighting",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises European leaders confronting Putin and urging him to end the war, and describes the address as showing his defiance of international pressure.",
+              "sources": [
+                "d229629b499d",
+                "b79400766afd"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Trump's response to the criticism of Putin.",
+          "sources": [
+            "f6412f941fcd"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that Putin defended Moscow's invasion in his address.",
+          "sources": [
+            "d229629b499d"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d229629b499d",
+              "quote": "European leaders confront Putin over Ukraine war at G20 summit",
+              "field": "headline"
+            },
+            {
+              "article_id": "b79400766afd",
+              "quote": "Russia is open to peace with Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on European leaders confronting Putin, his stated openness to peace and his defiance of pressure to halt the fighting.",
+              "sources": [
+                "d229629b499d",
+                "b79400766afd",
+                "f6412f941fcd"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "3a2854f8a6be",
+              "quote": "challenged the legitimacy of Ukraine's leadership",
+              "field": "snippet"
+            },
+            {
+              "article_id": "336aadd631af",
+              "quote": "Europe’s Criticism of Putin at G20 Shows Its Refusal to Compromise",
+              "field": "headline"
+            },
+            {
+              "article_id": "e2ee59049be5",
+              "quote": "Is Russia’s isolation ending at the G20?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the content of Putin's case, including his challenge to Ukraine's leadership and casting the invasion as defence of self-determination.",
+              "sources": [
+                "3a2854f8a6be"
+              ]
+            },
+            {
+              "text": "Carries the Kremlin's view that European criticism shows Europe has no interest in peace talks.",
+              "sources": [
+                "336aadd631af"
+              ]
+            },
+            {
+              "text": "Raises whether Russia's isolation is ending, citing Washington's renewed engagement with Moscow.",
+              "sources": [
+                "e2ee59049be5"
+              ]
+            },
+            {
+              "text": "Reports Merz saying the EU will keep pressure on Russia in Ukraine peace talks.",
+              "sources": [
+                "1c95bf04c997"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russian President Vladimir Putin addressed the G20 summit in Miami by video, defending Russia's invasion of Ukraine and saying Russia is open to peace. European leaders, including German Chancellor Friedrich Merz, criticised him and urged an end to the war.",
+        "sources": [
+          "d229629b499d",
+          "b79400766afd",
+          "f6412f941fcd",
+          "3a2854f8a6be",
+          "1c95bf04c997"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Putin's G20 address and European criticism of it. West-bloc outlets lead with the confrontation and Putin's stated openness to peace, the left adding Trump's dismissal; East-bloc outlets also carry Putin's arguments, the Kremlin's reply and questions over Russia's isolation. No direct factual disagreement appears.",
+        "sources": [
+          "d229629b499d",
+          "b79400766afd",
+          "f6412f941fcd",
+          "3a2854f8a6be",
+          "336aadd631af",
+          "e2ee59049be5",
+          "1c95bf04c997"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "9c2b40d24b98",
+      "title": "Minnesota prosecutors charge federal agent with murder in Alex Pretti shooting",
+      "rank": 4,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "428b1c8cb1ad",
+          "outlet_id": "scmp",
+          "headline": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+          "snippet": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+          "published_at": "2026-12-15T20:02:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/886ef402-42e4-4a30-a843-6649f7d448b5_7df0faf1.jpg?itok=BDrzeWs6&v=1797364912"
+        },
+        {
+          "id": "405ab6d225e3",
+          "outlet_id": "axios",
+          "headline": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+          "snippet": "The Hennepin County Attorney's Office filed murder charges Tuesday against a Border Patrol agent who prosecutors say shot and killed Alex Pretti in January. Why it matters: The state-level charges…",
+          "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+          "published_at": "2026-12-15T20:05:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/6Oif_IyMXB7ztcA2B1bGgFz4kgo=/0x173:4500x2704/1366x768/2026/12/15/1797364574420.jpeg"
+        },
+        {
+          "id": "eb5c9be548ed",
+          "outlet_id": "aljazeera",
+          "headline": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+          "snippet": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
+          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder",
+          "published_at": "2026-12-15T22:03:24Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "9de7a929e68d",
+          "outlet_id": "guardian",
+          "headline": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "snippet": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed Minnesota prosecutors have charged a federal agent with second-degree murder in the…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "published_at": "2026-12-15T22:18:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/0ee2ad912ebacdb1a799cbb501be384b7efb3f51/250_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=34d6da5756cdc9f1ff38808a1134dbb0"
+        },
+        {
+          "id": "9cc165039f14",
+          "outlet_id": "sky",
+          "headline": "Immigration officer charged with homicide over man's shooting during anti-ICE protests",
+          "snippet": "The federal officer has been charged with second-degree murder over the January shooting of Alex Pretti in Minneapolis.",
+          "url": "https://news.sky.com/story/immigration-officer-charged-with-homicide-over-alex-prettis-shooting-during-anti-ice-protests-13624238",
+          "published_at": "2026-12-15T23:10:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/01/1920x1080/skynews-alex-pretti-minneapolis_7145184.jpg?20260125125414"
+        },
+        {
+          "id": "798ce360bbba",
+          "outlet_id": "nbc",
+          "headline": "State prosecutors charge immigration agent with murder in shooting of Alex Pretti",
+          "snippet": "In Minnesota, prosecutors charged federal agent Jesus Ochoa with second-degree murder in the shooting death of ICU nurse Alex Pretti. Pretti had approached agents during an immigration enforcement…",
+          "url": "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+          "published_at": "2026-12-15T23:45:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797378352957_nn_lja_alex_pretti_death_murder_charges_261215_S3_1920x1080-5lwwvf.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Minnesota prosecutors have charged a federal immigration agent over the killing of Alex Pretti.",
+          "sources": [
+            "428b1c8cb1ad",
+            "405ab6d225e3",
+            "eb5c9be548ed",
+            "9de7a929e68d",
+            "9cc165039f14",
+            "798ce360bbba"
+          ]
+        },
+        {
+          "text": "The charge is second-degree murder.",
+          "sources": [
+            "eb5c9be548ed",
+            "9de7a929e68d",
+            "9cc165039f14",
+            "798ce360bbba"
+          ]
+        },
+        {
+          "text": "The agent charged is named as Jesus Ochoa.",
+          "sources": [
+            "eb5c9be548ed",
+            "9de7a929e68d",
+            "798ce360bbba"
+          ]
+        },
+        {
+          "text": "Pretti was a nurse, described by some outlets as an intensive care or ICU nurse.",
+          "sources": [
+            "428b1c8cb1ad",
+            "eb5c9be548ed",
+            "798ce360bbba"
+          ]
+        },
+        {
+          "text": "The shooting took place in January.",
+          "sources": [
+            "428b1c8cb1ad",
+            "405ab6d225e3",
+            "9cc165039f14"
+          ]
+        },
+        {
+          "text": "The charges were filed on Tuesday.",
+          "sources": [
+            "428b1c8cb1ad",
+            "405ab6d225e3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "9de7a929e68d",
+              "quote": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+              "field": "headline"
+            },
+            {
+              "article_id": "9de7a929e68d",
+              "quote": "nearly a year after Pretti was killed",
+              "field": "snippet"
+            },
+            {
+              "article_id": "798ce360bbba",
+              "quote": "ICU nurse Alex Pretti",
+              "field": "snippet"
+            },
+            {
+              "article_id": "798ce360bbba",
+              "quote": "Pretti had approached agents during an immigration enforcement",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names the agent as Jesus Ochoa, with The Guardian identifying him as a Customs and Border Protection agent.",
+              "sources": [
+                "9de7a929e68d",
+                "798ce360bbba"
+              ]
+            },
+            {
+              "text": "Notes that the charges come nearly a year after Pretti was killed.",
+              "sources": [
+                "9de7a929e68d"
+              ]
+            },
+            {
+              "text": "Describes Pretti as an ICU nurse who had approached agents during immigration enforcement.",
+              "sources": [
+                "798ce360bbba"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "405ab6d225e3",
+              "quote": "The Hennepin County Attorney's Office filed murder charges Tuesday",
+              "field": "snippet"
+            },
+            {
+              "article_id": "405ab6d225e3",
+              "quote": "The state-level charges",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9cc165039f14",
+              "quote": "Immigration officer charged with homicide over man's shooting during anti-ICE protests",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Identifies the Hennepin County Attorney's Office as filing the charges and notes they are state-level charges against a Border Patrol agent.",
+              "sources": [
+                "405ab6d225e3"
+              ]
+            },
+            {
+              "text": "Places the shooting during anti-ICE protests in Minneapolis.",
+              "sources": [
+                "9cc165039f14"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not name the charged agent as Jesus Ochoa.",
+          "sources": [
+            "9de7a929e68d",
+            "798ce360bbba"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not describe Pretti as a nurse.",
+          "sources": [
+            "798ce360bbba"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the Hennepin County Attorney's Office as the prosecuting office.",
+          "sources": [
+            "405ab6d225e3"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "405ab6d225e3",
+              "quote": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+              "field": "headline"
+            },
+            {
+              "article_id": "9cc165039f14",
+              "quote": "during anti-ICE protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "798ce360bbba",
+              "quote": "State prosecutors charge immigration agent with murder",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the state or county prosecutors bringing the charges.",
+              "sources": [
+                "405ab6d225e3",
+                "9de7a929e68d",
+                "798ce360bbba"
+              ]
+            },
+            {
+              "text": "Identifies the agent's agency as Border Patrol or Customs and Border Protection.",
+              "sources": [
+                "405ab6d225e3",
+                "9de7a929e68d"
+              ]
+            },
+            {
+              "text": "Sets the shooting during anti-ICE protests or immigration enforcement.",
+              "sources": [
+                "9cc165039f14",
+                "798ce360bbba"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "428b1c8cb1ad",
+              "quote": "killing of US citizen Alex Pretti during Trump crackdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "428b1c8cb1ad",
+              "quote": "chaotic White House-ordered immigration crackdown",
+              "field": "snippet"
+            },
+            {
+              "article_id": "eb5c9be548ed",
+              "quote": "accused of firing eight times at Pretti, a nurse who was observing immigration agents",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Pretti as a US citizen killed during a White House-ordered immigration crackdown attributed to Trump.",
+              "sources": [
+                "428b1c8cb1ad"
+              ]
+            },
+            {
+              "text": "Reports the agent's age as 44 and that he is accused of firing eight times at Pretti.",
+              "sources": [
+                "eb5c9be548ed"
+              ]
+            },
+            {
+              "text": "Describes Pretti as a nurse who was observing immigration agents.",
+              "sources": [
+                "eb5c9be548ed"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Minnesota prosecutors charged a federal immigration agent, named by several outlets as Jesus Ochoa, with second-degree murder over the January shooting of Alex Pretti, a nurse. Al Jazeera reports the agent is accused of firing eight times at Pretti, who was observing immigration agents.",
+        "sources": [
+          "428b1c8cb1ad",
+          "405ab6d225e3",
+          "eb5c9be548ed",
+          "9de7a929e68d",
+          "9cc165039f14",
+          "798ce360bbba"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a murder charge by Minnesota prosecutors against a federal agent over Pretti's January killing. Left and East outlets name Ochoa and describe Pretti as a nurse, centre outlets lead with the prosecuting office and protest setting, and SCMP places the shooting in a White House-ordered crackdown. No outlet disputes another's account.",
+        "sources": [
+          "428b1c8cb1ad",
+          "405ab6d225e3",
+          "eb5c9be548ed",
+          "9de7a929e68d",
+          "9cc165039f14",
+          "798ce360bbba"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e088f0b73e11",
+      "title": "Trump agrees to sit for January 19 deposition in $10bn BBC defamation lawsuit",
+      "rank": 5,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 4,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": "centre",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0f2deb157094",
+          "outlet_id": "sky",
+          "headline": "Trump to sit for deposition in $10bn BBC lawsuit",
+          "snippet": "US President Donald Trump has agreed to sit for a deposition starting in his $10bn defamation lawsuit against the BBC.",
+          "url": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176",
+          "published_at": "2026-12-15T18:01:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-trump-g20-summit-putin_7433261.jpg?20261214175808"
+        },
+        {
+          "id": "ff9e7f2719f2",
+          "outlet_id": "bbc",
+          "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "snippet": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+          "published_at": "2026-12-15T18:22:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
+        },
+        {
+          "id": "02440867b3d8",
+          "outlet_id": "scmp",
+          "headline": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+          "snippet": "A US federal judge on Tuesday scheduled President Donald Trump to sit for a deposition starting January 19 in his US$10 billion defamation lawsuit against the BBC. Federal Judge Jeffrey Kuntz signed…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+          "published_at": "2026-12-15T18:28:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/d05b0a38-50c0-4a1f-8b75-14caec3b7f89_0c5ec89e.jpg?itok=_AbEsv-g&v=1797359319"
+        },
+        {
+          "id": "d56ccb63b59b",
+          "outlet_id": "axios",
+          "headline": "Trump to sit for deposition in BBC case next month",
+          "snippet": "President Trump is set to sit for a deposition Jan. 19 in his $10 billion defamation lawsuit against the BBC. The big picture: Trump's legal offensive against the media could put a sitting president…",
+          "url": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january",
+          "published_at": "2026-12-15T18:48:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/xM7FrGN03Tto6c2UO_h3XZ_Y6OM=/0x0:5745x3232/1366x768/2026/12/15/1797353217722.jpeg"
+        },
+        {
+          "id": "3f5d777b95b5",
+          "outlet_id": "aljazeera",
+          "headline": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+          "snippet": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19",
+          "published_at": "2026-12-15T19:10:18Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b23d8f852f8b",
+          "outlet_id": "npr",
+          "headline": "BBC lawyers to question Trump under oath next month in defamation case",
+          "snippet": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+          "published_at": "2026-12-15T22:37:17Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump will sit for a deposition, answering questions under oath, in his defamation lawsuit against the BBC.",
+          "sources": [
+            "0f2deb157094",
+            "ff9e7f2719f2",
+            "02440867b3d8",
+            "d56ccb63b59b",
+            "3f5d777b95b5",
+            "b23d8f852f8b"
+          ]
+        },
+        {
+          "text": "The lawsuit seeks $10bn.",
+          "sources": [
+            "0f2deb157094",
+            "02440867b3d8",
+            "d56ccb63b59b",
+            "3f5d777b95b5"
+          ]
+        },
+        {
+          "text": "The deposition is set to start on 19 January, next month.",
+          "sources": [
+            "ff9e7f2719f2",
+            "02440867b3d8",
+            "d56ccb63b59b",
+            "3f5d777b95b5",
+            "b23d8f852f8b"
+          ]
+        },
+        {
+          "text": "The arrangement was reached or scheduled on Tuesday.",
+          "sources": [
+            "ff9e7f2719f2",
+            "02440867b3d8"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ff9e7f2719f2",
+              "quote": "Trump agrees to answer questions under oath",
+              "field": "headline"
+            },
+            {
+              "article_id": "d56ccb63b59b",
+              "quote": "Trump's legal offensive against the media could put a sitting president",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b23d8f852f8b",
+              "quote": "it will be the first time Trump has been deposed for any litigation while serving in office",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's agreement to sit for the deposition, which BBC News attributes to an agreement between lawyers.",
+              "sources": [
+                "0f2deb157094",
+                "ff9e7f2719f2"
+              ]
+            },
+            {
+              "text": "Highlights that this would be the first deposition of Trump while in office, set within his legal action against the media.",
+              "sources": [
+                "d56ccb63b59b",
+                "b23d8f852f8b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0f2deb157094",
+              "quote": "Trump to sit for deposition in $10bn BBC lawsuit",
+              "field": "headline"
+            },
+            {
+              "article_id": "b23d8f852f8b",
+              "quote": "BBC lawyers to question Trump under oath next month",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Trump's agreement and the novelty of a sitting president being deposed.",
+              "sources": [
+                "0f2deb157094",
+                "ff9e7f2719f2",
+                "d56ccb63b59b",
+                "b23d8f852f8b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "02440867b3d8",
+              "quote": "A US federal judge on Tuesday scheduled President Donald Trump to sit for a deposition",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3f5d777b95b5",
+              "quote": "over a documentary about the January 6, 2021 attack on the US Capitol",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names the federal judge who scheduled the deposition and describes the documentary at the centre of the suit.",
+              "sources": [
+                "02440867b3d8",
+                "3f5d777b95b5"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US President Donald Trump is to sit for a deposition from 19 January in his $10bn defamation lawsuit against the BBC. Lawyers reached an agreement on Tuesday, and a federal judge scheduled the deposition. The suit concerns a documentary about the 6 January 2021 attack on the US Capitol.",
+        "sources": [
+          "0f2deb157094",
+          "ff9e7f2719f2",
+          "02440867b3d8",
+          "d56ccb63b59b",
+          "3f5d777b95b5",
+          "b23d8f852f8b"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 16,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "6b8bd16db6a5",
+      "title": "Zelensky says he is ready to step down if Russia ends the war",
+      "rank": 6,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "25622db28eab",
+          "outlet_id": "france24",
+          "headline": "Zelensky says he is ready to step down if Russia ends the war",
+          "snippet": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war…",
+          "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+          "published_at": "2026-12-15T21:25:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/eaa95fce-f8c9-11f1-9b43-c96e65c7c051/w:1024/p:16x9/2026-12-15T191711Z-416147303-RC2G8PADOJCP-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY.jpg"
+        },
+        {
+          "id": "23f1cf46f7f0",
+          "outlet_id": "fox",
+          "headline": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+          "snippet": "Volodymyr Zelenskyy says he would step down and skip future elections if Vladimir Putin ends the Ukraine war and Kyiv gets security guarantees.",
+          "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+          "published_at": "2026-12-15T23:18:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/zelenskyy-trump-russian-oil-attacks.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "157458c5ab35",
+          "outlet_id": "mirror",
+          "headline": "Zelensky 'ready to resign' as Ukraine President and prepared to meet Putin for peace talks",
+          "snippet": "The Ukrainian president said he was \"ready yesterday\" to leave his post, and said he would open peace talks with Russia at a neutral venue in the future",
+          "url": "https://www.mirror.co.uk/news/world-news/zelensky-ready-resign-putin-trump-37982028",
+          "published_at": "2026-12-16T00:30:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/news/uk-news/article37879009.ece/ALTERNATES/s615/1_Ukraine-President-Volodymyr-Zelenskyy.jpg"
+        },
+        {
+          "id": "b57b7c415baa",
+          "outlet_id": "examiner",
+          "headline": "Zelensky offers to step down if it secures peace with Russia: ‘I’m ready yesterday’",
+          "snippet": "Ukrainian President Volodymyr Zelensky offered on Tuesday to relinquish his presidency and forgo reelection if it meant securing an end to Russia’s nearly five-year war against Ukraine. Zelensky’s…",
+          "url": "https://www.washingtonexaminer.com/news/world/4835600/zelensky-offers-step-down-russia-peace-deal/",
+          "published_at": "2026-12-16T00:39:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26342444407107.jpg?w=1024"
+        },
+        {
+          "id": "f82759fe38ca",
+          "outlet_id": "japantimes",
+          "headline": "Zelenskyy says he is ready to step down if Russia stops the war",
+          "snippet": "Ukraine would need security guarantees backed by the U.S. in such an event so there would be no return to hostilities, the Ukrainian president said.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
+          "published_at": "2026-12-16T00:46:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/thumbs/400x400/579346.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Zelensky said he is ready to step down as president if Russia ends or stops the war.",
+          "sources": [
+            "25622db28eab",
+            "23f1cf46f7f0",
+            "157458c5ab35",
+            "b57b7c415baa",
+            "f82759fe38ca"
+          ]
+        },
+        {
+          "text": "Zelensky said he would forgo or skip future elections as part of the offer.",
+          "sources": [
+            "25622db28eab",
+            "23f1cf46f7f0",
+            "b57b7c415baa"
+          ]
+        },
+        {
+          "text": "Zelensky said Ukraine would need security guarantees in such an event.",
+          "sources": [
+            "23f1cf46f7f0",
+            "f82759fe38ca"
+          ]
+        },
+        {
+          "text": "Zelensky said he was \"ready yesterday\" to leave his post.",
+          "sources": [
+            "157458c5ab35",
+            "b57b7c415baa"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "157458c5ab35",
+              "quote": "Zelensky 'ready to resign' as Ukraine President",
+              "field": "headline"
+            },
+            {
+              "article_id": "157458c5ab35",
+              "quote": "prepared to meet Putin for peace talks",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with his readiness to resign and his willingness to open peace talks with Russia at a neutral venue.",
+              "sources": [
+                "157458c5ab35"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "25622db28eab",
+              "quote": "Zelensky says he is ready to step down if Russia ends the war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the remarks to an exclusive interview with Reuters on Tuesday and mentions forgoing future elections.",
+              "sources": [
+                "25622db28eab"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "23f1cf46f7f0",
+              "quote": "offers to 'go out' if Putin ends war",
+              "field": "headline"
+            },
+            {
+              "article_id": "23f1cf46f7f0",
+              "quote": "as Trump pushes for Ukraine election",
+              "field": "headline"
+            },
+            {
+              "article_id": "b57b7c415baa",
+              "quote": "Zelensky offers to step down if it secures peace with Russia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the offer alongside Trump pushing for a Ukrainian election and names Putin as the one who must end the war.",
+              "sources": [
+                "23f1cf46f7f0"
+              ]
+            },
+            {
+              "text": "Describes the offer as relinquishing the presidency to secure an end to Russia's nearly five-year war.",
+              "sources": [
+                "b57b7c415baa"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Zelensky forgoing future elections.",
+          "sources": [
+            "25622db28eab",
+            "23f1cf46f7f0",
+            "b57b7c415baa"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention security guarantees as a condition.",
+          "sources": [
+            "23f1cf46f7f0"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Zelensky's stated readiness to open peace talks with Russia at a neutral venue.",
+          "sources": [
+            "157458c5ab35"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "23f1cf46f7f0",
+              "quote": "as Trump pushes for Ukraine election",
+              "field": "headline"
+            },
+            {
+              "article_id": "157458c5ab35",
+              "quote": "prepared to meet Putin for peace talks",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "West coverage highlights forgoing elections, the Reuters interview, Trump's push for an election and possible peace talks with Putin.",
+              "sources": [
+                "25622db28eab",
+                "23f1cf46f7f0",
+                "157458c5ab35",
+                "b57b7c415baa"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "f82759fe38ca",
+              "quote": "Zelenskyy says he is ready to step down if Russia stops the war",
+              "field": "headline"
+            },
+            {
+              "article_id": "f82759fe38ca",
+              "quote": "security guarantees backed by the U.S.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises that Ukraine would need US-backed security guarantees so there would be no return to hostilities.",
+              "sources": [
+                "f82759fe38ca"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Ukrainian President Volodymyr Zelensky said he would be willing to step down if Russia ends its war against Ukraine. Several reports say he would also forgo future elections, and some add that he wants security guarantees for Ukraine.",
+        "sources": [
+          "25622db28eab",
+          "23f1cf46f7f0",
+          "157458c5ab35",
+          "b57b7c415baa",
+          "f82759fe38ca"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Zelensky's readiness to step down if Russia ends the war. Right-leaning coverage links it to Trump's push for an election, left coverage to possible talks with Putin, and the East-bloc report to US-backed security guarantees. No claims are disputed between the outlets.",
+        "sources": [
+          "25622db28eab",
+          "23f1cf46f7f0",
+          "157458c5ab35",
+          "b57b7c415baa",
+          "f82759fe38ca"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "582caf1debc5",
+      "title": "EU foreign policy chief Kallas visits Israel to repair ties with new government",
+      "rank": 7,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2e91a7385ad6",
+          "outlet_id": "france24",
+          "headline": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+          "snippet": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under Benjamin…",
+          "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+          "published_at": "2026-12-15T07:01:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/b7cc93f8-f86c-11f1-a861-81092073cb3d/w:1024/p:16x9/2026-12-15T094440Z-1193244320-RC298PAOZNWQ-RTRMADP-3-ISRAEL-POLITICS-EU.jpg"
+        },
+        {
+          "id": "d9e70e4fc98d",
+          "outlet_id": "thenational",
+          "headline": "EU seeks 'new footing' in relations with Israel",
+          "snippet": "EU foreign affairs chief Kaja Kallas set her sights on repairing relations with Israel on Tuesday as she became the first overseas dignitary to visit Prime Minister Gadi Eisenkot's new government…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/15/eu-seeks-new-footing-in-relations-with-israel/",
+          "published_at": "2026-12-15T11:15:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/GCJYZWSWJVDCFDMUMAWNIZPENI?auth=4626033d6de4a234fa2b62978e7d107355cd8294d637307a86cdcb3930c76136&smart=true&width=4067&height=2288"
+        },
+        {
+          "id": "b167d6a3ce56",
+          "outlet_id": "bbc",
+          "headline": "Israel and EU's top diplomats promise to repair strained relations",
+          "snippet": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+          "published_at": "2026-12-15T14:46:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "d8639ecbf4eb",
+          "outlet_id": "thehindu",
+          "headline": "Israel seeks reset with EU top diplomat, vows action on settlers",
+          "snippet": "In a drastic shift in tone, Foreign Minister Yair Lapid acknowledged legitimate criticism over extremist Israeli settlers’ rampant violence against Palestinians in the occupied West Bank",
+          "url": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece",
+          "published_at": "2026-12-15T17:05:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/yk7uej/article71819608.ece/alternates/LANDSCAPE_1200/2026-12-14T151633Z_2091036368_RC2Q7PAH428O_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "d5f6da613d61",
+          "outlet_id": "guardian",
+          "headline": "New Israeli foreign minister promises to crack down on settler violence",
+          "snippet": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli…",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "published_at": "2026-12-15T20:31:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=460&quality=85&auto=format&fit=max&s=1785bc5dddbcb695da3e8335d4766793"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Kaja Kallas, the EU's foreign policy chief, visited Israel to repair relations between the EU and Israel.",
+          "sources": [
+            "2e91a7385ad6",
+            "d9e70e4fc98d",
+            "b167d6a3ce56",
+            "d8639ecbf4eb",
+            "d5f6da613d61"
+          ]
+        },
+        {
+          "text": "Israel has a new government led by Prime Minister Gadi Eisenkot.",
+          "sources": [
+            "2e91a7385ad6",
+            "d9e70e4fc98d"
+          ]
+        },
+        {
+          "text": "Israeli settler violence in the West Bank featured in the talks, with Foreign Minister Yair Lapid vowing action against it.",
+          "sources": [
+            "b167d6a3ce56",
+            "d8639ecbf4eb",
+            "d5f6da613d61"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d5f6da613d61",
+              "quote": "New Israeli foreign minister promises to crack down on settler violence",
+              "field": "headline"
+            },
+            {
+              "article_id": "d5f6da613d61",
+              "quote": "new government backs settlement expansion across occupied Palestine",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Lapid's pledge to crack down on settler violence while noting the new government backs settlement expansion.",
+              "sources": [
+                "d5f6da613d61"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2e91a7385ad6",
+              "quote": "EU top chief hails Israel's shift from 'extremist' policies",
+              "field": "headline"
+            },
+            {
+              "article_id": "b167d6a3ce56",
+              "quote": "The mood was positive",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Kallas welcoming a shift in Israeli policy and ties damaged under Benjamin Netanyahu's government.",
+              "sources": [
+                "2e91a7385ad6"
+              ]
+            },
+            {
+              "text": "Describes a positive mood in talks covering the Gaza war and settler violence in the West Bank.",
+              "sources": [
+                "b167d6a3ce56"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the new government backs settlement expansion.",
+          "sources": [
+            "d5f6da613d61"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the Gaza war was discussed in the talks.",
+          "sources": [
+            "b167d6a3ce56"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "2e91a7385ad6",
+              "quote": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+              "field": "headline"
+            },
+            {
+              "article_id": "b167d6a3ce56",
+              "quote": "promise to repair strained relations",
+              "field": "headline"
+            },
+            {
+              "article_id": "d5f6da613d61",
+              "quote": "promises to crack down on settler violence",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises mutual promises to repair ties, Kallas praising a policy shift, and the settlement expansion backed by the new government.",
+              "sources": [
+                "2e91a7385ad6",
+                "b167d6a3ce56",
+                "d5f6da613d61"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "d9e70e4fc98d",
+              "quote": "EU seeks 'new footing' in relations with Israel",
+              "field": "headline"
+            },
+            {
+              "article_id": "d8639ecbf4eb",
+              "quote": "In a drastic shift in tone",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes Kallas was the first overseas dignitary to visit Eisenkot's new government.",
+              "sources": [
+                "d9e70e4fc98d"
+              ]
+            },
+            {
+              "text": "Highlights Lapid acknowledging legitimate criticism over settler violence against Palestinians as a change in tone.",
+              "sources": [
+                "d8639ecbf4eb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "EU foreign policy chief Kaja Kallas visited Israel on Tuesday for talks with Prime Minister Gadi Eisenkot's new government, aimed at repairing strained relations. Foreign Minister Yair Lapid pledged to act against settler violence in the occupied West Bank.",
+        "sources": [
+          "2e91a7385ad6",
+          "d9e70e4fc98d",
+          "b167d6a3ce56",
+          "d8639ecbf4eb",
+          "d5f6da613d61"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Kallas visited Israel to repair EU ties with the new government. Centre outlets lead with a positive mood and a policy shift, the left outlet adds that the government backs settlement expansion, and Eastern outlets stress a new footing and a change in tone; no outlet disputes another's facts.",
+        "sources": [
+          "2e91a7385ad6",
+          "d9e70e4fc98d",
+          "b167d6a3ce56",
+          "d8639ecbf4eb",
+          "d5f6da613d61"
+        ]
+      },
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "aa2e75ea3e0e",
+      "title": "Trump and Xi hold private dinner in Miami at end of G20",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 2,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "3ae3e3b18aad",
+          "outlet_id": "bbc",
+          "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "snippet": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
+          "published_at": "2026-12-15T08:47:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg"
+        },
+        {
+          "id": "0342c7d384b7",
+          "outlet_id": "scmp",
+          "headline": "Xi and Trump begin fourth meeting this year with AI guard rails in focus",
+          "snippet": "This live article is freely available to our registered users. Please log in or create an account. Chinese President Xi Jinping and his US counterpart Donald Trump have begun talks in Miami…",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+          "published_at": "2026-12-15T14:50:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/39002eca-50b2-4ca5-b21d-046771b76792_b04754a9.jpg?itok=2JVlI9Dn&v=1797381366"
+        },
+        {
+          "id": "bfb0e6b91593",
+          "outlet_id": "thehindu",
+          "headline": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+          "snippet": "U.S. President Donald Trump has made it clear that his hosting duties at his Miami-area golf club have been focused on Xi Jinping despite their friction over trade and global conflicts",
+          "url": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
+          "published_at": "2026-12-15T21:51:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/67ly4b/article71820029.ece/alternates/LANDSCAPE_1200/2026-12-15T202128Z_570864857_RC2G8PAKDMRV_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "id": "d42409982a11",
+          "outlet_id": "toi",
+          "headline": "Trump hosts Xi for private dinner in Miami, US-China AI guardrails in focus for talks",
+          "snippet": "The planned dinner between Trump and Xi is expected to include discussion of AI safeguards. Trump said shared rules were possible, yet opposed regulation without matching action from China. Xi…",
+          "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-hosts-xi-jinping-for-private-dinner-in-miami-us-china-ai-guardrails-in-focus-for-talks/articleshow/136774126.cms",
+          "published_at": "2026-12-15T23:50:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136774143,imgsize-63916.cms"
+        },
+        {
+          "id": "1745daf7ab6d",
+          "outlet_id": "dailymail",
+          "headline": "Trump gushes over Xi Jinping as Chinese President arrives for private dinner after leaders' bromance at G20",
+          "snippet": "President Donald Trump grinned as he greeted Chinese President Xi Jinping ahead of the leaders' private dinner Tuesday night at Trump National Doral Miami.",
+          "url": "https://www.dailymail.com/news/article-16372659/Trump-greets-Xi-Jinping-private-g20-dinner.html",
+          "published_at": "2026-12-16T01:27:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/16/00/113113067-0-image-a-9_1797380530218.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump and Xi met in Miami, with Trump hosting Xi at his Miami-area golf club, Trump National Doral Miami.",
+          "sources": [
+            "0342c7d384b7",
+            "bfb0e6b91593",
+            "d42409982a11",
+            "1745daf7ab6d"
+          ]
+        },
+        {
+          "text": "This is the leaders' fourth meeting this year.",
+          "sources": [
+            "3ae3e3b18aad",
+            "0342c7d384b7"
+          ]
+        },
+        {
+          "text": "The two leaders held a private dinner.",
+          "sources": [
+            "d42409982a11",
+            "1745daf7ab6d"
+          ]
+        },
+        {
+          "text": "AI guardrails or safeguards were a focus of the talks.",
+          "sources": [
+            "0342c7d384b7",
+            "d42409982a11"
+          ]
+        },
+        {
+          "text": "The meeting took place in the context of the G20.",
+          "sources": [
+            "bfb0e6b91593",
+            "1745daf7ab6d"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3ae3e3b18aad",
+              "quote": "What's at stake",
+              "field": "headline"
+            },
+            {
+              "article_id": "3ae3e3b18aad",
+              "quote": "Their relationship faces several hurdles",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the stakes of the meeting and hurdles facing the relationship, noting it is the fourth and final meeting this year.",
+              "sources": [
+                "3ae3e3b18aad"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "1745daf7ab6d",
+              "quote": "Trump gushes over Xi Jinping",
+              "field": "headline"
+            },
+            {
+              "article_id": "1745daf7ab6d",
+              "quote": "leaders' bromance at G20",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's warm greeting of Xi as he arrived for the private dinner at Trump National Doral Miami.",
+              "sources": [
+                "1745daf7ab6d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the private dinner at Trump National Doral Miami.",
+          "sources": [
+            "1745daf7ab6d"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention hurdles facing the relationship or that this is the fourth meeting this year.",
+          "sources": [
+            "3ae3e3b18aad"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3ae3e3b18aad",
+              "quote": "Their relationship faces several hurdles",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1745daf7ab6d",
+              "quote": "Trump gushes over Xi Jinping",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "West-bloc coverage focuses on the state of the personal relationship, from hurdles to a warm greeting.",
+              "sources": [
+                "3ae3e3b18aad",
+                "1745daf7ab6d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "0342c7d384b7",
+              "quote": "AI guard rails in focus",
+              "field": "headline"
+            },
+            {
+              "article_id": "bfb0e6b91593",
+              "quote": "little substance followed their meetings",
+              "field": "headline"
+            },
+            {
+              "article_id": "d42409982a11",
+              "quote": "opposed regulation without matching action from China",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "East-bloc coverage foregrounds AI guardrails as a subject of the talks, including Trump's position on matching action from China.",
+              "sources": [
+                "0342c7d384b7",
+                "d42409982a11"
+              ]
+            },
+            {
+              "text": "The Hindu describes VIP treatment for Xi but little substance, amid friction over trade and global conflicts.",
+              "sources": [
+                "bfb0e6b91593"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US President Donald Trump hosted Chinese President Xi Jinping for a private dinner at Trump National Doral Miami around the G20, their fourth meeting this year. Talks were expected to cover AI safeguards.",
+        "sources": [
+          "3ae3e3b18aad",
+          "0342c7d384b7",
+          "bfb0e6b91593",
+          "d42409982a11",
+          "1745daf7ab6d"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees Trump hosted Xi in Miami for a private dinner, their fourth meeting this year. Western outlets frame it around the relationship, from hurdles to warmth, while Eastern outlets emphasise AI guardrails and, in one case, little substance. No outlet contradicts another.",
+        "sources": [
+          "3ae3e3b18aad",
+          "0342c7d384b7",
+          "bfb0e6b91593",
+          "d42409982a11",
+          "1745daf7ab6d"
+        ]
+      },
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a6c607546e5a",
+      "title": "AfD premier in Saxony-Anhalt announces 'remigration' office",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8d957fa824b3",
+          "outlet_id": "france24",
+          "headline": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+          "snippet": "Germany's ​new far-right state ​premier, Ulrich Siegmund, pledged to press ahead with a ​hardline ‌immigration ⁠agenda in his first ‌parliamentary address in Saxony-Anhalt on ⁠Tuesday.",
+          "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+          "published_at": "2026-12-15T12:26:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/2b1419d8-f879-11f1-aac7-9da4d4abbad2/w:1024/p:16x9/6ebfffd51270939c2920d6c87f0fb11173efcf56.jpg"
+        },
+        {
+          "id": "f43a50eb7230",
+          "outlet_id": "thehindu",
+          "headline": "German far-right state leader to establish ‘remigration’ office",
+          "snippet": "The anti-immigration and anti-Islam party, which promised ‘deportations from minute one’ on the campaign trail, will immediately set up a ‘coordination office for remigration’ in the state leader's…",
+          "url": "https://www.thehindu.com/news/international/german-far-right-state-leader-to-establish-remigration-office/article71818964.ece",
+          "published_at": "2026-12-15T14:53:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/eqhftn/article71818994.ece/alternates/LANDSCAPE_1200/2026-12-15T104654Z_1703334933_RC2A8PALOKIB_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT.JPG"
+        },
+        {
+          "id": "8d4a609bcc03",
+          "outlet_id": "guardian",
+          "headline": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+          "snippet": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+          "published_at": "2026-12-15T16:13:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/372dc4ff5d287254b62de54a0be1ec719f2f9a3a/862_0_4790_3832/master/4790.jpg?width=460&quality=85&auto=format&fit=max&s=2b66cf47e278b25f7f947454dd716786"
+        },
+        {
+          "id": "d8915a9d6e49",
+          "outlet_id": "bbc",
+          "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "snippet": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+          "published_at": "2026-12-15T17:02:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
+        },
+        {
+          "id": "9026213b40a3",
+          "outlet_id": "japantimes",
+          "headline": "New German far-right state premier unveils plans for ‘remigration’ office",
+          "snippet": "Under a 10-point program, Ulrich Siegmund promised to deport people with no legal right to remain in Germany \"from the first minute.\"",
+          "url": "https://www.japantimes.co.jp/news/2026/12/16/world/german-premier-remigration-office/",
+          "published_at": "2026-12-16T01:35:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/thumbs/400x400/579350.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Ulrich Siegmund, a far-right (AfD) state premier in Saxony-Anhalt, plans to set up a 'remigration' office or unit.",
+          "sources": [
+            "8d957fa824b3",
+            "f43a50eb7230",
+            "8d4a609bcc03",
+            "d8915a9d6e49",
+            "9026213b40a3"
+          ]
+        },
+        {
+          "text": "The announcement came in his first speech or parliamentary address as Saxony-Anhalt leader.",
+          "sources": [
+            "8d957fa824b3",
+            "d8915a9d6e49"
+          ]
+        },
+        {
+          "text": "Siegmund or his party pledged deportations 'from the first minute' or 'from minute one'.",
+          "sources": [
+            "f43a50eb7230",
+            "9026213b40a3"
+          ]
+        },
+        {
+          "text": "The remigration plan is one of a wider set of policies announced by Siegmund.",
+          "sources": [
+            "8d4a609bcc03",
+            "d8915a9d6e49",
+            "9026213b40a3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8d4a609bcc03",
+              "quote": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt",
+              "field": "headline"
+            },
+            {
+              "article_id": "8d4a609bcc03",
+              "quote": "‘mandatory work requirement’ for asylum seekers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with additional measures: a mandatory work requirement for asylum seekers and moves to exit the public broadcaster.",
+              "sources": [
+                "8d4a609bcc03"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "8d957fa824b3",
+              "quote": "Germany's first far-right premier since Nazi era",
+              "field": "headline"
+            },
+            {
+              "article_id": "d8915a9d6e49",
+              "quote": "the highly contentious migrant plan",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Siegmund as Germany's first far-right premier since the Nazi era.",
+              "sources": [
+                "8d957fa824b3"
+              ]
+            },
+            {
+              "text": "Describes the migrant plan as highly contentious and places it in his first speech as leader.",
+              "sources": [
+                "d8915a9d6e49",
+                "8d957fa824b3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the plans were set out in Siegmund's first address as premier.",
+          "sources": [
+            "8d957fa824b3",
+            "d8915a9d6e49"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the planned mandatory work requirement for asylum seekers.",
+          "sources": [
+            "8d4a609bcc03"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8d957fa824b3",
+              "quote": "Germany's first far-right premier since Nazi era",
+              "field": "headline"
+            },
+            {
+              "article_id": "d8915a9d6e49",
+              "quote": "the highly contentious migrant plan",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the office in historical context and among other policies, including a work requirement for asylum seekers and leaving the public broadcaster.",
+              "sources": [
+                "8d957fa824b3",
+                "8d4a609bcc03",
+                "d8915a9d6e49"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "f43a50eb7230",
+              "quote": "promised ‘deportations from minute one’ on the campaign trail",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9026213b40a3",
+              "quote": "deport people with no legal right to remain in Germany",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the deportation pledge and describes the party as anti-immigration and anti-Islam.",
+              "sources": [
+                "f43a50eb7230",
+                "9026213b40a3"
+              ]
+            },
+            {
+              "text": "Notes the office will be set up immediately, under a 10-point programme.",
+              "sources": [
+                "f43a50eb7230",
+                "9026213b40a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Ulrich Siegmund, the new far-right AfD premier of the German state of Saxony-Anhalt, announced plans to set up an office for 'remigration'. He set out this and other policies in his first address as state leader, including a pledge to deport people with no legal right to remain.",
+        "sources": [
+          "8d957fa824b3",
+          "f43a50eb7230",
+          "8d4a609bcc03",
+          "d8915a9d6e49",
+          "9026213b40a3"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 21,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "23ddcdc58560",
+      "title": "Trump defends ties with Putin and criticises Zelensky at closing G20 press conference",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "dbebb5b37941",
+          "outlet_id": "thehindu",
+          "headline": "Trump defends Russia stance, says ‘here to make peace’",
+          "snippet": "Trump added that his relationship with Putin is ‘a positive, not a negative’",
+          "url": "https://www.thehindu.com/news/international/trump-defends-russia-stance-says-here-to-make-peace/article71820034.ece",
+          "published_at": "2026-12-15T22:46:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/lcwaya/article71820036.ece/alternates/LANDSCAPE_1200/2026-12-15T223839Z_991065923_RC2L8PABJN2B_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "id": "02c7aeb9c807",
+          "outlet_id": "nbc",
+          "headline": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+          "snippet": "President Trump says his relationship with Russia's President Vladimir Putin is a \"positive\" for geopolitics, and that there could be \"a WWIII\" if it wasn't for him. Trump says Putin has the…",
+          "url": "https://www.nbcnews.com/now/video/trump-says-his-relationship-with-putin-is-a-positive-for-geopolitics-275332165836",
+          "published_at": "2026-12-15T22:47:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797374858684_now_brk_trump_putin_relationship_261215_S3_1920x1080-nmujlu.jpg"
+        },
+        {
+          "id": "86ff4a4280c6",
+          "outlet_id": "nypost",
+          "headline": "Trump slams Zelensky as ‘not a good president,’ urges him to step down or hold election",
+          "snippet": "Trump attacked Zelensky after a prior questioner asked him why he broke with other US allies attending the G20 who focused their criticism on Russian President Vladimir Putin.",
+          "url": "https://nypost.com/2026/12/15/us-news/trump-slams-zelensky-as-not-a-good-president-urges-him-to-step-down-or-hold-election/",
+          "published_at": "2026-12-15T23:09:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpresident-donald-trump-listens-question-152282242.jpg?w%3D1024"
+        },
+        {
+          "id": "f0ac669c63ab",
+          "outlet_id": "dailymail",
+          "headline": "Trump defends relationship with Putin as he dares Zelensky to resign and tussles with Kaitlan Collins over corruption",
+          "snippet": "President Donald Trump spent much of his G20 press conference Tuesday justifying his softer approach to Russian President Vladimir Putin and dared the Ukrainian President to resign.",
+          "url": "https://www.dailymail.com/news/article-16372337/donald-trump-g20-presser-putin-zelensky.html",
+          "published_at": "2026-12-16T00:49:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/15/23/113112015-0-image-m-55_1797376909656.jpg"
+        },
+        {
+          "id": "f5f88fa8c653",
+          "outlet_id": "aljazeera",
+          "headline": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+          "snippet": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2",
+          "published_at": "2026-12-16T01:35:40Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump defended his relationship with Putin, describing it as a positive.",
+          "sources": [
+            "dbebb5b37941",
+            "02c7aeb9c807",
+            "f0ac669c63ab"
+          ]
+        },
+        {
+          "text": "Trump criticised Ukrainian President Zelensky.",
+          "sources": [
+            "86ff4a4280c6",
+            "f0ac669c63ab",
+            "f5f88fa8c653"
+          ]
+        },
+        {
+          "text": "Trump urged or dared Zelensky to resign.",
+          "sources": [
+            "86ff4a4280c6",
+            "f0ac669c63ab"
+          ]
+        },
+        {
+          "text": "The remarks came at Trump's G20 press conference or final G20 address.",
+          "sources": [
+            "86ff4a4280c6",
+            "f0ac669c63ab",
+            "f5f88fa8c653"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "02c7aeb9c807",
+              "quote": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+              "field": "headline"
+            },
+            {
+              "article_id": "02c7aeb9c807",
+              "quote": "there could be \"a WWIII\" if it wasn't for him",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's description of his Putin relationship as positive for geopolitics, and his claim that a WWIII could have happened without him.",
+              "sources": [
+                "02c7aeb9c807"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "86ff4a4280c6",
+              "quote": "Trump slams Zelensky as ‘not a good president,’",
+              "field": "headline"
+            },
+            {
+              "article_id": "f0ac669c63ab",
+              "quote": "dares Zelensky to resign",
+              "field": "headline"
+            },
+            {
+              "article_id": "f0ac669c63ab",
+              "quote": "tussles with Kaitlan Collins over corruption",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's attacks on Zelensky and his call for Zelensky to resign or hold an election.",
+              "sources": [
+                "86ff4a4280c6",
+                "f0ac669c63ab"
+              ]
+            },
+            {
+              "text": "Notes Trump broke with other US allies at the G20 who focused their criticism on Putin.",
+              "sources": [
+                "86ff4a4280c6"
+              ]
+            },
+            {
+              "text": "Describes Trump's approach to Putin as softer and mentions an exchange with Kaitlan Collins over corruption.",
+              "sources": [
+                "f0ac669c63ab"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's criticism of Zelensky or his call for Zelensky to resign or hold an election.",
+          "sources": [
+            "86ff4a4280c6",
+            "f0ac669c63ab"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Trump's claim that there could be a WWIII if it were not for him.",
+          "sources": [
+            "02c7aeb9c807"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "86ff4a4280c6",
+              "quote": "urges him to step down or hold election",
+              "field": "headline"
+            },
+            {
+              "article_id": "02c7aeb9c807",
+              "quote": "a 'positive' for geopolitics",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's call for Zelensky to resign and his defence of the Putin relationship, including the WWIII claim.",
+              "sources": [
+                "02c7aeb9c807",
+                "86ff4a4280c6",
+                "f0ac669c63ab"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "dbebb5b37941",
+              "quote": "says ‘here to make peace’",
+              "field": "headline"
+            },
+            {
+              "article_id": "f5f88fa8c653",
+              "quote": "accusing Ukraine of holding up peace efforts with Russia",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f5f88fa8c653",
+              "quote": "talks China AI",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds peace efforts, including Trump saying he is here to make peace and accusing Ukraine of holding up peace with Russia.",
+              "sources": [
+                "dbebb5b37941",
+                "f5f88fa8c653"
+              ]
+            },
+            {
+              "text": "Mentions that Trump also talked about China and AI in his final G20 address.",
+              "sources": [
+                "f5f88fa8c653"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "At his closing G20 press conference, Donald Trump defended his relationship with Vladimir Putin, calling it a positive. He criticised Volodymyr Zelensky, urging him to step down or hold an election, and accused Ukraine of holding up peace efforts with Russia.",
+        "sources": [
+          "dbebb5b37941",
+          "02c7aeb9c807",
+          "86ff4a4280c6",
+          "f0ac669c63ab",
+          "f5f88fa8c653"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Trump defending his Putin relationship and criticising Zelensky at the G20. The left outlet leads with his WWIII claim, right outlets with his call for Zelensky to resign, and East-bloc outlets with peace efforts. No coverage contradicts another.",
+        "sources": [
+          "dbebb5b37941",
+          "02c7aeb9c807",
+          "86ff4a4280c6",
+          "f0ac669c63ab",
+          "f5f88fa8c653"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
