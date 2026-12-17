@@ -1,0 +1,4118 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T12:42:39.323806Z",
+  "date": "2026-12-17",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.65752,
+    "outlets_polled": 29,
+    "articles_collected": 658,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "1 feed item(s) dropped at collect (link_off_domain=1)"
+    ],
+    "validation": {
+      "kept": 291,
+      "dropped_by_reason": {
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "173a23fa52a6",
+      "title": "Trump vetoes bill requiring release of more Epstein files; Congress weighs override",
+      "rank": 1,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 5,
+          "right": 2
+        },
+        "bloc": {
+          "west": 9,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "623c548bdf85",
+          "outlet_id": "nbc",
+          "headline": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+          "snippet": "With less than 20 minutes before it became law, President Donald Trump late Wednesday night vetoed a newly passed bill designed to compel his administration to release more files on Jeffrey Epstein…",
+          "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+          "published_at": "2026-12-16T20:57:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-04/250909-jeffrey-epstein-mn-1545-a3b181-b92426.jpg"
+        },
+        {
+          "id": "4257d5e8918c",
+          "outlet_id": "sky",
+          "headline": "'A pathetic veto': Trump blocks Epstein bill with minutes to go",
+          "snippet": "Donald Trump has vetoed legislation that would force his administration to release more files on Jeffrey Epstein.",
+          "url": "https://news.sky.com/story/trump-vetoes-legislation-that-would-force-more-epstein-files-to-be-released-13624663",
+          "published_at": "2026-12-17T04:49:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/25/12/1920x1080/skynews-jeffrey-epstein-epstein-files_7101474.jpg?20251219211329"
+        },
+        {
+          "id": "6d1147440c84",
+          "outlet_id": "examiner",
+          "headline": "Trump vetoes Epstein bill, setting up dramatic congressional override",
+          "snippet": "President Donald Trump vetoed a bill late Wednesday night that sought to force the release of more files related to convicted sex offender Jeffrey Epstein, just minutes before the midnight deadline…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4837341/trump-veto-epstein-bill-congressional-override/",
+          "published_at": "2026-12-17T05:08:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2025/12/FEA.Epstein1.121025.jpg?w=700"
+        },
+        {
+          "id": "d76c4d6b718e",
+          "outlet_id": "nypost",
+          "headline": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+          "snippet": "The 11th-hour veto was read on the House floor just 20 minutes before a midnight deadline for the president to act on the Epstein Files Transparency Act II, which would otherwise have become law…",
+          "url": "https://nypost.com/2026/12/17/us-news/trump-vetoes-new-epstein-files-bill-minutes-before-it-was-set-to-become-law/",
+          "published_at": "2026-12-17T05:26:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpresident-donald-trump-speaks-news-152282170_e8e126.jpg?w%3D1024"
+        },
+        {
+          "id": "a6b10cd82e86",
+          "outlet_id": "npr",
+          "headline": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+          "snippet": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+          "published_at": "2026-12-17T05:26:09Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "39c5551f999d",
+          "outlet_id": "france24",
+          "headline": "Trump vetoes Epstein files bill minutes before deadline",
+          "snippet": "The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress. The bill…",
+          "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+          "published_at": "2026-12-17T05:45:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg"
+        },
+        {
+          "id": "908837139ac7",
+          "outlet_id": "scmp",
+          "headline": "Trump vetoes bill to release Epstein files: ‘old, yesterday’s news’",
+          "snippet": "US ⁠President ⁠Donald ⁠Trump said the legislation requiring the release ‌of Epstein files would not result in additional public transparency, moments after he vetoed ⁠it, calling it “patently…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news",
+          "published_at": "2026-12-17T05:50:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/9dcddf6c-3d8f-47c8-9f9f-c21b44afc37a_0bbf900d.jpg?itok=AuVyxFif&v=1797486626"
+        },
+        {
+          "id": "17344a878e14",
+          "outlet_id": "thehindu",
+          "headline": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+          "snippet": "President Donald Trump said the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims” and said the bill would take resources…",
+          "url": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+          "published_at": "2026-12-17T07:25:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1n3h8d/article71826108.ece/alternates/LANDSCAPE_1200/Trump_Epstein_07986.jpg"
+        },
+        {
+          "id": "7863b25342cb",
+          "outlet_id": "bbc",
+          "headline": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "snippet": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
+          "published_at": "2026-12-17T07:52:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "5f9629206d6b",
+          "outlet_id": "timesofisrael",
+          "headline": "Trump vetoes bill to release more Epstein files, daring Congress to override him",
+          "snippet": "US president rejects calls for transparency; House expected to immediately quash his move; Senate leader Schumer calls it 'pathetic'; some Republicans also complain",
+          "url": "https://www.timesofisrael.com/trump-vetoes-bill-to-release-more-epstein-files-daring-congress-to-override-him/",
+          "published_at": "2026-12-17T08:28:43Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d653db5590a3",
+          "outlet_id": "aljazeera",
+          "headline": "Trump defends decision to veto Epstein bill",
+          "snippet": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill",
+          "published_at": "2026-12-17T08:37:10Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "099f3c58d73e",
+          "outlet_id": "aljazeera",
+          "headline": "Trump vetoes Epstein files bill: What happens next?",
+          "snippet": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next",
+          "published_at": "2026-12-17T09:22:55Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fdd3854f7a2a",
+          "outlet_id": "bbc",
+          "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "snippet": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+          "published_at": "2026-12-17T10:59:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "9bf8f6c40346",
+          "outlet_id": "axios",
+          "headline": "Why Trump said he vetoed the Epstein files bill",
+          "snippet": "President Trump said Thursday he vetoed a bill calling for more Epstein files releases because it was \"old, yesterday's news\" and he did not want the country to fall into an \"Epstein Trap.\" Why it…",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement",
+          "published_at": "2026-12-17T11:32:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/R3SVho543Klk7QUlChOeAX2OL8c=/0x337:5165x3242/1366x768/2026/12/17/1797506048256.jpeg"
+        },
+        {
+          "id": "03c0cec52188",
+          "outlet_id": "axios",
+          "headline": "Trump vetoes bill calling for release of more Epstein files",
+          "snippet": "President Trump late Wednesday vetoed the bill that called for the Justice Department to release more Justice Department files involving the late sex offender Jeffrey Epstein. Why it matters: The…",
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+          "published_at": "2026-12-17T11:54:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/968sPVKSK2knpBaLwnSerViN5_s=/0x0:5745x3232/1366x768/2026/12/17/1797477812772.jpg"
+        },
+        {
+          "id": "7bb27958ab4b",
+          "outlet_id": "nypost",
+          "headline": "House sets Thursday morning vote to override Trump veto of second Epstein files bill",
+          "snippet": "The House is set to vote later Thursday morning on overriding President Trump’s veto of bipartisan legislation that would force the Justice Department to release more files on the case of the late…",
+          "url": "https://nypost.com/2026/12/17/us-news/house-sets-thursday-morning-vote-to-override-trump-veto-of-second-epstein-files-bill/",
+          "published_at": "2026-12-17T11:55:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-president-donald-trump-looks-152267579.jpg?w%3D1024"
+        },
+        {
+          "id": "71db9d5d5f85",
+          "outlet_id": "guardian",
+          "headline": "Congress looks set to overturn Trump’s veto on more Epstein disclosures | First Thing",
+          "snippet": "Two-thirds majority in House and Senate would pass bill without Trump’s signature. Plus, a stunning interactive look at spectacular new Nasa images Good morning. Congress is likely to override…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
+          "published_at": "2026-12-17T12:06:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=460&quality=85&auto=format&fit=max&s=432af26be96d34111abd29b146edd245"
+        },
+        {
+          "id": "1423610db183",
+          "outlet_id": "bbc",
+          "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+          "snippet": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+          "published_at": "2026-12-17T12:13:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "b03cb3e82e19",
+          "outlet_id": "npr",
+          "headline": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "snippet": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+          "published_at": "2026-12-17T12:13:24Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2ba7a8609325",
+          "outlet_id": "nypost",
+          "headline": "Read Trump’s full message vetoing bill to release more Epstein files",
+          "snippet": "President Trump vetoed the Epstein Files Transparency Act II late Wednesday, just minutes before it was set to become law. Read his full statement here.",
+          "url": "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/",
+          "published_at": "2026-12-17T12:15:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-ge0yidmju-1797509606234.jpg?quality%3D90%26strip%3Dall%261797491662"
+        },
+        {
+          "id": "49df15b9eadd",
+          "outlet_id": "guardian",
+          "headline": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
+          "snippet": "The US president vetoed the bill minutes before it was set to pass into law Sign up for the Breaking News US email to get newsletter alerts in your inbox in Washington Howard Lutnick, the US…",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+          "published_at": "2026-12-17T12:29:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d4edba91b59b9fa4e78c5122456a1f85410591c0/723_0_6611_5289/master/6611.jpg?width=460&quality=85&auto=format&fit=max&s=334d86c5e59bc9957c9cc2a31b106e94"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump vetoed a bill that would force his administration to release more files on Jeffrey Epstein.",
+          "sources": [
+            "623c548bdf85",
+            "4257d5e8918c",
+            "6d1147440c84",
+            "d76c4d6b718e",
+            "a6b10cd82e86",
+            "39c5551f999d",
+            "908837139ac7",
+            "17344a878e14",
+            "5f9629206d6b",
+            "d653db5590a3",
+            "03c0cec52188",
+            "2ba7a8609325"
+          ]
+        },
+        {
+          "text": "The veto came minutes before the deadline at which the bill would have become law without his signature.",
+          "sources": [
+            "623c548bdf85",
+            "4257d5e8918c",
+            "6d1147440c84",
+            "d76c4d6b718e",
+            "39c5551f999d",
+            "7863b25342cb",
+            "1423610db183",
+            "b03cb3e82e19",
+            "2ba7a8609325",
+            "49df15b9eadd"
+          ]
+        },
+        {
+          "text": "Congress, starting with the House, is moving to override the veto.",
+          "sources": [
+            "623c548bdf85",
+            "6d1147440c84",
+            "a6b10cd82e86",
+            "17344a878e14",
+            "5f9629206d6b",
+            "099f3c58d73e",
+            "7bb27958ab4b",
+            "71db9d5d5f85",
+            "1423610db183",
+            "49df15b9eadd"
+          ]
+        },
+        {
+          "text": "The bill is named the Epstein Files Transparency Act II.",
+          "sources": [
+            "d76c4d6b718e",
+            "39c5551f999d",
+            "2ba7a8609325"
+          ]
+        },
+        {
+          "text": "The bill had bipartisan or overwhelming backing in Congress.",
+          "sources": [
+            "a6b10cd82e86",
+            "39c5551f999d",
+            "7bb27958ab4b"
+          ]
+        },
+        {
+          "text": "Trump called the matter \"old, yesterday's news\" when explaining the veto.",
+          "sources": [
+            "908837139ac7",
+            "9bf8f6c40346"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "623c548bdf85",
+              "quote": "setting up override showdown with Congress",
+              "field": "headline"
+            },
+            {
+              "article_id": "71db9d5d5f85",
+              "quote": "Congress looks set to overturn Trump’s veto",
+              "field": "headline"
+            },
+            {
+              "article_id": "49df15b9eadd",
+              "quote": "Trump faces congressional showdown",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the coming confrontation with Congress and the likelihood of an override.",
+              "sources": [
+                "623c548bdf85",
+                "71db9d5d5f85",
+                "49df15b9eadd"
+              ]
+            },
+            {
+              "text": "Notes that a two-thirds majority in both chambers would pass the bill without Trump's signature.",
+              "sources": [
+                "71db9d5d5f85"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "4257d5e8918c",
+              "quote": "'A pathetic veto'",
+              "field": "headline"
+            },
+            {
+              "article_id": "a6b10cd82e86",
+              "quote": "The veto is only the president's third in his second term.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1423610db183",
+              "quote": "lawmakers look poised to defy him on Thursday",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9bf8f6c40346",
+              "quote": "Why Trump said he vetoed the Epstein files bill",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's stated reasons, including \"old, yesterday's news\" and avoiding an \"Epstein Trap\".",
+              "sources": [
+                "9bf8f6c40346"
+              ]
+            },
+            {
+              "text": "Describes the veto as a rare one on a bipartisan issue where his party went against his wishes.",
+              "sources": [
+                "a6b10cd82e86"
+              ]
+            },
+            {
+              "text": "Emphasises the last-minute timing, including the letter read to the House for ten minutes.",
+              "sources": [
+                "7863b25342cb",
+                "39c5551f999d",
+                "4257d5e8918c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "6d1147440c84",
+              "quote": "setting up dramatic congressional override",
+              "field": "headline"
+            },
+            {
+              "article_id": "d76c4d6b718e",
+              "quote": "The 11th-hour veto was read on the House floor",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7bb27958ab4b",
+              "quote": "House sets Thursday morning vote to override Trump veto",
+              "field": "headline"
+            },
+            {
+              "article_id": "2ba7a8609325",
+              "quote": "Read his full statement here.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the timing of the veto and the scheduled House override vote.",
+              "sources": [
+                "6d1147440c84",
+                "d76c4d6b718e",
+                "7bb27958ab4b"
+              ]
+            },
+            {
+              "text": "Publishes Trump's full veto message.",
+              "sources": [
+                "2ba7a8609325"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's stated reasons for the veto, such as calling it \"old, yesterday's news\".",
+          "sources": [
+            "9bf8f6c40346"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Trump's stated reasons for the veto, such as calling it \"old, yesterday's news\".",
+          "sources": [
+            "9bf8f6c40346"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "623c548bdf85",
+              "quote": "setting up override showdown with Congress",
+              "field": "headline"
+            },
+            {
+              "article_id": "d76c4d6b718e",
+              "quote": "Trump vetoes new Epstein files bill minutes before it was set to become law",
+              "field": "headline"
+            },
+            {
+              "article_id": "1423610db183",
+              "quote": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the last-minute timing and the congressional override effort.",
+              "sources": [
+                "623c548bdf85",
+                "d76c4d6b718e",
+                "1423610db183",
+                "7bb27958ab4b",
+                "71db9d5d5f85"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "17344a878e14",
+              "quote": "rejecting calls for transparency and daring Congress to override",
+              "field": "headline"
+            },
+            {
+              "article_id": "5f9629206d6b",
+              "quote": "Senate leader Schumer calls it 'pathetic'",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d653db5590a3",
+              "quote": "Trump defends decision to veto Epstein bill",
+              "field": "headline"
+            },
+            {
+              "article_id": "099f3c58d73e",
+              "quote": "What happens next?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's justification: documents already released, victims' privacy, and no added transparency.",
+              "sources": [
+                "908837139ac7",
+                "17344a878e14",
+                "d653db5590a3"
+              ]
+            },
+            {
+              "text": "Reports criticism from Schumer and some Republicans, and the procedural next steps for an override.",
+              "sources": [
+                "5f9629206d6b",
+                "099f3c58d73e"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "President Trump vetoed the Epstein Files Transparency Act II, a bill to compel his administration to release more Jeffrey Epstein files, minutes before it would have become law. He said the Justice Department had already released every permissible document. The House set a Thursday vote to override, which needs two-thirds majorities in both chambers.",
+        "sources": [
+          "623c548bdf85",
+          "d76c4d6b718e",
+          "39c5551f999d",
+          "17344a878e14",
+          "7bb27958ab4b",
+          "71db9d5d5f85",
+          "2ba7a8609325"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the last-minute veto and the move in Congress to override it. Left and right outlets lead with the override showdown, while centre and East-bloc outlets give more space to Trump's stated reasons and to criticism of the veto. The headlines and snippets show no contested facts or East-West contradictions.",
+        "sources": [
+          "623c548bdf85",
+          "6d1147440c84",
+          "7bb27958ab4b",
+          "9bf8f6c40346",
+          "17344a878e14",
+          "5f9629206d6b",
+          "4257d5e8918c"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "4b2fd9f99ed9",
+      "title": "Philippine Senate convicts Vice President Sara Duterte and removes her from office",
+      "rank": 2,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 6,
+          "east": 7
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0cf480bf4c83",
+          "outlet_id": "nyt",
+          "headline": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+          "snippet": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
+          "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+          "published_at": "2026-12-17T05:01:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-philippines-impeachment-01-htmb/16int-philippines-impeachment-01-htmb-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "2f7033ad1d49",
+          "outlet_id": "japantimes",
+          "headline": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
+          "snippet": "Vice President Sara Duterte could be removed from her post and barred from running for future public office.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/",
+          "published_at": "2026-12-17T06:17:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579714.jpg"
+        },
+        {
+          "id": "ac3c69e1f48c",
+          "outlet_id": "scmp",
+          "headline": "Philippine Senate ousts VP Sara Duterte as impeachment trial ends",
+          "snippet": "The Philippine Senate voted on Thursday to remove Vice-President Sara Duterte-Carpio from office, upending the race to succeed President Ferdinand Marcos Jnr in 2028 and dealing a major blow to one…",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+          "published_at": "2026-12-17T07:49:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/18ca58e6-b150-4ab1-b2fc-d1b325532281_513c7954.jpg?itok=vv7jmgET&v=1797500747"
+        },
+        {
+          "id": "d1204aa9d240",
+          "outlet_id": "aljazeera",
+          "headline": "Philippine Senate votes to impeach VP Sara Duterte",
+          "snippet": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte",
+          "published_at": "2026-12-17T09:04:16Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c0d4ab76aa36",
+          "outlet_id": "france24",
+          "headline": "Philippine Senate votes to oust VP Duterte, barring her presidential bid",
+          "snippet": "The Philippine Senate, acting as an impeachment court, found Vice President Sara Duterte guilty on Thursday of amassing unexplained wealth. The court ruled to expel the daughter of maverick former…",
+          "url": "https://www.france24.com/en/asia-pacific/20261217-senate-votes-to-oust-philippine-vp-duterte-from-office",
+          "published_at": "2026-12-17T09:25:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/76dc604a-fa14-11f1-a29f-93f4f5b28d02/w:1024/p:16x9/AP26351388934557.jpg"
+        },
+        {
+          "id": "d0476fd6a9d2",
+          "outlet_id": "aljazeera",
+          "headline": "Philippines votes to impeach Vice President Sara Duterte",
+          "snippet": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte",
+          "published_at": "2026-12-17T09:35:43Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6b855b96f80f",
+          "outlet_id": "huffpost",
+          "headline": "Philippine Senators Find Sara Duterte Guilty Of Having Unexplained Wealth After Impeachment Trial",
+          "snippet": "The verdict is a major setback for the daughter of former President Rodrigo Duterte who has declared that she would seek the presidency in 2028.",
+          "url": "https://www.huffpost.com/entry/philippines-sara-duterte-impeachment-trial_n_6b23abf8e4b0be1abaf1176e",
+          "published_at": "2026-12-17T09:36:04Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d5a21ecb99a8",
+          "outlet_id": "japantimes",
+          "headline": "Senate votes to oust Philippine VP Sara Duterte from office",
+          "snippet": "The Senate impeachment court reached the threshold of 14 guilty votes against her on a charge of holding unexplained wealth.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/philippines-sara-duterte-ousted/",
+          "published_at": "2026-12-17T09:43:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579810.jpg"
+        },
+        {
+          "id": "a27e630339e6",
+          "outlet_id": "thehindu",
+          "headline": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
+          "snippet": "The verdict is a major setback for the 48-year-old former city Mayor and daughter of former President Rodrigo Duterte who has declared that she would seek the presidency in 2028",
+          "url": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
+          "published_at": "2026-12-17T09:49:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/sjzchn/article71826572.ece/alternates/LANDSCAPE_1200/2026-12-17T092323Z_89322721_RC2FPCAFU65O_RTRMADP_3_PHILIPPINES-POLITICS.JPG"
+        },
+        {
+          "id": "f7b1383e5c76",
+          "outlet_id": "nyt",
+          "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "snippet": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "published_at": "2026-12-17T09:59:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "34e03bbb192c",
+          "outlet_id": "toi",
+          "headline": "Sara Duterte removed as Philippines vice-president after impeachment conviction over unexplained wealth",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/sara-duterte-removed-as-philippines-vice-president-after-impeachment-conviction-over-unexplained-wealth/articleshow/136816903.cms",
+          "published_at": "2026-12-17T10:01:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136817044,imgsize-672458.cms"
+        },
+        {
+          "id": "b10c3b034623",
+          "outlet_id": "thenational",
+          "headline": "Philippine Vice President Sara Duterte removed from office in impeachment trial",
+          "snippet": "Philippine ⁠Vice ⁠President Sara Duterte ​was ⁠removed from office on ⁠Thursday after she was convicted in an impeachment trial. The Senate vote means Ms Duterte is also disqualified from holding…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/17/philippine-vice-president-sara-duterte-removed-from-office-in-impeachment-trial/",
+          "published_at": "2026-12-17T10:17:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/TZGMXMR5NYH65M3HSXODKPX5OA.jpg?auth=f32cd7aebb60d6cda6f904041af548a6d084687e0ed5f514e2ca8ce201f164c9&smart=true&width=6963&height=4642"
+        },
+        {
+          "id": "fc83149b711b",
+          "outlet_id": "aljazeera",
+          "headline": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+          "snippet": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment",
+          "published_at": "2026-12-17T10:20:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "22407db7aa9e",
+          "outlet_id": "npr",
+          "headline": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "snippet": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and…",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "published_at": "2026-12-17T10:22:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "a29834bc99e9",
+          "outlet_id": "guardian",
+          "headline": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "snippet": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara…",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "published_at": "2026-12-17T10:38:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/e3bb48988f9abd919ff2ba6e2c7926319236c979/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=d8ac8bbf876f1e3e1f8240eb08c9592f"
+        },
+        {
+          "id": "40091b0a56af",
+          "outlet_id": "koreaherald",
+          "headline": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "snippet": "MANILA, Philippines (AP) — The Philippine Senate, acting as an impeachment court, on Thursday expelled Vice President Sara Duterte from the second-highest position and banned her from holding public…",
+          "url": "https://www.koreaherald.com/article/10973269",
+          "published_at": "2026-12-17T11:04:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/17/rcv.YNA.20261217.PRU20261217210501009_T1.jpg"
+        },
+        {
+          "id": "e1dac73a6637",
+          "outlet_id": "bbc",
+          "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "snippet": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "published_at": "2026-12-17T11:20:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Senate found Sara Duterte guilty of amassing or holding unexplained wealth.",
+          "sources": [
+            "c0d4ab76aa36",
+            "6b855b96f80f",
+            "d5a21ecb99a8",
+            "f7b1383e5c76",
+            "34e03bbb192c",
+            "22407db7aa9e",
+            "40091b0a56af",
+            "e1dac73a6637"
+          ]
+        },
+        {
+          "text": "The vote removed her from the vice-presidency.",
+          "sources": [
+            "ac3c69e1f48c",
+            "d1204aa9d240",
+            "c0d4ab76aa36",
+            "d5a21ecb99a8",
+            "34e03bbb192c",
+            "b10c3b034623",
+            "40091b0a56af",
+            "e1dac73a6637"
+          ]
+        },
+        {
+          "text": "The conviction bars her from future public office, including a 2028 presidential run.",
+          "sources": [
+            "c0d4ab76aa36",
+            "a27e630339e6",
+            "b10c3b034623",
+            "fc83149b711b",
+            "a29834bc99e9",
+            "40091b0a56af",
+            "e1dac73a6637"
+          ]
+        },
+        {
+          "text": "She is the daughter of former President Rodrigo Duterte and had declared she would seek the presidency in 2028 or was seen as a front-runner.",
+          "sources": [
+            "6b855b96f80f",
+            "a27e630339e6",
+            "a29834bc99e9",
+            "0cf480bf4c83",
+            "fc83149b711b"
+          ]
+        },
+        {
+          "text": "The Senate acted as an impeachment court and the vote took place on Thursday.",
+          "sources": [
+            "c0d4ab76aa36",
+            "22407db7aa9e",
+            "40091b0a56af",
+            "ac3c69e1f48c",
+            "b10c3b034623"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0cf480bf4c83",
+              "quote": "a feud between two political dynasties intensifies",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f7b1383e5c76",
+              "quote": "a scion of a powerful political family",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a29834bc99e9",
+              "quote": "Thousands of riot police deployed",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6b855b96f80f",
+              "quote": "a major setback for the daughter of former President Rodrigo Duterte",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the verdict within a feud between political dynasties and her family's power.",
+              "sources": [
+                "0cf480bf4c83",
+                "f7b1383e5c76"
+              ]
+            },
+            {
+              "text": "Leads with the end of her 2028 presidential ambitions.",
+              "sources": [
+                "6b855b96f80f",
+                "a29834bc99e9"
+              ]
+            },
+            {
+              "text": "Reports riot police deployed as opposing groups gathered for the verdict.",
+              "sources": [
+                "a29834bc99e9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c0d4ab76aa36",
+              "quote": "barring her presidential bid",
+              "field": "headline"
+            },
+            {
+              "article_id": "e1dac73a6637",
+              "quote": "banned from politics",
+              "field": "headline"
+            },
+            {
+              "article_id": "22407db7aa9e",
+              "quote": "acting as impeachment judges",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the guilty verdict on unexplained wealth and the Senate's role as impeachment court.",
+              "sources": [
+                "c0d4ab76aa36",
+                "22407db7aa9e",
+                "e1dac73a6637"
+              ]
+            },
+            {
+              "text": "Emphasises the ban from politics and the end of her presidential bid.",
+              "sources": [
+                "c0d4ab76aa36",
+                "e1dac73a6637"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the deployment of riot police as opposing groups gathered for the verdict.",
+          "sources": [
+            "a29834bc99e9"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention a feud between two political dynasties.",
+          "sources": [
+            "0cf480bf4c83"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0cf480bf4c83",
+              "quote": "a feud between two political dynasties intensifies",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e1dac73a6637",
+              "quote": "banned from politics",
+              "field": "headline"
+            },
+            {
+              "article_id": "a29834bc99e9",
+              "quote": "Thousands of riot police deployed",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the unexplained wealth conviction and the end of her presidential bid.",
+              "sources": [
+                "c0d4ab76aa36",
+                "6b855b96f80f",
+                "22407db7aa9e",
+                "e1dac73a6637",
+                "a29834bc99e9"
+              ]
+            },
+            {
+              "text": "Mentions dynastic rivalry and security deployments around the verdict.",
+              "sources": [
+                "0cf480bf4c83",
+                "f7b1383e5c76",
+                "a29834bc99e9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ac3c69e1f48c",
+              "quote": "upending the race to succeed President Ferdinand Marcos Jnr in 2028",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d1204aa9d240",
+              "quote": "Fifteen of 20 senators vote to remove Vice President Duterte from office.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fc83149b711b",
+              "quote": "Filipino senator casts decisive vote",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the effect on the 2028 race to succeed President Ferdinand Marcos Jnr.",
+              "sources": [
+                "ac3c69e1f48c",
+                "fc83149b711b",
+                "a27e630339e6"
+              ]
+            },
+            {
+              "text": "Reports vote tallies, given as 15 of 20 and as 14 of 20 senators present in separate Al Jazeera articles, and as reaching a 14-vote threshold.",
+              "sources": [
+                "d1204aa9d240",
+                "d0476fd6a9d2",
+                "d5a21ecb99a8"
+              ]
+            },
+            {
+              "text": "Highlights a single senator casting the decisive vote.",
+              "sources": [
+                "fc83149b711b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The Philippine Senate, sitting as an impeachment court, convicted Vice President Sara Duterte on Thursday of amassing unexplained wealth. She was removed from office and barred from future public office, ending her declared 2028 presidential bid.",
+        "sources": [
+          "c0d4ab76aa36",
+          "22407db7aa9e",
+          "40091b0a56af",
+          "e1dac73a6637",
+          "b10c3b034623",
+          "6b855b96f80f",
+          "a29834bc99e9",
+          "d5a21ecb99a8",
+          "34e03bbb192c"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that the Senate convicted Sara Duterte of unexplained wealth, removed her and barred her from future office. Left outlets frame it through dynastic rivalry and riot police, while East outlets stress the Marcos succession race and vote tallies, which vary between 14 and 15 senators.",
+        "sources": [
+          "c0d4ab76aa36",
+          "e1dac73a6637",
+          "40091b0a56af",
+          "0cf480bf4c83",
+          "a29834bc99e9",
+          "ac3c69e1f48c",
+          "d1204aa9d240",
+          "d0476fd6a9d2"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "d4ca7b742a03",
+      "title": "Israeli artillery fire kills four Nepalese UN peacekeepers in southern Syria",
+      "rank": 3,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "df04ef5d9fb3",
+          "outlet_id": "mirror",
+          "headline": "IDF 'accidentally' bombs UN post in Mount Hermon and 'kills peacekeepers'",
+          "snippet": "The IDF says it accidentally shelled a UN outpost in southern Syria - reports suggest peacekeepers have been killed",
+          "url": "https://www.mirror.co.uk/news/world-news/idf-un-mount-hermon-strike-37984685",
+          "published_at": "2026-12-16T15:00:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article37984770.ece/ALTERNATES/s615/0_ISRAEL-LEBANON-IRAN-US-WAR.jpg"
+        },
+        {
+          "id": "39b23ae7e366",
+          "outlet_id": "guardian",
+          "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "snippet": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it…",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+          "published_at": "2026-12-16T20:19:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=460&quality=85&auto=format&fit=max&s=1d0668453966ab29add83de197db6863"
+        },
+        {
+          "id": "670c13f50bd7",
+          "outlet_id": "nyt",
+          "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+          "snippet": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+          "published_at": "2026-12-16T21:15:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "643700cc9b31",
+          "outlet_id": "fox",
+          "headline": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+          "snippet": "Four Nepalese U.N. peacekeepers died when an Israeli artillery shell hit a U.N. outpost near Mount Hermon in the Golan Heights, prompting a military probe.",
+          "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+          "published_at": "2026-12-16T22:36:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/931/523/idf-troops-golan-syria.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "a0ba8939c77b",
+          "outlet_id": "thehindu",
+          "headline": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+          "snippet": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+          "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+          "published_at": "2026-12-17T02:27:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/cqxtyp/article71825421.ece/alternates/LANDSCAPE_1200/2026-12-16T182248Z_2072233984_RC229PAKT2EL_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN.JPG"
+        },
+        {
+          "id": "44160cd1982b",
+          "outlet_id": "bbc",
+          "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "snippet": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "published_at": "2026-12-17T04:43:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "29336bf87b3d",
+          "outlet_id": "thenational",
+          "headline": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
+          "snippet": "Today on Trending Middle East, a Houthi attack on a power plant in Saudi Arabia's southern Jazan region has disrupted electricity supplies. No casualties were reported. Four Nepali UN peacekeepers…",
+          "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
+          "published_at": "2026-12-17T05:36:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/SYOG72Q5IHSDQB6R7RKORO6PYI.jpg?auth=2e6959298af8f6e9d631571795204547b432c6e1e05b110c01ad9c62e4d50483&smart=true&width=6354&height=4237"
+        },
+        {
+          "id": "66773228a438",
+          "outlet_id": "aljazeera",
+          "headline": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "snippet": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria",
+          "published_at": "2026-12-17T08:35:06Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "74d7444442e8",
+          "outlet_id": "aljazeera",
+          "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "snippet": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria",
+          "published_at": "2026-12-17T10:07:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0e532170f044",
+          "outlet_id": "france24",
+          "headline": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+          "snippet": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to…",
+          "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+          "published_at": "2026-12-17T10:52:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9bd94c1a-fa04-11f1-afdf-b345180e84f4/w:1024/p:16x9/EN-20261217-101654-101836-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Israeli fire killed Nepalese UN peacekeepers at a UN site in southern Syria.",
+          "sources": [
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "643700cc9b31",
+            "44160cd1982b",
+            "0e532170f044",
+            "29336bf87b3d",
+            "66773228a438",
+            "a0ba8939c77b",
+            "df04ef5d9fb3"
+          ]
+        },
+        {
+          "text": "Israel describes the strike as accidental or inadvertent.",
+          "sources": [
+            "df04ef5d9fb3",
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "643700cc9b31",
+            "44160cd1982b",
+            "0e532170f044",
+            "a0ba8939c77b"
+          ]
+        },
+        {
+          "text": "The deaths were caused by artillery fire or an artillery shell.",
+          "sources": [
+            "670c13f50bd7",
+            "643700cc9b31",
+            "44160cd1982b"
+          ]
+        },
+        {
+          "text": "The UN position was near Mount Hermon or in the Golan Heights.",
+          "sources": [
+            "df04ef5d9fb3",
+            "643700cc9b31",
+            "44160cd1982b"
+          ]
+        },
+        {
+          "text": "An Israeli investigation or military probe has been ordered.",
+          "sources": [
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "643700cc9b31"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "df04ef5d9fb3",
+              "quote": "IDF 'accidentally' bombs UN post in Mount Hermon",
+              "field": "headline"
+            },
+            {
+              "article_id": "39b23ae7e366",
+              "quote": "condemns ‘blatant attack’ on UN site",
+              "field": "snippet"
+            },
+            {
+              "article_id": "670c13f50bd7",
+              "quote": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places Israel's 'accidental' or 'inadvertent' description in quotation marks in the headline.",
+              "sources": [
+                "df04ef5d9fb3",
+                "39b23ae7e366"
+              ]
+            },
+            {
+              "text": "Reports the Syrian government's condemnation and 10 other UN staff wounded.",
+              "sources": [
+                "39b23ae7e366"
+              ]
+            },
+            {
+              "text": "Notes that Prime Minister Gadi Eisenkot expressed regret and ordered an investigation.",
+              "sources": [
+                "670c13f50bd7",
+                "39b23ae7e366"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "44160cd1982b",
+              "quote": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "field": "headline"
+            },
+            {
+              "article_id": "0e532170f044",
+              "quote": "posing an early challenge for Prime Minister Gadi Eisenkot",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the death toll to an agency and the inadvertent account to the Israeli military.",
+              "sources": [
+                "44160cd1982b"
+              ]
+            },
+            {
+              "text": "Frames the strike as an early challenge for Prime Minister Gadi Eisenkot.",
+              "sources": [
+                "0e532170f044"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "643700cc9b31",
+              "quote": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Israel's 'by mistake' account and notes that a military probe followed.",
+              "sources": [
+                "643700cc9b31"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention Prime Minister Gadi Eisenkot or his response.",
+          "sources": [
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "0e532170f044"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the Syrian government's condemnation of the strike.",
+          "sources": [
+            "39b23ae7e366"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention that an investigation or probe was ordered.",
+          "sources": [
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "643700cc9b31"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Four Nepalese peacekeepers were killed; one report gives the toll as three Nepalese personnel.",
+          "asserted_by": [
+            "39b23ae7e366",
+            "670c13f50bd7",
+            "643700cc9b31",
+            "44160cd1982b",
+            "0e532170f044",
+            "29336bf87b3d",
+            "66773228a438"
+          ],
+          "disputed_by": [
+            "a0ba8939c77b"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "39b23ae7e366",
+              "quote": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+              "field": "headline"
+            },
+            {
+              "article_id": "643700cc9b31",
+              "quote": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Centres the Israeli military's account of inadvertent fire and the investigation ordered in Israel.",
+              "sources": [
+                "39b23ae7e366",
+                "670c13f50bd7",
+                "643700cc9b31",
+                "44160cd1982b"
+              ]
+            },
+            {
+              "text": "Links the strike to new Prime Minister Gadi Eisenkot.",
+              "sources": [
+                "670c13f50bd7",
+                "0e532170f044",
+                "39b23ae7e366"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "a0ba8939c77b",
+              "quote": "India condemns ‘accidental’ Israeli strike on UN post in Syria",
+              "field": "headline"
+            },
+            {
+              "article_id": "66773228a438",
+              "quote": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+              "field": "headline"
+            },
+            {
+              "article_id": "74d7444442e8",
+              "quote": "Why are Israeli troops in Syria?",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with reactions from India and Nepal, including Nepal's demand for a probe.",
+              "sources": [
+                "a0ba8939c77b",
+                "66773228a438"
+              ]
+            },
+            {
+              "text": "Raises the presence of Israeli troops inside the UNDOF buffer zone and the role of UN troops.",
+              "sources": [
+                "74d7444442e8",
+                "66773228a438"
+              ]
+            },
+            {
+              "text": "Reports the strike alongside other regional news.",
+              "sources": [
+                "29336bf87b3d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israeli artillery fire hit a UN position in southern Syria near Mount Hermon in the Golan Heights, killing Nepalese peacekeepers; most reports say four. The Israeli military called the strike inadvertent, and new Prime Minister Gadi Eisenkot expressed regret and ordered an investigation.",
+        "sources": [
+          "df04ef5d9fb3",
+          "39b23ae7e366",
+          "670c13f50bd7",
+          "643700cc9b31",
+          "44160cd1982b",
+          "0e532170f044",
+          "29336bf87b3d",
+          "66773228a438"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Israeli fire killed Nepalese UN peacekeepers in southern Syria and that Israel calls it accidental. Western outlets lead with Israel's account and Eisenkot's response; Eastern outlets lead with Indian and Nepali reactions and Israel's presence in the buffer zone. The toll is given as four by most and three by one report.",
+        "sources": [
+          "39b23ae7e366",
+          "670c13f50bd7",
+          "643700cc9b31",
+          "44160cd1982b",
+          "0e532170f044",
+          "a0ba8939c77b",
+          "66773228a438",
+          "74d7444442e8",
+          "29336bf87b3d"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "9c4a476b18cd",
+      "title": "Commerce Secretary Lutnick testifies to Senate over Nvidia chip smuggling to China",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 6,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "a6c041ecd120",
+          "outlet_id": "nbc",
+          "headline": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+          "snippet": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
+          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+          "published_at": "2026-12-17T00:37:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-11/261113-lutnik-rs-8047a9.jpg"
+        },
+        {
+          "id": "12bc2ac9f753",
+          "outlet_id": "nypost",
+          "headline": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report",
+          "snippet": "Nvidia’s powerful Blackwell Ultra chips were among the AI accelerators identified in the six-month-old cable as having been smuggled to China.",
+          "url": "https://nypost.com/2026/12/16/us-news/state-dept-officials-warned-ai-chips-were-being-smuggled-to-china-at-industrial-scale-report/",
+          "published_at": "2026-12-17T04:54:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2024-bland-north-austin-neighborhood-152412979.jpg?w%3D1024"
+        },
+        {
+          "id": "43bf2e7e581a",
+          "outlet_id": "npr",
+          "headline": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+          "snippet": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding…",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "published_at": "2026-12-17T10:00:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "769eaa3acb1d",
+          "outlet_id": "aljazeera",
+          "headline": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+          "snippet": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports",
+          "published_at": "2026-12-17T10:10:11Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4becb15ecd38",
+          "outlet_id": "axios",
+          "headline": "Senate Republicans sharpen their knives for Lutnick",
+          "snippet": "Commerce Secretary Howard Lutnick, his allies and enemies have been burning up the phone lines ahead of Thursday's blockbuster Senate hearing on Nvidia's chip sales. Why it matters: Republicans have…",
+          "url": "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+          "published_at": "2026-12-17T10:47:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/LP9bVhOOCKuWM-R9YhpCBCOQuOQ=/0x0:4782x2690/1366x768/2026/12/17/1797468337635.jpeg"
+        },
+        {
+          "id": "a8b3ad9c7b6a",
+          "outlet_id": "guardian",
+          "headline": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+          "snippet": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker Howard Lutnick, the US…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "published_at": "2026-12-17T11:00:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/bccfb1c1783199b68f78b48c6dc2a7c5178c3d3f/251_0_4583_3667/master/4583.jpg?width=460&quality=85&auto=format&fit=max&s=8d3ea199643005f9dd1fc72f691a72aa"
+        },
+        {
+          "id": "63675f5cbb62",
+          "outlet_id": "examiner",
+          "headline": "Jensen Huang scandal upends Nvidia’s lobbying dominance in Washington",
+          "snippet": "An army of Nvidia lobbyists won’t be enough to stop a crackdown on chip exports to China, a striking setback for a company that has a direct line to President Donald Trump and, until recently…",
+          "url": "https://www.washingtonexaminer.com/news/senate/4830701/jensen-huang-scandal-nvidia-lobbying-dominance-washington/",
+          "published_at": "2026-12-17T12:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344795198328-e1796945916257.jpg?w=1024"
+        },
+        {
+          "id": "328b9e573930",
+          "outlet_id": "axios",
+          "headline": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
+          "snippet": "Commerce Secretary Howard Lutnick is set to testify before Congress today over allegations that he delayed action to curb suspected Nvidia chip smuggling to China. The big picture: Lutnick, who has…",
+          "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
+          "published_at": "2026-12-17T12:00:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/k7iKxkaXJtNDT9h9-y5rw1yXYz4=/0x0:4508x2536/1366x768/2026/12/16/1797451648774.jpeg"
+        },
+        {
+          "id": "f3701dd3136f",
+          "outlet_id": "nbc",
+          "headline": "Trump vetoes Epstein files bill and Lutnick to testify before Senate over Nvidia: Morning Rundown",
+          "snippet": "Trump vetoes a new bill designed to force the Justice Department to release more Epstein files, minutes before it became law.",
+          "url": "https://www.nbcnews.com/news/us-news/trump-veto-epstein-files-lutnick-testify-morning-rundown-rcna615110",
+          "published_at": "2026-12-17T12:01:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-12/251219-jeffery-epstein-aa-725-5cd955.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Howard Lutnick is set to face questions from the Senate or Congress over Nvidia chips.",
+          "sources": [
+            "a6c041ecd120",
+            "43bf2e7e581a",
+            "769eaa3acb1d",
+            "4becb15ecd38",
+            "a8b3ad9c7b6a",
+            "328b9e573930",
+            "f3701dd3136f"
+          ]
+        },
+        {
+          "text": "The questions concern export controls on, or smuggling of, Nvidia AI chips to China.",
+          "sources": [
+            "43bf2e7e581a",
+            "769eaa3acb1d",
+            "328b9e573930",
+            "12bc2ac9f753"
+          ]
+        },
+        {
+          "text": "The affair is described as a scandal.",
+          "sources": [
+            "a6c041ecd120",
+            "43bf2e7e581a",
+            "63675f5cbb62"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "a6c041ecd120",
+              "quote": "threatens to engulf Trump’s second term",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a8b3ad9c7b6a",
+              "quote": "family ties to former firm with $1bn in Nvidia stock",
+              "field": "headline"
+            },
+            {
+              "article_id": "f3701dd3136f",
+              "quote": "Trump vetoes Epstein files bill",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the White House's role and the threat the scandal poses to Trump's second term.",
+              "sources": [
+                "a6c041ecd120"
+              ]
+            },
+            {
+              "text": "Emphasises a report alleging Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons.",
+              "sources": [
+                "a8b3ad9c7b6a"
+              ]
+            },
+            {
+              "text": "Places the hearing alongside Trump's veto of an Epstein files bill.",
+              "sources": [
+                "f3701dd3136f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "4becb15ecd38",
+              "quote": "Senate Republicans sharpen their knives for Lutnick",
+              "field": "headline"
+            },
+            {
+              "article_id": "328b9e573930",
+              "quote": "allegations that he delayed action to curb suspected Nvidia chip smuggling to China",
+              "field": "snippet"
+            },
+            {
+              "article_id": "43bf2e7e581a",
+              "quote": "what senior officials knew about chip smuggling to China",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds pressure from Senate Republicans ahead of the hearing.",
+              "sources": [
+                "4becb15ecd38"
+              ]
+            },
+            {
+              "text": "Emphasises allegations that Lutnick delayed action against suspected smuggling.",
+              "sources": [
+                "328b9e573930"
+              ]
+            },
+            {
+              "text": "Focuses on how the administration enforced export controls and what senior officials knew.",
+              "sources": [
+                "43bf2e7e581a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "12bc2ac9f753",
+              "quote": "warned AI chips were being smuggled to China at ‘industrial-scale’",
+              "field": "headline"
+            },
+            {
+              "article_id": "63675f5cbb62",
+              "quote": "Jensen Huang scandal upends Nvidia’s lobbying dominance in Washington",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a six-month-old State Department cable identifying Blackwell Ultra chips among those smuggled to China.",
+              "sources": [
+                "12bc2ac9f753"
+              ]
+            },
+            {
+              "text": "Emphasises a setback for Nvidia's lobbying and an expected crackdown on chip exports to China.",
+              "sources": [
+                "63675f5cbb62"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Lutnick's Senate testimony.",
+          "sources": [
+            "a6c041ecd120",
+            "43bf2e7e581a",
+            "4becb15ecd38",
+            "a8b3ad9c7b6a",
+            "328b9e573930",
+            "f3701dd3136f"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the State Department cable warning of industrial-scale smuggling.",
+          "sources": [
+            "12bc2ac9f753"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the State Department cable warning of industrial-scale smuggling.",
+          "sources": [
+            "12bc2ac9f753"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the report on Lutnick's family ties to Cantor Fitzgerald.",
+          "sources": [
+            "a8b3ad9c7b6a"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the report on Lutnick's family ties to Cantor Fitzgerald.",
+          "sources": [
+            "a8b3ad9c7b6a"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "a6c041ecd120",
+              "quote": "Nvidia scandal threatens Trump’s second-term",
+              "field": "headline"
+            },
+            {
+              "article_id": "4becb15ecd38",
+              "quote": "Senate Republicans sharpen their knives for Lutnick",
+              "field": "headline"
+            },
+            {
+              "article_id": "12bc2ac9f753",
+              "quote": "warned AI chips were being smuggled to China at ‘industrial-scale’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises political stakes for Trump, Republican pressure and allegations of delayed action.",
+              "sources": [
+                "a6c041ecd120",
+                "4becb15ecd38",
+                "328b9e573930"
+              ]
+            },
+            {
+              "text": "Covers the State Department cable, Lutnick's family ties and Nvidia's lobbying setback.",
+              "sources": [
+                "12bc2ac9f753",
+                "a8b3ad9c7b6a",
+                "63675f5cbb62"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "769eaa3acb1d",
+              "quote": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+              "field": "headline"
+            },
+            {
+              "article_id": "769eaa3acb1d",
+              "quote": "amid concerns over national security risks",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the story as an explainer on Lutnick's role in Nvidia chip export controls amid national security concerns.",
+              "sources": [
+                "769eaa3acb1d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Commerce Secretary Howard Lutnick is due to testify before the Senate over Nvidia AI chip smuggling to China and how export controls were enforced. Coverage cites allegations that he delayed action on suspected smuggling, a State Department cable warning of industrial-scale smuggling, and a report on his ties to Cantor Fitzgerald.",
+        "sources": [
+          "43bf2e7e581a",
+          "328b9e573930",
+          "12bc2ac9f753",
+          "a8b3ad9c7b6a",
+          "4becb15ecd38",
+          "769eaa3acb1d"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees Lutnick faces congressional questioning over Nvidia chip exports and smuggling to China. Left outlets stress Trump's exposure and family ties, centre outlets Republican pressure and delay allegations, right outlets a State Department cable and Nvidia's lobbying, and Al Jazeera national security. No direct contradictions appear.",
+        "sources": [
+          "a6c041ecd120",
+          "a8b3ad9c7b6a",
+          "4becb15ecd38",
+          "328b9e573930",
+          "12bc2ac9f753",
+          "63675f5cbb62",
+          "769eaa3acb1d",
+          "43bf2e7e581a"
+        ]
+      },
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "d8f610dad6de",
+      "title": "Andy Burnham unveils UK 10-year plan, including replacing House of Lords",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 4,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "834edc0e1612",
+          "outlet_id": "thehindu",
+          "headline": "PM Burnham to unveil 10-year plan ‘to reset’ Britain",
+          "snippet": "The programme is expected to detail next steps for the U.K.'s long-term relationship with the European Union and put meat on the bones of lofty ambitions like reindustrialising the country",
+          "url": "https://www.thehindu.com/news/international/pm-burnhams-10-year-plan-to-reset-britain/article71825508.ece",
+          "published_at": "2026-12-17T04:07:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/jjhvn5/article71825561.ece/alternates/LANDSCAPE_1200/2026-12-16T183221Z_623821161_RC269PABLB41_RTRMADP_3_BRITAIN-POLITICS-BURNHAM.JPG"
+        },
+        {
+          "id": "cdc50162f615",
+          "outlet_id": "thesun",
+          "headline": "What time is Andy Burnham’s speech today? When to watch announcement on PM’s ‘10-year Plan’ live",
+          "snippet": "PRIME Minister Andy Burnham will unveil his 10-year Plan for Britain today, setting out his vision for the next decade. The PM will publish his blueprint on Thursday, outlining proposals on…",
+          "url": "https://www.thesun.co.uk/news/41418589/andy-burnham-speech-today-watch-announcement/",
+          "published_at": "2026-12-17T09:15:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fbritains-prime-minister-andy-burnham-1129977549_7c03ac.jpg?quality%3D90%26"
+        },
+        {
+          "id": "2c2e8c758ada",
+          "outlet_id": "thenational",
+          "headline": "UK government will take over failing water companies under 10-year plan",
+          "snippet": "Water companies that are failing customers will be taken into public ownership under a drastic overhaul of England's privatised industry, UK Prime Minister Andy Burnham has announced as part of his…",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/17/uk-government-will-take-over-failing-water-companies-under-10-year-plan/",
+          "published_at": "2026-12-17T09:53:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/JELC2YAE4BHCDJQUM3M25ZPXRY.jpg?auth=19c44ddbf09b6f691c24ad427007398414760291a3608a2f002ff3f157358d7a&smart=true&width=8640&height=5760"
+        },
+        {
+          "id": "64030f7867b7",
+          "outlet_id": "scmp",
+          "headline": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+          "snippet": "Andy Burnham on Thursday laid out his 10-year plan “to reset” Britain, a blueprint to be underpinned by artificial intelligence, setting out proposals to nationalise failing water companies and…",
+          "url": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+          "published_at": "2026-12-17T12:08:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/7bcf5073-ca26-4430-a6bc-b15f3e783a7f_35a1296d.jpg?itok=qldgFn9u&v=1797509287"
+        },
+        {
+          "id": "d3c164de9176",
+          "outlet_id": "thesun",
+          "headline": "House of Lords will be ABOLISHED & replaced as Burnham lays out controversial 10-year plan… despite PM having no mandate",
+          "snippet": "THE HOUSE of Lords will be ABOLISHED in the next few years under Andy Burnham’s controversial plans. He will rip up centuries of tradition to replace the Chamber with a “senate” based on votes cast…",
+          "url": "https://www.thesun.co.uk/news/41419119/burnham-plans-abolish-house-lords/",
+          "published_at": "2026-12-17T12:08:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDD-17-12-burnham-lords_COMP.jpg?quality%3D90%26"
+        },
+        {
+          "id": "189aa87288d0",
+          "outlet_id": "guardian",
+          "headline": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
+          "snippet": "PM plans to replace unelected peers by 2030 with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to…",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+          "published_at": "2026-12-17T12:09:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/720b8a21ab175ed60c1d310d8a140822753efd37/605_93_2591_2073/master/2591.jpg?width=460&quality=85&auto=format&fit=max&s=677ae179e491b83671eb1ea0859f6c4a"
+        },
+        {
+          "id": "9a17c034d24f",
+          "outlet_id": "thesun",
+          "headline": "Fury as Burnham paves way for Britain to rejoin EU as part of ‘10-year plan’ – as he reveals 3 options for closer ties",
+          "snippet": "ANDY Burnham faces fury after paving the way for Britain to rejoin the EU as part of his ten-year plan. The Prime Minister has put signing up to EU again back on the table as part of his long-term…",
+          "url": "https://www.thesun.co.uk/news/41421228/burnham-eu-plan-europe-ten-years/",
+          "published_at": "2026-12-17T12:09:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fscreen-grab-prime-minister-andy-1128582683_ab0b11.jpg?quality%3D90%26"
+        },
+        {
+          "id": "2a16b12fe149",
+          "outlet_id": "nyt",
+          "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "snippet": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+          "published_at": "2026-12-17T12:10:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "0c72a9123ecd",
+          "outlet_id": "thesun",
+          "headline": "Foreign criminals set to be deported to third countries in Rwanda-style crackdown under Burnham’s ten-year plan",
+          "snippet": "DEPORTING foreign criminals to third countries will be explored under Andy Burnham's ten-year plan. The PM's Plan for Britain pledges a new approach to transfer the \"most dangerous convicted…",
+          "url": "https://www.thesun.co.uk/news/41421099/foreign-criminals-set-to-be-deported-to-third-countries-in-rwanda-style-crackdown/",
+          "published_at": "2026-12-17T12:10:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2F2026-hardelot-france-migrants-gather-1127471167_baec38.jpg?quality%3D90%26"
+        },
+        {
+          "id": "252c0daf7898",
+          "outlet_id": "guardian",
+          "headline": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+          "snippet": "Prime minister addresses Commons on his 10-year plan and says an elected senate of the nations and regions will replace the upper chamber Another care worker follows Sam. Gracie says she is from…",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+          "published_at": "2026-12-17T12:29:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=460&quality=85&auto=format&fit=max&s=2802c0090bde447e2d610e0d8cf7c738"
+        },
+        {
+          "id": "3cd5f93388b5",
+          "outlet_id": "dailymail",
+          "headline": "Maybe she can pass the saving to the taxman? Andy Burnham jokes rail fare cut will save Angela Rayner £97 on train between seat and £800k second home at heart of stamp duty row",
+          "snippet": "The Prime Minister make the quip as he unveiled his meagre 10-year Plan for Britain, which will see more than £90 cut from some long-distance fares.",
+          "url": "https://www.dailymail.com/news/article-16376823/Andy-Burnham-jokes-rail-fare-cut-Angela-Rayner-second-home.html",
+          "published_at": "2026-12-17T12:30:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/11/113144945-0-image-m-14_1797506863325.jpg"
+        },
+        {
+          "id": "5fc547310705",
+          "outlet_id": "dailymail",
+          "headline": "Middle class areas will have to accept more asylum seekers living in their neighbourhoods, Andy Burnham's 10-year-plan vows",
+          "snippet": "Labour's 10-year plan doubles down on PM Andy Burnham's previous vow that wealthier parts of the country should have to accept more asylum seekers living near their homes.",
+          "url": "https://www.dailymail.com/news/article-16376855/Middle-class-areas-accept-asylum-seekers-living-neighbourhoods-Andy-Burnhams-10-year-plan-vows.html",
+          "published_at": "2026-12-17T12:31:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/11/112227297-0-A_total_of_1_193_people_made_the_perilous_journey_to_Britain_bet-a-4_1797506689033.jpg"
+        },
+        {
+          "id": "e9d4bbd2ffe2",
+          "outlet_id": "dailymail",
+          "headline": "Net migration of more than two million and 350,000 small boat arrivals during Burnham's 10 year plan, predicts Reform",
+          "snippet": "Nigel Farage's party said that if current levels are maintained over the next decade, seven million migrants will have arrived in the UK.",
+          "url": "https://www.dailymail.com/news/article-16371275/Net-migration-two-million-350-000-small-boat-arrivals-Burnhams-10-year-plan-predicts-Reform.html",
+          "published_at": "2026-12-17T12:31:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/15/18/113030647-0-image-a-28_1797359749253.jpg"
+        },
+        {
+          "id": "f2af154b467f",
+          "outlet_id": "dailymail",
+          "headline": "Humiliation for Ed Miliband as Andy Burnham U-turns on his Net Zero eco-drive by taking £20billion from green funds to build new 'council' houses",
+          "snippet": "Unveiling his ten-year 'Plan for Britain' today, the Prime Minister announced plans to plough an extra £20billion into 'council homes' taken from Net Zero funding for carbon capture technology.",
+          "url": "https://www.dailymail.com/news/article-16376419/Humiliation-Ed-Miliband-Andy-Burnham-U-turn-Net-Zero-20billion-council-houses.html",
+          "published_at": "2026-12-17T12:32:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/09/113142549-0-image-m-14_1797499187727.jpg"
+        },
+        {
+          "id": "a335c212b411",
+          "outlet_id": "dailymail",
+          "headline": "Burnham confirms he will further unravel Brexit as his 10-year plan reveals Labour could fight the next election vowing to rejoin the EU",
+          "snippet": "The Prime Minister's 10-year plan warns that there needs to be a 'change in direction' in Britain's relationship with Brussels.",
+          "url": "https://www.dailymail.com/news/article-16376621/Burnham-unravel-Brexit-10-year-plan-Labour-fight-election-rejoin-EU.html",
+          "published_at": "2026-12-17T12:33:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/12/113145931-0-image-a-23_1797509104085.jpg"
+        },
+        {
+          "id": "e7c2ab59166a",
+          "outlet_id": "dailymail",
+          "headline": "Campaigners hit out at Burnham's plan to put failing water companies into not-for-profit ownership or state control as an 'unworthy fudge'",
+          "snippet": "The Prime Minister unveiled his proposals for the embattled sector as part of his 10-year blueprint for Britain.",
+          "url": "https://www.dailymail.com/news/article-16376579/Campaigners-hit-Burnhams-plan-failing-water-companies-not-profit-ownership-state-control-unworthy-fudge.html",
+          "published_at": "2026-12-17T12:33:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/10/113144447-0-image-m-6_1797503765594.jpg"
+        },
+        {
+          "id": "8e8db9ba92c7",
+          "outlet_id": "dailymail",
+          "headline": "Burnham's bid to stuff Parliament with cronies? PM's plan to abolish Lords sparks fears of Tory clearout from upper House - in favour of his allies",
+          "snippet": "The proposals for a radical overhaul of Westminster are included in the Prime Minister's 10-year plan for Britain.",
+          "url": "https://www.dailymail.com/news/article-16376747/Burnhams-bid-stuff-Parliament-cronies-PMs-plan-abolish-Lords-sparks-fears-Tory-clearout-upper-House-favour-allies.html",
+          "published_at": "2026-12-17T12:35:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/11/113145387-0-image-m-27_1797507755223.jpg"
+        },
+        {
+          "id": "e8da9da17579",
+          "outlet_id": "dailymail",
+          "headline": "'He can't even spell growth': Badenoch mocks PM's typo-filled 'fantasy' 10-year plan to abolish Lords, send migrants to middle class areas and undo Brexit",
+          "snippet": "After a dire fortnight including fury at the announcement of a BBC 'poll tax' yesterday, Andy Burnham is announcing details of his much-hyped proposals to MPs.",
+          "url": "https://www.dailymail.com/news/article-16376229/Burnham-vows-trim-rail-fares-teenagers-free-bus-passes-10-year-plan-long-distance-trains-funding-comes-cutting-waste.html",
+          "published_at": "2026-12-17T12:37:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/11/113145675-0-image-m-12_1797508481103.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Andy Burnham, as Prime Minister, unveiled a 10-year plan for Britain.",
+          "sources": [
+            "834edc0e1612",
+            "cdc50162f615",
+            "2c2e8c758ada",
+            "64030f7867b7",
+            "d3c164de9176",
+            "189aa87288d0",
+            "2a16b12fe149",
+            "252c0daf7898",
+            "f2af154b467f",
+            "e7c2ab59166a",
+            "8e8db9ba92c7"
+          ]
+        },
+        {
+          "text": "The plan proposes abolishing the House of Lords and replacing it with a senate chosen by votes.",
+          "sources": [
+            "d3c164de9176",
+            "189aa87288d0",
+            "2a16b12fe149",
+            "252c0daf7898",
+            "8e8db9ba92c7",
+            "e8da9da17579"
+          ]
+        },
+        {
+          "text": "Failing water companies are to be taken into public ownership or state control under the plan.",
+          "sources": [
+            "2c2e8c758ada",
+            "64030f7867b7",
+            "e7c2ab59166a"
+          ]
+        },
+        {
+          "text": "The plan addresses Britain's future relationship with the European Union.",
+          "sources": [
+            "834edc0e1612",
+            "9a17c034d24f",
+            "a335c212b411",
+            "e8da9da17579"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "189aa87288d0",
+              "quote": "Senate of the nations to replace House of Lords under Burnham’s 10-year plan",
+              "field": "headline"
+            },
+            {
+              "article_id": "2a16b12fe149",
+              "quote": "Vows to Abolish House of Lords and Replace With Elected Senate",
+              "field": "headline"
+            },
+            {
+              "article_id": "252c0daf7898",
+              "quote": "House of Lords to be replaced by an elected senate, Burnham tells MPs",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the replacement of the House of Lords by an elected senate of the nations and regions.",
+              "sources": [
+                "189aa87288d0",
+                "2a16b12fe149",
+                "252c0daf7898"
+              ]
+            },
+            {
+              "text": "States the unelected peers are to be replaced by 2030 with representatives voted for in general elections.",
+              "sources": [
+                "189aa87288d0"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "d3c164de9176",
+              "quote": "despite PM having no mandate",
+              "field": "headline"
+            },
+            {
+              "article_id": "9a17c034d24f",
+              "quote": "Fury as Burnham paves way for Britain to rejoin EU",
+              "field": "headline"
+            },
+            {
+              "article_id": "0c72a9123ecd",
+              "quote": "Rwanda-style crackdown",
+              "field": "headline"
+            },
+            {
+              "article_id": "e8da9da17579",
+              "quote": "Badenoch mocks PM's typo-filled 'fantasy' 10-year plan",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds criticism of the plan from Kemi Badenoch, Reform UK and water campaigners.",
+              "sources": [
+                "e8da9da17579",
+                "e9d4bbd2ffe2",
+                "e7c2ab59166a"
+              ]
+            },
+            {
+              "text": "Emphasises migration measures, including deportations to third countries and asylum seekers in wealthier areas.",
+              "sources": [
+                "0c72a9123ecd",
+                "5fc547310705",
+                "e9d4bbd2ffe2"
+              ]
+            },
+            {
+              "text": "Highlights the possibility of Britain rejoining the EU and further unravelling Brexit.",
+              "sources": [
+                "9a17c034d24f",
+                "a335c212b411",
+                "e8da9da17579"
+              ]
+            },
+            {
+              "text": "Describes the Lords plan as controversial and raises fears it could favour Burnham's allies.",
+              "sources": [
+                "d3c164de9176",
+                "8e8db9ba92c7"
+              ]
+            },
+            {
+              "text": "Reports £20billion moved from Net Zero funding to council homes and a rail fare cut.",
+              "sources": [
+                "f2af154b467f",
+                "3cd5f93388b5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the proposals on failing water companies.",
+          "sources": [
+            "e7c2ab59166a"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the plan's proposals on the EU relationship.",
+          "sources": [
+            "9a17c034d24f",
+            "a335c212b411"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention migration and asylum measures in the plan.",
+          "sources": [
+            "0c72a9123ecd",
+            "5fc547310705"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the 2030 date for replacing unelected peers.",
+          "sources": [
+            "189aa87288d0"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The water company proposals amount to a drastic overhaul of the privatised industry rather than an 'unworthy fudge'.",
+          "asserted_by": [
+            "2c2e8c758ada"
+          ],
+          "disputed_by": [
+            "e7c2ab59166a"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "252c0daf7898",
+              "quote": "House of Lords to be replaced by an elected senate, Burnham tells MPs",
+              "field": "headline"
+            },
+            {
+              "article_id": "9a17c034d24f",
+              "quote": "Fury as Burnham paves way for Britain to rejoin EU",
+              "field": "headline"
+            },
+            {
+              "article_id": "d3c164de9176",
+              "quote": "House of Lords will be ABOLISHED & replaced",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the abolition of the House of Lords and its replacement by an elected senate.",
+              "sources": [
+                "189aa87288d0",
+                "2a16b12fe149",
+                "252c0daf7898",
+                "d3c164de9176",
+                "8e8db9ba92c7"
+              ]
+            },
+            {
+              "text": "Covers political reaction, migration measures and the EU relationship.",
+              "sources": [
+                "e8da9da17579",
+                "e9d4bbd2ffe2",
+                "0c72a9123ecd",
+                "5fc547310705",
+                "9a17c034d24f",
+                "a335c212b411"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "834edc0e1612",
+              "quote": "PM Burnham to unveil 10-year plan ‘to reset’ Britain",
+              "field": "headline"
+            },
+            {
+              "article_id": "2c2e8c758ada",
+              "quote": "UK government will take over failing water companies under 10-year plan",
+              "field": "headline"
+            },
+            {
+              "article_id": "64030f7867b7",
+              "quote": "a blueprint to be underpinned by artificial intelligence",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the plan as an effort to 'reset' Britain, underpinned by artificial intelligence.",
+              "sources": [
+                "834edc0e1612",
+                "64030f7867b7"
+              ]
+            },
+            {
+              "text": "Leads with taking failing water companies into public ownership.",
+              "sources": [
+                "2c2e8c758ada",
+                "64030f7867b7"
+              ]
+            },
+            {
+              "text": "Mentions the EU relationship and ambitions to reindustrialise the country.",
+              "sources": [
+                "834edc0e1612"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "UK Prime Minister Andy Burnham unveiled a 10-year plan for Britain on Thursday, telling MPs the House of Lords would be replaced by an elected senate. The plan also sets out proposals to take failing water companies into public ownership and to change Britain's relationship with the EU.",
+        "sources": [
+          "2a16b12fe149",
+          "252c0daf7898",
+          "189aa87288d0",
+          "d3c164de9176",
+          "64030f7867b7",
+          "2c2e8c758ada",
+          "e7c2ab59166a",
+          "834edc0e1612",
+          "9a17c034d24f",
+          "a335c212b411"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Burnham's 10-year plan, with Western outlets centring on the Lords' replacement by an elected senate. Left outlets lead with the senate; right outlets with criticism, migration, the EU and Net Zero; Eastern outlets with the 'reset', AI and water. The water proposals are called a drastic overhaul by one outlet and an 'unworthy fudge' by campaigners in another.",
+        "sources": [
+          "189aa87288d0",
+          "2a16b12fe149",
+          "252c0daf7898",
+          "d3c164de9176",
+          "e8da9da17579",
+          "5fc547310705",
+          "9a17c034d24f",
+          "f2af154b467f",
+          "834edc0e1612",
+          "64030f7867b7",
+          "2c2e8c758ada",
+          "e7c2ab59166a"
+        ]
+      },
+      "validation": {
+        "kept": 36,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "1e698d378232",
+      "title": "G20 summit in Miami ends with Doral Declaration amid rifts with Trump",
+      "rank": 6,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "1f9c23c611fc",
+          "outlet_id": "bbc",
+          "headline": "G20 exposes rifts between Trump and allies on Russia",
+          "snippet": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+          "published_at": "2026-12-16T01:44:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "id": "80a05676274e",
+          "outlet_id": "nyt",
+          "headline": "5 Takeaways From the G20 Summit",
+          "snippet": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+          "published_at": "2026-12-16T02:13:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "ffa039ec4f59",
+          "outlet_id": "cgtn",
+          "headline": "Doral Declaration released at 21st G20 Summit",
+          "snippet": "The Doral Declaration was released on Tuesday at the 21st G20 Summit.",
+          "url": "https://news.cgtn.com/news/2026-12-16/Doral-Declaration-released-at-21st-G20-Summit-1SUPqJFHl0k/p.html",
+          "published_at": "2026-12-16T03:20:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-16/Doral-Declaration-released-at-21st-G20-Summit-1SUPqJFHl0k/img/2862efc7d4ff4e93bf90c0b53fb305f2/2862efc7d4ff4e93bf90c0b53fb305f2-1920.png"
+        },
+        {
+          "id": "96ff5fa97582",
+          "outlet_id": "nyt",
+          "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "snippet": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+          "published_at": "2026-12-16T10:11:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-G20-Europe-01-bwkf/16int-G20-Europe-01-bwkf-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "114365c69707",
+          "outlet_id": "thehindu",
+          "headline": "World leaders chart own course, expose rifts with Trump at G-20",
+          "snippet": "Canada, Brazil and Mexico announce plans for closer cooperation on trade and critical minerals; leaders criticise G-20 agenda for ignoring climate change; Finland seeks safeguards on AI technology…",
+          "url": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
+          "published_at": "2026-12-16T17:45:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/pnxgzd/article71824400.ece/alternates/LANDSCAPE_1200/20261216028L.jpg"
+        },
+        {
+          "id": "3aa6599e5a1d",
+          "outlet_id": "nyt",
+          "headline": "World Leaders Push Back on Trump Policies at G20 Summit",
+          "snippet": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+          "published_at": "2026-12-16T22:41:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-trump-deference-top-kbcg/16dc-trump-deference-top-kbcg-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "9a5579e5b150",
+          "outlet_id": "nyt",
+          "headline": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+          "snippet": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
+          "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+          "published_at": "2026-12-17T00:08:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-carney-cpfg/16int-canada-carney-cpfg-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "b81f3c85b46d",
+          "outlet_id": "thehindu",
+          "headline": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+          "snippet": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict…",
+          "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+          "published_at": "2026-12-17T07:16:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/3lozyl/article71826136.ece/alternates/LANDSCAPE_1200/2026-12-15T221235Z_1089751634_RC2K8PA2SYYC_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "id": "b75990358036",
+          "outlet_id": "scmp",
+          "headline": "Xi and Trump offer contrasting visions of prosperity at G20",
+          "snippet": "When US President Donald Trump took his seat at the opening of the Group of 20 summit in Miami on Monday, he was flanked by Chinese President Xi Jinping and Turkish President Recep Tayyip Erdogan…",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3378197/xi-and-trump-offer-contrasting-visions-prosperity-g20",
+          "published_at": "2026-12-17T12:30:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/17/454fc215-a9d1-418d-a1ab-432b5a05fe72_73f7b72d.jpg?itok=FVlhExZu&v=1797485618"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The summit exposed disagreements between Trump and other leaders, including close US partners.",
+          "sources": [
+            "1f9c23c611fc",
+            "114365c69707",
+            "3aa6599e5a1d"
+          ]
+        },
+        {
+          "text": "The G20 summit was held in Miami, Florida, with Trump as host.",
+          "sources": [
+            "80a05676274e",
+            "96ff5fa97582",
+            "b81f3c85b46d",
+            "b75990358036"
+          ]
+        },
+        {
+          "text": "The summit produced a document called the Doral Declaration.",
+          "sources": [
+            "ffa039ec4f59",
+            "b81f3c85b46d"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "80a05676274e",
+              "quote": "undisputed leader of the world",
+              "field": "snippet"
+            },
+            {
+              "article_id": "96ff5fa97582",
+              "quote": "Europe Remained in the Wings",
+              "field": "headline"
+            },
+            {
+              "article_id": "3aa6599e5a1d",
+              "quote": "World Leaders Push Back on Trump Policies",
+              "field": "headline"
+            },
+            {
+              "article_id": "9a5579e5b150",
+              "quote": "No One Can Tell Us What to Do",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's role, including hosting at his private golf club and his claim of US world leadership.",
+              "sources": [
+                "80a05676274e"
+              ]
+            },
+            {
+              "text": "Describes the summit as showcasing Trump's ties with strongmen and a fading role for multilateralism.",
+              "sources": [
+                "96ff5fa97582"
+              ]
+            },
+            {
+              "text": "Foregrounds guests signalling that they believed the US was on the wrong course.",
+              "sources": [
+                "3aa6599e5a1d"
+              ]
+            },
+            {
+              "text": "Reports Canada's Mark Carney saying no single nation, particularly the US, should hold leverage over Canada.",
+              "sources": [
+                "9a5579e5b150"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "1f9c23c611fc",
+              "quote": "G20 exposes rifts between Trump and allies on Russia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with disagreements between the US and its closest partners, specifically on Russia.",
+              "sources": [
+                "1f9c23c611fc"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the summit was held at Trump's private golf club.",
+          "sources": [
+            "80a05676274e"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Russia as a subject of the rifts between Trump and allies.",
+          "sources": [
+            "1f9c23c611fc"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "1f9c23c611fc",
+              "quote": "rifts between Trump and allies on Russia",
+              "field": "headline"
+            },
+            {
+              "article_id": "3aa6599e5a1d",
+              "quote": "World Leaders Push Back on Trump Policies",
+              "field": "headline"
+            },
+            {
+              "article_id": "96ff5fa97582",
+              "quote": "the fading role of multilateralism",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds tensions between Trump and US allies and Trump's own posture at the summit.",
+              "sources": [
+                "1f9c23c611fc",
+                "3aa6599e5a1d",
+                "96ff5fa97582",
+                "80a05676274e"
+              ]
+            },
+            {
+              "text": "Follows up with Canadian leader Mark Carney's comments on reducing reliance on the US.",
+              "sources": [
+                "9a5579e5b150"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ffa039ec4f59",
+              "quote": "Doral Declaration released at 21st G20 Summit",
+              "field": "headline"
+            },
+            {
+              "article_id": "b81f3c85b46d",
+              "quote": "minus consensus as Brazil refuses to endorse",
+              "field": "snippet"
+            },
+            {
+              "article_id": "114365c69707",
+              "quote": "World leaders chart own course",
+              "field": "headline"
+            },
+            {
+              "article_id": "b75990358036",
+              "quote": "Xi and Trump offer contrasting visions of prosperity",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the release of the Doral Declaration and its content, said to prioritise energy and market forces but skip peace and conflict.",
+              "sources": [
+                "ffa039ec4f59",
+                "b81f3c85b46d"
+              ]
+            },
+            {
+              "text": "Reports Canada, Brazil and Mexico planning closer cooperation and leaders criticising the agenda for ignoring climate change.",
+              "sources": [
+                "114365c69707"
+              ]
+            },
+            {
+              "text": "Contrasts the visions of Xi Jinping and Trump, noting Trump was flanked by Xi and Erdogan.",
+              "sources": [
+                "b75990358036"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The 21st G20 summit, hosted by President Trump in Miami at his private golf club in Florida, ended with the release of the Doral Declaration, which Brazil refused to endorse. Coverage reports rifts between Trump and other leaders, including over Russia, climate change and the direction of US policy.",
+        "sources": [
+          "ffa039ec4f59",
+          "b81f3c85b46d",
+          "80a05676274e",
+          "1f9c23c611fc",
+          "114365c69707",
+          "3aa6599e5a1d"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees the Miami summit exposed rifts between Trump and other leaders. West outlets lead with Trump's posture and allied pushback, while East outlets give more space to the Doral Declaration, Brazil's refusal to endorse it, and a Xi–Trump contrast. No outlets state incompatible facts.",
+        "sources": [
+          "1f9c23c611fc",
+          "3aa6599e5a1d",
+          "114365c69707",
+          "80a05676274e",
+          "96ff5fa97582",
+          "ffa039ec4f59",
+          "b81f3c85b46d",
+          "b75990358036"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f2e2bc94651e",
+      "title": "Canada's spy chief links Iran to Toronto attacks on synagogues and US consulate",
+      "rank": 7,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "48b537afae6d",
+          "outlet_id": "guardian",
+          "headline": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "snippet": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada’s spy agency says a gun-for-hire network…",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "published_at": "2026-12-16T20:48:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=460&quality=85&auto=format&fit=max&s=2505e1188b090658409d6c0a471c3d55"
+        },
+        {
+          "id": "49395877db40",
+          "outlet_id": "nyt",
+          "headline": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+          "snippet": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
+          "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+          "published_at": "2026-12-16T22:23:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-iran-fbjw/16int-canada-iran-fbjw-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "13ea8b513e5d",
+          "outlet_id": "france24",
+          "headline": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+          "snippet": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security…",
+          "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+          "published_at": "2026-12-16T23:03:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/067707a0-ed9a-11f1-abde-2196f73d5710/w:1024/p:16x9/505fd3b2f7d98d6ffac767a2178e28dd37932065.jpg"
+        },
+        {
+          "id": "4516d5c03df7",
+          "outlet_id": "thehindu",
+          "headline": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+          "snippet": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+          "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+          "published_at": "2026-12-16T23:37:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qea22n/article71824685.ece/alternates/LANDSCAPE_1200/dan.jpg"
+        },
+        {
+          "id": "fd1b2b89ed84",
+          "outlet_id": "thenational",
+          "headline": "Canada spy chief says Toronto shootings bear Iran 'hallmarks'",
+          "snippet": "Canada's spy chief has said a series of shootings targeting synagogues, businesses and the US consulate in Toronto bear the \"hallmarks of Iranian tradecraft\", the first time a senior Canadian…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/17/canada-spy-chief-says-toronto-shootings-bear-iran-hallmarks/",
+          "published_at": "2026-12-17T05:41:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/WY4EBFDD5HPEANDCVWOX2IBQTA.jpg?auth=a64c7cc233fa164189540daf60b99f9e82e973cea440c904b8360ec755b345c0&smart=true&width=5808&height=3872"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Dan Rogers, head of Canada's spy agency, linked Iran to attacks on synagogues and the US consulate.",
+          "sources": [
+            "48b537afae6d",
+            "49395877db40",
+            "13ea8b513e5d",
+            "fd1b2b89ed84"
+          ]
+        },
+        {
+          "text": "The attacks took place in Toronto and also targeted Jewish or other businesses.",
+          "sources": [
+            "49395877db40",
+            "13ea8b513e5d",
+            "fd1b2b89ed84"
+          ]
+        },
+        {
+          "text": "The attacks are described as shootings.",
+          "sources": [
+            "49395877db40",
+            "fd1b2b89ed84"
+          ]
+        },
+        {
+          "text": "Rogers also set out threats to Canada from Russia and China.",
+          "sources": [
+            "48b537afae6d",
+            "4516d5c03df7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "48b537afae6d",
+              "quote": "Iran probably behind attacks on synagogues and US consulate",
+              "field": "headline"
+            },
+            {
+              "article_id": "49395877db40",
+              "quote": "Sees Signs of Iran in Toronto Shootings",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the Iran link as a probable assessment, with investigations still continuing.",
+              "sources": [
+                "48b537afae6d",
+                "49395877db40"
+              ]
+            },
+            {
+              "text": "Mentions a gun-for-hire network and foreign interference by China and Russia.",
+              "sources": [
+                "48b537afae6d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "13ea8b513e5d",
+              "quote": "Canada accuses Iran of involvement",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Canada's intelligence chief accusing Iran of involvement in the attacks.",
+              "sources": [
+                "13ea8b513e5d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the wider threats Rogers described, including foreign interference by China and Russia.",
+          "sources": [
+            "48b537afae6d"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "13ea8b513e5d",
+              "quote": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+              "field": "headline"
+            },
+            {
+              "article_id": "48b537afae6d",
+              "quote": "Iran probably behind attacks",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Iran link to the Toronto attacks on Jewish sites and the US consulate.",
+              "sources": [
+                "48b537afae6d",
+                "49395877db40",
+                "13ea8b513e5d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "fd1b2b89ed84",
+              "quote": "bear the \"hallmarks of Iranian tradecraft\"",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4516d5c03df7",
+              "quote": "threats rising from Russia, Iran and China; does not list India",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes the statement was the first time a senior Canadian official made such a link.",
+              "sources": [
+                "fd1b2b89ed84"
+              ]
+            },
+            {
+              "text": "Leads with the broader threats from Russia, Iran and China and notes India was not listed.",
+              "sources": [
+                "4516d5c03df7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Dan Rogers, director of the Canadian Security Intelligence Service, linked Iran to attacks on synagogues, Jewish businesses and the US consulate in Toronto. He also outlined wider threats facing Canada, including from Russia and China.",
+        "sources": [
+          "48b537afae6d",
+          "49395877db40",
+          "13ea8b513e5d",
+          "fd1b2b89ed84",
+          "4516d5c03df7"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the Canadian spy chief linking Iran to Toronto attacks or naming Iran among rising threats. Wording ranges from \"probably behind\" and \"sees signs\" to \"accuses\" and \"hallmarks\"; one East outlet leads with wider threats and India's absence. No contradictions appear.",
+        "sources": [
+          "48b537afae6d",
+          "49395877db40",
+          "13ea8b513e5d",
+          "fd1b2b89ed84",
+          "4516d5c03df7"
+        ]
+      },
+      "validation": {
+        "kept": 20,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "3ff1b84f0de9",
+      "title": "Released UK files shed light on Tony Blair's dealings after 9/11 and with Putin",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "ea89fceeddda",
+          "outlet_id": "thenational",
+          "headline": "Secret papers reveal Tony Blair’s personal messages to Middle East leaders the day after 9/11",
+          "snippet": "British prime minister Tony Blair sent urgent, personal messages to leaders in the Middle East barely 24 hours after the 9/11 attacks, expressing his concern that the “Islamic world” was being…",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/17/secret-papers-reveal-tony-blairs-personal-messages-to-middle-east-leaders-the-day-after-911/",
+          "published_at": "2026-12-17T00:01:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/P7E4MZRSSFEPJOIIFJIMHZIKVQ.jpg?auth=905cf5d3d9fb619fd2dde19b55364993260a539ab087da4a8d50b012b2689875&smart=true&width=1600&height=900"
+        },
+        {
+          "id": "6ace87b04f9d",
+          "outlet_id": "bbc",
+          "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "snippet": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+          "published_at": "2026-12-17T00:59:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg"
+        },
+        {
+          "id": "a4afa7ad762b",
+          "outlet_id": "sky",
+          "headline": "Blair was keen to build strong relationship with Putin, newly released files reveal",
+          "snippet": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
+          "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701",
+          "published_at": "2026-12-17T08:05:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-tony-blair-vladimir-putin_7435167.jpg?20261217085419"
+        },
+        {
+          "id": "972e9b1fa5b0",
+          "outlet_id": "guardian",
+          "headline": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+          "snippet": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against…",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+          "published_at": "2026-12-17T10:00:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/6c2ced16e0c3342098a7d1d410409e0de456736a/44_0_1860_1488/master/1860.jpg?width=460&quality=85&auto=format&fit=max&s=b26a2925448d8d6edb63a24c05819d48"
+        },
+        {
+          "id": "db6ffb086f12",
+          "outlet_id": "guardian",
+          "headline": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+          "snippet": "Documents released by the National Archives show Tony Blair nominated three ministers to act should he be incapacitated John Prescott was one of three cabinet ministers under Tony Blair given the…",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+          "published_at": "2026-12-17T12:00:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/c22c0a26d97f30de78cd41309d62484ae93c0a4f/8_0_1584_1267/master/1584.jpg?width=460&quality=85&auto=format&fit=max&s=600e6cc22dcd83a29b736e7774d6de98"
+        },
+        {
+          "id": "c2a13f48cc02",
+          "outlet_id": "aljazeera",
+          "headline": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+          "snippet": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
+          "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk",
+          "published_at": "2026-12-17T12:20:40Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Newly released UK government documents reveal details of Tony Blair's time as prime minister.",
+          "sources": [
+            "ea89fceeddda",
+            "6ace87b04f9d",
+            "a4afa7ad762b",
+            "972e9b1fa5b0",
+            "db6ffb086f12",
+            "c2a13f48cc02"
+          ]
+        },
+        {
+          "text": "The files show Blair was keen to build a strong relationship with Vladimir Putin.",
+          "sources": [
+            "6ace87b04f9d",
+            "a4afa7ad762b"
+          ]
+        },
+        {
+          "text": "The papers include material on Blair's actions in the aftermath of the 9/11 attacks.",
+          "sources": [
+            "ea89fceeddda",
+            "c2a13f48cc02"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "972e9b1fa5b0",
+              "quote": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001",
+              "field": "headline"
+            },
+            {
+              "article_id": "db6ffb086f12",
+              "quote": "John Prescott was given emergency powers to authorise nuclear strikes",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with UK and US leaders learning of military action against Iraq in 2001 only after the bombing began.",
+              "sources": [
+                "972e9b1fa5b0"
+              ]
+            },
+            {
+              "text": "Emphasises that Blair nominated three cabinet ministers, including John Prescott, to authorise nuclear strikes should he be incapacitated.",
+              "sources": [
+                "db6ffb086f12"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6ace87b04f9d",
+              "quote": "Blair was keen to build relationship with Putin",
+              "field": "headline"
+            },
+            {
+              "article_id": "a4afa7ad762b",
+              "quote": "\"firm basis for doing business\"",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Blair's wish to build a relationship with Putin when he became Russian president, including a 1999 phone call.",
+              "sources": [
+                "6ace87b04f9d",
+                "a4afa7ad762b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Blair's efforts to build a relationship with Putin.",
+          "sources": [
+            "6ace87b04f9d",
+            "a4afa7ad762b"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the 2001 strikes on Iraq or John Prescott's emergency nuclear powers.",
+          "sources": [
+            "972e9b1fa5b0",
+            "db6ffb086f12"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "a4afa7ad762b",
+              "quote": "Blair was keen to build strong relationship with Putin",
+              "field": "headline"
+            },
+            {
+              "article_id": "972e9b1fa5b0",
+              "quote": "UK and US leaders learned of military action only after bombing began",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Blair's relationship-building with Putin, the 2001 Iraq strikes and nuclear authorisation arrangements.",
+              "sources": [
+                "6ace87b04f9d",
+                "a4afa7ad762b",
+                "972e9b1fa5b0",
+                "db6ffb086f12"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c2a13f48cc02",
+              "quote": "Blair knew war on Taliban likely unlawful after 9/11",
+              "field": "headline"
+            },
+            {
+              "article_id": "ea89fceeddda",
+              "quote": "Tony Blair’s personal messages to Middle East leaders the day after 9/11",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Blair's actions after 9/11, including urgent messages to Middle East leaders about concern over the \"Islamic world\".",
+              "sources": [
+                "ea89fceeddda"
+              ]
+            },
+            {
+              "text": "Emphasises UK lawyers cautioning Blair about the legality of war in Afghanistan.",
+              "sources": [
+                "c2a13f48cc02"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Newly released UK government files shed light on Tony Blair's dealings with world leaders. They show he sought a strong relationship with Vladimir Putin and messaged Middle East leaders the day after 9/11. Other papers cover 2001 strikes on Iraq, lawyers' warnings on the Afghanistan war's legality and John Prescott's emergency nuclear powers.",
+        "sources": [
+          "6ace87b04f9d",
+          "a4afa7ad762b",
+          "ea89fceeddda",
+          "972e9b1fa5b0",
+          "c2a13f48cc02",
+          "db6ffb086f12"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report newly released UK files on Blair's dealings with world leaders. Centre outlets lead with his approach to Putin, left coverage with the 2001 Iraq strikes and nuclear powers, and East-bloc outlets with his post-9/11 messages and legal warnings on Afghanistan. No article disputes another.",
+        "sources": [
+          "6ace87b04f9d",
+          "a4afa7ad762b",
+          "972e9b1fa5b0",
+          "db6ffb086f12",
+          "ea89fceeddda",
+          "c2a13f48cc02"
+        ]
+      },
+      "validation": {
+        "kept": 21,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "454d40beb9cf",
+      "title": "UK to charge all households a levy to fund the BBC",
+      "rank": 9,
+      "outlet_count": 4,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 3,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "76ef8f5d386d",
+          "outlet_id": "thehindu",
+          "headline": "U.K. plans to charge every household to fund BBC",
+          "snippet": "Prime Minister Andy Burnham said the fee will fall from the current 180 pounds ($230) to 150 pounds ($192) a year",
+          "url": "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece",
+          "published_at": "2026-12-16T11:54:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/jl6cct/article71822110.ece/alternates/LANDSCAPE_1200/2026-12-16T022631Z_725871123_RC2PHIAP2HOG_RTRMADP_3_BRITAIN-BBC.JPG"
+        },
+        {
+          "id": "d798f4bdb5fe",
+          "outlet_id": "nyt",
+          "headline": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+          "snippet": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+          "published_at": "2026-12-16T14:44:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "25156ef1ca1f",
+          "outlet_id": "dailymail",
+          "headline": "Labour nerves at Burnham's BBC 'poll tax' amid warnings the PM has had 'worst fortnight yet' and the 'walls are closing in'",
+          "snippet": "Ministers are bracing for a storm after announcing yesterday that everyone will have to pay to fund the broadcaster - even if they do not watch its output.",
+          "url": "https://www.dailymail.com/news/article-16376445/Labour-nerves-Burnhams-BBC-poll-tax-amid-warnings-PM-worst-fortnight-walls-closing-in.html",
+          "published_at": "2026-12-17T11:11:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/17/10/113144443-0-image-m-3_1797503833886.jpg"
+        },
+        {
+          "id": "3bf8fdf50002",
+          "outlet_id": "thesun",
+          "headline": "BBC bosses ‘scramble to work out if it will even be better off’ with hated new £150 TV tax with fears of mass boycotts",
+          "snippet": "BBC bosses are reportedly scrambling to work out if they will actually be better off under hated plans to force every household to pay a new £150 TV tax. The controversial shake-up has sparked fears…",
+          "url": "https://www.thesun.co.uk/news/41418619/bbc-bosses-fear-boycotts-over-new-tv-tax/",
+          "published_at": "2026-12-17T11:46:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fpeople-outside-main-entrance-bbcs-1126167692_b971f8.jpg?quality%3D90%26"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Every UK household will be charged a fee to fund the BBC.",
+          "sources": [
+            "76ef8f5d386d",
+            "d798f4bdb5fe",
+            "25156ef1ca1f",
+            "3bf8fdf50002"
+          ]
+        },
+        {
+          "text": "The annual charge is £150, or about $192.",
+          "sources": [
+            "76ef8f5d386d",
+            "d798f4bdb5fe",
+            "3bf8fdf50002"
+          ]
+        },
+        {
+          "text": "The plan is attributed to Prime Minister Andy Burnham.",
+          "sources": [
+            "76ef8f5d386d",
+            "d798f4bdb5fe",
+            "25156ef1ca1f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d798f4bdb5fe",
+              "quote": "as Viewers Head Elsewhere",
+              "field": "headline"
+            },
+            {
+              "article_id": "d798f4bdb5fe",
+              "quote": "to help protect the broadcaster",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with viewers moving away from the BBC and presents the fee as protecting the broadcaster.",
+              "sources": [
+                "d798f4bdb5fe"
+              ]
+            },
+            {
+              "text": "Notes the BBC has relied on fees from those with televisions.",
+              "sources": [
+                "d798f4bdb5fe"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "25156ef1ca1f",
+              "quote": "Burnham's BBC 'poll tax'",
+              "field": "headline"
+            },
+            {
+              "article_id": "25156ef1ca1f",
+              "quote": "the 'walls are closing in'",
+              "field": "headline"
+            },
+            {
+              "article_id": "3bf8fdf50002",
+              "quote": "hated new £150 TV tax",
+              "field": "headline"
+            },
+            {
+              "article_id": "3bf8fdf50002",
+              "quote": "fears of mass boycotts",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the charge as a 'poll tax' or 'TV tax' and stresses that everyone pays even if they do not watch.",
+              "sources": [
+                "25156ef1ca1f",
+                "3bf8fdf50002"
+              ]
+            },
+            {
+              "text": "Foregrounds political pressure on Burnham and Labour nerves.",
+              "sources": [
+                "25156ef1ca1f"
+              ]
+            },
+            {
+              "text": "Reports BBC bosses are unsure whether they will be better off, and fears of mass boycotts.",
+              "sources": [
+                "3bf8fdf50002"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention political pressure on Labour or Burnham, or fears of mass boycotts.",
+          "sources": [
+            "25156ef1ca1f",
+            "3bf8fdf50002"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention that the BBC previously relied on fees from those with televisions, or viewers heading elsewhere.",
+          "sources": [
+            "d798f4bdb5fe"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d798f4bdb5fe",
+              "quote": "UK Announces New Household Fee for BBC",
+              "field": "headline"
+            },
+            {
+              "article_id": "25156ef1ca1f",
+              "quote": "Burnham's BBC 'poll tax'",
+              "field": "headline"
+            },
+            {
+              "article_id": "3bf8fdf50002",
+              "quote": "hated new £150 TV tax",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the fee as new and universal, with right-leaning outlets stressing political and public backlash.",
+              "sources": [
+                "d798f4bdb5fe",
+                "25156ef1ca1f",
+                "3bf8fdf50002"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "76ef8f5d386d",
+              "quote": "U.K. plans to charge every household to fund BBC",
+              "field": "headline"
+            },
+            {
+              "article_id": "76ef8f5d386d",
+              "quote": "the fee will fall from the current 180 pounds ($230) to 150 pounds ($192) a year",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the plan and notes the fee falls from £180 to £150 a year.",
+              "sources": [
+                "76ef8f5d386d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "UK Prime Minister Andy Burnham has announced that every household will pay a fee to fund the BBC, set at £150 (about $192) a year. One report says this is down from the current £180. Another says the BBC previously relied on fees from those with televisions.",
+        "sources": [
+          "76ef8f5d386d",
+          "d798f4bdb5fe",
+          "25156ef1ca1f",
+          "3bf8fdf50002"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees every UK household will pay about £150 a year to fund the BBC under Andy Burnham. The left-leaning report frames it around protecting the BBC as viewers leave, while right-leaning outlets call it a 'poll tax' and stress backlash; the Eastern report notes the fee falls from £180. No direct contradictions appear.",
+        "sources": [
+          "76ef8f5d386d",
+          "d798f4bdb5fe",
+          "25156ef1ca1f",
+          "3bf8fdf50002"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "191f2aeeecc9",
+      "title": "Russia and Ukraine carry out record US-brokered prisoner exchange in Belarus",
+      "rank": 10,
+      "outlet_count": 4,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 0
+        },
+        "bloc": {
+          "west": 1,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": "left",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "047b7618fb51",
+          "outlet_id": "moscowtimes",
+          "headline": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+          "snippet": "White House envoys Jared Kushner and Steve Witkoff, who were in Belarus to oversee the swap, described it as a “breakthrough” in U.S.-led efforts to end the war.",
+          "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+          "published_at": "2026-12-16T09:55:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/1b/2026-12-16t140748z-1897568737-rc219pann7m2-rtrmadp-3-ukraine.jpg"
+        },
+        {
+          "id": "0a7dda3f541d",
+          "outlet_id": "nyt",
+          "headline": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "snippet": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+          "published_at": "2026-12-16T23:18:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "7c4a37c5c98e",
+          "outlet_id": "nyt",
+          "headline": "Russia and Ukraine Swap Record Number of POWs",
+          "snippet": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published_at": "2026-12-17T02:52:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/15/multimedia/15Russia-ukraine-exchange-01-gtql/15Russia-ukraine-exchange-01-gtql-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "ca52bd307b75",
+          "outlet_id": "nyt",
+          "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
+          "snippet": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected…",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+          "published_at": "2026-12-17T03:04:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "0c1474644c4f",
+          "outlet_id": "thehindu",
+          "headline": "U.S. envoys Kushner, Witkoff confront limits of diplomacy in Ukraine",
+          "snippet": "Donald Trump's envoys briefly boarded a Russian bus carrying Ukrainian prisoners, and then hopped onto a Ukrainian vehicle carrying Russian prisoners",
+          "url": "https://www.thehindu.com/news/international/us-envoys-kushner-witkoff-confront-limits-of-diplomacy-in-ukraine/article71825473.ece",
+          "published_at": "2026-12-17T03:18:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/20s50p/article71825487.ece/alternates/LANDSCAPE_1200/2026-12-16T201310Z_739274630_RC209PAJUHEQ_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE.JPG"
+        },
+        {
+          "id": "7e111baf36a7",
+          "outlet_id": "japantimes",
+          "headline": "Hundreds freed in second part of major Russia-Ukraine POW swap",
+          "snippet": "Both sides swapped 502 prisoners each on Wednesday, having exchanged 500 each the day before.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
+          "published_at": "2026-12-17T04:27:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/thumbs/400x400/579639.jpg"
+        },
+        {
+          "id": "1d775624b012",
+          "outlet_id": "thehindu",
+          "headline": "Lukashenko says Belarus 'ready' to work towards Ukraine war end, slams West",
+          "snippet": "Lukashenko's Belarus is economically and politically reliant on the Kremlin and hosts some of Moscow's nuclear-capable weapons on its territory",
+          "url": "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece",
+          "published_at": "2026-12-17T09:52:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/uw50qh/article71826633.ece/alternates/LANDSCAPE_1200/Emirates_UN_Water_Conference_763_1.jpg"
+        },
+        {
+          "id": "254714d394c8",
+          "outlet_id": "moscowtimes",
+          "headline": "Lukashenko Urges Decisive Step Toward Ukraine Peace After Major POW Swap",
+          "snippet": "Lukashenko claimed that prolonging the conflict served only the interests of the “war party, the arms lobby and those making billions of dollars by dragging out this bloodshed.”",
+          "url": "https://www.themoscowtimes.com/2026/12/17/lukashenko-urges-decisive-step-toward-ukraine-peace-after-major-pow-swap-a812552",
+          "published_at": "2026-12-17T12:34:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/b8/2026-11-24t222033z-1374356322-rc2ploaomw5a-rtrmadp-3-ukraine.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia and Ukraine are conducting a major or record prisoner-of-war exchange.",
+          "sources": [
+            "047b7618fb51",
+            "7c4a37c5c98e",
+            "ca52bd307b75",
+            "7e111baf36a7",
+            "254714d394c8"
+          ]
+        },
+        {
+          "text": "US envoys Jared Kushner and Steve Witkoff were present to observe or oversee the swap.",
+          "sources": [
+            "047b7618fb51",
+            "0a7dda3f541d",
+            "0c1474644c4f"
+          ]
+        },
+        {
+          "text": "The exchange took place in Belarus, with Gomel named as the location.",
+          "sources": [
+            "047b7618fb51",
+            "ca52bd307b75"
+          ]
+        },
+        {
+          "text": "The exchange ran over more than one day, beginning on Tuesday.",
+          "sources": [
+            "047b7618fb51",
+            "ca52bd307b75",
+            "7e111baf36a7"
+          ]
+        },
+        {
+          "text": "The swap was brokered by the United States as part of US-led efforts to end the war.",
+          "sources": [
+            "047b7618fb51",
+            "7c4a37c5c98e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "7c4a37c5c98e",
+              "quote": "Swap Record Number of POWs",
+              "field": "headline"
+            },
+            {
+              "article_id": "0a7dda3f541d",
+              "quote": "seeking to show results in peace talks after criticism that they have been too soft on Russia",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ca52bd307b75",
+              "quote": "the biggest prisoner-of-war exchange in the Russia-Ukraine war",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the record scale of the exchange, expected to exceed 3,000 prisoners.",
+              "sources": [
+                "7c4a37c5c98e",
+                "ca52bd307b75"
+              ]
+            },
+            {
+              "text": "Presents the envoys as seeking results in peace talks after criticism that they have been too soft on Russia.",
+              "sources": [
+                "0a7dda3f541d"
+              ]
+            },
+            {
+              "text": "Carries a first-hand account from a correspondent who flew to Gomel to witness the swap.",
+              "sources": [
+                "ca52bd307b75"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0a7dda3f541d",
+              "quote": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+              "field": "headline"
+            },
+            {
+              "article_id": "7c4a37c5c98e",
+              "quote": "was brokered by the United States",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the US role and the envoys' need to show results amid criticism.",
+              "sources": [
+                "0a7dda3f541d",
+                "7c4a37c5c98e"
+              ]
+            },
+            {
+              "text": "Emphasises the record size of the exchange and a correspondent's eyewitness reporting.",
+              "sources": [
+                "7c4a37c5c98e",
+                "ca52bd307b75"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "047b7618fb51",
+              "quote": "described it as a “breakthrough” in U.S.-led efforts to end the war",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0c1474644c4f",
+              "quote": "U.S. envoys Kushner, Witkoff confront limits of diplomacy in Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "1d775624b012",
+              "quote": "Lukashenko says Belarus 'ready' to work towards Ukraine war end, slams West",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Belarusian leader Lukashenko's statements urging steps towards peace and criticising the West and a 'war party'.",
+              "sources": [
+                "1d775624b012",
+                "254714d394c8"
+              ]
+            },
+            {
+              "text": "Gives daily figures of 500 and 502 prisoners freed by each side.",
+              "sources": [
+                "7e111baf36a7"
+              ]
+            },
+            {
+              "text": "Carries the envoys' description of a 'breakthrough' alongside a headline on the limits of diplomacy.",
+              "sources": [
+                "047b7618fb51",
+                "0c1474644c4f"
+              ]
+            },
+            {
+              "text": "Notes Belarus's economic and political reliance on the Kremlin and its hosting of Russian nuclear-capable weapons.",
+              "sources": [
+                "1d775624b012"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russia and Ukraine carried out the largest prisoner-of-war exchange of the war in Belarus, brokered by the US and overseen by envoys Jared Kushner and Steve Witkoff. Each side freed 500 on Tuesday and 502 on Wednesday, with more than 3,000 expected to return home.",
+        "sources": [
+          "047b7618fb51",
+          "0a7dda3f541d",
+          "7c4a37c5c98e",
+          "ca52bd307b75",
+          "7e111baf36a7"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    }
+  ]
+}
