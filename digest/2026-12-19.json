@@ -1,0 +1,3763 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T11:44:55.444439Z",
+  "date": "2026-12-19",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.598858,
+    "outlets_polled": 29,
+    "articles_collected": 571,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 280,
+      "dropped_by_reason": {
+        "untrusted_text": 2
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "25e1f51ad0c7",
+      "title": "Luigi Mangione sentenced to more than 35 years for killing UnitedHealthcare CEO",
+      "rank": 1,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "47ff4468f479",
+          "outlet_id": "thehindu",
+          "headline": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+          "snippet": "Federal prosecutors are seeking a life sentence for what they called “a heinous act of violence\" and a crime akin to terrorism",
+          "url": "https://www.thehindu.com/news/international/luigi-mangione-set-to-be-sentenced-on-federal-charges-in-killing-of-unitedhealthcare-ceo/article71830078.ece",
+          "published_at": "2026-12-18T07:18:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/5jfqv1/article71830110.ece/alternates/LANDSCAPE_1200/2026-12-17T221111Z_430705569_RC215PAPW4XK_RTRMADP_3_UNITEDHEALTH-CEO-MANGIONE.JPG"
+        },
+        {
+          "id": "b835cc4c720b",
+          "outlet_id": "thenational",
+          "headline": "Luigi Mangione sentenced to more than 35 years in jail over killing of healthcare chief",
+          "snippet": "Luigi Mangione, who shot and killed UnitedHealthcare chief executive Brian Thompson outside a hotel in New York in late 2024, was sentenced to 35 years and five months in jail on Friday, in addition…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/18/luigi-mangione-sentenced-to-more-than-35-years-in-jail-for-killing-of-healthcare-ceo/",
+          "published_at": "2026-12-18T21:33:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/QEGG6ZBO2S3DXSSRFNDUS7D7KY.jpg?auth=37b38f6c87dbfb5d31d2cf2210e3b82c00176d298bb65d60e345d2fffeb3b98f&smart=true&width=6000&height=4000"
+        },
+        {
+          "id": "f6fe3f1b228d",
+          "outlet_id": "france24",
+          "headline": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "snippet": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "published_at": "2026-12-18T21:37:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/dd7073ca-fb02-11f1-a61c-b345180e84f4/w:1024/p:16x9/AP26344559778486-1.jpg"
+        },
+        {
+          "id": "09f11889006a",
+          "outlet_id": "axios",
+          "headline": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+          "snippet": "Luigi Mangione was sentenced to over 35 years in prison Friday after pleading guilty to stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson, multiple outlets reported. The…",
+          "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+          "published_at": "2026-12-18T22:23:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/YKdRc3_yfI9KC7J-GiYqmS-2H8I=/0x0:7445x4188/1366x768/2026/12/18/1797602191413.jpeg"
+        },
+        {
+          "id": "642f13ae2b00",
+          "outlet_id": "nbc",
+          "headline": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+          "snippet": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed…",
+          "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+          "published_at": "2026-12-18T23:44:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-08/vv-260617-mangione-ch-1038-bfd38f-9a4be9.jpg"
+        },
+        {
+          "id": "d5f0ebf16d16",
+          "outlet_id": "bbc",
+          "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "snippet": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+          "published_at": "2026-12-18T23:54:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+        },
+        {
+          "id": "571ce1486f76",
+          "outlet_id": "guardian",
+          "headline": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+          "snippet": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Mangione walked into…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+          "published_at": "2026-12-19T00:05:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3efaac17e2b12c76fc34538411b07966cdeb924b/250_0_2500_2000/master/2500.jpg?width=460&quality=85&auto=format&fit=max&s=1c63942bd74058fbfb36b6f16a40f825"
+        },
+        {
+          "id": "a9622e7a6d0e",
+          "outlet_id": "bbc",
+          "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "snippet": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+          "published_at": "2026-12-19T00:16:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "6c2a0dd3572f",
+          "outlet_id": "nbc",
+          "headline": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "snippet": "Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC…",
+          "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
+          "published_at": "2026-12-19T01:09:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797642546366_nn_cln_sgo_mangione_sentence_261218_S3_1920x1080-1p799a.jpg"
+        },
+        {
+          "id": "b78e7881bd55",
+          "outlet_id": "japantimes",
+          "headline": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "snippet": "Mangione has galvanized supporters who say he expressed their rage at the U.S. healthcare system.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/crime-legal/luigi-mangione-sentenced-35-years/",
+          "published_at": "2026-12-19T02:22:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580043.jpg"
+        },
+        {
+          "id": "c248ef6eb38f",
+          "outlet_id": "dailymail",
+          "headline": "Luigi Mangione is SPARED life in prison: CEO killer sentenced to 35 years behind bars as judge says it was 'deep moral evil'… but not terrorism",
+          "snippet": "Luigi Mangione, 28, pleaded guilty to federal stalking charges and admitted to gunning down UnitedHealthcare CEO Brian Thompson on a New York City street.",
+          "url": "https://www.dailymail.com/news/article-16380563/luigi-mangione-sentence-killing-unitedhealthcare-ceo-brian-thompson.html",
+          "published_at": "2026-12-19T03:41:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/18/20/113174545-0-image-a-40_1797625551904.jpg"
+        },
+        {
+          "id": "9480ac1c9701",
+          "outlet_id": "thehindu",
+          "headline": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
+          "snippet": "Federal prosecutors had initially sought the death penalty against Mangione until the judge handling the case, Margaret Garnett, dismissed the charges that would have made him eligible for capital…",
+          "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece",
+          "published_at": "2026-12-19T04:48:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/yhd3i9/article71832964.ece/alternates/LANDSCAPE_1200/AFP__20261218__E2XT4WE__v1__HighRes__FilesUsJusticeCourtHealthMangione.jpg"
+        },
+        {
+          "id": "da841364420b",
+          "outlet_id": "dailymail",
+          "headline": "Associated Press forced to delete post about Luigi Mangione after it sparked outrage",
+          "snippet": "In a social media post before the sentencing, the wire service suggested Mangione had become a force against Thompson's very business.",
+          "url": "https://www.dailymail.com/news/article-16381397/Associated-Press-forced-delete-post-Luigi-Mangione-sparked-outrage.html",
+          "published_at": "2026-12-19T05:39:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/04/113179389-0-The_Associated_Press_published_and_then_just_as_quickly_deleted_-a-7_1797654202332.jpg"
+        },
+        {
+          "id": "2792bd8d9a0a",
+          "outlet_id": "dailymail",
+          "headline": "Luigi Mangione could walk free aged just 56: Fears assassin will cash in on his infamy and live prime years in lap of luxury",
+          "snippet": "A legal expert has highlighted the risk that the murderer of CEO Brian Thompson could be free sooner than most thought possible in an interview with the Daily Mail.",
+          "url": "https://www.dailymail.com/news/article-16381275/Luigi-Mangione-free-age-56.html",
+          "published_at": "2026-12-19T10:44:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/02/113178967-0-image-a-16_1797645939990.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Mangione was sentenced to 35 years or more in prison for killing UnitedHealthcare chief executive Brian Thompson.",
+          "sources": [
+            "b835cc4c720b",
+            "f6fe3f1b228d",
+            "09f11889006a",
+            "d5f0ebf16d16",
+            "571ce1486f76",
+            "a9622e7a6d0e",
+            "6c2a0dd3572f",
+            "b78e7881bd55",
+            "c248ef6eb38f",
+            "9480ac1c9701"
+          ]
+        },
+        {
+          "text": "The killing took place in New York in 2024.",
+          "sources": [
+            "b835cc4c720b",
+            "a9622e7a6d0e",
+            "c248ef6eb38f",
+            "f6fe3f1b228d",
+            "09f11889006a"
+          ]
+        },
+        {
+          "text": "The case was handled on federal charges, with Mangione pleading guilty to stalking charges.",
+          "sources": [
+            "47ff4468f479",
+            "09f11889006a",
+            "6c2a0dd3572f",
+            "c248ef6eb38f"
+          ]
+        },
+        {
+          "text": "Mangione apologised in court and Thompson's family gave testimony before the sentence.",
+          "sources": [
+            "d5f0ebf16d16",
+            "571ce1486f76",
+            "a9622e7a6d0e"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "642f13ae2b00",
+              "quote": "went off script in court",
+              "field": "headline"
+            },
+            {
+              "article_id": "571ce1486f76",
+              "quote": "end of two-year saga that shocked America",
+              "field": "headline"
+            },
+            {
+              "article_id": "6c2a0dd3572f",
+              "quote": "cold-blooded execution",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Mangione scrapping a prepared statement and attributing the killing to an 'evil line of reasoning'.",
+              "sources": [
+                "642f13ae2b00"
+              ]
+            },
+            {
+              "text": "Reports that Thompson's family called the sentence 'deeply disappointing'.",
+              "sources": [
+                "6c2a0dd3572f"
+              ]
+            },
+            {
+              "text": "Describes the sentencing as ending a two-year saga that shocked America.",
+              "sources": [
+                "571ce1486f76"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "a9622e7a6d0e",
+              "quote": "Emotional testimony and an apology",
+              "field": "headline"
+            },
+            {
+              "article_id": "d5f0ebf16d16",
+              "quote": "tearful testimony",
+              "field": "snippet"
+            },
+            {
+              "article_id": "09f11889006a",
+              "quote": "pleading guilty to stalking charges",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the courtroom scene, including the family's testimony and Mangione's detailed apology.",
+              "sources": [
+                "d5f0ebf16d16",
+                "a9622e7a6d0e"
+              ]
+            },
+            {
+              "text": "Leads with the sentence length and the guilty plea.",
+              "sources": [
+                "f6fe3f1b228d",
+                "09f11889006a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "c248ef6eb38f",
+              "quote": "is SPARED life in prison",
+              "field": "headline"
+            },
+            {
+              "article_id": "c248ef6eb38f",
+              "quote": "but not terrorism",
+              "field": "headline"
+            },
+            {
+              "article_id": "2792bd8d9a0a",
+              "quote": "could walk free aged just 56",
+              "field": "headline"
+            },
+            {
+              "article_id": "da841364420b",
+              "quote": "Associated Press forced to delete post",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises that Mangione avoided a life sentence and that the judge called the act 'deep moral evil' but not terrorism.",
+              "sources": [
+                "c248ef6eb38f"
+              ]
+            },
+            {
+              "text": "Highlights a legal expert's view that Mangione could be released at 56.",
+              "sources": [
+                "2792bd8d9a0a"
+              ]
+            },
+            {
+              "text": "Reports that the Associated Press deleted a social media post about Mangione after outrage.",
+              "sources": [
+                "da841364420b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Mangione's apology in court or the family's testimony.",
+          "sources": [
+            "d5f0ebf16d16",
+            "571ce1486f76",
+            "a9622e7a6d0e"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that Mangione pleaded guilty to stalking charges.",
+          "sources": [
+            "09f11889006a",
+            "c248ef6eb38f"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the judge's finding that the killing was not terrorism.",
+          "sources": [
+            "c248ef6eb38f"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The killing was akin to terrorism, as federal prosecutors described it; the judge is reported as saying it was not terrorism.",
+          "asserted_by": [
+            "47ff4468f479"
+          ],
+          "disputed_by": [
+            "c248ef6eb38f"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "642f13ae2b00",
+              "quote": "‘evil line of reasoning’",
+              "field": "headline"
+            },
+            {
+              "article_id": "a9622e7a6d0e",
+              "quote": "Emotional testimony and an apology",
+              "field": "headline"
+            },
+            {
+              "article_id": "c248ef6eb38f",
+              "quote": "is SPARED life in prison",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on courtroom statements by Mangione and Thompson's family.",
+              "sources": [
+                "642f13ae2b00",
+                "d5f0ebf16d16",
+                "571ce1486f76",
+                "a9622e7a6d0e",
+                "6c2a0dd3572f"
+              ]
+            },
+            {
+              "text": "Covers the possibility of early release and the AP post controversy.",
+              "sources": [
+                "2792bd8d9a0a",
+                "da841364420b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "47ff4468f479",
+              "quote": "a crime akin to terrorism",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b78e7881bd55",
+              "quote": "galvanized supporters who say he expressed their rage at the U.S. healthcare system",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9480ac1c9701",
+              "quote": "had initially sought the death penalty",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes prosecutors sought a life sentence and earlier the death penalty, which judge Margaret Garnett ruled out by dismissing charges.",
+              "sources": [
+                "47ff4468f479",
+                "9480ac1c9701"
+              ]
+            },
+            {
+              "text": "Reports that Mangione galvanised supporters angry at the US healthcare system.",
+              "sources": [
+                "b78e7881bd55"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Luigi Mangione was sentenced in US federal court on Friday to more than 35 years in prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson in New York. He had pleaded guilty to stalking charges and apologised in court as Thompson's family gave testimony.",
+        "sources": [
+          "b835cc4c720b",
+          "f6fe3f1b228d",
+          "09f11889006a",
+          "d5f0ebf16d16",
+          "571ce1486f76",
+          "a9622e7a6d0e",
+          "6c2a0dd3572f",
+          "c248ef6eb38f",
+          "9480ac1c9701",
+          "b78e7881bd55"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Mangione was sentenced to about 35 years for killing Brian Thompson. Left and centre outlets foreground his apology and the family's testimony, right-leaning coverage leads with him being spared life and possible release at 56, and East outlets note prosecutors' pursuit of life or death. Prosecutors called it akin to terrorism; the judge is reported as saying it was not.",
+        "sources": [
+          "f6fe3f1b228d",
+          "b835cc4c720b",
+          "d5f0ebf16d16",
+          "571ce1486f76",
+          "a9622e7a6d0e",
+          "c248ef6eb38f",
+          "2792bd8d9a0a",
+          "47ff4468f479",
+          "9480ac1c9701"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ff7917f45c97",
+      "title": "Japan approves security strategy overhaul and record defence spending",
+      "rank": 2,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "484d65fb47c5",
+          "outlet_id": "cgtn",
+          "headline": "Japan approves revised security documents pointing to military buildup",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-18/news-1SYth3G9Yzu/p.html",
+          "published_at": "2026-12-18T07:25:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-18/news-1SYth3G9Yzu/img/c399cb73d9d3426597e24f387fa26c0b/c399cb73d9d3426597e24f387fa26c0b-750.png"
+        },
+        {
+          "id": "f2bcc7e692b3",
+          "outlet_id": "japantimes",
+          "headline": "Japan approves sweeping overhaul of its security policy",
+          "snippet": "The policy revisions cited a \"strong sense of crisis\" over Japan's ability to safeguard its interests in a rapidly changing world.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+          "published_at": "2026-12-18T08:36:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/18/thumbs/400x400/579849.jpg"
+        },
+        {
+          "id": "72c52950be94",
+          "outlet_id": "koreaherald",
+          "headline": "Is Japan next in Northeast Asia’s nuclear submarine race?",
+          "snippet": "Japan on Friday outlined plans to consider acquiring nuclear-powered submarines in its first overhaul of its national security strategy in four years. The move comes as countries across Northeast…",
+          "url": "https://www.koreaherald.com/article/10974408",
+          "published_at": "2026-12-18T10:34:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/18/rcv.YNA.20261218.PRU20261218139801009_T1.jpg"
+        },
+        {
+          "id": "33ab61af2a14",
+          "outlet_id": "thehindu",
+          "headline": "Japan overhauls defence strategy citing ‘strong sense of crisis’",
+          "snippet": "Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda, including a review of three key security documents",
+          "url": "https://www.thehindu.com/news/international/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis/article71830892.ece",
+          "published_at": "2026-12-18T11:58:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/k6v1sf/article71830909.ece/alternates/LANDSCAPE_1200/2026-12-18T105935Z_1663129520_RC2AAPAZC01U_RTRMADP_3_JAPAN-DEFENCE.JPG"
+        },
+        {
+          "id": "3a72db478c61",
+          "outlet_id": "france24",
+          "headline": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "snippet": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae…",
+          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+          "published_at": "2026-12-18T15:55:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/8cf80830-faf4-11f1-acc9-216aed18483f/w:1024/p:16x9/EN-20261218-141327-141602-CS-01.jpg"
+        },
+        {
+          "id": "dff3c75b91fc",
+          "outlet_id": "nyt",
+          "headline": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "snippet": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+          "published_at": "2026-12-18T18:51:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "1ba368642ce1",
+          "outlet_id": "scmp",
+          "headline": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+          "snippet": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not expected until the…",
+          "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+          "published_at": "2026-12-19T02:00:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/21c14bc2-e971-48f6-b5c0-c8db3df82f97_d770670c.jpg?itok=T_R2X84a&v=1797601809"
+        },
+        {
+          "id": "24a118c4c0f7",
+          "outlet_id": "bbc",
+          "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "snippet": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+          "published_at": "2026-12-19T03:10:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Japan approved an overhaul of its security strategy or security documents.",
+          "sources": [
+            "484d65fb47c5",
+            "f2bcc7e692b3",
+            "72c52950be94",
+            "33ab61af2a14",
+            "3a72db478c61",
+            "1ba368642ce1",
+            "24a118c4c0f7"
+          ]
+        },
+        {
+          "text": "The revisions cited a \"strong sense of crisis\".",
+          "sources": [
+            "f2bcc7e692b3",
+            "33ab61af2a14",
+            "3a72db478c61",
+            "24a118c4c0f7"
+          ]
+        },
+        {
+          "text": "The overhaul includes increased defence spending.",
+          "sources": [
+            "3a72db478c61",
+            "dff3c75b91fc",
+            "24a118c4c0f7"
+          ]
+        },
+        {
+          "text": "Prime Minister Sanae Takaichi leads the government behind the changes.",
+          "sources": [
+            "33ab61af2a14",
+            "3a72db478c61",
+            "dff3c75b91fc"
+          ]
+        },
+        {
+          "text": "China is presented as a central concern of the overhaul.",
+          "sources": [
+            "33ab61af2a14",
+            "dff3c75b91fc",
+            "1ba368642ce1",
+            "24a118c4c0f7"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "dff3c75b91fc",
+              "quote": "With Wary Eye on China",
+              "field": "headline"
+            },
+            {
+              "article_id": "dff3c75b91fc",
+              "quote": "Record $410 Billion",
+              "field": "headline"
+            },
+            {
+              "article_id": "dff3c75b91fc",
+              "quote": "increase spending by 54 percent",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the size of the spending rise, giving a record $410 billion figure and a 54 percent increase.",
+              "sources": [
+                "dff3c75b91fc"
+              ]
+            },
+            {
+              "text": "Describes the increase as an effort to counter Beijing's growing military might.",
+              "sources": [
+                "dff3c75b91fc"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3a72db478c61",
+              "quote": "strong sense of crisis",
+              "field": "headline"
+            },
+            {
+              "article_id": "24a118c4c0f7",
+              "quote": "greatest strategic challenge",
+              "field": "snippet"
+            },
+            {
+              "article_id": "24a118c4c0f7",
+              "quote": "prompting Beijing to accuse Tokyo of threatening regional peace",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the government's stated \"strong sense of crisis\" as the reason for the changes.",
+              "sources": [
+                "3a72db478c61",
+                "24a118c4c0f7"
+              ]
+            },
+            {
+              "text": "Reports the plan naming China as the greatest strategic challenge and Beijing's response.",
+              "sources": [
+                "24a118c4c0f7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "The left-leaning coverage does not mention the government's cited \"strong sense of crisis\".",
+          "sources": [
+            "3a72db478c61",
+            "24a118c4c0f7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "The left-leaning coverage does not mention Beijing accusing Tokyo of threatening regional peace.",
+          "sources": [
+            "24a118c4c0f7"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "The centre coverage does not give the $410 billion figure or the 54 percent increase.",
+          "sources": [
+            "dff3c75b91fc"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "dff3c75b91fc",
+              "quote": "Japan Increases Military Spending to Record $410 Billion",
+              "field": "headline"
+            },
+            {
+              "article_id": "3a72db478c61",
+              "quote": "approved sharp increases to the defence budget",
+              "field": "snippet"
+            },
+            {
+              "article_id": "24a118c4c0f7",
+              "quote": "Japan approves major defence spending boost",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the defence spending increase.",
+              "sources": [
+                "dff3c75b91fc",
+                "3a72db478c61",
+                "24a118c4c0f7"
+              ]
+            },
+            {
+              "text": "Reports China being named the greatest strategic challenge and Beijing's accusation in response.",
+              "sources": [
+                "24a118c4c0f7"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "484d65fb47c5",
+              "quote": "pointing to military buildup",
+              "field": "headline"
+            },
+            {
+              "article_id": "72c52950be94",
+              "quote": "Is Japan next in Northeast Asia’s nuclear submarine race?",
+              "field": "headline"
+            },
+            {
+              "article_id": "1ba368642ce1",
+              "quote": "a shift set to further escalate tensions with China",
+              "field": "snippet"
+            },
+            {
+              "article_id": "33ab61af2a14",
+              "quote": "seen as a China hawk",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the security policy overhaul itself rather than spending figures.",
+              "sources": [
+                "484d65fb47c5",
+                "f2bcc7e692b3",
+                "33ab61af2a14",
+                "1ba368642ce1"
+              ]
+            },
+            {
+              "text": "Highlights plans concerning submarines, including considering nuclear-powered submarines.",
+              "sources": [
+                "72c52950be94",
+                "1ba368642ce1"
+              ]
+            },
+            {
+              "text": "Describes the overhaul as pointing to a military buildup and set to escalate tensions with China.",
+              "sources": [
+                "484d65fb47c5",
+                "1ba368642ce1"
+              ]
+            },
+            {
+              "text": "Notes the revision came a year ahead of schedule.",
+              "sources": [
+                "1ba368642ce1"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Japan approved an overhaul of its national security strategy and sharp increases to defence spending on Friday, citing a \"strong sense of crisis\". Prime Minister Sanae Takaichi said spending would rise by 54 percent, to a record $410 billion. The plan called China Japan's \"greatest strategic challenge\", and Beijing accused Tokyo of threatening regional peace.",
+        "sources": [
+          "3a72db478c61",
+          "f2bcc7e692b3",
+          "33ab61af2a14",
+          "dff3c75b91fc",
+          "24a118c4c0f7",
+          "484d65fb47c5",
+          "1ba368642ce1"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Japan approved a security strategy overhaul, with many citing a \"strong sense of crisis\" and China as a central concern. West-bloc outlets lead with the spending increase and figures, while East-bloc outlets emphasise the policy overhaul, submarines and tensions with China. No outlets contradict one another on the facts.",
+        "sources": [
+          "f2bcc7e692b3",
+          "33ab61af2a14",
+          "3a72db478c61",
+          "24a118c4c0f7",
+          "dff3c75b91fc",
+          "72c52950be94",
+          "1ba368642ce1",
+          "484d65fb47c5"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ffd681cc3acc",
+      "title": "Burnham defends plan to replace House of Lords after King's intervention",
+      "rank": 3,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b0fb164cca14",
+          "outlet_id": "thehindu",
+          "headline": "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'",
+          "snippet": "The proposed reform, which could set up a lengthy battle in Parliament, triggered a rare intervention from Buckingham Palace",
+          "url": "https://www.thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
+          "published_at": "2026-12-18T14:38:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/kt88vo/article71831931.ece/alternates/LANDSCAPE_1200/2026-12-13T000008Z_209685285_RC2M5PADK3BV_RTRMADP_3_G20-SUMMIT-BRITAIN.JPG"
+        },
+        {
+          "id": "68cd40f890d4",
+          "outlet_id": "nyt",
+          "headline": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "snippet": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "published_at": "2026-12-18T16:34:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "01de5784d4e2",
+          "outlet_id": "thenational",
+          "headline": "Andy Burnham: Britain must not be a museum state",
+          "snippet": "British Prime Minister ​Andy Burnham ​said on ​Friday that he plans to work with King Charles and other political parties ⁠to realise his plan to replace the House of Lords with a Senate. Defending…",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/18/andy-burnham-britain-must-not-be-a-museum-state/",
+          "published_at": "2026-12-18T17:13:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/DG5N4HOXKF3HUCZAGBPEEF322A.jpg?auth=ec17bfe1916b916afab7631e5d62d594bdf7b505d79f450f6632d02d74c1530c&smart=true&width=6000&height=4000"
+        },
+        {
+          "id": "44985f724b3f",
+          "outlet_id": "guardian",
+          "headline": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "snippet": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government…",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+          "published_at": "2026-12-18T17:47:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=460&quality=85&auto=format&fit=max&s=5887c658958f7fb6c1363cd983ede411"
+        },
+        {
+          "id": "2068ec54db03",
+          "outlet_id": "thesun",
+          "headline": "King ‘felt it was his duty to publicly question’ Burnham’s plan to abolish House of Lords after highly-unusual warning",
+          "snippet": "KING Charles reportedly felt it was his constitutional duty to raise questions about the PMs proposal to scrap the House of Lords. It comes after the Prime Minister revealed his ten-year plan for…",
+          "url": "https://www.thesun.co.uk/news/41439731/king-questions-burnham-lords-plan/",
+          "published_at": "2026-12-18T21:05:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fbritains-king-charles-iii-looks-1130303765.jpg?quality%3D90%26"
+        },
+        {
+          "id": "05d0f000b45d",
+          "outlet_id": "france24",
+          "headline": "UK PM wants to replace the unelected chamber with an elected Senate",
+          "snippet": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with…",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+          "published_at": "2026-12-18T23:00:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9414c6ae-fa58-11f1-83a8-dda51d11c6f2/w:1024/p:16x9/AP24289479339834.jpg"
+        },
+        {
+          "id": "727083406854",
+          "outlet_id": "guardian",
+          "headline": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "snippet": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham…",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+          "published_at": "2026-12-19T10:12:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/713b0aa5a846c0911557beec18a71b2ab07fb069/209_43_4011_3209/master/4011.jpg?width=460&quality=85&auto=format&fit=max&s=cac402c7f8a9fc18fcbc351a552e852a"
+        },
+        {
+          "id": "9cb80ea0b71b",
+          "outlet_id": "dailymail",
+          "headline": "Andy Burnham faces backlash from his party over plot to abolish the House of Lords",
+          "snippet": "Labour peers urged Andy Burnham to ditch his plan to create a Senate of the Nations and Regions, saying voters would see it as a distraction.",
+          "url": "https://www.dailymail.com/news/article-16381169/Burnham-faces-backlash-party-plot-abolish-House-Lords.html",
+          "published_at": "2026-12-19T10:44:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/18/23/113177345-0-image-a-8_1797634945315.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Prime Minister Andy Burnham has a plan to replace or abolish the House of Lords.",
+          "sources": [
+            "68cd40f890d4",
+            "01de5784d4e2",
+            "44985f724b3f",
+            "2068ec54db03",
+            "05d0f000b45d",
+            "727083406854",
+            "9cb80ea0b71b"
+          ]
+        },
+        {
+          "text": "The plan would create a Senate in place of the Lords.",
+          "sources": [
+            "01de5784d4e2",
+            "05d0f000b45d",
+            "9cb80ea0b71b"
+          ]
+        },
+        {
+          "text": "Burnham said Britain cannot be, or must not be, a 'museum state'.",
+          "sources": [
+            "01de5784d4e2",
+            "44985f724b3f",
+            "05d0f000b45d"
+          ]
+        },
+        {
+          "text": "The King or Buckingham Palace intervened by raising concerns or questions about the proposal.",
+          "sources": [
+            "b0fb164cca14",
+            "44985f724b3f",
+            "2068ec54db03",
+            "05d0f000b45d",
+            "727083406854"
+          ]
+        },
+        {
+          "text": "The reform is described as a ten-year plan.",
+          "sources": [
+            "2068ec54db03",
+            "05d0f000b45d"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "44985f724b3f",
+              "quote": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+              "field": "headline"
+            },
+            {
+              "article_id": "68cd40f890d4",
+              "quote": "Is This How It Ends?",
+              "field": "headline"
+            },
+            {
+              "article_id": "727083406854",
+              "quote": "Burnham ‘welcomes’ king’s comments",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Burnham holding his position despite the Palace's concerns.",
+              "sources": [
+                "44985f724b3f"
+              ]
+            },
+            {
+              "text": "The end of lifelong peerages held by friends and colleagues of previous prime ministers.",
+              "sources": [
+                "68cd40f890d4"
+              ]
+            },
+            {
+              "text": "Yvette Cooper saying Burnham wants to debate the Palace's 'reasonable points' and build consensus.",
+              "sources": [
+                "727083406854"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "05d0f000b45d",
+              "quote": "UK PM wants to replace the unelected chamber with an elected Senate",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The contrast between an unelected chamber and an elected Senate, within a ten-year plan.",
+              "sources": [
+                "05d0f000b45d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "2068ec54db03",
+              "quote": "after highly-unusual warning",
+              "field": "headline"
+            },
+            {
+              "article_id": "9cb80ea0b71b",
+              "quote": "Andy Burnham faces backlash from his party over plot to abolish the House of Lords",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The King reportedly feeling it was his constitutional duty to question the plan.",
+              "sources": [
+                "2068ec54db03"
+              ]
+            },
+            {
+              "text": "Labour peers urging Burnham to drop the plan, saying voters would see it as a distraction.",
+              "sources": [
+                "9cb80ea0b71b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Labour peers urging Burnham to ditch the Senate plan.",
+          "sources": [
+            "9cb80ea0b71b"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Labour peers urging Burnham to ditch the Senate plan.",
+          "sources": [
+            "9cb80ea0b71b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Burnham's 'museum state' defence of the plan.",
+          "sources": [
+            "44985f724b3f",
+            "05d0f000b45d"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "44985f724b3f",
+              "quote": "plan to abolish Lords despite Charles’s intervention",
+              "field": "headline"
+            },
+            {
+              "article_id": "9cb80ea0b71b",
+              "quote": "backlash from his party",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The King's intervention and Burnham's response to it.",
+              "sources": [
+                "44985f724b3f",
+                "2068ec54db03",
+                "05d0f000b45d",
+                "727083406854"
+              ]
+            },
+            {
+              "text": "Opposition from Labour peers.",
+              "sources": [
+                "9cb80ea0b71b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b0fb164cca14",
+              "quote": "plan to reduce House of Lords by 'at least half'",
+              "field": "headline"
+            },
+            {
+              "article_id": "01de5784d4e2",
+              "quote": "Britain must not be a museum state",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The plan described as reducing the Lords by at least half, with a possible lengthy battle in Parliament.",
+              "sources": [
+                "b0fb164cca14"
+              ]
+            },
+            {
+              "text": "Burnham's stated intention to work with King Charles and other parties on the Senate plan.",
+              "sources": [
+                "01de5784d4e2"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "UK Prime Minister Andy Burnham has defended his plan to replace the House of Lords with a Senate, saying Britain cannot be a 'museum state'. The proposal prompted a rare public intervention from King Charles and Buckingham Palace, and Burnham says he welcomes the King's comments.",
+        "sources": [
+          "b0fb164cca14",
+          "01de5784d4e2",
+          "44985f724b3f",
+          "05d0f000b45d",
+          "727083406854",
+          "2068ec54db03"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees Burnham defended a plan to replace the Lords with a Senate after a rare intervention by the King. Left outlets lead with Burnham standing firm and seeking consensus, the right with the King's duty and Labour peers' backlash, and The Hindu describes the plan as cutting the Lords by at least half.",
+        "sources": [
+          "44985f724b3f",
+          "727083406854",
+          "2068ec54db03",
+          "9cb80ea0b71b",
+          "05d0f000b45d",
+          "01de5784d4e2",
+          "b0fb164cca14"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "6ba50405945a",
+      "title": "US soldier convicted of wire fraud over bets on Maduro capture",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 2
+        },
+        "bloc": {
+          "west": 6,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "baeab053ff05",
+          "outlet_id": "nbc",
+          "headline": "Soldier who bet on Maduro’s capture is found guilty of wire fraud, acquitted of other charges",
+          "snippet": "A U.S. special forces soldier who was involved in the operation to capture former Venezuelan leader Nicolás Maduro and placed Polymarket bets on the mission was found guilty Friday of wire fraud but…",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171",
+          "published_at": "2026-12-18T22:43:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-Gannon-Ken-Van-Dyke-ew-514p-d36c32.jpg"
+        },
+        {
+          "id": "73277df8c6d7",
+          "outlet_id": "thenational",
+          "headline": "US soldier convicted of wire fraud after Polymarket bet on Maduro raid",
+          "snippet": "A federal jury on Friday found US soldier Gannon Van Dyke guilty of wire fraud after he was accused of using classified information to profit from prediction market bets. The case could set a…",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/18/us-soldier-convicted-of-wire-fraud-after-polymarket-bet-on-maduro-raid/",
+          "published_at": "2026-12-18T23:00:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/DWE6NSZG7T2WV733SLSSRQG4PM.jpg?auth=b9a119b5cb67e54c4a4215689bf815b064541524e6bd83a3e494c5df154ac7e3&smart=true&width=4000&height=2668"
+        },
+        {
+          "id": "5607391f1a25",
+          "outlet_id": "nbc",
+          "headline": "Soldier who bet on Maduro raid guilty of wire fraud, acquitted of other charges",
+          "snippet": "In a federal courthouse in Manhattan, Gannon Van Dyke was convicted of wire fraud after earning $400,000 on bets about the raid of Venezuelan leader Nicolas Maduro. But the special forces soldier…",
+          "url": "https://www.nbcnews.com/nightly-news/video/soldier-who-bet-on-maduro-raid-guilty-of-wire-fraud-acquitted-of-other-charges-275555397721",
+          "published_at": "2026-12-18T23:42:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797637368853_nn_ggu_van_dyke_verdict_261218_S3_1920x1080-j4b3y5.jpg"
+        },
+        {
+          "id": "9474bacdfa12",
+          "outlet_id": "bbc",
+          "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "snippet": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+          "published_at": "2026-12-19T00:12:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+        },
+        {
+          "id": "0632c5af7ad2",
+          "outlet_id": "examiner",
+          "headline": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+          "snippet": "A federal jury on Friday convicted U.S. Army Special Forces Master Sgt. Gannon Ken Van Dyke on one charge and acquitted him of several others, in a split verdict related to accusations that he…",
+          "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/",
+          "published_at": "2026-12-19T00:38:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/van-dyke-polymarket-maduro-raid.jpg?w=1024"
+        },
+        {
+          "id": "970273b26a95",
+          "outlet_id": "sky",
+          "headline": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+          "snippet": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
+          "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+          "published_at": "2026-12-19T01:51:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-gannon-ken-van-dyke_7437053.jpg?20261219015658"
+        },
+        {
+          "id": "82654bcfe86f",
+          "outlet_id": "dailymail",
+          "headline": "Soldier who bet on Maduro capture convicted of wire fraud but acquitted on more serious charges",
+          "snippet": "A Manhattan federal court jury returned the guilty verdict Friday against US Special Forces soldier Gannon Ken Van Dyke.",
+          "url": "https://www.dailymail.com/news/article-16381385/Soldier-bet-Maduro-capture-convicted-wire-fraud-acquitted-charges.html",
+          "published_at": "2026-12-19T08:10:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/05/113180085-0-image-a-3_1797657968569.jpg"
+        },
+        {
+          "id": "54cb33a5150c",
+          "outlet_id": "france24",
+          "headline": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+          "snippet": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than…",
+          "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+          "published_at": "2026-12-19T09:56:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e756165a-fb8f-11f1-9167-c96e65c7c051/w:1024/p:16x9/AP26118593147333.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A US soldier was convicted of wire fraud.",
+          "sources": [
+            "baeab053ff05",
+            "5607391f1a25",
+            "73277df8c6d7",
+            "9474bacdfa12",
+            "0632c5af7ad2",
+            "970273b26a95",
+            "82654bcfe86f",
+            "54cb33a5150c"
+          ]
+        },
+        {
+          "text": "The case concerns bets placed on the capture of, or raid on, Venezuelan leader Nicolás Maduro.",
+          "sources": [
+            "baeab053ff05",
+            "5607391f1a25",
+            "73277df8c6d7",
+            "9474bacdfa12",
+            "0632c5af7ad2",
+            "970273b26a95",
+            "82654bcfe86f",
+            "54cb33a5150c"
+          ]
+        },
+        {
+          "text": "The soldier was acquitted of other charges.",
+          "sources": [
+            "baeab053ff05",
+            "5607391f1a25",
+            "9474bacdfa12",
+            "0632c5af7ad2",
+            "82654bcfe86f"
+          ]
+        },
+        {
+          "text": "The soldier was involved in the operation or on the team that captured Maduro.",
+          "sources": [
+            "baeab053ff05",
+            "970273b26a95",
+            "54cb33a5150c"
+          ]
+        },
+        {
+          "text": "The bets were placed on Polymarket.",
+          "sources": [
+            "baeab053ff05",
+            "73277df8c6d7",
+            "0632c5af7ad2",
+            "970273b26a95"
+          ]
+        },
+        {
+          "text": "The verdict was returned on Friday by a federal jury.",
+          "sources": [
+            "baeab053ff05",
+            "73277df8c6d7",
+            "0632c5af7ad2",
+            "82654bcfe86f"
+          ]
+        },
+        {
+          "text": "A figure of about $400,000 is linked to the bets.",
+          "sources": [
+            "5607391f1a25",
+            "9474bacdfa12",
+            "970273b26a95"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "baeab053ff05",
+              "quote": "found guilty of wire fraud, acquitted of other charges",
+              "field": "headline"
+            },
+            {
+              "article_id": "5607391f1a25",
+              "quote": "after earning $400,000 on bets",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Headlines pair the wire fraud conviction with the acquittal on other charges.",
+              "sources": [
+                "baeab053ff05",
+                "5607391f1a25"
+              ]
+            },
+            {
+              "text": "Describes $400,000 as money earned from the bets.",
+              "sources": [
+                "5607391f1a25"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "9474bacdfa12",
+              "quote": "$400,000 bet on Maduro's ouster",
+              "field": "headline"
+            },
+            {
+              "article_id": "54cb33a5150c",
+              "quote": "US soldier who helped capture Maduro",
+              "field": "headline"
+            },
+            {
+              "article_id": "970273b26a95",
+              "quote": "who bet over $400k on Maduro's capture",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the soldier's role in capturing Maduro.",
+              "sources": [
+                "970273b26a95",
+                "54cb33a5150c"
+              ]
+            },
+            {
+              "text": "Notes acquittal on four other charges, including unlawful use of confidential information.",
+              "sources": [
+                "9474bacdfa12"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "0632c5af7ad2",
+              "quote": "Polymarket insider trading",
+              "field": "headline"
+            },
+            {
+              "article_id": "0632c5af7ad2",
+              "quote": "in a split verdict",
+              "field": "snippet"
+            },
+            {
+              "article_id": "82654bcfe86f",
+              "quote": "acquitted on more serious charges",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the outcome as a split verdict and the acquitted charges as more serious.",
+              "sources": [
+                "0632c5af7ad2",
+                "82654bcfe86f"
+              ]
+            },
+            {
+              "text": "Identifies the soldier as an Army Special Forces Master Sgt.",
+              "sources": [
+                "0632c5af7ad2"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the $400,000 figure linked to the bets.",
+          "sources": [
+            "5607391f1a25",
+            "9474bacdfa12",
+            "970273b26a95"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the trial took place in Manhattan.",
+          "sources": [
+            "5607391f1a25",
+            "82654bcfe86f"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The $400,000 figure represents the soldier's earnings from the bets rather than the amount he bet.",
+          "asserted_by": [
+            "5607391f1a25"
+          ],
+          "disputed_by": [
+            "970273b26a95",
+            "9474bacdfa12"
+          ]
+        },
+        {
+          "claim": "The conviction was for Polymarket insider trading.",
+          "asserted_by": [
+            "0632c5af7ad2"
+          ],
+          "disputed_by": [
+            "9474bacdfa12"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "baeab053ff05",
+              "quote": "acquitted of other charges",
+              "field": "headline"
+            },
+            {
+              "article_id": "54cb33a5150c",
+              "quote": "US soldier who helped capture Maduro",
+              "field": "headline"
+            },
+            {
+              "article_id": "0632c5af7ad2",
+              "quote": "Polymarket insider trading",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Most West-bloc articles foreground the acquittal on other charges alongside the conviction.",
+              "sources": [
+                "baeab053ff05",
+                "5607391f1a25",
+                "9474bacdfa12",
+                "0632c5af7ad2",
+                "82654bcfe86f"
+              ]
+            },
+            {
+              "text": "Several stress the soldier's participation in the capture operation.",
+              "sources": [
+                "baeab053ff05",
+                "970273b26a95",
+                "54cb33a5150c"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "73277df8c6d7",
+              "quote": "after Polymarket bet on Maduro raid",
+              "field": "headline"
+            },
+            {
+              "article_id": "73277df8c6d7",
+              "quote": "using classified information to profit from prediction market bets",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the accusation that he used classified information to profit from prediction market bets.",
+              "sources": [
+                "73277df8c6d7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A federal jury in Manhattan on Friday found US special forces soldier Gannon Ken Van Dyke guilty of wire fraud over Polymarket bets on the operation to capture Venezuela's Nicolás Maduro, in which he took part. He was acquitted of other charges.",
+        "sources": [
+          "baeab053ff05",
+          "5607391f1a25",
+          "73277df8c6d7",
+          "9474bacdfa12",
+          "0632c5af7ad2",
+          "970273b26a95",
+          "82654bcfe86f",
+          "54cb33a5150c"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a wire fraud conviction over bets on the Maduro operation, and most note acquittal on other charges. Right-leaning outlets describe a split verdict and 'insider trading', centre stresses his role in the capture. Whether $400,000 was winnings or the stake differs between outlets.",
+        "sources": [
+          "baeab053ff05",
+          "5607391f1a25",
+          "73277df8c6d7",
+          "9474bacdfa12",
+          "0632c5af7ad2",
+          "970273b26a95",
+          "82654bcfe86f",
+          "54cb33a5150c"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "518d071eacd4",
+      "title": "Trump ties US troops in South Korea to trade deficit at summit with Lee Jae Myung",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 1
+        },
+        "bloc": {
+          "west": 2,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "966158d057c4",
+          "outlet_id": "koreaherald",
+          "headline": "Lee, Trump set for Mar-a-Lago summit amid pending bilateral security issues",
+          "snippet": "South Korean President Lee Jae Myung was scheduled to hold a summit with US President Donald Trump later Friday to discuss a range of pending security issues, including Seoul's push to develop…",
+          "url": "https://www.koreaherald.com/article/10974473",
+          "published_at": "2026-12-18T12:47:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.0db990ee79ef41759a6dfa287b088abc_T1.jpg"
+        },
+        {
+          "id": "de2d300e4487",
+          "outlet_id": "thehindu",
+          "headline": "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade",
+          "snippet": "‘Hopefully we can work something out. And if we can't, we'll have to leave.’ Donald Trump said",
+          "url": "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+          "published_at": "2026-12-18T22:20:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/u7r9h3/article71832967.ece/alternates/LANDSCAPE_1200/Trump_78612.jpg"
+        },
+        {
+          "id": "902e819775c8",
+          "outlet_id": "koreaherald",
+          "headline": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
+          "snippet": "President Donald Trump on Friday tied the future of US troops in South Korea to Washington’s trade deficit with Seoul and called for reviving a $3 billion-a-year defense cost-sharing deal he said he…",
+          "url": "https://www.koreaherald.com/article/10974551",
+          "published_at": "2026-12-18T22:41:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-p.v1.20261219.223c13f594b94e88a659f86066668ee8_T1.jpg"
+        },
+        {
+          "id": "11e508bdfa4d",
+          "outlet_id": "guardian",
+          "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "snippet": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he…",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=460&quality=85&auto=format&fit=max&s=587b6657e9aedfc2104f35e5bf9fd74b"
+        },
+        {
+          "id": "ca559b4e1640",
+          "outlet_id": "koreaherald",
+          "headline": "Lee asks Trump to move faster on Seoul’s nuclear submarine plans",
+          "snippet": "President Lee Jae Myung asked US President Donald Trump on Friday to accelerate negotiations on South Korea’s plans to build nuclear-powered submarines and gain greater autonomy over its civilian…",
+          "url": "https://www.koreaherald.com/article/10974699",
+          "published_at": "2026-12-19T04:06:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-a.v1.20261219.8ba20dccd9a1408ca713e1550ddf881f_T1.jpg"
+        },
+        {
+          "id": "a35111565b0c",
+          "outlet_id": "japantimes",
+          "headline": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+          "snippet": "Trump issued his ultimatum during a meeting with South Korean President Lee Jae Myung at his Mar-a-Lago club in Palm Beach, Florida, on Friday.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+          "published_at": "2026-12-19T04:30:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580048.jpg"
+        },
+        {
+          "id": "2deb72a674c7",
+          "outlet_id": "japantimes",
+          "headline": "Trump says to meet North Korea’s Kim ‘sometime next year’",
+          "snippet": "The U.S. president said \"I don't know\" where the meeting with Kim Jong Un would be held.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+          "published_at": "2026-12-19T04:55:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580049.jpg"
+        },
+        {
+          "id": "27b7eba5e2e5",
+          "outlet_id": "fox",
+          "headline": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "snippet": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "published_at": "2026-12-19T04:56:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-south-korea-troop-withdrawal-1.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "80cc50e1f0f6",
+          "outlet_id": "scmp",
+          "headline": "Trump ties future of US troops in South Korea to trade deficit",
+          "snippet": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two…",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "published_at": "2026-12-19T05:18:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/f36033e4-bf11-49e9-b35f-a6989f133246_01fbedaf.jpg?itok=73T2J8kY&v=1797657410"
+        },
+        {
+          "id": "a12d0dac7b14",
+          "outlet_id": "koreaherald",
+          "headline": "Lee, Trump seek to reset ties, but trade deficit casts long shadow",
+          "snippet": "President Lee Jae Myung arrived at Mar-a-Lago on Friday seeking to regain lost ground on security cooperation with the United States. President Donald Trump had a different priority: narrowing…",
+          "url": "https://www.koreaherald.com/article/10974787",
+          "published_at": "2026-12-19T07:25:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/19/news-p.v1.20261219.81c125e69eab4ad0ac1d5d8cc3c4fe7b_T1.jpg"
+        },
+        {
+          "id": "72d2af06bcef",
+          "outlet_id": "aljazeera",
+          "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "snippet": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+          "published_at": "2026-12-19T08:55:02Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c53c0d8a6913",
+          "outlet_id": "thehindu",
+          "headline": "Trump says to meet North Korea's Kim Jong Un 'sometime next year'",
+          "snippet": "",
+          "url": "https://www.thehindu.com/news/international/trump-says-to-meet-north-koreas-kim-jong-un-sometime-next-year/article71834357.ece",
+          "published_at": "2026-12-19T10:08:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/pe0bx6/article71834373.ece/alternates/LANDSCAPE_1200/Why-emboldened-GCGF3OAUI.3.jpg.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump threatened to withdraw US troops from South Korea unless the trade deficit is reduced or a trade deal is reached.",
+          "sources": [
+            "de2d300e4487",
+            "902e819775c8",
+            "11e508bdfa4d",
+            "a35111565b0c",
+            "27b7eba5e2e5",
+            "80cc50e1f0f6",
+            "72d2af06bcef"
+          ]
+        },
+        {
+          "text": "The meeting between Trump and Lee took place at Mar-a-Lago on Friday.",
+          "sources": [
+            "966158d057c4",
+            "11e508bdfa4d",
+            "a35111565b0c",
+            "a12d0dac7b14"
+          ]
+        },
+        {
+          "text": "Trump also raised the cost of stationing US troops and South Korea's contribution to defence.",
+          "sources": [
+            "902e819775c8",
+            "27b7eba5e2e5",
+            "80cc50e1f0f6",
+            "72d2af06bcef"
+          ]
+        },
+        {
+          "text": "Trump said he planned to meet North Korea's Kim Jong Un 'sometime next year'.",
+          "sources": [
+            "11e508bdfa4d",
+            "2deb72a674c7",
+            "c53c0d8a6913"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "11e508bdfa4d",
+              "quote": "US troops will be pulled unless trade deficit reduced",
+              "field": "headline"
+            },
+            {
+              "article_id": "11e508bdfa4d",
+              "quote": "he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's warning to Lee that troops will be withdrawn unless the trade deficit is reduced, and notes his planned meeting with Kim Jong-un.",
+              "sources": [
+                "11e508bdfa4d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "27b7eba5e2e5",
+              "quote": "over trade and military costs",
+              "field": "headline"
+            },
+            {
+              "article_id": "27b7eba5e2e5",
+              "quote": "unless Seoul cuts its $90 billion trade deficit and pays more for defense",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds both trade and military costs, citing a $90 billion trade deficit and a demand that Seoul pay more for defence.",
+              "sources": [
+                "27b7eba5e2e5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's demand that South Korea pay more for defence.",
+          "sources": [
+            "27b7eba5e2e5"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Trump's plan to meet Kim Jong Un next year.",
+          "sources": [
+            "11e508bdfa4d"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "11e508bdfa4d",
+              "quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "field": "headline"
+            },
+            {
+              "article_id": "27b7eba5e2e5",
+              "quote": "Trump threatens to pull US troops from South Korea over trade and military costs",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Centres on Trump's threat to withdraw troops over trade and defence costs.",
+              "sources": [
+                "11e508bdfa4d",
+                "27b7eba5e2e5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "902e819775c8",
+              "quote": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
+              "field": "headline"
+            },
+            {
+              "article_id": "a35111565b0c",
+              "quote": "Trump issued his ultimatum",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ca559b4e1640",
+              "quote": "Lee asks Trump to move faster on Seoul’s nuclear submarine plans",
+              "field": "headline"
+            },
+            {
+              "article_id": "a12d0dac7b14",
+              "quote": "trade deficit casts long shadow",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Quotes Trump directly: 'if we can't, we'll have to leave'.",
+              "sources": [
+                "de2d300e4487",
+                "902e819775c8"
+              ]
+            },
+            {
+              "text": "Highlights Lee's security agenda, including his request to accelerate talks on nuclear-powered submarines.",
+              "sources": [
+                "966158d057c4",
+                "ca559b4e1640",
+                "a12d0dac7b14"
+              ]
+            },
+            {
+              "text": "Reports Trump's call to revive a $3 billion-a-year defence cost-sharing deal.",
+              "sources": [
+                "902e819775c8"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "At a Mar-a-Lago meeting on Friday with South Korean President Lee Jae Myung, Donald Trump threatened to pull US troops from South Korea unless the trade deficit is reduced. He also pressed on military costs and said he would meet North Korea's Kim Jong Un 'sometime next year'.",
+        "sources": [
+          "11e508bdfa4d",
+          "a35111565b0c",
+          "de2d300e4487",
+          "902e819775c8",
+          "27b7eba5e2e5",
+          "80cc50e1f0f6",
+          "72d2af06bcef",
+          "2deb72a674c7",
+          "c53c0d8a6913"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage reports Trump tying US troops in South Korea to the trade deficit at the Mar-a-Lago meeting. The left adds the Kim meeting plan, the right cites a $90 billion deficit and defence payments, and East outlets also foreground Lee's security requests such as nuclear submarines. No claims are contradicted.",
+        "sources": [
+          "11e508bdfa4d",
+          "27b7eba5e2e5",
+          "de2d300e4487",
+          "902e819775c8",
+          "a35111565b0c",
+          "80cc50e1f0f6",
+          "72d2af06bcef",
+          "ca559b4e1640",
+          "966158d057c4"
+        ]
+      },
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "11160a0be56a",
+      "title": "Strong earthquake off Hokkaido prompts Japan megaquake advisory",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 1
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d5ad13d77e6c",
+          "outlet_id": "cgtn",
+          "headline": "CENC: M7.0 quake hits Kuril Islands",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-18/news-1SYRpYG3gRy/p.html",
+          "published_at": "2026-12-18T13:03:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-18/news-1SYRpYG3gRy/img/c2f808ecd3844247b3c3b5db9a4c28fa/c2f808ecd3844247b3c3b5db9a4c28fa-1920.jpeg"
+        },
+        {
+          "id": "79b3899a086d",
+          "outlet_id": "mirror",
+          "headline": "Tsunami alert as 7.2-mag earthquake strikes Japan's Hokkaido and Russia's Kuril Islands",
+          "snippet": "The US Tsunami Warning System issued a tsunami threat alert after a 7.2-magnitude earthquake struck off the eastern coast of Hokkaido, Japan's northernmost island",
+          "url": "https://www.mirror.co.uk/news/world-news/japan-earthquake-tsunami-hokkaido-russia-37992227",
+          "published_at": "2026-12-18T18:04:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article37992360.ece/ALTERNATES/s615/2_Screenshot-2026-12-18-133254.png"
+        },
+        {
+          "id": "f26cbfe2a5fc",
+          "outlet_id": "thehindu",
+          "headline": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+          "snippet": "Officials said the likelihood of a magnitude 8 quake occurring within one week has risen from 0.1% to 1%",
+          "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+          "published_at": "2026-12-18T20:28:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/w2xchb/article71832803.ece/alternates/LANDSCAPE_1200/Japan_Earthquake_448_1.jpg"
+        },
+        {
+          "id": "ec4931a30726",
+          "outlet_id": "scmp",
+          "headline": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
+          "snippet": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency…",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+          "published_at": "2026-12-19T03:20:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/910ce125-5860-4768-8d55-1f92735d55b3_edc89d13.jpg?itok=JG_e57ni&v=1797650425"
+        },
+        {
+          "id": "c8a25a2af583",
+          "outlet_id": "japantimes",
+          "headline": "Huge quake advisory issued after Hokkaido temblor",
+          "snippet": "An advisory was issued for a potential subsequent massive earthquake off Hokkaido or the Sanriku coastal areas facing the Pacific.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+          "published_at": "2026-12-19T03:26:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580038.jpg"
+        },
+        {
+          "id": "0daaa8879a64",
+          "outlet_id": "dailymail",
+          "headline": "Powerful 7.2-magnitude earthquake strikes off Japan",
+          "snippet": "A powerful 7.2-magnitude earthquake has rocked the Hokkaido region in Japan.",
+          "url": "https://www.dailymail.com/news/article-16379975/Tsunami-warning-7-2-magnitude-earthquake-strikes-Japan.html",
+          "published_at": "2026-12-19T03:45:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/18/14/113166977-0-image-a-17_1797603567642.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The earthquake struck off the coast of Hokkaido in northern Japan.",
+          "sources": [
+            "79b3899a086d",
+            "f26cbfe2a5fc",
+            "ec4931a30726",
+            "c8a25a2af583",
+            "0daaa8879a64"
+          ]
+        },
+        {
+          "text": "The quake affected the Kuril Islands area.",
+          "sources": [
+            "d5ad13d77e6c",
+            "79b3899a086d"
+          ]
+        },
+        {
+          "text": "Japan issued an advisory warning of a possible subsequent major earthquake.",
+          "sources": [
+            "f26cbfe2a5fc",
+            "ec4931a30726",
+            "c8a25a2af583"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "79b3899a086d",
+              "quote": "Tsunami alert as 7.2-mag earthquake strikes Japan's Hokkaido and Russia's Kuril Islands",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a tsunami threat alert issued by the US Tsunami Warning System.",
+              "sources": [
+                "79b3899a086d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "0daaa8879a64",
+              "quote": "Powerful 7.2-magnitude earthquake strikes off Japan",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the strength of the 7.2-magnitude quake in the Hokkaido region.",
+              "sources": [
+                "0daaa8879a64"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the tsunami threat alert or the Kuril Islands.",
+          "sources": [
+            "79b3899a086d"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The earthquake measured magnitude 7.2.",
+          "asserted_by": [
+            "79b3899a086d",
+            "f26cbfe2a5fc",
+            "0daaa8879a64"
+          ],
+          "disputed_by": [
+            "d5ad13d77e6c",
+            "ec4931a30726"
+          ]
+        },
+        {
+          "claim": "The earthquake posed a tsunami threat.",
+          "asserted_by": [
+            "79b3899a086d"
+          ],
+          "disputed_by": [
+            "ec4931a30726"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "79b3899a086d",
+              "quote": "Tsunami alert",
+              "field": "headline"
+            },
+            {
+              "article_id": "0daaa8879a64",
+              "quote": "A powerful 7.2-magnitude earthquake has rocked the Hokkaido region in Japan.",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the 7.2 magnitude and a tsunami threat alert; neither article mentions the megaquake advisory.",
+              "sources": [
+                "79b3899a086d",
+                "0daaa8879a64"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ec4931a30726",
+              "quote": "Japan issues week-long ‘megaquake’ advisory",
+              "field": "headline"
+            },
+            {
+              "article_id": "f26cbfe2a5fc",
+              "quote": "risen from 0.1% to 1%",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d5ad13d77e6c",
+              "quote": "CENC: M7.0 quake hits Kuril Islands",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the advisory for a possible subsequent massive quake off Hokkaido or the Sanriku coast and the raised probability.",
+              "sources": [
+                "f26cbfe2a5fc",
+                "ec4931a30726",
+                "c8a25a2af583"
+              ]
+            },
+            {
+              "text": "CGTN attributes an M7.0 reading to China's CENC and places the quake at the Kuril Islands.",
+              "sources": [
+                "d5ad13d77e6c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A strong earthquake struck off Hokkaido, Japan's northernmost island, with reported magnitudes ranging from 7.0 to 7.4. Japan issued a week-long advisory for a possible subsequent massive quake, with officials saying the chance of a magnitude 8 quake within a week had risen from 0.1% to 1%.",
+        "sources": [
+          "d5ad13d77e6c",
+          "79b3899a086d",
+          "f26cbfe2a5fc",
+          "ec4931a30726",
+          "c8a25a2af583",
+          "0daaa8879a64"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees a strong quake struck off Hokkaido. Western outlets lead with the 7.2 magnitude and a tsunami alert, while Eastern outlets foreground the megaquake advisory. The magnitude (7.0, 7.2 or 7.4) and whether there was a tsunami threat are reported differently.",
+        "sources": [
+          "d5ad13d77e6c",
+          "79b3899a086d",
+          "f26cbfe2a5fc",
+          "ec4931a30726",
+          "c8a25a2af583",
+          "0daaa8879a64"
+        ]
+      },
+      "validation": {
+        "kept": 20,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "b5db80c21baa",
+      "title": "Congress overrides Trump veto of Epstein files bill",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 5,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": "centre",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "be323116cbca",
+          "outlet_id": "axios",
+          "headline": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
+          "snippet": "Senate Republicans took turns berating Commerce Secretary Howard Lutnick Thursday morning, then joined their House counterparts in clapping back at President Trump with a veto override that came one…",
+          "url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
+          "published_at": "2026-12-18T00:33:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/11eibtMYlhs5gM6ceaXEhh5plVg=/0x0:6895x3878/1366x768/2026/12/18/1797552797965.jpeg"
+        },
+        {
+          "id": "74799da7a6c4",
+          "outlet_id": "bbc",
+          "headline": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+          "snippet": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony…",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
+          "published_at": "2026-12-18T02:38:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+        },
+        {
+          "id": "7709adc25699",
+          "outlet_id": "npr",
+          "headline": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "snippet": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "published_at": "2026-12-18T15:26:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d4bd3c4c1318",
+          "outlet_id": "france24",
+          "headline": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+          "snippet": "US President Donald Trump says he has \"nothing to hide\" after Congress stunningly overturned his veto on a bill to force the release of files on late sex offender Jeffrey Epstein.",
+          "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+          "published_at": "2026-12-18T15:42:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/773f9a00-faf7-11f1-9071-93f4f5b28d02/w:1024/p:16x9/Vignette-Epstein.jpg"
+        },
+        {
+          "id": "17891315b9b8",
+          "outlet_id": "france24",
+          "headline": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+          "snippet": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning…",
+          "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+          "published_at": "2026-12-18T15:48:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/c8e5dab4-faf6-11f1-8803-216aed18483f/w:1024/p:16x9/EN-20261218-140212-140408-CS-01.jpg"
+        },
+        {
+          "id": "b793e04f4897",
+          "outlet_id": "dw",
+          "headline": "What will happen to Epstein files after Congress overrides Trump veto?",
+          "snippet": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-18T19:17:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4783e13523f7",
+          "outlet_id": "japantimes",
+          "headline": "Trump’s grip on Republicans weakened by Epstein veto",
+          "snippet": "The unpopular, 80-year-old was already weakened by the Republican Party's crushing loss to the Democrats in November's U.S. midterm elections.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+          "published_at": "2026-12-19T02:38:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/19/thumbs/400x400/580046.jpg"
+        },
+        {
+          "id": "116cfea75c67",
+          "outlet_id": "bbc",
+          "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "snippet": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+          "published_at": "2026-12-19T03:33:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Congress overrode Trump's veto of a bill to force the release of files on Jeffrey Epstein.",
+          "sources": [
+            "17891315b9b8",
+            "d4bd3c4c1318",
+            "be323116cbca",
+            "b793e04f4897",
+            "74799da7a6c4"
+          ]
+        },
+        {
+          "text": "Republican lawmakers joined in the override against Trump.",
+          "sources": [
+            "17891315b9b8",
+            "be323116cbca",
+            "4783e13523f7"
+          ]
+        },
+        {
+          "text": "On the same day, Commerce Secretary Howard Lutnick faced hostile questioning from senators.",
+          "sources": [
+            "be323116cbca",
+            "74799da7a6c4"
+          ]
+        },
+        {
+          "text": "The bill has now become law, though its implementation may face legal challenges.",
+          "sources": [
+            "b793e04f4897",
+            "116cfea75c67"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "17891315b9b8",
+              "quote": "in humiliating rebuke",
+              "field": "headline"
+            },
+            {
+              "article_id": "d4bd3c4c1318",
+              "quote": "Trump says he has ‘nothing to hide’",
+              "field": "headline"
+            },
+            {
+              "article_id": "7709adc25699",
+              "quote": "Thomas Massie gets the last word over Trump",
+              "field": "headline"
+            },
+            {
+              "article_id": "116cfea75c67",
+              "quote": "faces uncertain path even with new law",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the override as a stunning or humiliating rebuke of Trump.",
+              "sources": [
+                "17891315b9b8",
+                "d4bd3c4c1318",
+                "74799da7a6c4"
+              ]
+            },
+            {
+              "text": "Highlights Republican lawmaker Thomas Massie's role in pushing for the files' release.",
+              "sources": [
+                "7709adc25699"
+              ]
+            },
+            {
+              "text": "Looks ahead to what happens to the files and to a threatened legal fight that could delay releases.",
+              "sources": [
+                "b793e04f4897",
+                "116cfea75c67"
+              ]
+            },
+            {
+              "text": "Places the vote alongside other clashes between Republicans and the administration, including Lutnick's grilling.",
+              "sources": [
+                "be323116cbca",
+                "74799da7a6c4"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A BBC analysis says Republican loyalty to Trump in Congress has suddenly come crashing down, previewing an adversarial Congress next month.",
+          "sources": [
+            "74799da7a6c4"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "17891315b9b8",
+              "quote": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
+              "field": "headline"
+            },
+            {
+              "article_id": "b793e04f4897",
+              "quote": "In a historic vote",
+              "field": "snippet"
+            },
+            {
+              "article_id": "be323116cbca",
+              "quote": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the override vote itself, Trump's response and what follows for the files.",
+              "sources": [
+                "17891315b9b8",
+                "d4bd3c4c1318",
+                "b793e04f4897",
+                "116cfea75c67"
+              ]
+            },
+            {
+              "text": "Covers Republican defections and congressional friction with the administration.",
+              "sources": [
+                "be323116cbca",
+                "74799da7a6c4",
+                "7709adc25699"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "4783e13523f7",
+              "quote": "Trump’s grip on Republicans weakened by Epstein veto",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the veto episode as weakening Trump's grip on Republicans, linking it to the party's loss in November's midterm elections.",
+              "sources": [
+                "4783e13523f7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US Congress voted on Thursday to override President Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats. Trump said he has \"nothing to hide\". The Trump administration has threatened a legal fight over the new law, which legal experts say could delay any new revelations.",
+        "sources": [
+          "17891315b9b8",
+          "d4bd3c4c1318",
+          "be323116cbca",
+          "b793e04f4897",
+          "116cfea75c67"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Congress, with Republican support, overrode Trump's veto of the Epstein files bill. Western outlets focus on the vote, Trump's response and possible legal delays, while the East-bloc article frames it as weakening Trump's grip after midterm losses. No contradictions appear between outlets.",
+        "sources": [
+          "17891315b9b8",
+          "d4bd3c4c1318",
+          "be323116cbca",
+          "116cfea75c67",
+          "4783e13523f7"
+        ]
+      },
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "334ff7d0b1b9",
+      "title": "Three injured, one critically, on ride at Glasgow Irn-Bru Carnival",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 0
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": "west"
+      },
+      "articles": [
+        {
+          "id": "69bf586e3443",
+          "outlet_id": "mirror",
+          "headline": "Glasgow Irn-Bru Carnival horror as woman fighting for life with three in hospital after ride disaster",
+          "snippet": "Several people have been injured on a ride at Glasgow's Irn-Bru Carnival, the largest indoor funfair in Europe, with organisers closing down the site",
+          "url": "https://www.mirror.co.uk/news/uk-news/glasgow-carnival-ride-injured-police-37993418",
+          "published_at": "2026-12-18T17:11:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37994114.ece/ALTERNATES/s615/0_Irn-Bru-Carnival-incident.jpg"
+        },
+        {
+          "id": "87273498c291",
+          "outlet_id": "guardian",
+          "headline": "Woman very seriously injured on ride at Glasgow indoor carnival",
+          "snippet": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an…",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+          "published_at": "2026-12-18T20:55:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d22190e6b42d6a2b4643fc66905eac019100c636/66_260_4825_3860/master/4825.jpg?width=460&quality=85&auto=format&fit=max&s=6bf64d07ea956a5bf1114f7abfe9f3f3"
+        },
+        {
+          "id": "c2fd92f297e2",
+          "outlet_id": "dailymail",
+          "headline": "Girl, nine, and two women are rushed to hospital after being injured on ride at Irn-Bru Carnival in Glasgow",
+          "snippet": "Emergency services raced to the scene just outside the city centre at around 4pm this afternoon - less than an hour after the event opened.",
+          "url": "https://www.dailymail.com/news/article-16380705/Irn-Bru-Carnival-Glasgow-evacuated-people-injured.html",
+          "published_at": "2026-12-19T07:16:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/18/18/113173433-0-image-a-18_1797617284163.jpg"
+        },
+        {
+          "id": "c8f2051769a3",
+          "outlet_id": "sky",
+          "headline": "Girl, 9, and two women injured - including one critically - on carnival ride",
+          "snippet": "A nine-year-old girl and two women, including a 44-year-old who is in a life-threatening condition, were taken to hospital after being injured on a carnival ride.",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544",
+          "published_at": "2026-12-19T07:18:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-glasgow-carnival_7437085.jpg?20261219075237"
+        },
+        {
+          "id": "59f2cf1afbe7",
+          "outlet_id": "nyt",
+          "headline": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+          "snippet": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+          "published_at": "2026-12-19T08:25:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-glasgow/18xp-glasgow-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "People were injured on a ride at the Irn-Bru Carnival in Glasgow.",
+          "sources": [
+            "69bf586e3443",
+            "87273498c291",
+            "c2fd92f297e2",
+            "c8f2051769a3",
+            "59f2cf1afbe7"
+          ]
+        },
+        {
+          "text": "One woman is critically injured or in a life-threatening condition.",
+          "sources": [
+            "69bf586e3443",
+            "87273498c291",
+            "c8f2051769a3",
+            "59f2cf1afbe7"
+          ]
+        },
+        {
+          "text": "The critically injured woman is 44 years old.",
+          "sources": [
+            "87273498c291",
+            "c8f2051769a3"
+          ]
+        },
+        {
+          "text": "A nine-year-old girl was among those injured.",
+          "sources": [
+            "c2fd92f297e2",
+            "c8f2051769a3",
+            "59f2cf1afbe7"
+          ]
+        },
+        {
+          "text": "Three people were taken to hospital.",
+          "sources": [
+            "69bf586e3443",
+            "87273498c291",
+            "c2fd92f297e2",
+            "c8f2051769a3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "69bf586e3443",
+              "quote": "Glasgow Irn-Bru Carnival horror as woman fighting for life",
+              "field": "headline"
+            },
+            {
+              "article_id": "87273498c291",
+              "quote": "Woman very seriously injured on ride at Glasgow indoor carnival",
+              "field": "headline"
+            },
+            {
+              "article_id": "59f2cf1afbe7",
+              "quote": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the critically injured woman's condition.",
+              "sources": [
+                "69bf586e3443",
+                "87273498c291",
+                "59f2cf1afbe7"
+              ]
+            },
+            {
+              "text": "Describes the event as Europe's largest indoor funfair and reports organisers closed the site.",
+              "sources": [
+                "69bf586e3443"
+              ]
+            },
+            {
+              "text": "Names the venue as the Scottish Event Campus.",
+              "sources": [
+                "87273498c291"
+              ]
+            },
+            {
+              "text": "Attributes the account of the injuries to the police.",
+              "sources": [
+                "59f2cf1afbe7"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c8f2051769a3",
+              "quote": "Girl, 9, and two women injured - including one critically - on carnival ride",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the ages of those injured, including the nine-year-old girl and the 44-year-old woman.",
+              "sources": [
+                "c8f2051769a3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "c2fd92f297e2",
+              "quote": "Girl, nine, and two women are rushed to hospital",
+              "field": "headline"
+            },
+            {
+              "article_id": "c2fd92f297e2",
+              "quote": "less than an hour after the event opened",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the emergency response at around 4pm, less than an hour after the event opened.",
+              "sources": [
+                "c2fd92f297e2"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that one of the injured women is in a critical or life-threatening condition.",
+          "sources": [
+            "69bf586e3443",
+            "87273498c291",
+            "c8f2051769a3",
+            "59f2cf1afbe7"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "69bf586e3443",
+              "quote": "woman fighting for life with three in hospital after ride disaster",
+              "field": "headline"
+            },
+            {
+              "article_id": "c8f2051769a3",
+              "quote": "including one critically",
+              "field": "headline"
+            },
+            {
+              "article_id": "c2fd92f297e2",
+              "quote": "Girl, nine, and two women are rushed to hospital",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the number and ages of the injured and the critically injured woman's condition.",
+              "sources": [
+                "69bf586e3443",
+                "87273498c291",
+                "c2fd92f297e2",
+                "c8f2051769a3",
+                "59f2cf1afbe7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Three people, a nine-year-old girl and two women, were injured on a ride at the Irn-Bru Carnival in Glasgow and taken to hospital. A 44-year-old woman is in a life-threatening condition.",
+        "sources": [
+          "69bf586e3443",
+          "87273498c291",
+          "c2fd92f297e2",
+          "c8f2051769a3",
+          "59f2cf1afbe7"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "295b7fefb55e",
+      "title": "Ukraine attacks Kerch bridge linking Crimea to Russia",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "abf1f7fa77ff",
+          "outlet_id": "moscowtimes",
+          "headline": "Ukraine Attacks Crimean Bridge, Halting Traffic",
+          "snippet": "Rail operators reported widespread cancellations and delays, while bus service between annexed Crimea and the mainland was temporarily suspended.",
+          "url": "https://www.themoscowtimes.com/2026/12/18/ukraine-attacks-crimean-bridge-halting-traffic-a812561",
+          "published_at": "2026-12-18T09:34:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/1f/2026-11-20t085023z-1549193904-rc2kroasck8k-rtrmadp-3-ukraine-8b95ca81.jpg"
+        },
+        {
+          "id": "d5fb6f705abc",
+          "outlet_id": "mirror",
+          "headline": "Kerch Bridge attacked by Ukraine again as Zelensky targets 'symbol of Putin’s power'",
+          "snippet": "As Vladimir Putin's troops grind to a halt on the frontline, his dream bridge linking Russia to Crimea comes under attack again in a significant message of defiance from Ukraine's military",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-crimea-putin-zelensky-37991484",
+          "published_at": "2026-12-18T12:03:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article37991759.ece/ALTERNATES/s615/2_Russia-Ukraine-War-26352329074400.jpg"
+        },
+        {
+          "id": "8941994e0a2c",
+          "outlet_id": "guardian",
+          "headline": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "snippet": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean…",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "published_at": "2026-12-18T13:22:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/7bf9a341fba5dbbab43e28b309e86834e12fbee2/589_0_2461_1969/master/2461.jpg?width=460&quality=85&auto=format&fit=max&s=ecb400e9667c4ec55f44a98179bb16ef"
+        },
+        {
+          "id": "69caeee0a361",
+          "outlet_id": "thehindu",
+          "headline": "Ukraine hits Crimea bridge to Russia with fresh strike",
+          "snippet": "The attack caused train traffic to be suspended for several hours before Russia's Transport Ministry said it had resumed.",
+          "url": "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+          "published_at": "2026-12-18T15:09:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/2b3od0/article71832082.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_744_.jpg"
+        },
+        {
+          "id": "bb4aeaa350fc",
+          "outlet_id": "bbc",
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "published_at": "2026-12-19T05:13:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Ukraine attacked the bridge linking Crimea to Russia.",
+          "sources": [
+            "abf1f7fa77ff",
+            "d5fb6f705abc",
+            "8941994e0a2c",
+            "69caeee0a361",
+            "bb4aeaa350fc"
+          ]
+        },
+        {
+          "text": "Train or rail traffic over the bridge was temporarily halted or disrupted.",
+          "sources": [
+            "abf1f7fa77ff",
+            "8941994e0a2c",
+            "69caeee0a361",
+            "bb4aeaa350fc"
+          ]
+        },
+        {
+          "text": "Russia's transport ministry is cited on the suspension of train services.",
+          "sources": [
+            "69caeee0a361",
+            "bb4aeaa350fc"
+          ]
+        },
+        {
+          "text": "The bridge has been attacked before, with this strike described as a repeat or fresh attack.",
+          "sources": [
+            "d5fb6f705abc",
+            "8941994e0a2c",
+            "69caeee0a361"
+          ]
+        },
+        {
+          "text": "Crimea is described as annexed.",
+          "sources": [
+            "abf1f7fa77ff",
+            "8941994e0a2c"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d5fb6f705abc",
+              "quote": "Zelensky targets 'symbol of Putin’s power'",
+              "field": "headline"
+            },
+            {
+              "article_id": "d5fb6f705abc",
+              "quote": "a significant message of defiance from Ukraine's military",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8941994e0a2c",
+              "quote": "Ukrainian drones have attacked the Kerch rail bridge",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the bridge as a symbol of Putin's power and the attack as defiance, alongside Russian troops grinding to a halt on the frontline.",
+              "sources": [
+                "d5fb6f705abc"
+              ]
+            },
+            {
+              "text": "Notes drones were used and that a parallel roadway was brought down last month.",
+              "sources": [
+                "8941994e0a2c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "bb4aeaa350fc",
+              "quote": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "field": "headline"
+            },
+            {
+              "article_id": "bb4aeaa350fc",
+              "quote": "the extent of the damage is unclear",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the account of the strike and the train suspension to Russia and its transport ministry, noting the damage is unclear.",
+              "sources": [
+                "bb4aeaa350fc"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the bridge had been attacked before or that a roadway was brought down last month.",
+          "sources": [
+            "d5fb6f705abc",
+            "8941994e0a2c"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not attribute the train suspension to Russia's transport ministry.",
+          "sources": [
+            "bb4aeaa350fc"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d5fb6f705abc",
+              "quote": "Kerch Bridge attacked by Ukraine again",
+              "field": "headline"
+            },
+            {
+              "article_id": "8941994e0a2c",
+              "quote": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+              "field": "headline"
+            },
+            {
+              "article_id": "bb4aeaa350fc",
+              "quote": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds symbolism of the bridge for Putin, the use of drones and prior damage to the roadway.",
+              "sources": [
+                "d5fb6f705abc",
+                "8941994e0a2c"
+              ]
+            },
+            {
+              "text": "Notes the extent of damage is unclear.",
+              "sources": [
+                "bb4aeaa350fc"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "abf1f7fa77ff",
+              "quote": "Ukraine Attacks Crimean Bridge, Halting Traffic",
+              "field": "headline"
+            },
+            {
+              "article_id": "69caeee0a361",
+              "quote": "Ukraine hits Crimea bridge to Russia with fresh strike",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with transport disruption: rail cancellations and delays and a temporary suspension of bus service.",
+              "sources": [
+                "abf1f7fa77ff"
+              ]
+            },
+            {
+              "text": "Reports train traffic was suspended for several hours before the transport ministry said it had resumed.",
+              "sources": [
+                "69caeee0a361"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Ukraine attacked the Kerch bridge linking Crimea to Russia, and train traffic was temporarily suspended. Russia's transport ministry said services had resumed after several hours, though the extent of damage is unclear. Several outlets describe it as a repeat attack.",
+        "sources": [
+          "abf1f7fa77ff",
+          "d5fb6f705abc",
+          "8941994e0a2c",
+          "69caeee0a361",
+          "bb4aeaa350fc"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "8830f63f9fa3",
+      "title": "France deploys 70,000 police ahead of weekend protests",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "3104f9b0eafd",
+          "outlet_id": "thesun",
+          "headline": "Paris erects barricades & cops ‘declare war’ as France braces for Christmas riots with protests planned in 70 cities",
+          "snippet": "PARIS is boarding itself up as cops face accusations of \"declaring war\" on protesters ahead of feared Christmas riots across France. Stores and banks are barricading their windows as 70,000 cops…",
+          "url": "https://www.thesun.co.uk/news/41441773/paris-barricades-france-christmas-riots/",
+          "published_at": "2026-12-18T23:42:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-t2nyyxzbe-1797636913350.jpg?quality%3D90%26"
+        },
+        {
+          "id": "fa784664f5e5",
+          "outlet_id": "scmp",
+          "headline": "France deploys 70,000 police to prevent repeat of October riots",
+          "snippet": "France deployed heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months…",
+          "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+          "published_at": "2026-12-19T01:47:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/a6ec1785-8f3a-476f-8629-141c24bf535f_16cdc88f.jpg?itok=p6kB-40j&v=1797644556"
+        },
+        {
+          "id": "cc05399f1bed",
+          "outlet_id": "france24",
+          "headline": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+          "snippet": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on…",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+          "published_at": "2026-12-19T07:29:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/8cbe4a00-fb76-11f1-9384-216aed18483f/w:1024/p:16x9/AP26318505031789.jpg"
+        },
+        {
+          "id": "054c23070478",
+          "outlet_id": "france24",
+          "headline": "France faces a new day of protests amid Christmas shopping rush",
+          "snippet": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+          "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+          "published_at": "2026-12-19T10:18:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3321b980-fb91-11f1-84f0-b345180e84f4/w:1024/p:16x9/EN-20261219-080141-080327-CS.jpg"
+        },
+        {
+          "id": "6905518494a9",
+          "outlet_id": "toi",
+          "headline": "Shops boarded up in Paris as France prepares for fresh protests, 70k police deployed",
+          "snippet": "France has deployed 70,000 police officers ahead of Saturday protests, seeking to prevent renewed violence and looting. Authorities banned demonstrations in parts of Paris and Marseille, while…",
+          "url": "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
+          "published_at": "2026-12-19T10:59:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136874790,imgsize-13686186.cms"
+        },
+        {
+          "id": "936a1de0b632",
+          "outlet_id": "dailymail",
+          "headline": "Paris locks down as France braces for riots the weekend before Christmas amid calls for mass protests to return",
+          "snippet": "France has seen an explosion of discontent heading into elections next year to replace the outgoing centrist president, Emmanuel Macron.",
+          "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html",
+          "published_at": "2026-12-19T11:30:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/09/113180837-0-image-m-33_1797671499928.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "France deployed 70,000 police officers ahead of the protests.",
+          "sources": [
+            "3104f9b0eafd",
+            "fa784664f5e5",
+            "cc05399f1bed",
+            "6905518494a9"
+          ]
+        },
+        {
+          "text": "The protests were set for Saturday.",
+          "sources": [
+            "fa784664f5e5",
+            "cc05399f1bed",
+            "054c23070478",
+            "6905518494a9"
+          ]
+        },
+        {
+          "text": "The deployment came amid fears of renewed riots, violence or looting.",
+          "sources": [
+            "3104f9b0eafd",
+            "fa784664f5e5",
+            "cc05399f1bed",
+            "054c23070478",
+            "6905518494a9",
+            "936a1de0b632"
+          ]
+        },
+        {
+          "text": "The protests fell on the weekend before Christmas, during the Christmas shopping period.",
+          "sources": [
+            "3104f9b0eafd",
+            "fa784664f5e5",
+            "054c23070478",
+            "936a1de0b632"
+          ]
+        },
+        {
+          "text": "Earlier riots took place in October, about two months before.",
+          "sources": [
+            "fa784664f5e5",
+            "cc05399f1bed",
+            "054c23070478"
+          ]
+        },
+        {
+          "text": "Shops and stores in Paris were boarded up or barricaded.",
+          "sources": [
+            "3104f9b0eafd",
+            "6905518494a9"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "cc05399f1bed",
+              "quote": "amid fears of repeat of October 17 unrest",
+              "field": "headline"
+            },
+            {
+              "article_id": "054c23070478",
+              "quote": "France faces a new day of protests amid Christmas shopping rush",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the deployment as a response to fears of a repeat of the October unrest.",
+              "sources": [
+                "cc05399f1bed",
+                "054c23070478"
+              ]
+            },
+            {
+              "text": "Places the protests in the context of the Christmas shopping rush.",
+              "sources": [
+                "054c23070478"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3104f9b0eafd",
+              "quote": "Paris erects barricades & cops ‘declare war’",
+              "field": "headline"
+            },
+            {
+              "article_id": "936a1de0b632",
+              "quote": "Paris locks down as France braces for riots the weekend before Christmas",
+              "field": "headline"
+            },
+            {
+              "article_id": "936a1de0b632",
+              "quote": "an explosion of discontent heading into elections next year",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Paris boarding up and police facing accusations of \"declaring war\" on protesters.",
+              "sources": [
+                "3104f9b0eafd"
+              ]
+            },
+            {
+              "text": "Describes the events as feared Christmas riots, with protests planned in 70 cities.",
+              "sources": [
+                "3104f9b0eafd",
+                "936a1de0b632"
+              ]
+            },
+            {
+              "text": "Links the unrest to discontent ahead of next year's elections to replace Emmanuel Macron.",
+              "sources": [
+                "936a1de0b632"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the earlier riots in October.",
+          "sources": [
+            "cc05399f1bed",
+            "054c23070478"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention accusations that police were \"declaring war\" on protesters.",
+          "sources": [
+            "3104f9b0eafd"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention upcoming elections or the outgoing president, Emmanuel Macron.",
+          "sources": [
+            "936a1de0b632"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3104f9b0eafd",
+              "quote": "France braces for Christmas riots with protests planned in 70 cities",
+              "field": "headline"
+            },
+            {
+              "article_id": "cc05399f1bed",
+              "quote": "France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+              "field": "headline"
+            },
+            {
+              "article_id": "936a1de0b632",
+              "quote": "Paris locks down",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises preparations for feared riots around Christmas.",
+              "sources": [
+                "3104f9b0eafd",
+                "054c23070478",
+                "936a1de0b632"
+              ]
+            },
+            {
+              "text": "Includes accusations against police and the political context of upcoming elections.",
+              "sources": [
+                "3104f9b0eafd",
+                "936a1de0b632"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "fa784664f5e5",
+              "quote": "France deploys 70,000 police to prevent repeat of October riots",
+              "field": "headline"
+            },
+            {
+              "article_id": "6905518494a9",
+              "quote": "Shops boarded up in Paris as France prepares for fresh protests, 70k police deployed",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the 70,000-officer deployment aimed at preventing renewed violence and looting.",
+              "sources": [
+                "fa784664f5e5",
+                "6905518494a9"
+              ]
+            },
+            {
+              "text": "Reports that authorities banned demonstrations in parts of Paris and Marseille.",
+              "sources": [
+                "6905518494a9"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "France deployed 70,000 police officers ahead of protests on Saturday, the last weekend of Christmas shopping, fearing a repeat of riots and looting from two months earlier. Shops in Paris were boarded up, and authorities banned demonstrations in parts of Paris and Marseille.",
+        "sources": [
+          "3104f9b0eafd",
+          "fa784664f5e5",
+          "cc05399f1bed",
+          "054c23070478",
+          "6905518494a9",
+          "936a1de0b632"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage reports a large police deployment, put at 70,000 officers, ahead of Saturday protests amid fears of renewed riots before Christmas. Centre and East-bloc outlets tie this to the October riots, while right-leaning outlets highlight barricades, accusations against police and election-year discontent. No claims are contested.",
+        "sources": [
+          "3104f9b0eafd",
+          "fa784664f5e5",
+          "cc05399f1bed",
+          "054c23070478",
+          "6905518494a9",
+          "936a1de0b632"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
