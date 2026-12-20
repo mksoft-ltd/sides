@@ -1,0 +1,4047 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-20T11:52:12.644554Z",
+  "date": "2026-12-20",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.594472,
+    "outlets_polled": 29,
+    "articles_collected": 505,
+    "warnings": [
+      "1 feed(s) failed during collect",
+      "16 feed item(s) dropped at collect (link_off_domain=16)"
+    ],
+    "validation": {
+      "kept": 306,
+      "dropped_by_reason": {}
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "d29287f8ac9c",
+      "title": "Netanyahu-backed protests against Eisenkot government turn violent in Tel Aviv",
+      "rank": 1,
+      "outlet_count": 16,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 4,
+          "right": 3
+        },
+        "bloc": {
+          "west": 11,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "09c8b1d63220",
+          "outlet_id": "france24",
+          "headline": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+          "snippet": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the…",
+          "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+          "published_at": "2026-12-19T20:17:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ab356808-fbf1-11f1-8fe5-93f4f5b28d02/w:1024/p:16x9/AFP-20261219-E32D8HM-v1-HighRes-IsraelPoliticsProtest.jpg"
+        },
+        {
+          "id": "d1507369b78c",
+          "outlet_id": "scmp",
+          "headline": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+          "snippet": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel’s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+          "published_at": "2026-12-19T22:07:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/bb0fc430-09d8-4ba3-89f6-983774be15ac_90d5a45a.jpg?itok=SDRjbbdx&v=1797718027"
+        },
+        {
+          "id": "ac7b7737eeb7",
+          "outlet_id": "guardian",
+          "headline": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "snippet": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as…",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "published_at": "2026-12-19T22:46:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=460&quality=85&auto=format&fit=max&s=e6f0ab030ddbb78b22bfd599b3afb7ca"
+        },
+        {
+          "id": "ba619042412b",
+          "outlet_id": "japantimes",
+          "headline": "Twenty-nine police officers wounded as protests against new Israeli government turns violent",
+          "snippet": "Netanyahu had said he would fight against his rival's new government, taking aim at Eisenkot's reliance on lawmakers from Israel's Arab minority.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/protests-new-israeli-government/",
+          "published_at": "2026-12-19T22:57:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580094.jpg"
+        },
+        {
+          "id": "883ad7c519af",
+          "outlet_id": "nbc",
+          "headline": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+          "snippet": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt…",
+          "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+          "published_at": "2026-12-19T23:39:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797723564683_wnn_mbr_isreal_protests_261219_S3_1920x1080-bk7zzy.jpg"
+        },
+        {
+          "id": "b3cd5d71b9d8",
+          "outlet_id": "bbc",
+          "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "snippet": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+          "published_at": "2026-12-20T00:16:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "99823e111a3a",
+          "outlet_id": "sky",
+          "headline": "Dozens of protesters arrested and police injured in Israel clashes",
+          "snippet": "At least 45 protesters were arrested after dozens of police officers were injured in anti-government demonstrations in Israel.",
+          "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+          "published_at": "2026-12-20T01:55:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-protest-demonstration_7438016.jpg?20261220020643"
+        },
+        {
+          "id": "c2f8416b8310",
+          "outlet_id": "fox",
+          "headline": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+          "snippet": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
+          "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+          "published_at": "2026-12-20T01:56:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/israel-tel-aviv-violent-protests-1.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "cf8273b314c2",
+          "outlet_id": "huffpost",
+          "headline": "Netanyahu Calls For Toppling Of Eisenkot's Government, As Tel Aviv Protests Again Turn Violent",
+          "snippet": "Speaking via video to the crowd, Netanyahu urged his supporters to continue demonstrating until they brought down Prime Minister Gadi Eisenkot’s government.",
+          "url": "https://www.huffpost.com/entry/netanyahu-eisenkot-government-tel-aviv-protests_n_6b2737aae4b0b676eb4ef800",
+          "published_at": "2026-12-20T02:12:48Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "150093aa8dfb",
+          "outlet_id": "koreaherald",
+          "headline": "Thousands gather for Israel&apos;s protest against PM Eisenkot",
+          "snippet": "TEL AVIV, Israel (AP) — Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took…",
+          "url": "https://www.koreaherald.com/article/10975071",
+          "published_at": "2026-12-20T04:46:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/20/rcv.YNA.20261220.PAP20261220118001009_T1.jpg"
+        },
+        {
+          "id": "b42a4d31a074",
+          "outlet_id": "thenational",
+          "headline": "Dozens of Israeli police officers injured in Netanyahu-backed protests",
+          "snippet": "At least 29 Israeli police officers were injured and 20 protesters were arrested as clashes broke out in Tel Aviv on Saturday night, during demonstrations against Israel's new government led by…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/dozens-of-police-officers-injured-in-netanyahu-backed-protests/",
+          "published_at": "2026-12-20T05:20:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/3MO5BPWWP5FEHAGBSBJNL2DM5E.JPG?auth=4300e78255285f305a11f7099fb8839c54105b3856cd53d98b429c3a94489c14&smart=true&width=12288&height=8192"
+        },
+        {
+          "id": "97bd4f06b4a2",
+          "outlet_id": "npr",
+          "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "snippet": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this…",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "published_at": "2026-12-20T06:27:11Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ec3febd2b639",
+          "outlet_id": "thehindu",
+          "headline": "Twenty-nine police injured as protests against new Israeli Government turns violent",
+          "snippet": "Mr. Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”, taking aim at Mr.Eisenkot’s reliance on lawmakers from Israel’s Arab minority",
+          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+          "published_at": "2026-12-20T07:05:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/hx7khu/article71837461.ece/alternates/LANDSCAPE_1200/2026-12-19T234019Z_858184713_RC2BBPAPVJU7_RTRMADP_3_ISRAEL-PROTESTS.JPG"
+        },
+        {
+          "id": "2e1c4133e169",
+          "outlet_id": "thesun",
+          "headline": "Dozens injured after rioters pelt cops with rocks in violent clashes in Israel as Netanyahu calls to topple government",
+          "snippet": "DOZENS of people have been injured after violent clashes erupted between protesters and police in Israel. Thousands of demonstrators raged through the streets of Tel Aviv, blocking a major motorway…",
+          "url": "https://www.thesun.co.uk/news/41459193/israel-riots-netanyahu-government/",
+          "published_at": "2026-12-20T07:07:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-sgc7gv9w4-1797750081825.jpg?quality%3D90%26"
+        },
+        {
+          "id": "ed72f5e9a815",
+          "outlet_id": "dailymail",
+          "headline": "Chaos erupts in Tel Aviv as thousands of protesters clash with riot police in demonstration against Israel's new government",
+          "snippet": "Around 8,000 protesters have gathered in the nation's capital city on Saturday night to protest against Israeli Prime Minister Gadi Eisenkot's appointment.",
+          "url": "https://www.dailymail.com/news/article-16382889/Chaos-erupts-Tel-Aviv-thousands-protesters-clash-police.html",
+          "published_at": "2026-12-20T08:50:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/20/00/113188805-0-image-m-36_1797725516522.jpg"
+        },
+        {
+          "id": "b12d31b98cb2",
+          "outlet_id": "nyt",
+          "headline": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "snippet": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published_at": "2026-12-20T08:53:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "c4490fd74f29",
+          "outlet_id": "guardian",
+          "headline": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "snippet": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime…",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+          "published_at": "2026-12-20T08:58:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/162e6620601acd2ad087a90f27b31c03c147c733/254_0_2368_1894/master/2368.jpg?width=460&quality=85&auto=format&fit=max&s=efdb7b5c3dd29ac6ecd4857ffb17cfd6"
+        },
+        {
+          "id": "d81c7940ba60",
+          "outlet_id": "france24",
+          "headline": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+          "snippet": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control…",
+          "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+          "published_at": "2026-12-20T09:35:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/cca01d7c-fc54-11f1-8aab-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-20122026-3092808-v1-HighRes-NetanyahuSupportersRallyInTelAvivTo.jpg"
+        },
+        {
+          "id": "c232109a3d8a",
+          "outlet_id": "france24",
+          "headline": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "snippet": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+          "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "published_at": "2026-12-20T09:52:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1024/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg"
+        },
+        {
+          "id": "1f8662bf844b",
+          "outlet_id": "dailymail",
+          "headline": "Israeli PM Gadi Eisenkot insists he 'will not surrender to violence' after protesters clash with riot police following Benjamin Netanyahu's call 'fight' to bring down new government",
+          "snippet": "This morning, 45 protesters were arrested after the mob of 8,000 people tore through the streets of the capital, lighting fires and clashing with riot shields.",
+          "url": "https://www.dailymail.com/news/article-16383369/Israeli-PM-Gadi-Eisenkot-insists-not-surrender-violence-protesters-clash-riot-police-following-Benjamin-Netanyahus-call-fight-bring-new-government.html",
+          "published_at": "2026-12-20T10:31:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/20/00/113188805-0-image-m-36_1797725516522.jpg"
+        },
+        {
+          "id": "d6781fdf7b50",
+          "outlet_id": "bbc",
+          "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "snippet": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "published_at": "2026-12-20T11:14:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "e4db4eb2d321",
+          "outlet_id": "guardian",
+          "headline": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+          "snippet": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu On Saturday, protesters had surrounded the house of Mansour Abbas, leader of the Arab-Israeli…",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "published_at": "2026-12-20T11:30:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=0351e99425d440d0e497aea6aa41c069"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Thousands of anti-government protesters gathered in Israel on Saturday in the largest rally since Eisenkot took office earlier this month.",
+          "sources": [
+            "09c8b1d63220",
+            "883ad7c519af",
+            "150093aa8dfb",
+            "97bd4f06b4a2"
+          ]
+        },
+        {
+          "text": "Netanyahu called on supporters to protest and to fight or bring down Eisenkot's government.",
+          "sources": [
+            "09c8b1d63220",
+            "d1507369b78c",
+            "b3cd5d71b9d8",
+            "cf8273b314c2",
+            "b12d31b98cb2",
+            "c4490fd74f29",
+            "2e1c4133e169",
+            "1f8662bf844b",
+            "d6781fdf7b50",
+            "e4db4eb2d321",
+            "ec3febd2b639",
+            "ba619042412b"
+          ]
+        },
+        {
+          "text": "The protests turned violent, with demonstrators clashing with police.",
+          "sources": [
+            "d1507369b78c",
+            "ac7b7737eeb7",
+            "ba619042412b",
+            "99823e111a3a",
+            "c2f8416b8310",
+            "cf8273b314c2",
+            "b42a4d31a074",
+            "ec3febd2b639",
+            "2e1c4133e169",
+            "ed72f5e9a815",
+            "b12d31b98cb2",
+            "d81c7940ba60",
+            "c232109a3d8a",
+            "d6781fdf7b50"
+          ]
+        },
+        {
+          "text": "Protesters threw rocks or stones at police.",
+          "sources": [
+            "ac7b7737eeb7",
+            "2e1c4133e169",
+            "d81c7940ba60",
+            "b12d31b98cb2"
+          ]
+        },
+        {
+          "text": "Protesters blocked a major highway and lit fires or bonfires.",
+          "sources": [
+            "150093aa8dfb",
+            "97bd4f06b4a2",
+            "c2f8416b8310",
+            "2e1c4133e169",
+            "d81c7940ba60"
+          ]
+        },
+        {
+          "text": "Eisenkot said his government would not surrender after the violence.",
+          "sources": [
+            "c232109a3d8a",
+            "1f8662bf844b",
+            "d6781fdf7b50"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c4490fd74f29",
+              "quote": "Israeli PM Eisenkot condemns violence at rightwing protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "ac7b7737eeb7",
+              "quote": "Netanyahu supporters throw rocks at officers",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e4db4eb2d321",
+              "quote": "accuses Netanyahu of fuelling ‘violence and chaos’",
+              "field": "headline"
+            },
+            {
+              "article_id": "cf8273b314c2",
+              "quote": "Netanyahu Calls For Toppling Of Eisenkot's Government",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Eisenkot calling for calm, condemning the violence and urging the opposition to act responsibly.",
+              "sources": [
+                "ac7b7737eeb7",
+                "c4490fd74f29"
+              ]
+            },
+            {
+              "text": "Reports Israel's security minister accusing Netanyahu of fuelling violence and chaos.",
+              "sources": [
+                "e4db4eb2d321"
+              ]
+            },
+            {
+              "text": "Reports protesters surrounding the house of Arab-Israeli leader Mansour Abbas.",
+              "sources": [
+                "e4db4eb2d321"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "09c8b1d63220",
+              "quote": "fight new Israeli government 'everywhere'",
+              "field": "headline"
+            },
+            {
+              "article_id": "d81c7940ba60",
+              "quote": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "c232109a3d8a",
+              "quote": "Israel PM vows no 'surrender' after violent anti-government protests",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Netanyahu's call for nationwide protests to bring down Eisenkot.",
+              "sources": [
+                "09c8b1d63220",
+                "b3cd5d71b9d8",
+                "d6781fdf7b50"
+              ]
+            },
+            {
+              "text": "Emphasises arrests and police injuries, and Eisenkot's vow not to surrender.",
+              "sources": [
+                "99823e111a3a",
+                "d81c7940ba60",
+                "c232109a3d8a",
+                "d6781fdf7b50"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "c2f8416b8310",
+              "quote": "Violent clashes rock Tel Aviv",
+              "field": "headline"
+            },
+            {
+              "article_id": "ed72f5e9a815",
+              "quote": "Chaos erupts in Tel Aviv",
+              "field": "headline"
+            },
+            {
+              "article_id": "2e1c4133e169",
+              "quote": "rioters pelt cops with rocks",
+              "field": "headline"
+            },
+            {
+              "article_id": "1f8662bf844b",
+              "quote": "the mob of 8,000 people tore through the streets of the capital",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the scale and intensity of the clashes, including a crowd of around 8,000.",
+              "sources": [
+                "c2f8416b8310",
+                "ed72f5e9a815",
+                "2e1c4133e169",
+                "1f8662bf844b"
+              ]
+            },
+            {
+              "text": "Reports police use of water cannons and tear gas and the blocking of the Ayalon Highway.",
+              "sources": [
+                "c2f8416b8310"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the security minister accusing Netanyahu of fuelling violence and chaos.",
+          "sources": [
+            "e4db4eb2d321"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the security minister accusing Netanyahu of fuelling violence and chaos.",
+          "sources": [
+            "e4db4eb2d321"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention a crowd figure of around 8,000.",
+          "sources": [
+            "ed72f5e9a815",
+            "1f8662bf844b"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention a crowd figure of around 8,000.",
+          "sources": [
+            "ed72f5e9a815",
+            "1f8662bf844b"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention protesters surrounding the house of Arab-Israeli leader Mansour Abbas.",
+          "sources": [
+            "e4db4eb2d321"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention protesters surrounding the house of Arab-Israeli leader Mansour Abbas.",
+          "sources": [
+            "e4db4eb2d321"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The number of police officers injured was 29.",
+          "asserted_by": [
+            "ac7b7737eeb7",
+            "ba619042412b",
+            "b42a4d31a074",
+            "ec3febd2b639",
+            "c4490fd74f29"
+          ],
+          "disputed_by": [
+            "d81c7940ba60"
+          ]
+        },
+        {
+          "claim": "At least 45 protesters were arrested.",
+          "asserted_by": [
+            "99823e111a3a",
+            "b12d31b98cb2",
+            "1f8662bf844b"
+          ],
+          "disputed_by": [
+            "b42a4d31a074"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "09c8b1d63220",
+              "quote": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+              "field": "headline"
+            },
+            {
+              "article_id": "c4490fd74f29",
+              "quote": "Israeli PM Eisenkot condemns violence at rightwing protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "ed72f5e9a815",
+              "quote": "Chaos erupts in Tel Aviv",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers Eisenkot's response, including his condemnation of violence and vow not to surrender.",
+              "sources": [
+                "c4490fd74f29",
+                "c232109a3d8a",
+                "1f8662bf844b",
+                "d6781fdf7b50"
+              ]
+            },
+            {
+              "text": "Reports a security minister accusing Netanyahu of fuelling the violence.",
+              "sources": [
+                "e4db4eb2d321"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b42a4d31a074",
+              "quote": "Netanyahu-backed protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "d1507369b78c",
+              "quote": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+              "field": "headline"
+            },
+            {
+              "article_id": "ba619042412b",
+              "quote": "Eisenkot's reliance on lawmakers from Israel's Arab minority",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ec3febd2b639",
+              "quote": "in the streets and everywhere",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights Netanyahu's targeting of Eisenkot's reliance on lawmakers from Israel's Arab minority.",
+              "sources": [
+                "ba619042412b",
+                "ec3febd2b639"
+              ]
+            },
+            {
+              "text": "Leads with injured police officers and Netanyahu's backing of the protests.",
+              "sources": [
+                "b42a4d31a074",
+                "ba619042412b",
+                "ec3febd2b639",
+                "d1507369b78c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [
+        {
+          "topic": "Number of protesters arrested.",
+          "west": {
+            "text": "At least 45 protesters were arrested.",
+            "sources": [
+              "99823e111a3a",
+              "b12d31b98cb2",
+              "1f8662bf844b"
+            ]
+          },
+          "east": {
+            "text": "20 protesters were arrested.",
+            "sources": [
+              "b42a4d31a074"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "text": "Thousands protested in Tel Aviv on Saturday against Prime Minister Gadi Eisenkot's new government, after former prime minister Benjamin Netanyahu called for it to be brought down. Clashes with police left dozens of officers injured and protesters arrested. Eisenkot condemned the violence and said he would not surrender.",
+        "sources": [
+          "09c8b1d63220",
+          "b3cd5d71b9d8",
+          "cf8273b314c2",
+          "b12d31b98cb2",
+          "99823e111a3a",
+          "ac7b7737eeb7",
+          "c4490fd74f29",
+          "c232109a3d8a",
+          "d6781fdf7b50",
+          "1f8662bf844b",
+          "d1507369b78c"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Netanyahu-encouraged protests against Eisenkot's government turning violent in Tel Aviv. Left outlets foreground government condemnation and accusations against Netanyahu, right outlets the chaos and crowd size, East outlets his attack on reliance on Arab lawmakers. Injured police (29 or 43) and arrests (45 or 20) differ.",
+        "sources": [
+          "d1507369b78c",
+          "c4490fd74f29",
+          "e4db4eb2d321",
+          "ed72f5e9a815",
+          "c2f8416b8310",
+          "ba619042412b",
+          "ac7b7737eeb7",
+          "d81c7940ba60",
+          "99823e111a3a",
+          "b42a4d31a074"
+        ]
+      },
+      "validation": {
+        "kept": 46,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "963cc498157f",
+      "title": "JD Vance heckled and booed at Turning Point USA AmericaFest in Phoenix",
+      "rank": 2,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "7e15797c5914",
+          "outlet_id": "examiner",
+          "headline": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
+          "snippet": "Vice President JD Vance was disrupted by hecklers as he took to the stage at Turning Point USA’s AmericaFest conference on Saturday. Against a backdrop of uncertainty over the Republican Party’s…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
+          "published_at": "2026-12-19T21:08:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353742695099-e1797714214156.jpg?w=1024"
+        },
+        {
+          "id": "07f34adb3866",
+          "outlet_id": "nbc",
+          "headline": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+          "snippet": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him…",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+          "published_at": "2026-12-19T21:24:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261219-jd-vance-ch-1508-21e9ee.jpg"
+        },
+        {
+          "id": "1bb230d67722",
+          "outlet_id": "guardian",
+          "headline": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+          "snippet": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+          "published_at": "2026-12-19T22:38:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=460&quality=85&auto=format&fit=max&s=4c330a312d2f97c50f54714123e55508"
+        },
+        {
+          "id": "e37aec93e89c",
+          "outlet_id": "nbc",
+          "headline": "Vance heckled in speech before conservative activists",
+          "snippet": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him…",
+          "url": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+          "published_at": "2026-12-19T23:47:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797724040358_wnn_kod_vance_booed_speech_261219_S3_1920x1080-bpvj9d.jpg"
+        },
+        {
+          "id": "8fe92c1d812a",
+          "outlet_id": "scmp",
+          "headline": "Vance confronts hecklers at AmericaFest as Republican rift deepens over Iran war",
+          "snippet": "US Vice-President J.D. Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war",
+          "published_at": "2026-12-20T02:24:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/ddea80d4-be5c-47ae-9f0e-fa44d82b2287_20550866.jpg?itok=vAlhzQen&v=1797733493"
+        },
+        {
+          "id": "c8c819d98901",
+          "outlet_id": "aljazeera",
+          "headline": "US Vice President JD Vance jeered at conservative convention",
+          "snippet": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+          "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+          "published_at": "2026-12-20T03:47:48Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "79b450e13b67",
+          "outlet_id": "bbc",
+          "headline": "Vance calls out hecklers as he's booed at conservative conference",
+          "snippet": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "published_at": "2026-12-20T04:15:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
+        },
+        {
+          "id": "4b79f33f0f6b",
+          "outlet_id": "koreaherald",
+          "headline": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+          "snippet": "US Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' simmering disappointment, dismissed his…",
+          "url": "https://www.koreaherald.com/article/10975079",
+          "published_at": "2026-12-20T04:50:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/20/rcv.YNA.20261220.PRU20261220131701009_T1.jpg"
+        },
+        {
+          "id": "c4174f9314ca",
+          "outlet_id": "thehindu",
+          "headline": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+          "snippet": "Some attendees blamed the heckling on Nick Fuentes, a white supremacist who has long feuded with Mr. Vance and pushed his followers to disrupt the speech",
+          "url": "https://www.thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece",
+          "published_at": "2026-12-20T06:19:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/y9t8fm/article71837539.ece/alternates/LANDSCAPE_1200/2026-12-19T205342Z_44686440_RC28BPAY5A04_RTRMADP_3_USA-TURNING-POINT.JPG"
+        },
+        {
+          "id": "3625aa5cea94",
+          "outlet_id": "toi",
+          "headline": "‘Afraid to debate’: Vance hits back at hecklers disrupting his AmericaFest speech",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/afraid-to-debate-vance-hits-back-at-hecklers-disrupting-his-americafest-speech/articleshow/136893344.cms",
+          "published_at": "2026-12-20T09:54:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136893473,imgsize-1018166.cms"
+        },
+        {
+          "id": "b2e7d92aa538",
+          "outlet_id": "aljazeera",
+          "headline": "JD Vance booed and heckled at conservative conference in Arizona",
+          "snippet": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona",
+          "published_at": "2026-12-20T10:34:46Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "JD Vance was booed, jeered or heckled while speaking at Turning Point USA's AmericaFest conference.",
+          "sources": [
+            "7e15797c5914",
+            "07f34adb3866",
+            "1bb230d67722",
+            "e37aec93e89c",
+            "8fe92c1d812a",
+            "c8c819d98901",
+            "79b450e13b67",
+            "4b79f33f0f6b",
+            "c4174f9314ca",
+            "3625aa5cea94",
+            "b2e7d92aa538"
+          ]
+        },
+        {
+          "text": "The speech took place on Saturday.",
+          "sources": [
+            "7e15797c5914",
+            "07f34adb3866",
+            "e37aec93e89c",
+            "8fe92c1d812a",
+            "4b79f33f0f6b"
+          ]
+        },
+        {
+          "text": "The event was held in Phoenix, Arizona.",
+          "sources": [
+            "07f34adb3866",
+            "8fe92c1d812a",
+            "b2e7d92aa538"
+          ]
+        },
+        {
+          "text": "Vance responded directly to the hecklers during his speech.",
+          "sources": [
+            "8fe92c1d812a",
+            "79b450e13b67",
+            "3625aa5cea94"
+          ]
+        },
+        {
+          "text": "Turning Point USA is linked to the late Charlie Kirk.",
+          "sources": [
+            "1bb230d67722",
+            "79b450e13b67"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "07f34adb3866",
+              "quote": "Vance urges conservatives to ‘keep the faith’ while facing boos",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bb230d67722",
+              "quote": "Vance fights through jeers and boos to give populist speech",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bb230d67722",
+              "quote": "Organizers reportedly play pre-recorded cheers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Vance's message to conservatives and the populist content of his speech.",
+              "sources": [
+                "07f34adb3866",
+                "1bb230d67722"
+              ]
+            },
+            {
+              "text": "The host organisation has signalled an eagerness to help Vance.",
+              "sources": [
+                "07f34adb3866",
+                "e37aec93e89c"
+              ]
+            },
+            {
+              "text": "Reports that organisers played pre-recorded cheers and that the crowd mixed cheers with boos.",
+              "sources": [
+                "1bb230d67722"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "79b450e13b67",
+              "quote": "Vance calls out hecklers as he's booed at conservative conference",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Vance's response to hecklers and Turning Point USA's link to his friend Charlie Kirk, killed in 2025.",
+              "sources": [
+                "79b450e13b67"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "7e15797c5914",
+              "quote": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The disruption of the speech, set against uncertainty over the Republican Party.",
+              "sources": [
+                "7e15797c5914"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention Turning Point USA's connection to Charlie Kirk.",
+          "sources": [
+            "1bb230d67722",
+            "79b450e13b67"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention that Vance responded to or called out the hecklers.",
+          "sources": [
+            "79b450e13b67"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "7e15797c5914",
+              "quote": "disrupted by boos and heckles",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bb230d67722",
+              "quote": "Organizers reportedly play pre-recorded cheers",
+              "field": "snippet"
+            },
+            {
+              "article_id": "79b450e13b67",
+              "quote": "Vance calls out hecklers",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Turning Point USA's link to Charlie Kirk and its eagerness to help Vance.",
+              "sources": [
+                "1bb230d67722",
+                "79b450e13b67",
+                "07f34adb3866",
+                "e37aec93e89c"
+              ]
+            },
+            {
+              "text": "Reported use of pre-recorded cheers by organisers.",
+              "sources": [
+                "1bb230d67722"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "8fe92c1d812a",
+              "quote": "Republican rift deepens over Iran war",
+              "field": "headline"
+            },
+            {
+              "article_id": "c8c819d98901",
+              "quote": "chant 'Never Vance' and 'End the war'",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4b79f33f0f6b",
+              "quote": "tries to rally crowd after midterm defeats",
+              "field": "headline"
+            },
+            {
+              "article_id": "3625aa5cea94",
+              "quote": "‘Afraid to debate’: Vance hits back at hecklers",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Republican divisions over an Iran war, with crowd chants of 'End the war'.",
+              "sources": [
+                "8fe92c1d812a",
+                "c8c819d98901"
+              ]
+            },
+            {
+              "text": "The speech came after midterm defeats and amid young conservatives' disappointment.",
+              "sources": [
+                "4b79f33f0f6b",
+                "c4174f9314ca"
+              ]
+            },
+            {
+              "text": "Some attendees blamed the heckling on Nick Fuentes, who urged followers to disrupt the speech.",
+              "sources": [
+                "c4174f9314ca"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Vice President JD Vance was booed and heckled on Saturday while speaking at Turning Point USA's AmericaFest conference in Phoenix, Arizona. He responded to the hecklers from the stage, and some reports place the episode amid Republican divisions.",
+        "sources": [
+          "7e15797c5914",
+          "07f34adb3866",
+          "1bb230d67722",
+          "e37aec93e89c",
+          "8fe92c1d812a",
+          "c8c819d98901",
+          "79b450e13b67",
+          "4b79f33f0f6b",
+          "c4174f9314ca",
+          "3625aa5cea94",
+          "b2e7d92aa538"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Vance was booed and heckled at AmericaFest. Left-leaning outlets add his message and reported pre-recorded cheers, the centre and some West outlets note the Kirk link, while East outlets foreground an Iran war rift, midterm defeats and blame on Nick Fuentes. No claims are directly contradicted.",
+        "sources": [
+          "7e15797c5914",
+          "07f34adb3866",
+          "1bb230d67722",
+          "79b450e13b67",
+          "8fe92c1d812a",
+          "c8c819d98901",
+          "4b79f33f0f6b",
+          "c4174f9314ca",
+          "b2e7d92aa538"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "831b80f8009b",
+      "title": "Romania blames Russia for drone attacks on three ships in Black Sea",
+      "rank": 3,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "114033bd7624",
+          "outlet_id": "scmp",
+          "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "snippet": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is…",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "published_at": "2026-12-19T15:39:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/0b1370cf-8bfe-4be1-a714-87ae59440965_7008cada.jpg?itok=3_4TQAoj&v=1797694760"
+        },
+        {
+          "id": "d96422126501",
+          "outlet_id": "mirror",
+          "headline": "NATO fighter jets scrambled as Romania blames Russia for Black Sea drone attacks",
+          "snippet": "Romanian President Nicusor Dan has blamed Russia after three commercial vessels were struck by drones in Romania's territorial waters on Friday",
+          "url": "https://www.mirror.co.uk/news/world-news/romania-russia-nato-putin-drones-37995121",
+          "published_at": "2026-12-19T16:05:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article37783989.ece/ALTERNATES/s615/3_Celebrations-for-the-Day-of-the-Restoration-of-Latvian-Independence-in-Talsi-Latvia-04-May-2025.jpg"
+        },
+        {
+          "id": "54414b322aac",
+          "outlet_id": "thehindu",
+          "headline": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+          "snippet": "The President’s remarks also came days after the Defense Ministry said a string of sabotage attempts allegedly coordinated by Russia had been foiled in recent months",
+          "url": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+          "published_at": "2026-12-19T16:52:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/a9ry54/article71836156.ece/alternates/LANDSCAPE_1200/Belgium_Europe_Summit_75_85.jpg"
+        },
+        {
+          "id": "1c7175bd0a49",
+          "outlet_id": "bbc",
+          "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "snippet": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "published_at": "2026-12-19T17:22:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+        },
+        {
+          "id": "a7b9ffb6f12e",
+          "outlet_id": "fox",
+          "headline": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+          "snippet": "Nicușor Dan blamed Russia for drone strikes on three commercial vessels in the Black Sea, calling the attacks part of a wider war of aggression on Europe.",
+          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+          "published_at": "2026-12-19T17:54:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nicusor-dan-1.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "b353ecce63e3",
+          "outlet_id": "toi",
+          "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/europe/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea/articleshow/136893056.cms",
+          "published_at": "2026-12-20T09:33:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136893162,imgsize-66346.cms"
+        },
+        {
+          "id": "41d2edf61c34",
+          "outlet_id": "france24",
+          "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "snippet": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with…",
+          "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+          "published_at": "2026-12-20T10:02:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/75f5112c-fc53-11f1-a085-216aed18483f/w:1024/p:16x9/EN-20261220-081056-081223-CS.jpg"
+        },
+        {
+          "id": "218a2873a595",
+          "outlet_id": "dailymail",
+          "headline": "Romania says there is 'no doubt' Russia is attacking cargo ships after three vessels targeted and as one of its fighter jets downs drone over Black Sea",
+          "snippet": "Earlier today, the Romanian Defence Ministry said F-16 fighter pilots shot down the unmanned aircraft.",
+          "url": "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html",
+          "published_at": "2026-12-20T10:11:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/20/113186693-0-image-m-88_1797712774255.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Romania's president blamed Russia for drone attacks on three ships in the Black Sea.",
+          "sources": [
+            "114033bd7624",
+            "d96422126501",
+            "54414b322aac",
+            "1c7175bd0a49",
+            "a7b9ffb6f12e",
+            "b353ecce63e3",
+            "41d2edf61c34",
+            "218a2873a595"
+          ]
+        },
+        {
+          "text": "The ships struck were commercial, merchant or cargo vessels.",
+          "sources": [
+            "114033bd7624",
+            "d96422126501",
+            "1c7175bd0a49",
+            "a7b9ffb6f12e",
+            "41d2edf61c34",
+            "218a2873a595"
+          ]
+        },
+        {
+          "text": "The president is named as Nicusor Dan.",
+          "sources": [
+            "d96422126501",
+            "a7b9ffb6f12e",
+            "41d2edf61c34"
+          ]
+        },
+        {
+          "text": "The attacks took place on Friday and the president spoke on Saturday.",
+          "sources": [
+            "114033bd7624",
+            "d96422126501",
+            "41d2edf61c34"
+          ]
+        },
+        {
+          "text": "The president said there was no doubt about Russia's responsibility.",
+          "sources": [
+            "114033bd7624",
+            "218a2873a595"
+          ]
+        },
+        {
+          "text": "The vessels were struck in Romanian or Nato-country waters.",
+          "sources": [
+            "d96422126501",
+            "1c7175bd0a49"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "d96422126501",
+              "quote": "NATO fighter jets scrambled",
+              "field": "headline"
+            },
+            {
+              "article_id": "d96422126501",
+              "quote": "struck by drones in Romania's territorial waters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with NATO fighter jets being scrambled and notes the ships were hit in Romania's territorial waters.",
+              "sources": [
+                "d96422126501"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "1c7175bd0a49",
+              "quote": "Nato country's waters",
+              "field": "headline"
+            },
+            {
+              "article_id": "1c7175bd0a49",
+              "quote": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "41d2edf61c34",
+              "quote": "as concerns grow that Moscow might seek escalation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the attacks in the context of growing European concern about Russian moves and possible escalation.",
+              "sources": [
+                "1c7175bd0a49",
+                "41d2edf61c34"
+              ]
+            },
+            {
+              "text": "Notes Romania's status as a Nato country.",
+              "sources": [
+                "1c7175bd0a49"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "a7b9ffb6f12e",
+              "quote": "warns of wider war against Europe",
+              "field": "headline"
+            },
+            {
+              "article_id": "218a2873a595",
+              "quote": "Romania says there is 'no doubt' Russia is attacking cargo ships",
+              "field": "headline"
+            },
+            {
+              "article_id": "218a2873a595",
+              "quote": "F-16 fighter pilots shot down the unmanned aircraft",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the president's description of the attacks as part of a wider war of aggression on Europe.",
+              "sources": [
+                "a7b9ffb6f12e"
+              ]
+            },
+            {
+              "text": "Highlights the certainty of the accusation and a Romanian F-16 shooting down a drone.",
+              "sources": [
+                "218a2873a595"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention the wider European concern or warnings of escalation or war with Russia.",
+          "sources": [
+            "1c7175bd0a49",
+            "41d2edf61c34",
+            "a7b9ffb6f12e"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention fighter jets being scrambled or a drone being shot down.",
+          "sources": [
+            "d96422126501",
+            "218a2873a595"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention that the ships were struck in Romanian or Nato-country waters.",
+          "sources": [
+            "d96422126501",
+            "1c7175bd0a49"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d96422126501",
+              "quote": "NATO fighter jets scrambled",
+              "field": "headline"
+            },
+            {
+              "article_id": "a7b9ffb6f12e",
+              "quote": "warns of wider war against Europe",
+              "field": "headline"
+            },
+            {
+              "article_id": "1c7175bd0a49",
+              "quote": "Nato country's waters",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises military responses, Nato membership and European concern about Russian escalation.",
+              "sources": [
+                "d96422126501",
+                "1c7175bd0a49",
+                "a7b9ffb6f12e",
+                "41d2edf61c34",
+                "218a2873a595"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "114033bd7624",
+              "quote": "struck three merchant ships, leaving one ablaze",
+              "field": "snippet"
+            },
+            {
+              "article_id": "54414b322aac",
+              "quote": "a string of sabotage attempts allegedly coordinated by Russia had been foiled",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the accusation directly, noting one ship was left ablaze.",
+              "sources": [
+                "114033bd7624",
+                "b353ecce63e3"
+              ]
+            },
+            {
+              "text": "Links the remarks to the Defence Ministry's report of foiled sabotage attempts allegedly coordinated by Russia.",
+              "sources": [
+                "54414b322aac"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Romania's president, Nicusor Dan, blamed Russia for drone attacks in the Black Sea that struck three commercial ships, one of which was left ablaze. The attacks happened on Friday and the accusation came on Saturday. Romania's Defence Ministry said F-16 pilots shot down a drone.",
+        "sources": [
+          "114033bd7624",
+          "d96422126501",
+          "54414b322aac",
+          "1c7175bd0a49",
+          "a7b9ffb6f12e",
+          "b353ecce63e3",
+          "41d2edf61c34",
+          "218a2873a595"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that Romania's president blamed Russia for drone attacks on three ships in the Black Sea. West-bloc outlets add fighter-jet responses and European fears of escalation, while East-bloc outlets mention a ship ablaze and foiled sabotage attempts. No outlet disputes the account.",
+        "sources": [
+          "114033bd7624",
+          "d96422126501",
+          "54414b322aac",
+          "1c7175bd0a49",
+          "a7b9ffb6f12e",
+          "b353ecce63e3",
+          "41d2edf61c34",
+          "218a2873a595"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e4fa863f8624",
+      "title": "US intelligence reportedly blames Russia's GRU for Serbian explosives factory blast",
+      "rank": 4,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "87b0914758d3",
+          "outlet_id": "nyt",
+          "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "snippet": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "published_at": "2026-12-19T20:04:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "507f3a37b87e",
+          "outlet_id": "scmp",
+          "headline": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "snippet": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The New York Times…",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+          "published_at": "2026-12-19T20:19:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/6c77f42b-93d3-4a05-86a6-abcce20d3234_b24f7853.jpg?itok=bCQE4jpn&v=1797711536"
+        },
+        {
+          "id": "ea641bd4bfcc",
+          "outlet_id": "bbc",
+          "headline": "Serbia seeks international help to investigate factory explosion",
+          "snippet": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+          "published_at": "2026-12-20T02:00:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "f5f81dfae15b",
+          "outlet_id": "france24",
+          "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+          "snippet": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New…",
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+          "published_at": "2026-12-20T05:19:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f16561f0-fc34-11f1-b73e-216aed18483f/w:1024/p:16x9/6f53a9ec7dc4c55ab78587316d45ac6712cb801f.jpg"
+        },
+        {
+          "id": "c0cddde78eaf",
+          "outlet_id": "thesun",
+          "headline": "New CCTV shows mystery object flying towards explosives factory before deadly blast ‘orchestrated by Putin’s spies’",
+          "snippet": "NEW CCTV footage appears to show mystery objects streaking through the sky moments before catastrophic blasts ripped through a Serbian arms factory. It comes as US intelligence has blamed Vladimir…",
+          "url": "https://www.thesun.co.uk/news/41459300/putin-spies-bombed-explosives-factory/",
+          "published_at": "2026-12-20T08:10:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41459673.jpg?quality%3D90%26"
+        },
+        {
+          "id": "26ca3d2af391",
+          "outlet_id": "moscowtimes",
+          "headline": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+          "snippet": "The Dec. 12 blasts at a plant ‌run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defense and chemical manufacturing company, killed 14 people and ruined hundreds of homes.",
+          "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+          "published_at": "2026-12-20T08:22:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/80/2026-12-13t155930z-1519689538-rc2v6paa5t2f-rtrmadp-3-serbia.jpg"
+        },
+        {
+          "id": "725d889bb0ce",
+          "outlet_id": "toi",
+          "headline": "US intelligence believes Russian spies behind deadly Serbian factory blast: Report",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/europe/us-intelligence-believes-russian-spies-behind-deadly-serbian-factory-blast-that-injured-over-injured-over-1800-report/articleshow/136892839.cms",
+          "published_at": "2026-12-20T09:15:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136892909,imgsize-16031021.cms"
+        },
+        {
+          "id": "be6ce304de40",
+          "outlet_id": "france24",
+          "headline": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+          "snippet": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international…",
+          "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+          "published_at": "2026-12-20T10:10:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/6f3dc644-fc5d-11f1-bd0f-216aed18483f/w:1024/p:16x9/capture-c3011a75.jpg"
+        },
+        {
+          "id": "de7d2a883fe3",
+          "outlet_id": "dailymail",
+          "headline": "Moment mystery object flies towards Serbian munitions factory before apocalyptic explosion 'orchestrated by Russia' that levelled town",
+          "snippet": "The blast at the Prva Iskra factory flattened the town of Baric which is around 19 miles southwest of Belgrade. At least sixteen people were killed and more than 6,000 were forced to evacuate.",
+          "url": "https://www.dailymail.com/news/article-16383351/mystery-object-Serbian-munitions-factory-explosion.html",
+          "published_at": "2026-12-20T11:46:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/20/10/113193335-0-image-m-16_1797763304634.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "US intelligence is reported to blame Russian spies or Russia's military intelligence for the blast at a Serbian explosives factory.",
+          "sources": [
+            "87b0914758d3",
+            "507f3a37b87e",
+            "ea641bd4bfcc",
+            "f5f81dfae15b",
+            "c0cddde78eaf",
+            "26ca3d2af391",
+            "725d889bb0ce",
+            "be6ce304de40",
+            "de7d2a883fe3"
+          ]
+        },
+        {
+          "text": "The claim is attributed to a New York Times report.",
+          "sources": [
+            "507f3a37b87e",
+            "f5f81dfae15b",
+            "26ca3d2af391",
+            "be6ce304de40"
+          ]
+        },
+        {
+          "text": "At least 16 people were killed in the explosion.",
+          "sources": [
+            "87b0914758d3",
+            "507f3a37b87e",
+            "ea641bd4bfcc",
+            "f5f81dfae15b",
+            "de7d2a883fe3"
+          ]
+        },
+        {
+          "text": "The blast occurred on 12 December at the Prva Iskra plant.",
+          "sources": [
+            "f5f81dfae15b",
+            "26ca3d2af391"
+          ]
+        },
+        {
+          "text": "Serbia has sought international help to investigate the explosion.",
+          "sources": [
+            "ea641bd4bfcc",
+            "be6ce304de40"
+          ]
+        },
+        {
+          "text": "CCTV footage appears to show a mystery object flying towards the factory before the blast.",
+          "sources": [
+            "c0cddde78eaf",
+            "de7d2a883fe3"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "87b0914758d3",
+              "quote": "U.S. Is Said to Blame Russian Spies",
+              "field": "headline"
+            },
+            {
+              "article_id": "87b0914758d3",
+              "quote": "one of Europe’s largest TNT producers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the scale of the disaster at a major TNT producer, citing at least 16 dead and more than 1,700 injured.",
+              "sources": [
+                "87b0914758d3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ea641bd4bfcc",
+              "quote": "Serbia seeks international help to investigate factory explosion",
+              "field": "headline"
+            },
+            {
+              "article_id": "ea641bd4bfcc",
+              "quote": "not ruling out any cause",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f5f81dfae15b",
+              "quote": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Serbia's investigation, its request for international help and its statement that no cause is ruled out.",
+              "sources": [
+                "ea641bd4bfcc",
+                "be6ce304de40"
+              ]
+            },
+            {
+              "text": "Attributes the Russia claim to the New York Times report.",
+              "sources": [
+                "f5f81dfae15b",
+                "be6ce304de40"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "c0cddde78eaf",
+              "quote": "orchestrated by Putin’s spies",
+              "field": "headline"
+            },
+            {
+              "article_id": "de7d2a883fe3",
+              "quote": "apocalyptic explosion",
+              "field": "headline"
+            },
+            {
+              "article_id": "de7d2a883fe3",
+              "quote": "levelled town",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with CCTV footage appearing to show a mystery object flying towards the factory before the blast.",
+              "sources": [
+                "c0cddde78eaf",
+                "de7d2a883fe3"
+              ]
+            },
+            {
+              "text": "Describes the town of Baric as flattened, with more than 6,000 people forced to evacuate.",
+              "sources": [
+                "de7d2a883fe3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Serbia seeking international help or saying it is not ruling out any cause.",
+          "sources": [
+            "ea641bd4bfcc",
+            "be6ce304de40"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Serbia seeking international help to investigate.",
+          "sources": [
+            "ea641bd4bfcc",
+            "be6ce304de40"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention CCTV footage of a mystery object before the blast.",
+          "sources": [
+            "c0cddde78eaf",
+            "de7d2a883fe3"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention CCTV footage of a mystery object before the blast.",
+          "sources": [
+            "c0cddde78eaf",
+            "de7d2a883fe3"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The blast killed at least 16 people.",
+          "asserted_by": [
+            "87b0914758d3",
+            "507f3a37b87e",
+            "ea641bd4bfcc",
+            "f5f81dfae15b",
+            "de7d2a883fe3"
+          ],
+          "disputed_by": [
+            "26ca3d2af391"
+          ]
+        },
+        {
+          "claim": "More than 1,700 people were injured.",
+          "asserted_by": [
+            "87b0914758d3"
+          ],
+          "disputed_by": [
+            "f5f81dfae15b"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "87b0914758d3",
+              "quote": "U.S. Is Said to Blame Russian Spies",
+              "field": "headline"
+            },
+            {
+              "article_id": "ea641bd4bfcc",
+              "quote": "Serbia seeks international help to investigate factory explosion",
+              "field": "headline"
+            },
+            {
+              "article_id": "c0cddde78eaf",
+              "quote": "orchestrated by Putin’s spies",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Serbia's investigation and request for international help.",
+              "sources": [
+                "ea641bd4bfcc",
+                "be6ce304de40"
+              ]
+            },
+            {
+              "text": "Some West outlets lead with CCTV of a mystery object and the scale of destruction.",
+              "sources": [
+                "c0cddde78eaf",
+                "de7d2a883fe3"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "507f3a37b87e",
+              "quote": "US believes Russia was behind Serbia explosives factory blast, report says",
+              "field": "headline"
+            },
+            {
+              "article_id": "26ca3d2af391",
+              "quote": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts",
+              "field": "headline"
+            },
+            {
+              "article_id": "725d889bb0ce",
+              "quote": "US intelligence believes Russian spies behind deadly Serbian factory blast: Report",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the Russia link as a US intelligence belief reported by The New York Times or a report.",
+              "sources": [
+                "507f3a37b87e",
+                "26ca3d2af391",
+                "725d889bb0ce"
+              ]
+            },
+            {
+              "text": "Describes the plant operator as a state-owned Serbian defence and chemical company, with hundreds of homes ruined.",
+              "sources": [
+                "26ca3d2af391"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US intelligence reportedly believes Russia's military spy agency, the GRU, was behind the 12 December blast at the Prva Iskra explosives plant in Serbia, The New York Times reported. Reports put the dead at 14 to at least 16. Serbia says it is not ruling out any cause and has sought international help to investigate.",
+        "sources": [
+          "87b0914758d3",
+          "507f3a37b87e",
+          "ea641bd4bfcc",
+          "f5f81dfae15b",
+          "c0cddde78eaf",
+          "26ca3d2af391",
+          "725d889bb0ce",
+          "be6ce304de40",
+          "de7d2a883fe3"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that US intelligence reportedly blames Russian spies for the Serbian factory blast. Right-leaning outlets lead with CCTV of a mystery object, centre outlets with Serbia's investigation, and East outlets with the NYT attribution. Casualty figures differ: 14 versus at least 16 dead, and over 1,700 versus over 1,800 injured.",
+        "sources": [
+          "87b0914758d3",
+          "507f3a37b87e",
+          "ea641bd4bfcc",
+          "f5f81dfae15b",
+          "c0cddde78eaf",
+          "26ca3d2af391",
+          "725d889bb0ce",
+          "be6ce304de40",
+          "de7d2a883fe3"
+        ]
+      },
+      "validation": {
+        "kept": 37,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8501987ade84",
+      "title": "France arrests hundreds amid heavily policed pre-Christmas protests",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "296cfc73be77",
+          "outlet_id": "thehindu",
+          "headline": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+          "snippet": "The country has ‌been on high alert ever since scenes of street violence on October 17 shocked the nation, sparking a debate ‌about police shortcomings and a lack of foresight",
+          "url": "https://www.thehindu.com/news/international/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping/article71835267.ece",
+          "published_at": "2026-12-19T13:33:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qhmnw2/article71835336.ece/alternates/LANDSCAPE_1200/2026-12-19T122043Z_1884988721_RC20BPA63YR6_RTRMADP_3_FRANCE-PROTEST.JPG"
+        },
+        {
+          "id": "cc05399f1bed",
+          "outlet_id": "france24",
+          "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+          "snippet": "",
+          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+          "published_at": "2026-12-19T18:25:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7abbd6338aa0",
+          "outlet_id": "guardian",
+          "headline": "Police and courts crack down on France’s pre-Christmas protests",
+          "snippet": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities…",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+          "published_at": "2026-12-19T19:19:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=460&quality=85&auto=format&fit=max&s=592e406c6b8d29aa8874a398c8779def"
+        },
+        {
+          "id": "86be9e013b8b",
+          "outlet_id": "nyt",
+          "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "snippet": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "published_at": "2026-12-19T19:21:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "51860458c5e5",
+          "outlet_id": "fox",
+          "headline": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+          "snippet": "France arrested 662 protesters as 70,000 officers policed cost of living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.",
+          "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+          "published_at": "2026-12-20T01:48:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/paris-protests-christmas.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "1a43ffa982d5",
+          "outlet_id": "thehindu",
+          "headline": "Heavy police presence squeeze France pre-Christmas protests",
+          "snippet": "While the day was “extremely complicated” with violent acts recorded in major cities, the security measures “worked perfectly,” said Interior Minister Laurent Nuñez",
+          "url": "https://www.thehindu.com/news/international/heavy-police-presence-squeeze-france-pre-christmas-protests/article71837394.ece",
+          "published_at": "2026-12-20T03:22:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/international/44lqf3/article71837396.ece/alternates/LANDSCAPE_1200/FrancePolice.jpg"
+        },
+        {
+          "id": "2bca50b8df44",
+          "outlet_id": "koreaherald",
+          "headline": "Police crack down on France protests",
+          "snippet": "PARIS (AFP) -- French police using tear gas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day…",
+          "url": "https://www.koreaherald.com/article/10975069",
+          "published_at": "2026-12-20T04:45:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/20/rcv.YNA.20261220.PAP20261220002801009_T1.jpg"
+        },
+        {
+          "id": "936a1de0b632",
+          "outlet_id": "dailymail",
+          "headline": "Police arrest 662 in France as protesters clash with cops and burn effigies in the streets of Paris the weekend before Christmas",
+          "snippet": "The French government imposed sweeping restrictions on demonstrations, citing fears of violence and looting that had marred previous protests.",
+          "url": "https://www.dailymail.com/news/article-16381755/Paris-France-riots-Christmas-mass-protests-return.html",
+          "published_at": "2026-12-20T05:02:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/18/113185215-0-image-m-54_1797703952525.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Protests took place across France on the Saturday before Christmas amid a heavy police presence.",
+          "sources": [
+            "cc05399f1bed",
+            "86be9e013b8b",
+            "51860458c5e5",
+            "1a43ffa982d5",
+            "2bca50b8df44"
+          ]
+        },
+        {
+          "text": "Police clashed with protesters, using tear gas.",
+          "sources": [
+            "7abbd6338aa0",
+            "2bca50b8df44",
+            "936a1de0b632"
+          ]
+        },
+        {
+          "text": "Police arrested 662 people.",
+          "sources": [
+            "51860458c5e5",
+            "936a1de0b632"
+          ]
+        },
+        {
+          "text": "Authorities restricted demonstrations, including through court orders and a ban on a planned Paris march.",
+          "sources": [
+            "7abbd6338aa0",
+            "2bca50b8df44",
+            "936a1de0b632"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "7abbd6338aa0",
+              "quote": "Police and courts crack down on France’s pre-Christmas protests",
+              "field": "headline"
+            },
+            {
+              "article_id": "86be9e013b8b",
+              "quote": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the crackdown by police and courts, including the banned Paris march and bag checks at train stations.",
+              "sources": [
+                "7abbd6338aa0"
+              ]
+            },
+            {
+              "text": "Places the protests alongside the budget's passage after Prime Minister Sébastien Lecornu survived no-confidence votes.",
+              "sources": [
+                "86be9e013b8b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "cc05399f1bed",
+              "quote": "73,000 people take to the streets across France amid high police presence",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the number of people protesting across France.",
+              "sources": [
+                "cc05399f1bed"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "51860458c5e5",
+              "quote": "France arrests hundreds of protesters as 70,000 officers deployed",
+              "field": "headline"
+            },
+            {
+              "article_id": "936a1de0b632",
+              "quote": "protesters clash with cops and burn effigies in the streets of Paris",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the 662 arrests and the scale of police deployment.",
+              "sources": [
+                "51860458c5e5",
+                "936a1de0b632"
+              ]
+            },
+            {
+              "text": "Describes the protests as cost of living protests, with 5,500 gathering in Paris.",
+              "sources": [
+                "51860458c5e5"
+              ]
+            },
+            {
+              "text": "Attributes the restrictions to government fears of violence and looting seen at previous protests.",
+              "sources": [
+                "936a1de0b632"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the figure of 662 arrests.",
+          "sources": [
+            "51860458c5e5",
+            "936a1de0b632"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the budget's passage or the no-confidence votes.",
+          "sources": [
+            "86be9e013b8b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention police use of tear gas.",
+          "sources": [
+            "7abbd6338aa0"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "51860458c5e5",
+              "quote": "France arrests hundreds of protesters",
+              "field": "headline"
+            },
+            {
+              "article_id": "7abbd6338aa0",
+              "quote": "Police and courts crack down on France’s pre-Christmas protests",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds arrests, police numbers and restrictions on demonstrations.",
+              "sources": [
+                "51860458c5e5",
+                "936a1de0b632",
+                "7abbd6338aa0",
+                "cc05399f1bed"
+              ]
+            },
+            {
+              "text": "Links the protests to France's fiscal crisis and budget politics.",
+              "sources": [
+                "86be9e013b8b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "296cfc73be77",
+              "quote": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+              "field": "headline"
+            },
+            {
+              "article_id": "1a43ffa982d5",
+              "quote": "the security measures “worked perfectly,” said Interior Minister Laurent Nuñez",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises concern over disruption to Christmas shopping on a critical shopping day.",
+              "sources": [
+                "296cfc73be77",
+                "2bca50b8df44"
+              ]
+            },
+            {
+              "text": "Refers to street violence on October 17 that sparked debate about police shortcomings.",
+              "sources": [
+                "296cfc73be77"
+              ]
+            },
+            {
+              "text": "Carries the Interior Minister's view that the day was complicated but security measures worked.",
+              "sources": [
+                "1a43ffa982d5"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "On the last Saturday before Christmas, French authorities met protests with a heavy police presence and court orders, and police used tear gas in clashes with demonstrators. Fox News and the Daily Mail report 662 arrests, and Fox says 70,000 officers were deployed; France 24 reports 73,000 people on the streets.",
+        "sources": [
+          "7abbd6338aa0",
+          "2bca50b8df44",
+          "86be9e013b8b",
+          "1a43ffa982d5",
+          "51860458c5e5",
+          "936a1de0b632",
+          "cc05399f1bed"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report heavy policing and clashes before Christmas. Left outlets lead with the crackdown and budget politics, right outlets with the 662 arrests and effigy burning, and Eastern outlets with shopping disruption and the minister's assessment. No outlet directly contradicts another.",
+        "sources": [
+          "7abbd6338aa0",
+          "86be9e013b8b",
+          "51860458c5e5",
+          "936a1de0b632",
+          "296cfc73be77",
+          "1a43ffa982d5",
+          "2bca50b8df44",
+          "cc05399f1bed"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "0f9d11f9efdf",
+      "title": "Trump administration notifies Congress of about $7bn arms sales to Israel",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8f3bc760bea4",
+          "outlet_id": "thehindu",
+          "headline": "U.S. approves $6 billion in arms sales to Israel",
+          "snippet": "After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered",
+          "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
+          "published_at": "2026-12-19T07:36:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/tc4i58/article71834197.ece/alternates/LANDSCAPE_1200/Army_Drones_52948.jpg"
+        },
+        {
+          "id": "9dfd9a18a2da",
+          "outlet_id": "thenational",
+          "headline": "Trump administration notifies Congress of more than $6 billion in arms sales to Israel",
+          "snippet": "The Trump administration has moved to advance the sale of more than $6 ​billion ​in ​offensive weapons to ⁠Israel, despite opposition from some senior ⁠congressional Democrats, the ​New York Times…",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/19/trump-administration-notifies-congress-of-more-than-6-billion-in-arms-sales-to-israel/",
+          "published_at": "2026-12-19T08:17:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/2M32N43UPFDURE4PL5IFR6XQ5A.jpg?auth=0f3d1fa976bfc36acf7c9c552caa6fdcbcdeba5ca71aa2b7e4ac9719364c36a6&smart=true&width=3700&height=2467"
+        },
+        {
+          "id": "0fa3022364e4",
+          "outlet_id": "guardian",
+          "headline": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "snippet": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "published_at": "2026-12-19T15:55:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=460&quality=85&auto=format&fit=max&s=4a775dfd810a4d8d962f23c334f610de"
+        },
+        {
+          "id": "d2451cee6d32",
+          "outlet_id": "huffpost",
+          "headline": "Trump Administration Moves To Send Israel Nearly $7 Billion In Arms, Officials Say",
+          "snippet": "The arms sales notification comes days before Trump‘s scheduled meeting with Israel’s new prime minister, Gadi Eisenkot, in Florida on Tuesday.",
+          "url": "https://www.huffpost.com/entry/trump-administration-moves-send-israel-nearly-7-billion-arms_n_6b26ad4be4b01f37956b631c",
+          "published_at": "2026-12-19T16:30:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "ec51424b44fd",
+          "outlet_id": "bbc",
+          "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "snippet": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+          "published_at": "2026-12-19T19:12:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+        },
+        {
+          "id": "d83e2c60e7ed",
+          "outlet_id": "japantimes",
+          "headline": "Trump administration moves to send Israel nearly $7 billion in arms",
+          "snippet": "A State Department spokesperson said that the 13 arms sales cases also included the United Arab Emirates, El Salvador and Georgia.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
+          "published_at": "2026-12-19T22:57:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580083.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The Trump administration has moved to advance or approve arms sales to Israel.",
+          "sources": [
+            "8f3bc760bea4",
+            "9dfd9a18a2da",
+            "0fa3022364e4",
+            "d2451cee6d32",
+            "ec51424b44fd",
+            "d83e2c60e7ed"
+          ]
+        },
+        {
+          "text": "Congress has been notified of the sales.",
+          "sources": [
+            "9dfd9a18a2da",
+            "0fa3022364e4",
+            "d2451cee6d32"
+          ]
+        },
+        {
+          "text": "The weapons are described as offensive weapons.",
+          "sources": [
+            "9dfd9a18a2da",
+            "0fa3022364e4"
+          ]
+        },
+        {
+          "text": "The arms sales also include the United Arab Emirates, El Salvador and Georgia.",
+          "sources": [
+            "0fa3022364e4",
+            "d83e2c60e7ed"
+          ]
+        },
+        {
+          "text": "Senior congressional Democrats oppose the sales.",
+          "sources": [
+            "9dfd9a18a2da",
+            "ec51424b44fd"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0fa3022364e4",
+              "quote": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+              "field": "headline"
+            },
+            {
+              "article_id": "d2451cee6d32",
+              "quote": "Moves To Send Israel Nearly $7 Billion In Arms, Officials Say",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a figure of nearly $7bn and attributes it to reports or officials.",
+              "sources": [
+                "0fa3022364e4",
+                "d2451cee6d32"
+              ]
+            },
+            {
+              "text": "Notes the notification comes days before Trump's scheduled meeting with Israel's new prime minister, Gadi Eisenkot, in Florida.",
+              "sources": [
+                "d2451cee6d32"
+              ]
+            },
+            {
+              "text": "Lists the UAE, El Salvador and Georgia as other recipients of notified sales.",
+              "sources": [
+                "0fa3022364e4"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ec51424b44fd",
+              "quote": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "field": "headline"
+            },
+            {
+              "article_id": "ec51424b44fd",
+              "quote": "$7.8bn (£6.1bn) in weapons to four allies",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with a top Democrat's outrage at the plan.",
+              "sources": [
+                "ec51424b44fd"
+              ]
+            },
+            {
+              "text": "Cites the State Department saying it will sell $7.8bn in weapons to four allies.",
+              "sources": [
+                "ec51424b44fd"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not explicitly mention Democratic opposition to the sales.",
+          "sources": [
+            "ec51424b44fd"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Trump's scheduled meeting with Israel's new prime minister, Gadi Eisenkot.",
+          "sources": [
+            "d2451cee6d32"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The arms sales to Israel are worth about $6bn.",
+          "asserted_by": [
+            "8f3bc760bea4",
+            "ec51424b44fd"
+          ],
+          "disputed_by": [
+            "0fa3022364e4",
+            "d2451cee6d32",
+            "d83e2c60e7ed"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0fa3022364e4",
+              "quote": "reportedly moves to send Israel $7bn in offensive weapons",
+              "field": "headline"
+            },
+            {
+              "article_id": "ec51424b44fd",
+              "quote": "Top Democrat 'outraged'",
+              "field": "headline"
+            },
+            {
+              "article_id": "d2451cee6d32",
+              "quote": "Officials Say",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Democratic outrage and the $7.8bn total for four allies.",
+              "sources": [
+                "ec51424b44fd"
+              ]
+            },
+            {
+              "text": "Links the timing to Trump's scheduled meeting with Israeli prime minister Gadi Eisenkot.",
+              "sources": [
+                "d2451cee6d32"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "8f3bc760bea4",
+              "quote": "Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered",
+              "field": "snippet"
+            },
+            {
+              "article_id": "9dfd9a18a2da",
+              "quote": "despite opposition from some senior ⁠congressional Democrats",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d83e2c60e7ed",
+              "quote": "the 13 arms sales cases",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the sales alongside continued Israeli strikes on Gaza killing at least 1,735 Palestinians since a ceasefire.",
+              "sources": [
+                "8f3bc760bea4"
+              ]
+            },
+            {
+              "text": "Notes opposition from senior congressional Democrats, attributing the report to the New York Times.",
+              "sources": [
+                "9dfd9a18a2da"
+              ]
+            },
+            {
+              "text": "Cites a State Department spokesperson on 13 arms sales cases including the UAE, El Salvador and Georgia.",
+              "sources": [
+                "d83e2c60e7ed"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The Trump administration has notified Congress of arms sales to Israel, reported as worth between $6bn and nearly $7bn and including offensive weapons. The notification also covers sales to the UAE, El Salvador and Georgia, and some senior congressional Democrats oppose it.",
+        "sources": [
+          "8f3bc760bea4",
+          "9dfd9a18a2da",
+          "0fa3022364e4",
+          "d2451cee6d32",
+          "ec51424b44fd",
+          "d83e2c60e7ed"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the Trump administration advancing arms sales to Israel, though figures differ between about $6bn and nearly $7bn across both blocs. Left coverage notes timing before a meeting with Gadi Eisenkot, centre leads with a Democrat's outrage, and East-bloc coverage includes the Gaza death toll since the ceasefire.",
+        "sources": [
+          "8f3bc760bea4",
+          "9dfd9a18a2da",
+          "0fa3022364e4",
+          "d2451cee6d32",
+          "ec51424b44fd",
+          "d83e2c60e7ed"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2054d409f4b2",
+      "title": "Melania Trump demands apology from Thomas Massie over Epstein files claims",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b74e282861d5",
+          "outlet_id": "thehindu",
+          "headline": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "snippet": "U.S. President Donald Trump’s reluctance to release more documents related to the disgraced financier and sex offender Epstein has stoked speculation about what is in the files",
+          "url": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+          "published_at": "2026-12-19T20:28:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gnoqcs/article71836341.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Melania_Trump_1154_.jpg"
+        },
+        {
+          "id": "5fba1815a44e",
+          "outlet_id": "bbc",
+          "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "snippet": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "published_at": "2026-12-19T20:38:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+        },
+        {
+          "id": "5ca4137c6c53",
+          "outlet_id": "examiner",
+          "headline": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+          "snippet": "First lady Melania Trump is demanding an apology from Rep. Thomas Massie (R-KY) after the congressman suggested that unreleased Jeffrey Epstein files could contain potentially embarrassing…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+          "published_at": "2026-12-19T20:43:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/06/AP26126616155927.jpg?w=1024"
+        },
+        {
+          "id": "c85af4508c36",
+          "outlet_id": "sky",
+          "headline": "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman",
+          "snippet": "Melania Trump has accused a congressman from her husband's party of telling \"baseless lies\" after he suggested, without evidence, that the Epstein files contain embarrassing revelations about her.",
+          "url": "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
+          "published_at": "2026-12-19T21:05:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/11/1920x1080/skynews-melania-trump-ukraine_7397972.jpg?20261105132109"
+        },
+        {
+          "id": "70191f8decd6",
+          "outlet_id": "scmp",
+          "headline": "Melania Trump demands apology from US lawmaker over Epstein comments",
+          "snippet": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they…",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
+          "published_at": "2026-12-19T23:28:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/45b02571-1fc1-41ff-9224-e3c95f964496_6b4e6d22.jpg?itok=lnWc2s5v&v=1797722900"
+        },
+        {
+          "id": "ddb038643cf8",
+          "outlet_id": "dailymail",
+          "headline": "'Apologize for using me': Melania Trump unleashes an unprecedented outburst over Epstein files",
+          "snippet": "'My statement regarding this issue has been public for months. Read it. Learn to tell the truth,' the First Lady wrote in a scathing social media post.",
+          "url": "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html",
+          "published_at": "2026-12-20T07:31:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/18/113182325-0-image-m-4_1797705931235.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Melania Trump publicly criticised a Republican congressman over remarks about the Epstein files.",
+          "sources": [
+            "b74e282861d5",
+            "5fba1815a44e",
+            "5ca4137c6c53",
+            "c85af4508c36",
+            "70191f8decd6",
+            "ddb038643cf8"
+          ]
+        },
+        {
+          "text": "The congressman is Thomas Massie.",
+          "sources": [
+            "5fba1815a44e",
+            "5ca4137c6c53"
+          ]
+        },
+        {
+          "text": "She described his claims as lies.",
+          "sources": [
+            "b74e282861d5",
+            "5fba1815a44e",
+            "c85af4508c36"
+          ]
+        },
+        {
+          "text": "Massie suggested the Epstein files contain embarrassing information about her.",
+          "sources": [
+            "5fba1815a44e",
+            "5ca4137c6c53",
+            "c85af4508c36"
+          ]
+        },
+        {
+          "text": "She demanded an apology from him.",
+          "sources": [
+            "5ca4137c6c53",
+            "70191f8decd6",
+            "ddb038643cf8"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "5fba1815a44e",
+              "quote": "calls Republican's Epstein allegations 'lies'",
+              "field": "headline"
+            },
+            {
+              "article_id": "c85af4508c36",
+              "quote": "he suggested, without evidence",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with her description of Massie's claims as lies.",
+              "sources": [
+                "5fba1815a44e",
+                "c85af4508c36"
+              ]
+            },
+            {
+              "text": "Sky states Massie made his suggestion without evidence.",
+              "sources": [
+                "c85af4508c36"
+              ]
+            },
+            {
+              "text": "BBC reports Massie accused Donald Trump of resisting the files' release because of information about his wife.",
+              "sources": [
+                "5fba1815a44e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "5ca4137c6c53",
+              "quote": "Melania Trump demands Massie apologize",
+              "field": "headline"
+            },
+            {
+              "article_id": "ddb038643cf8",
+              "quote": "Melania Trump unleashes an unprecedented outburst over Epstein files",
+              "field": "headline"
+            },
+            {
+              "article_id": "ddb038643cf8",
+              "quote": "Learn to tell the truth",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with her demand for an apology.",
+              "sources": [
+                "5ca4137c6c53",
+                "ddb038643cf8"
+              ]
+            },
+            {
+              "text": "Daily Mail quotes her social media post and describes it as an unprecedented outburst.",
+              "sources": [
+                "ddb038643cf8"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention her demand for an apology.",
+          "sources": [
+            "5ca4137c6c53",
+            "ddb038643cf8",
+            "70191f8decd6"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not state that Massie's suggestion was made without evidence.",
+          "sources": [
+            "c85af4508c36"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "5fba1815a44e",
+              "quote": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+              "field": "headline"
+            },
+            {
+              "article_id": "ddb038643cf8",
+              "quote": "'Apologize for using me'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names Massie and focuses on his suggestion of embarrassing information about her.",
+              "sources": [
+                "5fba1815a44e",
+                "5ca4137c6c53",
+                "c85af4508c36"
+              ]
+            },
+            {
+              "text": "Quotes her social media post directly.",
+              "sources": [
+                "ddb038643cf8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b74e282861d5",
+              "quote": "accuses Republican lawmaker of 'baseless lies'",
+              "field": "headline"
+            },
+            {
+              "article_id": "70191f8decd6",
+              "quote": "demands apology from US lawmaker over Epstein comments",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "The Hindu places the dispute in the context of Donald Trump's reluctance to release more Epstein documents and resulting speculation.",
+              "sources": [
+                "b74e282861d5"
+              ]
+            },
+            {
+              "text": "SCMP says the congressman speculated her husband vetoed a bill forcing release of more Epstein files.",
+              "sources": [
+                "70191f8decd6"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "First Lady Melania Trump accused Republican congressman Thomas Massie of lies after he suggested unreleased Jeffrey Epstein files contain embarrassing information about her. She demanded an apology in a social media post.",
+        "sources": [
+          "b74e282861d5",
+          "5fba1815a44e",
+          "5ca4137c6c53",
+          "c85af4508c36",
+          "70191f8decd6",
+          "ddb038643cf8"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Melania Trump rebuked a Republican congressman over Epstein files claims. Centre outlets lead with her calling the claims lies, right outlets with her apology demand, and East-bloc outlets add context on Donald Trump's handling of the files. No factual dispute appears between them.",
+        "sources": [
+          "b74e282861d5",
+          "5fba1815a44e",
+          "5ca4137c6c53",
+          "c85af4508c36",
+          "70191f8decd6",
+          "ddb038643cf8"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "57c0acaaadff",
+      "title": "UK government row with King Charles over Lords abolition briefings",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 2
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "af1470c880e2",
+          "outlet_id": "sky",
+          "headline": "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "snippet": "\"Unauthorised briefings\" against the King must \"stop immediately\", the prime minister's spokesperson has said, as the row over Andy Burnham's plans to abolish the House of Lords intensified.",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580",
+          "published_at": "2026-12-19T12:06:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-king-charles-andy-burnham_7424256.jpg?20261204141925"
+        },
+        {
+          "id": "0bf876c4d9a8",
+          "outlet_id": "thesun",
+          "headline": "Burnham should stop picking fights with the Palace and start focusing on the day job",
+          "snippet": "The PM has not a shred of humility IT HAS taken Andy Burnham just five months to achieve what almost every modern Prime Minister has avoided ­— a full-blown public bust-up with the monarch. In a…",
+          "url": "https://www.thesun.co.uk/news/41458044/burnham-king-bust-up-exposes-pm-mandate/",
+          "published_at": "2026-12-19T22:13:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-aqgndaewy-1797714996226.jpg?quality%3D90%26"
+        },
+        {
+          "id": "afa26faa7b47",
+          "outlet_id": "thehindu",
+          "headline": "UK PM says briefings against king over Lords must ‘stop immediately’",
+          "snippet": "The proposed reform, which threatens a lengthy battle between lawmakers, drew a rare intervention from Buckingham Palace, which appeared to express concern about protecting the \"existing strengths\"…",
+          "url": "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
+          "published_at": "2026-12-20T10:42:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gkkl3c/article71837865.ece/alternates/LANDSCAPE_1200/Britain_Politics_12483.jpg"
+        },
+        {
+          "id": "b2dcd2fecebf",
+          "outlet_id": "dailymail",
+          "headline": "Labour's civil war over King: No 10 in crisis as PM forced to slap down 'ministers' who criticised Charles for voicing concern about Lords abolition",
+          "snippet": "Labour was engulfed by civil war last night over the Prime Minister's extraordinary stand-off with Buckingham Palace about his plan to abolish the House of Lords.",
+          "url": "https://www.dailymail.com/news/article-16382485/Labours-civil-war-King-PM-ministers-Charles-Lords-abolition.html",
+          "published_at": "2026-12-20T10:47:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/19/113185771-0-image-a-13_1797707580504.jpg"
+        },
+        {
+          "id": "752360be27ef",
+          "outlet_id": "dailymail",
+          "headline": "Yvette Cooper denies there's a 'rift' between Andy Burnham and King Charles over plans to abolish the House of Lords",
+          "snippet": "Instead, she claimed today that he 'welcomed' the chance to discuss his proposals after the Palace's unprecedented intervention calling for further clarity on them.",
+          "url": "https://www.dailymail.com/news/article-16381905/Yvette-Cooper-denies-rift-Burnham-King-Lords-plans.html",
+          "published_at": "2026-12-20T10:48:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/19/11/113181697-0-image-a-7_1797680635977.jpg"
+        },
+        {
+          "id": "adecbb6b76b2",
+          "outlet_id": "guardian",
+          "headline": "No 10 tries to find source of briefing against king in House of Lords row",
+          "snippet": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’ Downing Street is working to find the source of an anonymous…",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+          "published_at": "2026-12-20T11:07:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/24ed2855507af57b9e516af96cfc52a24c02694c/518_0_4468_3574/master/4468.jpg?width=460&quality=85&auto=format&fit=max&s=42a69ff8c1046a4254bf435a4fd76f89"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The prime minister or his spokesperson said briefings against the King over the Lords plans must stop.",
+          "sources": [
+            "af1470c880e2",
+            "afa26faa7b47",
+            "b2dcd2fecebf"
+          ]
+        },
+        {
+          "text": "The row concerns Andy Burnham's plans to abolish the House of Lords.",
+          "sources": [
+            "af1470c880e2",
+            "0bf876c4d9a8",
+            "b2dcd2fecebf",
+            "752360be27ef"
+          ]
+        },
+        {
+          "text": "Buckingham Palace intervened, voicing concern or seeking clarity about the Lords proposals.",
+          "sources": [
+            "afa26faa7b47",
+            "b2dcd2fecebf",
+            "752360be27ef",
+            "adecbb6b76b2"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "adecbb6b76b2",
+              "quote": "No 10 tries to find source of briefing against king",
+              "field": "headline"
+            },
+            {
+              "article_id": "adecbb6b76b2",
+              "quote": "Anonymous government sources were quoted",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Downing Street's effort to identify the source of the anonymous briefing.",
+              "sources": [
+                "adecbb6b76b2"
+              ]
+            },
+            {
+              "text": "Reports anonymous sources describing the King as an 'unelected monarch' whose concerns might not be 'the best look'.",
+              "sources": [
+                "adecbb6b76b2"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "af1470c880e2",
+              "quote": "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+              "field": "headline"
+            },
+            {
+              "article_id": "af1470c880e2",
+              "quote": "the row over Andy Burnham's plans to abolish the House of Lords intensified",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the prime minister's spokesperson's statement that the briefings must stop.",
+              "sources": [
+                "af1470c880e2"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "b2dcd2fecebf",
+              "quote": "Labour's civil war over King: No 10 in crisis",
+              "field": "headline"
+            },
+            {
+              "article_id": "0bf876c4d9a8",
+              "quote": "a full-blown public bust-up with the monarch",
+              "field": "snippet"
+            },
+            {
+              "article_id": "752360be27ef",
+              "quote": "Yvette Cooper denies there's a 'rift' between Andy Burnham and King Charles",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the row as a Labour 'civil war' and No 10 as being in crisis.",
+              "sources": [
+                "b2dcd2fecebf"
+              ]
+            },
+            {
+              "text": "Reports Yvette Cooper's denial of a rift and her claim that Burnham 'welcomed' the chance to discuss his proposals.",
+              "sources": [
+                "752360be27ef"
+              ]
+            },
+            {
+              "text": "Carries commentary criticising Burnham for a public dispute with the monarch.",
+              "sources": [
+                "0bf876c4d9a8"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention No 10 working to find the source of the anonymous briefing.",
+          "sources": [
+            "adecbb6b76b2"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the Palace's intervention expressing concern about the plans.",
+          "sources": [
+            "afa26faa7b47",
+            "b2dcd2fecebf",
+            "752360be27ef",
+            "adecbb6b76b2"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "There is a public rift or bust-up between Andy Burnham and the King over Lords abolition.",
+          "asserted_by": [
+            "0bf876c4d9a8"
+          ],
+          "disputed_by": [
+            "752360be27ef"
+          ]
+        }
+      ],
+      "opinion": [
+        {
+          "text": "The Sun argues Burnham 'should stop picking fights with the Palace' and says he has 'not a shred of humility'.",
+          "sources": [
+            "0bf876c4d9a8"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b2dcd2fecebf",
+              "quote": "Labour's civil war over King: No 10 in crisis",
+              "field": "headline"
+            },
+            {
+              "article_id": "adecbb6b76b2",
+              "quote": "No 10 tries to find source of briefing against king",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on the domestic political dispute, including Labour divisions, the briefings and ministerial responses.",
+              "sources": [
+                "b2dcd2fecebf",
+                "adecbb6b76b2",
+                "752360be27ef",
+                "af1470c880e2",
+                "0bf876c4d9a8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "afa26faa7b47",
+              "quote": "rare intervention from Buckingham Palace",
+              "field": "snippet"
+            },
+            {
+              "article_id": "afa26faa7b47",
+              "quote": "threatens a lengthy battle between lawmakers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the rarity of the Palace's intervention and the prospect of a lengthy legislative battle.",
+              "sources": [
+                "afa26faa7b47"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Prime Minister Andy Burnham's spokesperson said 'unauthorised briefings' against the King must 'stop immediately' as a row over plans to abolish the House of Lords intensified. Buckingham Palace had made an intervention expressing concern about the plans, and No 10 is working to find the source of an anonymous briefing.",
+        "sources": [
+          "af1470c880e2",
+          "afa26faa7b47",
+          "b2dcd2fecebf",
+          "752360be27ef",
+          "adecbb6b76b2"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees the PM's side said briefings against the King must stop amid a row over Lords abolition. Right-leaning outlets frame it as a Labour crisis, the left outlet stresses the search for the briefing's source, and the East outlet stresses the rare Palace intervention. Whether there is a rift between Burnham and the King is disputed.",
+        "sources": [
+          "af1470c880e2",
+          "afa26faa7b47",
+          "b2dcd2fecebf",
+          "adecbb6b76b2",
+          "0bf876c4d9a8",
+          "752360be27ef"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2a6665880fff",
+      "title": "China cancels Dune: Part Three screenings over Dalai Lama remarks",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 1
+        },
+        "bloc": {
+          "west": 2,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "8b12b451de5c",
+          "outlet_id": "examiner",
+          "headline": "China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer",
+          "snippet": "China canceled its premiere of Dune: Part Three on Saturday over a controversy involving the Dalai Lama. In an interview earlier this month, costume designer Jacqueline West said a robe she created…",
+          "url": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
+          "published_at": "2026-12-19T21:58:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26353386771413.jpg?w=1024"
+        },
+        {
+          "id": "fc31a0601d3d",
+          "outlet_id": "japantimes",
+          "headline": "China pulls ‘Dune’ screenings in reported Dalai Lama furor",
+          "snippet": "Beijing views the exiled Tibetan spiritual leader and Buddhist monk as a separatist, condemning any interactions by foreign governments with him.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/china-dune-dalai-lama/",
+          "published_at": "2026-12-19T23:06:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/thumbs/400x400/580057.jpg"
+        },
+        {
+          "id": "4c82b79a0335",
+          "outlet_id": "huffpost",
+          "headline": "China Cancels ‘Dune: Part Three’ Screenings After Comments By Costume Designer On The Dalai Lama",
+          "snippet": "China has canceled some screenings of “Dune: Part Three,” apparently following comments by the film’s costume designer about the Dalai Lama.",
+          "url": "https://www.huffpost.com/entry/china-dune-part-three_n_6b2741c3e4b025de629082b0",
+          "published_at": "2026-12-20T02:52:57Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "67b5252cb777",
+          "outlet_id": "scmp",
+          "headline": "Did ‘Dune’ distributor apologise over Dalai Lama robe row? BBC retracts report",
+          "snippet": "The BBC has retracted a report claiming the Chinese distributor of Dune: Part Three apologised over comments by the film’s costume designer after early screenings were cancelled across China this…",
+          "url": "https://www.scmp.com/news/china/politics/article/3378741/dune-part-3-distributor-apologises-amid-dalai-lama-robe-row",
+          "published_at": "2026-12-20T05:48:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/20/4198dae6-8164-4929-bf55-4d7dc016d00e_5bbf66de.jpg?itok=KN9mALJ2&v=1797745727"
+        },
+        {
+          "id": "27577181eefa",
+          "outlet_id": "thenational",
+          "headline": "Dune: Part Three China premiere cancelled over Dalai Lama comments",
+          "snippet": "The Chinese premiere of Dune: Part Three has been cancelled following reports of a backlash over comments made by the film's costume designer Jacqueline West about the Dalai Lama. The premiere and…",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/20/dune-part-three-china-premiere-cancelled-over-dalai-lama-comments/",
+          "published_at": "2026-12-20T07:38:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/INLQSV4BCJDH5CRFST6JC4FSQY.jpg?auth=bd3d8cb51bdadc7f0d260e2a70e5df30aceabf3af8b2bbaa2accadf582fcce8e&smart=true&width=2048&height=1261"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Screenings or the premiere of Dune: Part Three in China were cancelled in connection with a controversy over the Dalai Lama.",
+          "sources": [
+            "8b12b451de5c",
+            "fc31a0601d3d",
+            "4c82b79a0335",
+            "67b5252cb777",
+            "27577181eefa"
+          ]
+        },
+        {
+          "text": "The controversy concerns comments about the Dalai Lama made by the film's costume designer.",
+          "sources": [
+            "8b12b451de5c",
+            "4c82b79a0335",
+            "67b5252cb777",
+            "27577181eefa"
+          ]
+        },
+        {
+          "text": "The costume designer is named as Jacqueline West.",
+          "sources": [
+            "8b12b451de5c",
+            "27577181eefa"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4c82b79a0335",
+              "quote": "China has canceled some screenings",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4c82b79a0335",
+              "quote": "apparently following comments by the film’s costume designer",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the cancellation as affecting some screenings and links it to the costume designer's comments with the qualifier \"apparently\".",
+              "sources": [
+                "4c82b79a0335"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "8b12b451de5c",
+              "quote": "screenings halted after Dalai Lama comments by costume designer",
+              "field": "headline"
+            },
+            {
+              "article_id": "8b12b451de5c",
+              "quote": "China canceled its premiere of Dune: Part Three on Saturday",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the cancellation of the premiere on Saturday and names Jacqueline West, citing an interview about a robe she created.",
+              "sources": [
+                "8b12b451de5c"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not name the costume designer as Jacqueline West or mention the robe she created.",
+          "sources": [
+            "8b12b451de5c"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8b12b451de5c",
+              "quote": "China’s ‘Dune: Part Three’ screenings halted",
+              "field": "headline"
+            },
+            {
+              "article_id": "4c82b79a0335",
+              "quote": "China Cancels ‘Dune: Part Three’ Screenings After Comments By Costume Designer On The Dalai Lama",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with China cancelling screenings after the costume designer's comments on the Dalai Lama.",
+              "sources": [
+                "8b12b451de5c",
+                "4c82b79a0335"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "fc31a0601d3d",
+              "quote": "China pulls ‘Dune’ screenings in reported Dalai Lama furor",
+              "field": "headline"
+            },
+            {
+              "article_id": "67b5252cb777",
+              "quote": "BBC retracts report",
+              "field": "headline"
+            },
+            {
+              "article_id": "27577181eefa",
+              "quote": "following reports of a backlash",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Explains that Beijing views the Dalai Lama as a separatist and condemns foreign governments' interactions with him.",
+              "sources": [
+                "fc31a0601d3d"
+              ]
+            },
+            {
+              "text": "Reports that the BBC retracted a report claiming the Chinese distributor apologised over the costume designer's comments.",
+              "sources": [
+                "67b5252cb777"
+              ]
+            },
+            {
+              "text": "Attributes the premiere's cancellation to reports of a backlash over the comments.",
+              "sources": [
+                "27577181eefa"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "China cancelled the premiere and screenings of Dune: Part Three after comments about the Dalai Lama by the film's costume designer, Jacqueline West. The BBC later retracted a report that the film's Chinese distributor had apologised over the comments.",
+        "sources": [
+          "8b12b451de5c",
+          "fc31a0601d3d",
+          "4c82b79a0335",
+          "67b5252cb777",
+          "27577181eefa"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees that China cancelled Dune: Part Three screenings or its premiere over a Dalai Lama controversy linked to the costume designer. West-bloc articles lead with the cancellation itself, while East-bloc articles add Beijing's view of the Dalai Lama and the BBC's retracted report of a distributor apology.",
+        "sources": [
+          "8b12b451de5c",
+          "4c82b79a0335",
+          "fc31a0601d3d",
+          "67b5252cb777",
+          "27577181eefa"
+        ]
+      },
+      "validation": {
+        "kept": 21,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "9d67bbbbc47b",
+      "title": "US military strikes alleged drug boats in Caribbean and Eastern Pacific",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c84a23907894",
+          "outlet_id": "thehindu",
+          "headline": "Three people survive strike on drug boat in Pacific, U.S. military says",
+          "snippet": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
+          "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+          "published_at": "2026-12-19T22:10:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/uwsiv0/article71836462.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-20%20033648.png"
+        },
+        {
+          "id": "ef4dc8d7e43b",
+          "outlet_id": "guardian",
+          "headline": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+          "snippet": "The two attacks are the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says it killed four people in a lethal strike on a small boat in the…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "published_at": "2026-12-19T22:47:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=460&quality=85&auto=format&fit=max&s=01a11a59ab9bd6c7ea8d2d7b4dc05e36"
+        },
+        {
+          "id": "043d854688d1",
+          "outlet_id": "examiner",
+          "headline": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
+          "snippet": "Three people survived a U.S. strike on an alleged drug-smuggling boat off the coast of Colombia on Friday, according to U.S. officials. “On December 18, under the direction of #SOUTHCOM, Joint Task…",
+          "url": "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
+          "published_at": "2026-12-20T00:27:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/09/Screenshot-2026-09-10-at-12.55.47-AM-e1789016221682.png?w=1023"
+        },
+        {
+          "id": "328291260ed7",
+          "outlet_id": "aljazeera",
+          "headline": "US strike on alleged drug boat in Caribbean kills four",
+          "snippet": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four",
+          "published_at": "2026-12-20T04:32:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "68f90191843c",
+          "outlet_id": "dailymail",
+          "headline": "Three 'narco-terrorists' survive US boat strike in the Eastern Pacific",
+          "snippet": "US Southern Command said in a statement that the low-profile vessel was operating along established trafficking routes and intelligence revealed its involvement in the drug trade.",
+          "url": "https://www.dailymail.com/news/article-16383189/Three-narcoterrorists-survive-US-boat-strike.html",
+          "published_at": "2026-12-20T07:00:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/20/04/113190493-0-image-a-20_1797740755372.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Three people survived a US strike on an alleged drug boat in the Pacific.",
+          "sources": [
+            "c84a23907894",
+            "ef4dc8d7e43b",
+            "043d854688d1",
+            "68f90191843c"
+          ]
+        },
+        {
+          "text": "A US strike on an alleged drug boat in the Caribbean killed four people.",
+          "sources": [
+            "ef4dc8d7e43b",
+            "328291260ed7"
+          ]
+        },
+        {
+          "text": "Southern Command said intelligence revealed the vessel's involvement in drug trafficking.",
+          "sources": [
+            "c84a23907894",
+            "68f90191843c"
+          ]
+        },
+        {
+          "text": "The accounts of the strikes are attributed to the US military or US officials.",
+          "sources": [
+            "c84a23907894",
+            "ef4dc8d7e43b",
+            "043d854688d1",
+            "328291260ed7",
+            "68f90191843c"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ef4dc8d7e43b",
+              "quote": "the latest in the Trump administration’s deadly campaign against alleged drug traffickers",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ef4dc8d7e43b",
+              "quote": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the deaths of four people in the Caribbean alongside the three survivors in the Pacific.",
+              "sources": [
+                "ef4dc8d7e43b"
+              ]
+            },
+            {
+              "text": "Places the two attacks within the Trump administration's wider campaign, which it describes as deadly.",
+              "sources": [
+                "ef4dc8d7e43b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "68f90191843c",
+              "quote": "Three 'narco-terrorists' survive US boat strike",
+              "field": "headline"
+            },
+            {
+              "article_id": "043d854688d1",
+              "quote": "Three survive US strikes on alleged drug-smuggling boat near Colombia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the three survivors of the strike in the Eastern Pacific, off the coast of Colombia.",
+              "sources": [
+                "043d854688d1",
+                "68f90191843c"
+              ]
+            },
+            {
+              "text": "Foregrounds Southern Command's statement that the vessel used established trafficking routes and was involved in the drug trade.",
+              "sources": [
+                "043d854688d1",
+                "68f90191843c"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the Caribbean strike that killed four people.",
+          "sources": [
+            "ef4dc8d7e43b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Southern Command's statement that intelligence revealed the vessel's involvement in the drug trade.",
+          "sources": [
+            "68f90191843c"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ef4dc8d7e43b",
+              "quote": "the Trump administration’s deadly campaign against alleged drug traffickers",
+              "field": "snippet"
+            },
+            {
+              "article_id": "68f90191843c",
+              "quote": "Three 'narco-terrorists' survive US boat strike in the Eastern Pacific",
+              "field": "headline"
+            },
+            {
+              "article_id": "043d854688d1",
+              "quote": "off the coast of Colombia on Friday, according to U.S. officials",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Most West-bloc articles lead with the three survivors of the Pacific strike.",
+              "sources": [
+                "ef4dc8d7e43b",
+                "043d854688d1",
+                "68f90191843c"
+              ]
+            },
+            {
+              "text": "Coverage ranges from describing a deadly administration campaign to labelling those on board as narco-terrorists.",
+              "sources": [
+                "ef4dc8d7e43b",
+                "68f90191843c"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c84a23907894",
+              "quote": "Three people survive strike on drug boat in Pacific, U.S. military says",
+              "field": "headline"
+            },
+            {
+              "article_id": "328291260ed7",
+              "quote": "The US military has released footage it says is a strike on an alleged drug trafficking boat",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the accounts to the US military and Southern Command, including its intelligence claim.",
+              "sources": [
+                "c84a23907894",
+                "328291260ed7"
+              ]
+            },
+            {
+              "text": "Notes the US military released footage of the Caribbean strike that killed four.",
+              "sources": [
+                "328291260ed7"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US military strikes on alleged drug boats killed four people in the Caribbean, while three people survived a strike on a vessel in the Eastern Pacific. US Southern Command said intelligence revealed the Pacific vessel's involvement in drug trafficking.",
+        "sources": [
+          "c84a23907894",
+          "ef4dc8d7e43b",
+          "043d854688d1",
+          "328291260ed7",
+          "68f90191843c"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage across leans and blocs agrees that three people survived a Pacific strike and four died in a Caribbean strike, relying on US military accounts. The left-leaning outlet frames the strikes as part of a deadly campaign, while right-leaning outlets lead with survivors and Southern Command's trafficking claims. No contradictions appear.",
+        "sources": [
+          "c84a23907894",
+          "ef4dc8d7e43b",
+          "043d854688d1",
+          "328291260ed7",
+          "68f90191843c"
+        ]
+      },
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
