@@ -1,0 +1,4379 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23T13:25:38.982160Z",
+  "date": "2026-12-23",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.645808,
+    "outlets_polled": 29,
+    "articles_collected": 644,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 325,
+      "dropped_by_reason": {
+        "unknown_id": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "f5aea18cf36d",
+      "title": "Trump meets new Israeli PM Eisenkot at Mar-a-Lago, says no immediate plan on Iran",
+      "rank": 1,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 4,
+          "right": 2
+        },
+        "bloc": {
+          "west": 10,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "674a497b833b",
+          "outlet_id": "huffpost",
+          "headline": "New Israeli Leader Heads To Florida To Rebuild US Support At High-Stakes Meeting With Trump",
+          "snippet": "Israel's new prime minister, Gadi Eisenkot, is set to meet U.S. President Donald Trump on Tuesday in Florida.",
+          "url": "https://www.huffpost.com/entry/ap-ml-israel-us_n_6b29efaee4b0ab8a920959bd",
+          "published_at": "2026-12-22T03:40:18Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "54fe54591188",
+          "outlet_id": "thehindu",
+          "headline": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "snippet": "The Israeli Prime Minister has signalled a less hard-line tone than Mr. Netanyahu, a longtime ally of Mr. Trump, who nevertheless at times frustrated the Republican President",
+          "url": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
+          "published_at": "2026-12-22T06:13:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/jj9b4s/article71844017.ece/alternates/LANDSCAPE_1200/2026-12-14T135018Z_322864552_RC2P7PA9HLW1_RTRMADP_3_ISRAEL-POLITICS.JPG"
+        },
+        {
+          "id": "8673825a3825",
+          "outlet_id": "cgtn",
+          "headline": "Israel's new PM makes first US visit as both sides seek to test ties",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-22/Israel-s-new-PM-makes-first-US-visit-as-both-sides-seek-to-test-ties-1T5dOmZGCsw/p.html",
+          "published_at": "2026-12-22T10:08:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-22/Israel-s-new-PM-makes-first-US-visit-as-both-sides-seek-to-test-ties-1T5dOmZGCsw/img/b053d555a5884d0184661581f5f7736f/b053d555a5884d0184661581f5f7736f-1920.png"
+        },
+        {
+          "id": "2b32aa66474a",
+          "outlet_id": "fox",
+          "headline": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+          "snippet": "Gadi Eisenkot seeks clarity from Donald Trump on Iran strategy, the U.S. blockade and joint military action during their first Mar-a-Lago meeting.",
+          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+          "published_at": "2026-12-22T11:00:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/eisenkot-trump-talks-split.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "35cd23316a36",
+          "outlet_id": "cgtn",
+          "headline": "Israel PM Eisenkot arrives in the U.S. to meet Trump",
+          "snippet": "",
+          "url": "https://newsus.cgtn.com/news/2026-12-23/Israel-PM-Eisenkot-arrives-in-the-U-S-to-meet-Trump-1T5KbS42DC0/p.html",
+          "published_at": "2026-12-22T16:36:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-23/Israel-PM-Eisenkot-arrives-in-the-U-S-to-meet-Trump-1T5KbS42DC0/img/e91be30cf10b450fb547afdedb996bc1/e91be30cf10b450fb547afdedb996bc1-1280.jpeg"
+        },
+        {
+          "id": "1a8bf3751e1f",
+          "outlet_id": "axios",
+          "headline": "Trump to size up Eisenkot and his staying power at their first meeting",
+          "snippet": "President Trump wants to use his first meeting with Gadi Eisenkot at Mar-a-Lago this evening to assess where the Israeli prime minister stands on key regional issues and how stable his new…",
+          "url": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+          "published_at": "2026-12-22T17:55:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/6TsKWCNzs3-u2dK4NE5teR_0g14=/0x0:6368x3582/1366x768/2026/12/22/1797959975056.jpeg"
+        },
+        {
+          "id": "05db126d48bb",
+          "outlet_id": "bbc",
+          "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "snippet": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "published_at": "2026-12-22T22:17:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "5444e817ba47",
+          "outlet_id": "fox",
+          "headline": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+          "snippet": "President Donald Trump said U.S. military aid to Israel was also on the agenda during the Eiseknkot talks",
+          "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+          "published_at": "2026-12-22T22:33:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/eisenkot-trump_meeting.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "5996ba92f7ac",
+          "outlet_id": "cgtn",
+          "headline": "Trump welcomes Israeli PM Eisenkot to Mar-a-Lago for first meeting",
+          "snippet": "",
+          "url": "https://newsus.cgtn.com/news/2026-12-23/Trump-welcomes-Israeli-PM-Eisenkot-to-Mar-a-Lago-for-first-meeting-1T6b03QLDqM/p.html",
+          "published_at": "2026-12-22T22:52:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-23/Trump-welcomes-Israeli-PM-Eisenkot-to-Mar-a-Lago-for-first-meeting-1T6b03QLDqM/img/127ed3476fa3463eb0ca6e366f95ccc2/127ed3476fa3463eb0ca6e366f95ccc2-750.png"
+        },
+        {
+          "id": "ba3409ef4c90",
+          "outlet_id": "cgtn",
+          "headline": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+          "snippet": "Washington has no immediate plan to take further military action against Iran, US President Donald Trump said after his meeting with Israeli Prime Minister Gadi Eisenkot in Florida.",
+          "url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html",
+          "published_at": "2026-12-22T23:33:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/img/cd53dadd7cca42aeac260d21c0b01b38/cd53dadd7cca42aeac260d21c0b01b38-750.png"
+        },
+        {
+          "id": "ee056dd2439d",
+          "outlet_id": "france24",
+          "headline": "Trump has 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "snippet": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes…",
+          "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+          "published_at": "2026-12-23T00:39:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg"
+        },
+        {
+          "id": "80e596d5fb13",
+          "outlet_id": "axios",
+          "headline": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+          "snippet": "President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for dealing with Iran. \"We are not looking for anything…",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "published_at": "2026-12-23T00:52:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/jqVp_8MgkBmiPhixOVSixikr_R8=/0x0:5760x3240/1366x768/2026/12/23/1797986420228.jpeg"
+        },
+        {
+          "id": "e2e393b03a9c",
+          "outlet_id": "guardian",
+          "headline": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "snippet": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi…",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "published_at": "2026-12-23T00:57:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=460&quality=85&auto=format&fit=max&s=a48cee3f3201e2830dfd044a73d46846"
+        },
+        {
+          "id": "cb907c937f7d",
+          "outlet_id": "thehindu",
+          "headline": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+          "snippet": "The U.S. leader had endorsed Mr. Netanyahu in Israel's October election but has said he's on the “same wavelength” with Mr. Eisenkot when it comes to their approach to Iran",
+          "url": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece",
+          "published_at": "2026-12-23T01:29:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/19k6oz/article71847525.ece/alternates/LANDSCAPE_1200/APTOPIX_Trump_2_774.jpg"
+        },
+        {
+          "id": "a1993eb21d8d",
+          "outlet_id": "thehindu",
+          "headline": "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+          "snippet": "This is the first meeting between the two leaders after Mr. Eisenkot had taken charge as new Israeli PM",
+          "url": "https://www.thehindu.com/news/international/key-takeaways-from-donald-trump-gadi-eisenkot-meeting/article71847566.ece",
+          "published_at": "2026-12-23T02:19:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/82c9n8/article71847572.ece/alternates/LANDSCAPE_1200/2026-12-23T001350Z_302159310_HP1EMCN00N01L_RTRMADP_3_USA-TRUMP.JPG"
+        },
+        {
+          "id": "137cb62c25ee",
+          "outlet_id": "examiner",
+          "headline": "Trump on US aid to Israel: ‘They don’t need it anymore’",
+          "snippet": "President Donald Trump said Tuesday that Israel no longer needs financial assistance from the United States, signaling a possible end to a decades-long arrangement under which Washington provided…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843297/trump-us-aid-israel-they-dont-need-it-anymore/",
+          "published_at": "2026-12-23T02:33:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26356857371570.jpg?w=1024"
+        },
+        {
+          "id": "f7cab4836b0f",
+          "outlet_id": "axios",
+          "headline": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+          "snippet": "President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus…",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+          "published_at": "2026-12-23T05:40:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/gKeICCCD1kxvWB4bkPWjhNimYSw=/0x0:3000x1688/1366x768/2026/12/23/1798004017436.jpeg"
+        },
+        {
+          "id": "ae596a7e729b",
+          "outlet_id": "npr",
+          "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "snippet": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "published_at": "2026-12-23T06:11:14Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "084a4f632085",
+          "outlet_id": "aljazeera",
+          "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+          "snippet": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting",
+          "published_at": "2026-12-23T07:55:25Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "61d54159a198",
+          "outlet_id": "france24",
+          "headline": "Trump and Eisenkot meet at Mar-a-Lago",
+          "snippet": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the…",
+          "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+          "published_at": "2026-12-23T09:42:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/48fd67f6-feb4-11f1-b50b-dda51d11c6f2/w:1024/p:16x9/EN-20261223-100518-100703-CS.jpg"
+        },
+        {
+          "id": "b5577b9f50a2",
+          "outlet_id": "aljazeera",
+          "headline": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+          "snippet": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting",
+          "published_at": "2026-12-23T10:06:54Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5c1ac4db46bd",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "snippet": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+          "published_at": "2026-12-23T10:50:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "4bb54d37a1da",
+          "outlet_id": "bbc",
+          "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "published_at": "2026-12-23T10:59:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "e66a2a7431ee",
+          "outlet_id": "guardian",
+          "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "snippet": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other…",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "published_at": "2026-12-23T11:55:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=460&quality=85&auto=format&fit=max&s=b14a9c771ddc420923fa95e1950dca95"
+        },
+        {
+          "id": "1a1b109b1b5c",
+          "outlet_id": "france24",
+          "headline": "US President: \"No immediate plan\" for more stikres on Iran",
+          "snippet": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two…",
+          "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+          "published_at": "2026-12-23T12:11:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9bfac1d2-fec9-11f1-815e-216aed18483f/w:1024/p:16x9/EN-20261223-120201-120638-CS.jpg"
+        },
+        {
+          "id": "b36e5777a856",
+          "outlet_id": "npr",
+          "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "snippet": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+          "published_at": "2026-12-23T12:14:37Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5e33153111d2",
+          "outlet_id": "nbc",
+          "headline": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
+          "snippet": "After his first meeting with newly elected Israeli Prime Minister Gadi Eisenkot, President Donald Trump said there is “no immediate plan” to take military action against Iran. NBC’s Garrett Haake…",
+          "url": "https://www.today.com/video/trump-says-there-are-no-immediate-plans-for-action-against-iran-275778629935",
+          "published_at": "2026-12-23T12:27:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798028823210_tdy_news_7a_haake_trump_eisenkot_261223_S3_1920x1080-rtrdko.jpg"
+        },
+        {
+          "id": "9d8d1815e1dd",
+          "outlet_id": "aljazeera",
+          "headline": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+          "snippet": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
+          "published_at": "2026-12-23T12:55:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "After meeting Eisenkot, Trump said there was 'no immediate plan' for new military action against Iran.",
+          "sources": [
+            "5444e817ba47",
+            "ba3409ef4c90",
+            "ee056dd2439d",
+            "80e596d5fb13",
+            "e2e393b03a9c",
+            "cb907c937f7d",
+            "ae596a7e729b",
+            "b5577b9f50a2",
+            "4bb54d37a1da",
+            "1a1b109b1b5c",
+            "b36e5777a856",
+            "5e33153111d2"
+          ]
+        },
+        {
+          "text": "The talks took place at Trump's Mar-a-Lago estate in Florida.",
+          "sources": [
+            "674a497b833b",
+            "2b32aa66474a",
+            "1a8bf3751e1f",
+            "05db126d48bb",
+            "5996ba92f7ac",
+            "ba3409ef4c90",
+            "e2e393b03a9c",
+            "61d54159a198",
+            "b5577b9f50a2",
+            "e66a2a7431ee"
+          ]
+        },
+        {
+          "text": "It was the first face-to-face meeting between Trump and Eisenkot as Israeli prime minister.",
+          "sources": [
+            "54fe54591188",
+            "2b32aa66474a",
+            "1a8bf3751e1f",
+            "05db126d48bb",
+            "5996ba92f7ac",
+            "a1993eb21d8d",
+            "084a4f632085",
+            "5c1ac4db46bd",
+            "4bb54d37a1da",
+            "61d54159a198",
+            "1a1b109b1b5c",
+            "5e33153111d2",
+            "e2e393b03a9c"
+          ]
+        },
+        {
+          "text": "Iran was high on the agenda of the meeting.",
+          "sources": [
+            "05db126d48bb",
+            "2b32aa66474a",
+            "54fe54591188"
+          ]
+        },
+        {
+          "text": "US aid to Israel was discussed during the talks.",
+          "sources": [
+            "5444e817ba47",
+            "e2e393b03a9c",
+            "137cb62c25ee"
+          ]
+        },
+        {
+          "text": "Trump had backed Netanyahu in Israel's election before meeting Eisenkot.",
+          "sources": [
+            "cb907c937f7d",
+            "e66a2a7431ee"
+          ]
+        },
+        {
+          "text": "Eisenkot's approach or tone is described as different from that of his predecessor Netanyahu.",
+          "sources": [
+            "54fe54591188",
+            "5c1ac4db46bd",
+            "e66a2a7431ee"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "674a497b833b",
+              "quote": "Rebuild US Support At High-Stakes Meeting With Trump",
+              "field": "headline"
+            },
+            {
+              "article_id": "5c1ac4db46bd",
+              "quote": "Strikes a New Tone",
+              "field": "headline"
+            },
+            {
+              "article_id": "e66a2a7431ee",
+              "quote": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "5e33153111d2",
+              "quote": "No Immediate Plans",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Eisenkot seeking to rebuild US support and reset relations with a new tone.",
+              "sources": [
+                "674a497b833b",
+                "5c1ac4db46bd"
+              ]
+            },
+            {
+              "text": "Emphasises Trump moving on from Netanyahu, speaking of him in the past tense after backing him in the election.",
+              "sources": [
+                "e66a2a7431ee"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "1a8bf3751e1f",
+              "quote": "Trump to size up Eisenkot and his staying power",
+              "field": "headline"
+            },
+            {
+              "article_id": "f7cab4836b0f",
+              "quote": "agreed to thwart Iran's chemical weapons program",
+              "field": "headline"
+            },
+            {
+              "article_id": "4bb54d37a1da",
+              "quote": "best friend of Israel",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1a1b109b1b5c",
+              "quote": "amid a historic decline in US public support for Israel",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's 'no immediate plan' remark on Iran.",
+              "sources": [
+                "ee056dd2439d",
+                "80e596d5fb13",
+                "ae596a7e729b",
+                "4bb54d37a1da",
+                "1a1b109b1b5c"
+              ]
+            },
+            {
+              "text": "Reports Eisenkot saying the two agreed not to let Iran develop chemical weapons.",
+              "sources": [
+                "f7cab4836b0f"
+              ]
+            },
+            {
+              "text": "Notes Netanyahu's calls for renewed strikes and a historic decline in US public support for Israel.",
+              "sources": [
+                "ee056dd2439d",
+                "1a1b109b1b5c"
+              ]
+            },
+            {
+              "text": "Reports Trump assessing Eisenkot's positions and political stability, and asserting Iran is on its heels.",
+              "sources": [
+                "1a8bf3751e1f",
+                "ae596a7e729b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "2b32aa66474a",
+              "quote": "Iran strategy topping the agenda",
+              "field": "headline"
+            },
+            {
+              "article_id": "137cb62c25ee",
+              "quote": "‘They don’t need it anymore’",
+              "field": "headline"
+            },
+            {
+              "article_id": "5444e817ba47",
+              "quote": "leaders touch on Israel unrest",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Eisenkot seeking clarity on Iran strategy, the US blockade and joint military action.",
+              "sources": [
+                "2b32aa66474a"
+              ]
+            },
+            {
+              "text": "Leads with Trump saying Israel no longer needs US financial aid, signalling a possible end to a decades-long arrangement.",
+              "sources": [
+                "137cb62c25ee"
+              ]
+            },
+            {
+              "text": "Reports military aid and unrest in Israel as topics of the talks.",
+              "sources": [
+                "5444e817ba47"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Netanyahu or Eisenkot's contrast with his predecessor.",
+          "sources": [
+            "ee056dd2439d",
+            "5c1ac4db46bd",
+            "e66a2a7431ee"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump saying Israel no longer needs US financial aid.",
+          "sources": [
+            "137cb62c25ee"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Trump saying Israel no longer needs US financial aid.",
+          "sources": [
+            "137cb62c25ee"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Analysts cited by Al Jazeera say Eisenkot is set for policy continuity with his predecessor, with the likely exception of Syria.",
+          "sources": [
+            "9d8d1815e1dd"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ee056dd2439d",
+              "quote": "despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes",
+              "field": "snippet"
+            },
+            {
+              "article_id": "137cb62c25ee",
+              "quote": "‘They don’t need it anymore’",
+              "field": "headline"
+            },
+            {
+              "article_id": "e66a2a7431ee",
+              "quote": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Iran strategy, US aid to Israel and the shift away from Netanyahu.",
+              "sources": [
+                "2b32aa66474a",
+                "137cb62c25ee",
+                "e66a2a7431ee",
+                "ee056dd2439d"
+              ]
+            },
+            {
+              "text": "Reports an agreement to stop Iran developing chemical weapons.",
+              "sources": [
+                "f7cab4836b0f"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "9d8d1815e1dd",
+              "quote": "Trump puts Israeli withdrawal from Syria on the table",
+              "field": "headline"
+            },
+            {
+              "article_id": "b5577b9f50a2",
+              "quote": "US backs Israel on Hamas",
+              "field": "headline"
+            },
+            {
+              "article_id": "54fe54591188",
+              "quote": "a less hard-line tone than Mr. Netanyahu",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8673825a3825",
+              "quote": "both sides seek to test ties",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Syria, Gaza and Hamas alongside Iran, including Trump raising Israeli withdrawal from Syria.",
+              "sources": [
+                "9d8d1815e1dd",
+                "b5577b9f50a2",
+                "54fe54591188"
+              ]
+            },
+            {
+              "text": "Refers to the 'Iran war' and reports Trump's 'no immediate plan' remark.",
+              "sources": [
+                "084a4f632085",
+                "b5577b9f50a2",
+                "ba3409ef4c90",
+                "cb907c937f7d"
+              ]
+            },
+            {
+              "text": "Reports Trump saying he is on the 'same wavelength' with Eisenkot on Iran.",
+              "sources": [
+                "cb907c937f7d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israel's new prime minister, Gadi Eisenkot, met US President Donald Trump at Mar-a-Lago in Florida for their first meeting. Afterwards Trump said there was no immediate plan for new military action against Iran. US aid to Israel was also discussed.",
+        "sources": [
+          "2b32aa66474a",
+          "05db126d48bb",
+          "5996ba92f7ac",
+          "ba3409ef4c90",
+          "ee056dd2439d",
+          "80e596d5fb13",
+          "e2e393b03a9c",
+          "cb907c937f7d",
+          "ae596a7e729b",
+          "4bb54d37a1da",
+          "5e33153111d2",
+          "5444e817ba47",
+          "137cb62c25ee"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the first Trump–Eisenkot meeting and Trump's 'no immediate plan' on Iran. Left outlets stress a reset from Netanyahu, right outlets Iran strategy and aid, centre the chemical weapons pledge, and East outlets Syria and Hamas. No direct contradictions appear.",
+        "sources": [
+          "ee056dd2439d",
+          "5e33153111d2",
+          "5444e817ba47",
+          "ba3409ef4c90",
+          "5c1ac4db46bd",
+          "e66a2a7431ee",
+          "2b32aa66474a",
+          "137cb62c25ee",
+          "f7cab4836b0f",
+          "9d8d1815e1dd",
+          "b5577b9f50a2"
+        ]
+      },
+      "validation": {
+        "kept": 45,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a470939c172e",
+      "title": "Russian strikes kill civilians in Ukraine ahead of Christmas ceasefire",
+      "rank": 2,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f610a9fadd1a",
+          "outlet_id": "thehindu",
+          "headline": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+          "snippet": "The attacks took place two days ⁠before the first of a series of holiday ceasefires was due to go into effect in the nearly five-year-old war. Both ​sides have pledged ‌to observe the ceasefires",
+          "url": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+          "published_at": "2026-12-22T23:18:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/92jr2p/article71846846.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_86887.jpg"
+        },
+        {
+          "id": "af336b965e29",
+          "outlet_id": "france24",
+          "headline": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+          "snippet": "Ukrainian President Volodymyr Zelensky on Wednesday blasted Russia as \"evil\" and with a \"desire to destroy lives\" after it launched almost 30 ballistic missiles in the hours-long attack. The strikes…",
+          "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+          "published_at": "2026-12-23T00:52:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7dd5c19e-feaf-11f1-a97e-c96e65c7c051/w:1024/p:16x9/AFP-20261223-HL-DYOVKOV-3427901-v1-HighRes-UkraineKyivRussianMissileAttack23122.jpg"
+        },
+        {
+          "id": "fcc2e32aba0b",
+          "outlet_id": "thehindu",
+          "headline": "Russian attacks kill 10 in Ukraine hours before Christmas truce",
+          "snippet": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+          "published_at": "2026-12-23T08:08:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gj97ul/article71848004.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000008B.jpg"
+        },
+        {
+          "id": "3747d49f6200",
+          "outlet_id": "thenational",
+          "headline": "Russia mounts ferocious attack on Kyiv a day before ceasefire",
+          "snippet": "Russian forces attacked the Ukrainian capital Kyiv and ​other ​cities with ballistic ​missiles and drones overnight, killing at ⁠least 12 people, injuring dozens more and striking infrastructure and…",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/23/russia-mounts-ferocious-attack-on-kyiv-a-day-before-ceasefire/",
+          "published_at": "2026-12-23T08:56:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/JRPS7GIAJWDGTAU52JMIJ67HCQ.jpg?auth=d55f7f8cfc7d0f0d3c07433ca9afb7b97ec9ab7260b7ea7f5a210ce05d986d9a&smart=true&width=3000&height=1999"
+        },
+        {
+          "id": "19bd4a103277",
+          "outlet_id": "mirror",
+          "headline": "Deadly Russian air strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+          "snippet": "Horror Russian air strikes have killed at least 14 people and plunged cities into darkness hours before a Christmas ceasefire between Ukraine and Russia is due to start",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-war-latest-ceasefire-38005500",
+          "published_at": "2026-12-23T09:21:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38005700.ece/ALTERNATES/s615/0_TOPSHOT-UKRAINE-RUSSIA-CONFLICT-WAR.jpg"
+        },
+        {
+          "id": "d493af8b2af6",
+          "outlet_id": "aljazeera",
+          "headline": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "snippet": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire",
+          "published_at": "2026-12-23T09:22:23Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6601b0cff52b",
+          "outlet_id": "france24",
+          "headline": "Russia strikes Ukraine ahead of truce",
+          "snippet": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of…",
+          "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+          "published_at": "2026-12-23T09:22:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/79c935d4-feb1-11f1-9311-93f4f5b28d02/w:1024/p:16x9/EN-20261223-090741-091012-CS.jpg"
+        },
+        {
+          "id": "1d744e8cc59c",
+          "outlet_id": "france24",
+          "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+          "snippet": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of…",
+          "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+          "published_at": "2026-12-23T09:39:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/76417df6-feb4-11f1-b419-93f4f5b28d02/w:1024/p:16x9/EN-20261223-100810-100949-CS.jpg"
+        },
+        {
+          "id": "ce5b6a0a84d4",
+          "outlet_id": "moscowtimes",
+          "headline": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+          "snippet": "Russia’s Defense Ministry said it intercepted 852 Ukrainian drones over 18 Russian regions and annexed Crimea overnight.",
+          "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+          "published_at": "2026-12-23T10:31:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/b4/434880333-765128929133521-4887485434934602654-n.jpg"
+        },
+        {
+          "id": "6071f17e3b0f",
+          "outlet_id": "guardian",
+          "headline": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "snippet": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness…",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "published_at": "2026-12-23T10:50:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=460&quality=85&auto=format&fit=max&s=639da8d51cd188e9108ada22ab803b04"
+        },
+        {
+          "id": "7ac49598dee3",
+          "outlet_id": "dailymail",
+          "headline": "Putin unleashes deadly missile barrage on Kyiv plunging city into darkness hours before Christmas ceasefire",
+          "snippet": "Vladimir Putin has plunged Kyiv into darkness by unleashing a deadly barrage of missiles hours before the first of three 48-hour ceasefires is set to begin.",
+          "url": "https://www.dailymail.com/news/article-16390353/Putin-unleashes-deadly-missile-barrage-Kyiv-plunging-city-darkness-hours-Christmas-ceasefire.html",
+          "published_at": "2026-12-23T11:37:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/07/113245047-0-image-a-7_1798012301012.jpg"
+        },
+        {
+          "id": "56889a5e0adb",
+          "outlet_id": "bbc",
+          "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "snippet": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "published_at": "2026-12-23T13:01:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "b70423583ff6",
+          "outlet_id": "nyt",
+          "headline": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "snippet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "published_at": "2026-12-23T13:18:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russian strikes hit Ukraine shortly before a Christmas ceasefire or truce was due to take effect.",
+          "sources": [
+            "f610a9fadd1a",
+            "af336b965e29",
+            "fcc2e32aba0b",
+            "3747d49f6200",
+            "19bd4a103277",
+            "d493af8b2af6",
+            "6601b0cff52b",
+            "1d744e8cc59c",
+            "ce5b6a0a84d4",
+            "6071f17e3b0f",
+            "7ac49598dee3",
+            "56889a5e0adb",
+            "b70423583ff6"
+          ]
+        },
+        {
+          "text": "Kyiv was among the places attacked.",
+          "sources": [
+            "f610a9fadd1a",
+            "3747d49f6200",
+            "d493af8b2af6",
+            "6601b0cff52b",
+            "1d744e8cc59c",
+            "6071f17e3b0f",
+            "7ac49598dee3",
+            "56889a5e0adb",
+            "b70423583ff6"
+          ]
+        },
+        {
+          "text": "The attacks killed people; reported tolls are at least 10, at least 12 and at least 14.",
+          "sources": [
+            "fcc2e32aba0b",
+            "6071f17e3b0f",
+            "56889a5e0adb",
+            "3747d49f6200",
+            "19bd4a103277",
+            "d493af8b2af6",
+            "b70423583ff6",
+            "7ac49598dee3"
+          ]
+        },
+        {
+          "text": "The ceasefire due to start is the first of three holiday truces.",
+          "sources": [
+            "fcc2e32aba0b",
+            "6601b0cff52b",
+            "1d744e8cc59c",
+            "6071f17e3b0f",
+            "7ac49598dee3"
+          ]
+        },
+        {
+          "text": "The strikes cut electricity, plunging Kyiv or other cities into darkness.",
+          "sources": [
+            "19bd4a103277",
+            "6071f17e3b0f",
+            "7ac49598dee3",
+            "56889a5e0adb",
+            "b70423583ff6"
+          ]
+        },
+        {
+          "text": "Ballistic missiles were used in the attack.",
+          "sources": [
+            "f610a9fadd1a",
+            "af336b965e29",
+            "3747d49f6200"
+          ]
+        },
+        {
+          "text": "Zaporizhzhia was also hit.",
+          "sources": [
+            "d493af8b2af6",
+            "56889a5e0adb"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "19bd4a103277",
+              "quote": "Horror Russian air strikes have killed at least 14 people",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6071f17e3b0f",
+              "quote": "plunging Kyiv into darkness",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b70423583ff6",
+              "quote": "knocked out electricity in the capital",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death toll and the loss of power in Kyiv and other cities.",
+              "sources": [
+                "19bd4a103277",
+                "6071f17e3b0f",
+                "b70423583ff6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "af336b965e29",
+              "quote": "Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives'",
+              "field": "headline"
+            },
+            {
+              "article_id": "6601b0cff52b",
+              "quote": "Tensions are mounting in Ukraine",
+              "field": "snippet"
+            },
+            {
+              "article_id": "56889a5e0adb",
+              "quote": "a mother and her two daughters in Zaporizhzhia",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Zelensky's condemnation of Russia and the scale of almost 30 ballistic missiles.",
+              "sources": [
+                "af336b965e29"
+              ]
+            },
+            {
+              "text": "Highlights individual victims in Zaporizhzhia and power cuts in Kyiv.",
+              "sources": [
+                "56889a5e0adb"
+              ]
+            },
+            {
+              "text": "Describes the truces as negotiated and mounting tensions ahead of them.",
+              "sources": [
+                "6601b0cff52b",
+                "1d744e8cc59c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "7ac49598dee3",
+              "quote": "Putin unleashes deadly missile barrage on Kyiv",
+              "field": "headline"
+            },
+            {
+              "article_id": "7ac49598dee3",
+              "quote": "three 48-hour ceasefires",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the attack to Vladimir Putin personally and leads with Kyiv being plunged into darkness.",
+              "sources": [
+                "7ac49598dee3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not give a death toll figure.",
+          "sources": [
+            "19bd4a103277",
+            "6071f17e3b0f",
+            "56889a5e0adb"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Zelensky's reaction to the strikes.",
+          "sources": [
+            "af336b965e29"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention victims in Zaporizhzhia.",
+          "sources": [
+            "56889a5e0adb"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "7ac49598dee3",
+              "quote": "Putin unleashes deadly missile barrage on Kyiv",
+              "field": "headline"
+            },
+            {
+              "article_id": "19bd4a103277",
+              "quote": "plunged cities into darkness",
+              "field": "snippet"
+            },
+            {
+              "article_id": "af336b965e29",
+              "quote": "desire to destroy lives",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises power cuts, the death toll and Ukrainian condemnation of Russia.",
+              "sources": [
+                "19bd4a103277",
+                "6071f17e3b0f",
+                "7ac49598dee3",
+                "56889a5e0adb",
+                "b70423583ff6",
+                "af336b965e29"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "3747d49f6200",
+              "quote": "Russia mounts ferocious attack on Kyiv",
+              "field": "headline"
+            },
+            {
+              "article_id": "d493af8b2af6",
+              "quote": "devastating residential areas",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ce5b6a0a84d4",
+              "quote": "Drones Hit Russia, Missiles Pummel Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports damage to homes, residential areas and infrastructure.",
+              "sources": [
+                "f610a9fadd1a",
+                "3747d49f6200",
+                "d493af8b2af6"
+              ]
+            },
+            {
+              "text": "Notes that both sides pledged to observe the ceasefires.",
+              "sources": [
+                "f610a9fadd1a"
+              ]
+            },
+            {
+              "text": "Reports Russia's Defence Ministry saying it intercepted 852 Ukrainian drones over 18 Russian regions and Crimea.",
+              "sources": [
+                "ce5b6a0a84d4"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russia struck Kyiv and other Ukrainian cities with missiles and drones overnight, hours before the first of three Christmas and New Year ceasefires was due to begin. Reported death tolls range from at least 10 to at least 14, and the strikes cut power in Kyiv.",
+        "sources": [
+          "fcc2e32aba0b",
+          "3747d49f6200",
+          "19bd4a103277",
+          "6071f17e3b0f",
+          "56889a5e0adb",
+          "b70423583ff6",
+          "7ac49598dee3",
+          "6601b0cff52b"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage across leans and blocs agrees that Russian strikes killed people and hit Kyiv just before the first of three holiday truces. Western outlets lead with power cuts, Putin and Zelensky's condemnation, while some Eastern outlets add both sides' ceasefire pledges and Ukrainian drone attacks on Russia. Reported death tolls vary from at least 10 to at least 14.",
+        "sources": [
+          "fcc2e32aba0b",
+          "6071f17e3b0f",
+          "56889a5e0adb",
+          "19bd4a103277",
+          "7ac49598dee3",
+          "af336b965e29",
+          "f610a9fadd1a",
+          "ce5b6a0a84d4",
+          "3747d49f6200"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "281d363cca1c",
+      "title": "Clint Eastwood dies at 96",
+      "rank": 3,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 2
+        },
+        "bloc": {
+          "west": 6,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b3d1064fd589",
+          "outlet_id": "nbc",
+          "headline": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+          "snippet": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
+          "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+          "published_at": "2026-12-23T01:54:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-clint-eastwood-mb-0726-2a86b5.jpg"
+        },
+        {
+          "id": "74d79e50a9ab",
+          "outlet_id": "thenational",
+          "headline": "Hollywood legend Clint Eastwood dies aged 96",
+          "snippet": "Actor ​and ⁠Oscar-winning ⁠filmmaker ​Clint Eastwood ⁠has died ⁠aged ​96. ⁠Susie ​Arons, his family spokeswoman, said the actor died of ⁠natural causes. “It is with deepest sorrow that today we…",
+          "url": "https://www.thenationalnews.com/arts-culture/2026/12/23/hollywood-legend-clint-eastwood-dies-aged-96/",
+          "published_at": "2026-12-23T01:55:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/7B6LJCCB77ICBWFSRRQ5KM5V6A.jpg?auth=178438df4b93a9568e881396324e11e89c695f66f8c4ec972f76688c819dc312&smart=true&width=4256&height=2832"
+        },
+        {
+          "id": "1bf87e36dfae",
+          "outlet_id": "examiner",
+          "headline": "Clint Eastwood, legendary actor and Oscar-winning director, dies at 96",
+          "snippet": "Clint Eastwood, the Academy Award-winning actor and director who rose to prominence starring in Westerns before becoming one of Hollywood’s most accomplished filmmakers, has died at the age of 96…",
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4843298/clint-eastwood-dead-96/",
+          "published_at": "2026-12-23T01:59:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP23104662147709-e1797990877138.jpg?w=995"
+        },
+        {
+          "id": "2134a6725b84",
+          "outlet_id": "france24",
+          "headline": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+          "snippet": "",
+          "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+          "published_at": "2026-12-23T02:10:52Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e65165f51989",
+          "outlet_id": "france24",
+          "headline": "Clint Eastwood, a compassionate conservative who ditched Trump",
+          "snippet": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political…",
+          "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+          "published_at": "2026-12-23T02:41:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg"
+        },
+        {
+          "id": "52fab59f53a1",
+          "outlet_id": "thenational",
+          "headline": "Clint Eastwood: The Hollywood star who redefined the American Western",
+          "snippet": "Actor and director Clint Eastwood has died aged 96. The California-born star who moved seamlessly between mainstream and margins across the decades died of natural causes, family spokeswoman Susie…",
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/23/clint-eastwood-obituary-the-hollywood-star-who-redefined-the-american-western/",
+          "published_at": "2026-12-23T03:35:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/XPYSZY2MKZAY7ICEVA6XS3LXWU.jpg?auth=783c3424c72de5cf68745e992141d7613995979df2b5d46e4adbff6c3bf47a28&smart=true&width=3586&height=2428"
+        },
+        {
+          "id": "8581845555da",
+          "outlet_id": "dw",
+          "headline": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "snippet": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-23T04:01:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "590b744f7df4",
+          "outlet_id": "aljazeera",
+          "headline": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "snippet": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+          "published_at": "2026-12-23T05:32:08Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "138d7dac7571",
+          "outlet_id": "dw",
+          "headline": "Clint Eastwood, Hollywood star and director, dies at 96",
+          "snippet": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+          "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-23T07:57:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "75555a09d968",
+          "outlet_id": "france24",
+          "headline": "Clint Eastwood dies at 96",
+          "snippet": "Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off…",
+          "url": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+          "published_at": "2026-12-23T09:18:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/2e0bdb28-feb2-11f1-8438-216aed18483f/w:1024/p:16x9/AP26357151378409.jpg"
+        },
+        {
+          "id": "6fd2b7ee8920",
+          "outlet_id": "thehindu",
+          "headline": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+          "snippet": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel…",
+          "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+          "published_at": "2026-12-23T09:32:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1cym09/article71848365.ece/alternates/LANDSCAPE_1200/explainer%20thumb.png"
+        },
+        {
+          "id": "0667e22b8cc9",
+          "outlet_id": "france24",
+          "headline": "Clint Eastwood: From Hollywood to politics",
+          "snippet": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention…",
+          "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+          "published_at": "2026-12-23T09:36:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1024/p:16x9/EN-20261223-090512-090710-CS.jpg"
+        },
+        {
+          "id": "5db26a1a4283",
+          "outlet_id": "nbc",
+          "headline": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
+          "snippet": "Tributes have poured in for Clint Eastwood after the news of his death was announced Tuesday, with friends and co-stars recalling the artistry, humility and generosity shown by the towering…",
+          "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
+          "published_at": "2026-12-23T11:16:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-clint-eastwood-mb-1055-138210.jpg"
+        },
+        {
+          "id": "e80d86fd2a87",
+          "outlet_id": "france24",
+          "headline": "Clint Eastwood: Oscar-winning director and actor dies at 96",
+          "snippet": "American actor and director Clint Eastwood, a Hollywood icon known for his roles as tough-talking cowboys and cops and a series of award-winning efforts behind the camera, died Tuesday at age 96, a…",
+          "url": "https://www.france24.com/en/video/20261223-clint-eastwood-oscar-winning-director-and-actor-dies-at-96",
+          "published_at": "2026-12-23T12:01:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/65b74736-fec8-11f1-9f05-93f4f5b28d02/w:1024/p:16x9/Clint-vignette.jpg"
+        },
+        {
+          "id": "5e39e740b96f",
+          "outlet_id": "thehindu",
+          "headline": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
+          "snippet": "The 96-year-old passed away peacefully on December 22, 2026, at his home in Carmel, California, leaving behind heartbroken fans spanning at least three generations",
+          "url": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
+          "published_at": "2026-12-23T12:18:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9h8a5j/article71848609.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000165B.jpg"
+        },
+        {
+          "id": "44e8219ab2b6",
+          "outlet_id": "guardian",
+          "headline": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
+          "snippet": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time • Don’t already get First Thing in your…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
+          "published_at": "2026-12-23T12:25:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/94bc2337e4d665d49d82c8b59adc72fa409a2a91/43_0_2466_1972/master/2466.jpg?width=460&quality=85&auto=format&fit=max&s=7a8b724a2bd2906d9e82b33bebe9b1e2"
+        },
+        {
+          "id": "aa07df8e555b",
+          "outlet_id": "dailymail",
+          "headline": "Clint Eastwood: The Hollywood cowboy who rounded up countless women, racked up innumerable affairs and had eight children by six women... but was adored by middle America",
+          "snippet": "If any anecdote epitomised Clint Eastwood's un-PC approach, it was his response to Marlon Brando's decision to appoint an activist to turn down his Oscar at the 1973 Academy Awards.",
+          "url": "https://www.dailymail.com/news/article-16390435/Death-Hollywood-colossus-Clint-Eastwood-winner-four-Oscars-father-eight-children-six-different-women-passes-aged-96.html",
+          "published_at": "2026-12-23T12:52:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/09/113245615-0-image-m-27_1798019793048.jpg"
+        },
+        {
+          "id": "7b9346de7113",
+          "outlet_id": "toi",
+          "headline": "Quote of the day by Clint Eastwood: \"They say all marriages are made in ...\"",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-clint-eastwood-they-say-all-marriages-are-made-in-heaven-but-so-are-/articleshow/136984860.cms",
+          "published_at": "2026-12-23T13:00:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-136984946,imgsize-1182731.cms"
+        },
+        {
+          "id": "96be2d7d5915",
+          "outlet_id": "dailymail",
+          "headline": "Trump uses Clint Eastwood's death as excuse to attack Obama in latest bizarre celebrity tribute",
+          "snippet": "The commander-in-chief shared a number of posts to Truth Social on Tuesday night following the death of the 96-year-old legendary actor and director.",
+          "url": "https://www.dailymail.com/news/article-16390861/Trump-uses-Clint-Eastwoods-death-excuse-attack-Obama-latest-bizarre-celebrity-tribute.html",
+          "published_at": "2026-12-23T13:18:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/12/113249967-0-image-m-9_1798030165492.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Clint Eastwood has died at the age of 96.",
+          "sources": [
+            "b3d1064fd589",
+            "74d79e50a9ab",
+            "1bf87e36dfae",
+            "2134a6725b84",
+            "e65165f51989",
+            "52fab59f53a1",
+            "8581845555da",
+            "590b744f7df4",
+            "138d7dac7571",
+            "75555a09d968",
+            "6fd2b7ee8920",
+            "e80d86fd2a87",
+            "5e39e740b96f",
+            "44e8219ab2b6",
+            "96be2d7d5915"
+          ]
+        },
+        {
+          "text": "He was an actor and an Oscar-winning director.",
+          "sources": [
+            "b3d1064fd589",
+            "74d79e50a9ab",
+            "1bf87e36dfae",
+            "2134a6725b84",
+            "8581845555da",
+            "590b744f7df4",
+            "138d7dac7571",
+            "e80d86fd2a87"
+          ]
+        },
+        {
+          "text": "He died of natural causes, according to a family spokesperson.",
+          "sources": [
+            "74d79e50a9ab",
+            "52fab59f53a1",
+            "8581845555da",
+            "590b744f7df4",
+            "6fd2b7ee8920"
+          ]
+        },
+        {
+          "text": "He died at his ranch or home in California, named by some outlets as Carmel.",
+          "sources": [
+            "590b744f7df4",
+            "6fd2b7ee8920",
+            "5e39e740b96f",
+            "44e8219ab2b6"
+          ]
+        },
+        {
+          "text": "He rose to fame starring in Westerns, including spaghetti Westerns.",
+          "sources": [
+            "1bf87e36dfae",
+            "8581845555da",
+            "138d7dac7571",
+            "52fab59f53a1"
+          ]
+        },
+        {
+          "text": "His death was reported as occurring on Tuesday, 22 December 2026.",
+          "sources": [
+            "e65165f51989",
+            "e80d86fd2a87",
+            "5db26a1a4283",
+            "6fd2b7ee8920",
+            "5e39e740b96f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "b3d1064fd589",
+              "quote": "Hollywood icon turned political leading man",
+              "field": "headline"
+            },
+            {
+              "article_id": "5db26a1a4283",
+              "quote": "Tributes pour in for Clint Eastwood",
+              "field": "headline"
+            },
+            {
+              "article_id": "44e8219ab2b6",
+              "quote": "Hollywood mourns death of screen legend Clint Eastwood",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with tributes from friends and co-stars, who recall his artistry, humility and generosity.",
+              "sources": [
+                "5db26a1a4283",
+                "44e8219ab2b6"
+              ]
+            },
+            {
+              "text": "Describes him as a Hollywood icon who also became a political figure.",
+              "sources": [
+                "b3d1064fd589"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "e65165f51989",
+              "quote": "a compassionate conservative who ditched Trump",
+              "field": "headline"
+            },
+            {
+              "article_id": "0667e22b8cc9",
+              "quote": "serving as mayor of the Californian town of Carmel for two years in the 1980s",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8581845555da",
+              "quote": "carved out a unique place in Hollywood",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers his political life, including his time as mayor of Carmel, his 2012 Republican National Convention appearance and breaking with Trump.",
+              "sources": [
+                "e65165f51989",
+                "0667e22b8cc9"
+              ]
+            },
+            {
+              "text": "Traces his career from spaghetti Western star to Oscar-winning director who kept directing until 2024.",
+              "sources": [
+                "8581845555da",
+                "138d7dac7571",
+                "75555a09d968"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "aa07df8e555b",
+              "quote": "had eight children by six women",
+              "field": "headline"
+            },
+            {
+              "article_id": "96be2d7d5915",
+              "quote": "Trump uses Clint Eastwood's death as excuse to attack Obama",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bf87e36dfae",
+              "quote": "legendary actor and Oscar-winning director",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on his personal life, including affairs and children with several women, and his un-PC approach.",
+              "sources": [
+                "aa07df8e555b"
+              ]
+            },
+            {
+              "text": "Reports Trump's Truth Social posts after the death, describing them as an attack on Obama.",
+              "sources": [
+                "96be2d7d5915"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's Truth Social posts following Eastwood's death.",
+          "sources": [
+            "96be2d7d5915"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Trump's Truth Social posts following Eastwood's death.",
+          "sources": [
+            "96be2d7d5915"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention that he died of natural causes.",
+          "sources": [
+            "8581845555da"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention his time as mayor of Carmel.",
+          "sources": [
+            "0667e22b8cc9"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b3d1064fd589",
+              "quote": "Hollywood icon turned political leading man",
+              "field": "headline"
+            },
+            {
+              "article_id": "e65165f51989",
+              "quote": "a compassionate conservative who ditched Trump",
+              "field": "headline"
+            },
+            {
+              "article_id": "96be2d7d5915",
+              "quote": "Trump uses Clint Eastwood's death as excuse to attack Obama",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives attention to his politics and to Trump, including his break with Trump and Trump's posts after his death.",
+              "sources": [
+                "b3d1064fd589",
+                "e65165f51989",
+                "0667e22b8cc9",
+                "96be2d7d5915"
+              ]
+            },
+            {
+              "text": "Reports tributes from friends and co-stars.",
+              "sources": [
+                "5db26a1a4283",
+                "44e8219ab2b6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "52fab59f53a1",
+              "quote": "The Hollywood star who redefined the American Western",
+              "field": "headline"
+            },
+            {
+              "article_id": "5e39e740b96f",
+              "quote": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
+              "field": "headline"
+            },
+            {
+              "article_id": "6fd2b7ee8920",
+              "quote": "Remembering the Hollywood legend’s life and legacy",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Cites the family spokeswoman, natural causes and his ranch or home in Carmel.",
+              "sources": [
+                "74d79e50a9ab",
+                "52fab59f53a1",
+                "590b744f7df4",
+                "6fd2b7ee8920",
+                "5e39e740b96f"
+              ]
+            },
+            {
+              "text": "Emphasises his legacy, his Western roles and fans across several generations.",
+              "sources": [
+                "52fab59f53a1",
+                "6fd2b7ee8920",
+                "5e39e740b96f",
+                "7b9346de7113"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Actor and Oscar-winning director Clint Eastwood has died aged 96. A family spokeswoman said he died of natural causes, with several outlets placing his death at his ranch or home in Carmel, California, on 22 December 2026. Tributes followed, and Donald Trump posted on Truth Social after his death.",
+        "sources": [
+          "74d79e50a9ab",
+          "52fab59f53a1",
+          "8581845555da",
+          "590b744f7df4",
+          "6fd2b7ee8920",
+          "5e39e740b96f",
+          "44e8219ab2b6",
+          "5db26a1a4283",
+          "96be2d7d5915",
+          "1bf87e36dfae"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Eastwood, an Oscar-winning actor and director, died at 96, with many citing natural causes. Left outlets lead with tributes, centre outlets with his politics and career, and right outlets with his personal life and Trump's posts, while Eastern outlets stress legacy. No reports contradict each other.",
+        "sources": [
+          "74d79e50a9ab",
+          "8581845555da",
+          "5db26a1a4283",
+          "e65165f51989",
+          "0667e22b8cc9",
+          "aa07df8e555b",
+          "96be2d7d5915",
+          "52fab59f53a1",
+          "5e39e740b96f"
+        ]
+      },
+      "validation": {
+        "kept": 37,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "d872e00dea43",
+      "title": "US Congress passes chip export control bill; Trump hints at veto",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "1e005161cf44",
+          "outlet_id": "sky",
+          "headline": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+          "snippet": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+          "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+          "published_at": "2026-12-22T01:29:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610"
+        },
+        {
+          "id": "1c94780ab3a4",
+          "outlet_id": "thehindu",
+          "headline": "China calls new U.S. chip export restrictions ‘egregious’",
+          "snippet": "U.S. lawmakers unanimously passed legislation on Monday (December 21, 2026) aimed at tightening restrictions on semiconductor chips",
+          "url": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+          "published_at": "2026-12-22T06:46:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/international/s5wf5s/article71844104.ece/alternates/LANDSCAPE_1200/ChinaUS.jpg"
+        },
+        {
+          "id": "53205bb2a369",
+          "outlet_id": "cgtn",
+          "headline": "US Congress passes chip export control legislation",
+          "snippet": "The US Congress has passed legislation tightening export controls on advanced chips, chipmaking equipment and the tracking of chip shipments, seeking to align export controls between the US and its…",
+          "url": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/p.html",
+          "published_at": "2026-12-22T07:06:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-22/US-Congress-passes-chip-export-control-legislation-1T53qCAdQxq/img/9a4a74ecb1244af188e986cf3029a9b6/9a4a74ecb1244af188e986cf3029a9b6-750.jpeg"
+        },
+        {
+          "id": "21bf02ae57a1",
+          "outlet_id": "thehindu",
+          "headline": "U.S. lawmakers pass chip export restrictions aimed at China",
+          "snippet": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented…",
+          "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+          "published_at": "2026-12-22T07:15:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/p4eq7u/article71844162.ece/alternates/LANDSCAPE_1200/2026-12-21T110033Z_1457852287_RC295PAZ9GYP_RTRMADP_3_NVIDIA-CEO-INVESTORS.JPG"
+        },
+        {
+          "id": "e825208da9d6",
+          "outlet_id": "japantimes",
+          "headline": "Japan says U.S. chip curbs could hurt other nations’ sovereignty",
+          "snippet": "U.S. Congress on Monday passed tougher restrictions that limits the tools that companies such as Japan's Tokyo Electron can sell to Chinese buyers.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/23/japan-trade-minister-remark-us-chip-curbs/",
+          "published_at": "2026-12-23T03:15:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/thumbs/400x400/580535.jpg"
+        },
+        {
+          "id": "0f1a8e691fc2",
+          "outlet_id": "koreaherald",
+          "headline": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+          "snippet": "A US push to tighten restrictions on China’s access to chipmaking equipment could buy Samsung Electronics and SK hynix valuable time as Chinese rivals close in on their dominance of the memory…",
+          "url": "https://www.koreaherald.com/article/10978615",
+          "published_at": "2026-12-23T05:51:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/23/news-p.v1.20261223.a811071765f044aeb0f722ecba3a2299_T1.jpg"
+        },
+        {
+          "id": "016189376c44",
+          "outlet_id": "axios",
+          "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+          "snippet": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. Why it…",
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "published_at": "2026-12-23T12:34:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/CP3edCfbCmW9_YdNnuMZnFtHaAc=/0x622:7260x4705/1366x768/2026/12/23/1798026173639.jpeg"
+        },
+        {
+          "id": "4e9246ac4923",
+          "outlet_id": "nypost",
+          "headline": "Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
+          "snippet": "President Trump warned that legislation overwhelmingly passed by Congress that cracks down on the transfer of artificial intelligence chips and chipmaking equipment overseas will “likely cause a…",
+          "url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
+          "published_at": "2026-12-23T12:54:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-ai-chips-export-bill-comp-2.jpg?quality%3D90%26strip%3Dall"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "US lawmakers passed legislation tightening export controls on advanced chips.",
+          "sources": [
+            "1e005161cf44",
+            "1c94780ab3a4",
+            "53205bb2a369",
+            "21bf02ae57a1",
+            "e825208da9d6",
+            "016189376c44",
+            "4e9246ac4923"
+          ]
+        },
+        {
+          "text": "The restrictions cover chipmaking equipment as well as chips.",
+          "sources": [
+            "53205bb2a369",
+            "e825208da9d6",
+            "4e9246ac4923",
+            "0f1a8e691fc2"
+          ]
+        },
+        {
+          "text": "The curbs are aimed at China or foreign adversaries.",
+          "sources": [
+            "1e005161cf44",
+            "21bf02ae57a1",
+            "e825208da9d6",
+            "0f1a8e691fc2",
+            "016189376c44"
+          ]
+        },
+        {
+          "text": "The bill passed on Monday.",
+          "sources": [
+            "1c94780ab3a4",
+            "e825208da9d6"
+          ]
+        },
+        {
+          "text": "The legislation comes amid turmoil or scandal at Nvidia.",
+          "sources": [
+            "1e005161cf44",
+            "21bf02ae57a1"
+          ]
+        },
+        {
+          "text": "President Trump warned the bill could cause a trade war.",
+          "sources": [
+            "016189376c44",
+            "4e9246ac4923"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "1e005161cf44",
+              "quote": "tighten AI export controls amid Nvidia turmoil",
+              "field": "headline"
+            },
+            {
+              "article_id": "016189376c44",
+              "quote": "hinting at veto",
+              "field": "headline"
+            },
+            {
+              "article_id": "016189376c44",
+              "quote": "could hurt the stock market",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with House approval of a bill to stop foreign adversaries accessing advanced US chips, set against Nvidia turmoil.",
+              "sources": [
+                "1e005161cf44"
+              ]
+            },
+            {
+              "text": "Emphasises Trump's warning of stock market harm and a trade war with China, and hints of a veto.",
+              "sources": [
+                "016189376c44"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "4e9246ac4923",
+              "quote": "Trump balks at signing AI chip export restrictions bill",
+              "field": "headline"
+            },
+            {
+              "article_id": "4e9246ac4923",
+              "quote": "large-scale trade war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's reluctance to sign a bill it describes as overwhelmingly passed by Congress.",
+              "sources": [
+                "4e9246ac4923"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the Nvidia turmoil linked to the legislation.",
+          "sources": [
+            "1e005161cf44"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the margin by which the bill passed.",
+          "sources": [
+            "4e9246ac4923"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "016189376c44",
+              "quote": "Trump warns China chip curbs could force trade war",
+              "field": "headline"
+            },
+            {
+              "article_id": "4e9246ac4923",
+              "quote": "Trump balks at signing AI chip export restrictions bill",
+              "field": "headline"
+            },
+            {
+              "article_id": "1e005161cf44",
+              "quote": "US Congress approves bill to tighten AI export controls",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's trade war warnings and the prospect of a veto.",
+              "sources": [
+                "016189376c44",
+                "4e9246ac4923"
+              ]
+            },
+            {
+              "text": "Describes the bill as preventing foreign adversaries from accessing advanced US chips.",
+              "sources": [
+                "1e005161cf44"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1c94780ab3a4",
+              "quote": "China calls new U.S. chip export restrictions ‘egregious’",
+              "field": "headline"
+            },
+            {
+              "article_id": "e825208da9d6",
+              "quote": "could hurt other nations’ sovereignty",
+              "field": "headline"
+            },
+            {
+              "article_id": "0f1a8e691fc2",
+              "quote": "buy Samsung, SK hynix time against Chinese rivals",
+              "field": "headline"
+            },
+            {
+              "article_id": "21bf02ae57a1",
+              "quote": "a woman accused of being a Chinese spy",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds reactions from China and Japan to the restrictions.",
+              "sources": [
+                "1c94780ab3a4",
+                "e825208da9d6"
+              ]
+            },
+            {
+              "text": "Examines effects on companies such as Tokyo Electron, Samsung and SK hynix.",
+              "sources": [
+                "e825208da9d6",
+                "0f1a8e691fc2"
+              ]
+            },
+            {
+              "text": "Links the controls to an Nvidia scandal involving its CEO and a woman accused of being a Chinese spy.",
+              "sources": [
+                "21bf02ae57a1"
+              ]
+            },
+            {
+              "text": "Notes the bill seeks to align export controls between the US and others and track chip shipments.",
+              "sources": [
+                "53205bb2a369"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US Congress passed legislation tightening export controls on advanced chips and chipmaking equipment, aimed at China. President Trump warned the curbs could cause a trade war with China, hinting at a veto. China called the restrictions 'egregious' and Japan said they could hurt other nations' sovereignty.",
+        "sources": [
+          "1e005161cf44",
+          "1c94780ab3a4",
+          "53205bb2a369",
+          "21bf02ae57a1",
+          "e825208da9d6",
+          "016189376c44",
+          "4e9246ac4923"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Congress passed a bill tightening chip export controls. West-bloc coverage, centre and right, leads with Trump's trade war warnings and possible veto, while East-bloc coverage emphasises reactions from China and Japan and effects on Asian chipmakers. No article disputes another's facts.",
+        "sources": [
+          "1e005161cf44",
+          "016189376c44",
+          "4e9246ac4923",
+          "1c94780ab3a4",
+          "e825208da9d6",
+          "0f1a8e691fc2",
+          "53205bb2a369",
+          "21bf02ae57a1"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ec82553648fb",
+      "title": "Western intelligence links Russia to deadly Serbian explosives factory blast",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 0,
+          "right": 3
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f722bd314afa",
+          "outlet_id": "moscowtimes",
+          "headline": "Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20",
+          "snippet": "“These are completely empty accusations that have nothing to do with reality. Therefore, we categorically deny them,” Peskov told reporters.",
+          "url": "https://www.themoscowtimes.com/2026/12/22/kremlin-denies-role-in-serbia-explosives-blast-as-death-toll-rises-to-20-a812595",
+          "published_at": "2026-12-22T12:12:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/04/2026-12-15t150021z-989098054-rc278pai6w2p-rtrmadp-3-serbia-b.jpg"
+        },
+        {
+          "id": "461588c9b6f1",
+          "outlet_id": "thehindu",
+          "headline": "Death toll from Serbia's explosives factory blasts climbs to 20",
+          "snippet": "The previous death toll was 16, with four new victims announced by Interior Minister Ivica Dacic",
+          "url": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
+          "published_at": "2026-12-22T17:18:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/2j3os4/article71846529.ece/alternates/LANDSCAPE_1200/Serbia_Blast_Disasters_51_62.jpg"
+        },
+        {
+          "id": "491363f580eb",
+          "outlet_id": "nyt",
+          "headline": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+          "snippet": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+          "published_at": "2026-12-22T19:28:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "221dc851ad24",
+          "outlet_id": "fox",
+          "headline": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+          "snippet": "U.S. intelligence reportedly linked Russia to a deadly explosion at Serbia's Prva Iskra TNT factory that killed up to 20 people in December.",
+          "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+          "published_at": "2026-12-22T21:35:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/birds-eye-view-serbia-explosion.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "7a6dd57ea315",
+          "outlet_id": "thesun",
+          "headline": "Putin ‘ordered armed drone swarm attack’ on Serbia munitions factory where horror blast ripped through town killing 20",
+          "snippet": "PUTIN has been accused of ordering a drone swarm attack on a Serbian munitions factory that sparked a colossal explosion killing 20 people. The deadly blast that injured nearly 1,800 as it ripped…",
+          "url": "https://www.thesun.co.uk/news/41489350/putin-spies-order-drone-attack-serbia-factory/",
+          "published_at": "2026-12-23T10:26:24Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-pc4wc4iqp-1798021269137.jpg?quality%3D90%26"
+        },
+        {
+          "id": "85fa5c1c8b76",
+          "outlet_id": "mirror",
+          "headline": "Kremlin attack drones could be behind Serbia blast which left 20 people dead and injured 1,700",
+          "snippet": "As Euro investigators probe a Serbia explosives factory blast, US sources now suggest it may have been caused by attack drones - and Russian GRU operatives are prime suspects",
+          "url": "https://www.mirror.co.uk/news/world-news/gru-russia-serbia-ukraine-kremlin-38006613",
+          "published_at": "2026-12-23T11:23:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38006640.ece/ALTERNATES/s615/0_SERBIA-EXPLOSION-FACTORY-WEAPONRY.jpg"
+        },
+        {
+          "id": "b6e27cf2a475",
+          "outlet_id": "dailymail",
+          "headline": "Russia blew up Serbian munitions factory with armed drone swarm, Western spies believe as death toll climbs",
+          "snippet": "Western intelligence officials have claimed that Russia carried out the assault by using armed drones.",
+          "url": "https://www.dailymail.com/news/article-16390423/Russia-blew-Serbian-munitions-factory-using-armed-drones-Western-spies-believe-death-toll-climbs.html",
+          "published_at": "2026-12-23T12:58:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/11/113247729-0-image-m-14_1798025300939.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The blast at the Serbian explosives factory killed 20 people.",
+          "sources": [
+            "f722bd314afa",
+            "461588c9b6f1",
+            "491363f580eb",
+            "221dc851ad24",
+            "7a6dd57ea315",
+            "85fa5c1c8b76"
+          ]
+        },
+        {
+          "text": "The death toll has risen as more victims have been announced.",
+          "sources": [
+            "f722bd314afa",
+            "461588c9b6f1",
+            "b6e27cf2a475"
+          ]
+        },
+        {
+          "text": "Western or US intelligence has linked Russia to the explosion.",
+          "sources": [
+            "491363f580eb",
+            "221dc851ad24",
+            "85fa5c1c8b76",
+            "b6e27cf2a475"
+          ]
+        },
+        {
+          "text": "Drones are reported as the possible or believed cause of the blast.",
+          "sources": [
+            "491363f580eb",
+            "7a6dd57ea315",
+            "85fa5c1c8b76",
+            "b6e27cf2a475"
+          ]
+        },
+        {
+          "text": "Injuries are reported at more than 1,700 people.",
+          "sources": [
+            "491363f580eb",
+            "7a6dd57ea315",
+            "85fa5c1c8b76"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "491363f580eb",
+              "quote": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+              "field": "headline"
+            },
+            {
+              "article_id": "85fa5c1c8b76",
+              "quote": "Kremlin attack drones could be behind Serbia blast",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the drone link to Western intelligence officials and US sources, worded as what appears or may have happened.",
+              "sources": [
+                "491363f580eb",
+                "85fa5c1c8b76"
+              ]
+            },
+            {
+              "text": "Places the blast within Moscow's sabotage campaign in Europe.",
+              "sources": [
+                "491363f580eb"
+              ]
+            },
+            {
+              "text": "Names Russian GRU operatives as prime suspects while European investigators probe the blast.",
+              "sources": [
+                "85fa5c1c8b76"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "7a6dd57ea315",
+              "quote": "Putin ‘ordered armed drone swarm attack’ on Serbia munitions factory",
+              "field": "headline"
+            },
+            {
+              "article_id": "b6e27cf2a475",
+              "quote": "Russia blew up Serbian munitions factory with armed drone swarm, Western spies believe",
+              "field": "headline"
+            },
+            {
+              "article_id": "221dc851ad24",
+              "quote": "raises fears of Russian sabotage",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Putin being accused of ordering the attack.",
+              "sources": [
+                "7a6dd57ea315"
+              ]
+            },
+            {
+              "text": "Describes the method as an armed drone swarm.",
+              "sources": [
+                "7a6dd57ea315",
+                "b6e27cf2a475"
+              ]
+            },
+            {
+              "text": "Names the site as the Prva Iskra TNT factory and frames the blast as raising fears of Russian sabotage.",
+              "sources": [
+                "221dc851ad24"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Russian GRU operatives as suspects or European investigators probing the blast.",
+          "sources": [
+            "85fa5c1c8b76"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not name Putin personally as accused of ordering the attack.",
+          "sources": [
+            "7a6dd57ea315"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Russia was behind the explosion at the Serbian factory.",
+          "asserted_by": [
+            "491363f580eb",
+            "221dc851ad24",
+            "7a6dd57ea315",
+            "85fa5c1c8b76",
+            "b6e27cf2a475"
+          ],
+          "disputed_by": [
+            "f722bd314afa"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "491363f580eb",
+              "quote": "on Russian Orders",
+              "field": "headline"
+            },
+            {
+              "article_id": "b6e27cf2a475",
+              "quote": "Western spies believe",
+              "field": "headline"
+            },
+            {
+              "article_id": "221dc851ad24",
+              "quote": "raises fears of Russian sabotage",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with intelligence attributing the blast to Russia and to drones.",
+              "sources": [
+                "491363f580eb",
+                "221dc851ad24",
+                "7a6dd57ea315",
+                "85fa5c1c8b76",
+                "b6e27cf2a475"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "f722bd314afa",
+              "quote": "Kremlin Denies Role in Serbia Explosives Blast",
+              "field": "headline"
+            },
+            {
+              "article_id": "461588c9b6f1",
+              "quote": "Death toll from Serbia's explosives factory blasts climbs to 20",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Kremlin's denial, quoting Peskov calling the accusations completely empty.",
+              "sources": [
+                "f722bd314afa"
+              ]
+            },
+            {
+              "text": "Focuses on the rising death toll, up from 16 to 20 as announced by Interior Minister Ivica Dacic.",
+              "sources": [
+                "461588c9b6f1"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": null,
+      "conclusion": {
+        "text": "All outlets report the factory blast killed 20 people. West-bloc coverage leads with intelligence linking Russia and drones, right-leaning outlets naming Putin or stating it directly, left-leaning ones using 'appear' or 'could be'. East-bloc coverage focuses on the toll and the Kremlin's denial, so Russian responsibility remains contested.",
+        "sources": [
+          "f722bd314afa",
+          "461588c9b6f1",
+          "491363f580eb",
+          "221dc851ad24",
+          "7a6dd57ea315",
+          "85fa5c1c8b76",
+          "b6e27cf2a475"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {
+          "unknown_id": 1
+        }
+      }
+    },
+    {
+      "id": "3da467d63d81",
+      "title": "Drone strike in Iraq kills Iranians; Tehran blames US and vows revenge",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "34030676c842",
+          "outlet_id": "nyt",
+          "headline": "Drone Strike in Iraq Kills Several Iranians",
+          "snippet": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+          "published_at": "2026-12-22T03:32:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/01/21/multimedia/21int-Iraq-Strike-fgpl/21int-Iraq-Strike-fgpl-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "2eb020b87853",
+          "outlet_id": "bbc",
+          "headline": "Iran blames US for deadly drone strike in Iraq",
+          "snippet": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "published_at": "2026-12-22T12:47:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "46a69f22265b",
+          "outlet_id": "guardian",
+          "headline": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "snippet": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and…",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "published_at": "2026-12-22T13:27:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3f6e14d57a7bf8bf06e02156e9d52360fdecef00/338_0_4169_3335/master/4169.jpg?width=460&quality=85&auto=format&fit=max&s=9fd2e94c5a05a42bf0ca3df9e98ab506"
+        },
+        {
+          "id": "2dfb61cf294b",
+          "outlet_id": "huffpost",
+          "headline": "Iran Blames U.S. For Deadly Drone Strike In Iraq",
+          "snippet": "The U.S. has not claimed responsibility for the strike, which hit a car Monday in southern Iraq’s Dhi Qar province on the highway linking the southern city of Basra with Baghdad.",
+          "url": "https://www.huffpost.com/entry/iran-blames-united-states-rare-drone-strike-iraq-killed-3-iranians-iraqi_n_6b2a8768e4b0c4efa9a36638",
+          "published_at": "2026-12-22T14:29:05Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7044afba3a04",
+          "outlet_id": "thehindu",
+          "headline": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+          "snippet": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad",
+          "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+          "published_at": "2026-12-22T16:58:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/735ael/article71846471.ece/alternates/LANDSCAPE_1200/2026-11-09T040202Z_1147072794_RC23KOA7BB6Y_RTRMADP_3_IRAN-CRISIS-IRAQ-KHOR-MOR.JPG"
+        },
+        {
+          "id": "92c6eddf74b5",
+          "outlet_id": "fox",
+          "headline": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+          "snippet": "The Islamic Revolutionary Guard Corps vows a harsh response to America after a drone strike in southern Iraq and a deadly blast outside Tehran.",
+          "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+          "published_at": "2026-12-22T22:27:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/IRGC.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "90f2a2ed696e",
+          "outlet_id": "thehindu",
+          "headline": "Iran vows ‘decisive and harsh response’ after attack in Iraq",
+          "snippet": "Iraq’s government has piled pressure on Kataeb Hezbollah in recent weeks, with Baghdad itself being pressed by Washington to rein in Iran-backed groups",
+          "url": "https://www.thehindu.com/news/international/iran-vows-decisive-and-harsh-response-after-attack-in-iraq/article71847656.ece",
+          "published_at": "2026-12-23T04:33:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/mq8yl3/article71847668.ece/alternates/LANDSCAPE_1200/2026-11-08T175031Z_603691181_RC2PJOACU6TK_RTRMADP_3_IRAN-CRISIS.JPG"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A drone strike in Iraq killed Iranians.",
+          "sources": [
+            "34030676c842",
+            "2eb020b87853",
+            "46a69f22265b",
+            "2dfb61cf294b",
+            "7044afba3a04",
+            "92c6eddf74b5"
+          ]
+        },
+        {
+          "text": "Three Iranians and an Iraqi were killed.",
+          "sources": [
+            "2eb020b87853",
+            "46a69f22265b",
+            "7044afba3a04"
+          ]
+        },
+        {
+          "text": "The strike hit a car or vehicle in southern Iraq.",
+          "sources": [
+            "34030676c842",
+            "2eb020b87853",
+            "2dfb61cf294b",
+            "7044afba3a04"
+          ]
+        },
+        {
+          "text": "The car was hit in Dhi Qar province on the highway linking Basra with Baghdad.",
+          "sources": [
+            "2dfb61cf294b",
+            "7044afba3a04"
+          ]
+        },
+        {
+          "text": "Iran blames the US for the strike.",
+          "sources": [
+            "2eb020b87853",
+            "2dfb61cf294b",
+            "7044afba3a04",
+            "46a69f22265b"
+          ]
+        },
+        {
+          "text": "The US had not claimed responsibility or commented on the accusation.",
+          "sources": [
+            "2eb020b87853",
+            "2dfb61cf294b",
+            "7044afba3a04"
+          ]
+        },
+        {
+          "text": "Iran vowed revenge or a harsh response.",
+          "sources": [
+            "46a69f22265b",
+            "92c6eddf74b5",
+            "90f2a2ed696e"
+          ]
+        },
+        {
+          "text": "Iraq's prime minister condemned the attack.",
+          "sources": [
+            "34030676c842",
+            "46a69f22265b"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "46a69f22265b",
+              "quote": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+              "field": "headline"
+            },
+            {
+              "article_id": "34030676c842",
+              "quote": "a violation of the country’s sovereignty",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2dfb61cf294b",
+              "quote": "Iran Blames U.S. For Deadly Drone Strike In Iraq",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Iraqi prime minister's condemnation of the attack on sovereignty and legal grounds.",
+              "sources": [
+                "34030676c842",
+                "46a69f22265b"
+              ]
+            },
+            {
+              "text": "Emphasises Iran's vow of revenge and its accusation of US terrorism.",
+              "sources": [
+                "46a69f22265b"
+              ]
+            },
+            {
+              "text": "Gives the strike's location on the Basra–Baghdad highway.",
+              "sources": [
+                "2dfb61cf294b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2eb020b87853",
+              "quote": "Iran blames US for deadly drone strike in Iraq",
+              "field": "headline"
+            },
+            {
+              "article_id": "2eb020b87853",
+              "quote": "The US has not yet commented on the accusation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Iran's accusation and notes the US had not yet commented.",
+              "sources": [
+                "2eb020b87853"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "92c6eddf74b5",
+              "quote": "Tehran 'assassinations' targeting IRGC",
+              "field": "headline"
+            },
+            {
+              "article_id": "92c6eddf74b5",
+              "quote": "vows a harsh response to America",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Links the Iraq strike with a deadly blast outside Tehran as attacks targeting the IRGC.",
+              "sources": [
+                "92c6eddf74b5"
+              ]
+            },
+            {
+              "text": "Leads with the IRGC's vow of a harsh response to America.",
+              "sources": [
+                "92c6eddf74b5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the Iraqi prime minister's condemnation of the attack.",
+          "sources": [
+            "34030676c842",
+            "46a69f22265b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention that the US had not claimed responsibility or commented.",
+          "sources": [
+            "2eb020b87853",
+            "2dfb61cf294b"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention Iran's vow of revenge.",
+          "sources": [
+            "46a69f22265b",
+            "92c6eddf74b5"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention a deadly blast outside Tehran.",
+          "sources": [
+            "92c6eddf74b5"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention a deadly blast outside Tehran.",
+          "sources": [
+            "92c6eddf74b5"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The strike was carried out by the US.",
+          "asserted_by": [
+            "46a69f22265b"
+          ],
+          "disputed_by": [
+            "2eb020b87853",
+            "2dfb61cf294b",
+            "7044afba3a04"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "46a69f22265b",
+              "quote": "Tehran vows ‘painful revenge’",
+              "field": "headline"
+            },
+            {
+              "article_id": "2eb020b87853",
+              "quote": "Iran blames US for deadly drone strike in Iraq",
+              "field": "headline"
+            },
+            {
+              "article_id": "92c6eddf74b5",
+              "quote": "Tehran 'assassinations' targeting IRGC",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Iran's accusation against the US and its vows of revenge.",
+              "sources": [
+                "2eb020b87853",
+                "46a69f22265b",
+                "2dfb61cf294b",
+                "92c6eddf74b5"
+              ]
+            },
+            {
+              "text": "Reports the Iraqi prime minister's condemnation of the attack.",
+              "sources": [
+                "34030676c842",
+                "46a69f22265b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "7044afba3a04",
+              "quote": "a rare drone strike in Iraq",
+              "field": "headline"
+            },
+            {
+              "article_id": "90f2a2ed696e",
+              "quote": "Iran vows ‘decisive and harsh response’",
+              "field": "headline"
+            },
+            {
+              "article_id": "90f2a2ed696e",
+              "quote": "pressed by Washington to rein in Iran-backed groups",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the strike as rare and notes the US had not claimed responsibility.",
+              "sources": [
+                "7044afba3a04"
+              ]
+            },
+            {
+              "text": "Places the attack against Iraqi pressure on Kataeb Hezbollah and US pressure on Baghdad over Iran-backed groups.",
+              "sources": [
+                "90f2a2ed696e"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A drone strike hit a car on Monday in southern Iraq's Dhi Qar province, killing three Iranians and an Iraqi. Iran blamed the US and vowed revenge; the US had not claimed responsibility or commented. Iraq's prime minister condemned the attack as a violation of sovereignty.",
+        "sources": [
+          "2eb020b87853",
+          "7044afba3a04",
+          "2dfb61cf294b",
+          "46a69f22265b",
+          "34030676c842",
+          "92c6eddf74b5",
+          "90f2a2ed696e"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree a drone strike in southern Iraq killed Iranians, that Iran blames the US and vows a response. Left coverage foregrounds Iraq's sovereignty complaint, the right links it to a Tehran blast, and East coverage adds context on Iran-backed groups. One headline calls it a US strike while others say the US had not claimed it.",
+        "sources": [
+          "34030676c842",
+          "2eb020b87853",
+          "46a69f22265b",
+          "2dfb61cf294b",
+          "7044afba3a04",
+          "92c6eddf74b5",
+          "90f2a2ed696e"
+        ]
+      },
+      "validation": {
+        "kept": 39,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "dbc9d1c421a9",
+      "title": "Trump presidential library foundation buys American Red Cross headquarters",
+      "rank": 7,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2ac0ce680768",
+          "outlet_id": "axios",
+          "headline": "Red Cross blindsided by Trump's plan to buy its headquarters",
+          "snippet": "President Trump said Tuesday that his presidential library and museum signed a contract to purchase the American Red Cross' D.C. headquarters, less than a day after the organization said it would…",
+          "url": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+          "published_at": "2026-12-22T18:02:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/-lnVkF2TexQZunc77JSc-wqOHco=/0x132:8122x4700/1366x768/2026/12/22/1797948458594.jpeg"
+        },
+        {
+          "id": "2216438a3ed7",
+          "outlet_id": "bbc",
+          "headline": "Inside Trump's $25m deal to buy American Red Cross building",
+          "snippet": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and…",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
+          "published_at": "2026-12-22T23:17:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "5ef9fd9300c7",
+          "outlet_id": "examiner",
+          "headline": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’ in building sale",
+          "snippet": "President Donald Trump on Tuesday said he would accept a portion of the Red Cross headquarters rather than the entire three-building complex, saying a “piece” of the property would suffice for his…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4843259/trump-piece-red-cross-headquarters-building-sale/",
+          "published_at": "2026-12-23T01:39:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-l14w7ubin-1797988292817-e1797989854867.jpg?1797970395&w=1024"
+        },
+        {
+          "id": "e325f31f02c0",
+          "outlet_id": "axios",
+          "headline": "Democrats draw a line at the Red Cross",
+          "snippet": "Congressional Democrats are preparing for a Washington battle with President Trump over the headquarters of an organization born out of the suffering of America's Civil War. Why it matters…",
+          "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+          "published_at": "2026-12-23T10:10:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/VmE7ziX4RD8Mrg0edXWdEcd1lZk=/0x0:1920x1080/1366x768/2026/12/22/1797961882632.jpeg"
+        },
+        {
+          "id": "976959a5a4c5",
+          "outlet_id": "bbc",
+          "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "snippet": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "published_at": "2026-12-23T10:54:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
+        },
+        {
+          "id": "5f469770a50f",
+          "outlet_id": "aljazeera",
+          "headline": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+          "snippet": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash",
+          "published_at": "2026-12-23T11:45:11Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fd1ef478d801",
+          "outlet_id": "nbc",
+          "headline": "Sale of Red Cross HQ to Trump Library Foundation Sparks Outcry",
+          "snippet": "The iconic Red Cross building, a federal space gifted to the charity organization in 1913, has been bought by President Donald Trump’s library foundation for $25 million, below its assessed value of…",
+          "url": "https://www.today.com/video/trump-faces-backlash-over-sale-of-historic-red-cross-building-275780677509",
+          "published_at": "2026-12-23T12:32:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798029172652_tdy_news_7a_nobles_red_cross_backlash_261223_S3_1920x1080-asy6p4.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump's presidential library foundation is buying the American Red Cross headquarters in Washington.",
+          "sources": [
+            "2ac0ce680768",
+            "2216438a3ed7",
+            "5ef9fd9300c7",
+            "e325f31f02c0",
+            "976959a5a4c5",
+            "5f469770a50f",
+            "fd1ef478d801"
+          ]
+        },
+        {
+          "text": "The reported price of the deal is $25m.",
+          "sources": [
+            "2216438a3ed7",
+            "976959a5a4c5",
+            "5f469770a50f",
+            "fd1ef478d801"
+          ]
+        },
+        {
+          "text": "The sale has drawn criticism or opposition.",
+          "sources": [
+            "e325f31f02c0",
+            "976959a5a4c5",
+            "5f469770a50f",
+            "fd1ef478d801"
+          ]
+        },
+        {
+          "text": "Critics say the price is below the site's value.",
+          "sources": [
+            "976959a5a4c5",
+            "fd1ef478d801"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "fd1ef478d801",
+              "quote": "Sparks Outcry",
+              "field": "headline"
+            },
+            {
+              "article_id": "fd1ef478d801",
+              "quote": "below its assessed value",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the outcry and notes the building was a federal space gifted to the charity in 1913, sold below its assessed value.",
+              "sources": [
+                "fd1ef478d801"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2ac0ce680768",
+              "quote": "Red Cross blindsided by Trump's plan to buy its headquarters",
+              "field": "headline"
+            },
+            {
+              "article_id": "e325f31f02c0",
+              "quote": "Democrats draw a line at the Red Cross",
+              "field": "headline"
+            },
+            {
+              "article_id": "976959a5a4c5",
+              "quote": "Critics say the $25m price tag is a fraction of the site's value",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises that the Red Cross was caught off guard by the announcement.",
+              "sources": [
+                "2ac0ce680768"
+              ]
+            },
+            {
+              "text": "Foregrounds congressional Democrats preparing to fight the sale.",
+              "sources": [
+                "e325f31f02c0"
+              ]
+            },
+            {
+              "text": "Reports both critics' view of the price and the administration's statement that it followed the law.",
+              "sources": [
+                "976959a5a4c5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "5ef9fd9300c7",
+              "quote": "Trump says ‘a piece’ of Red Cross headquarters ‘would work too’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump saying he would accept a portion of the three-building complex rather than all of it.",
+              "sources": [
+                "5ef9fd9300c7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the $25m price or critics' view that it is below the site's value.",
+          "sources": [
+            "976959a5a4c5",
+            "fd1ef478d801"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention criticism of the sale or Democratic opposition.",
+          "sources": [
+            "e325f31f02c0",
+            "fd1ef478d801"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention Trump saying he would accept only a portion of the headquarters.",
+          "sources": [
+            "5ef9fd9300c7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention Trump saying he would accept only a portion of the headquarters.",
+          "sources": [
+            "5ef9fd9300c7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention the administration's statement that it followed the law.",
+          "sources": [
+            "976959a5a4c5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "2ac0ce680768",
+              "quote": "Red Cross blindsided",
+              "field": "headline"
+            },
+            {
+              "article_id": "fd1ef478d801",
+              "quote": "Sparks Outcry",
+              "field": "headline"
+            },
+            {
+              "article_id": "5ef9fd9300c7",
+              "quote": "‘would work too’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the Red Cross being blindsided, Democratic opposition, the price relative to value and Trump's willingness to take part of the site.",
+              "sources": [
+                "2ac0ce680768",
+                "e325f31f02c0",
+                "976959a5a4c5",
+                "fd1ef478d801",
+                "5ef9fd9300c7"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "5f469770a50f",
+              "quote": "prompted backlash",
+              "field": "headline"
+            },
+            {
+              "article_id": "5f469770a50f",
+              "quote": "cost-saving measure",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Contrasts the government's description of the deal as cost-saving with critics questioning a sale to a private foundation.",
+              "sources": [
+                "5f469770a50f"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "President Trump said his presidential library foundation signed a contract to buy the American Red Cross headquarters in Washington, a deal reported at $25m. Critics say the price is below the site's value, while the administration says it followed the law and calls the deal cost-saving.",
+        "sources": [
+          "2ac0ce680768",
+          "2216438a3ed7",
+          "976959a5a4c5",
+          "5f469770a50f",
+          "fd1ef478d801"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Trump's library foundation is buying the Red Cross headquarters, mostly reported at $25m. Left and centre outlets lead with criticism and Democratic opposition, the right-leaning outlet with Trump accepting part of the site, and the East outlet with backlash versus cost-saving claims; no outright contradictions appear.",
+        "sources": [
+          "2ac0ce680768",
+          "e325f31f02c0",
+          "976959a5a4c5",
+          "fd1ef478d801",
+          "5ef9fd9300c7",
+          "5f469770a50f",
+          "2216438a3ed7"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a1302d1169ff",
+      "title": "Jimmy Lai hospitalised in Hong Kong as UK calls for his release",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b16886a872cb",
+          "outlet_id": "sky",
+          "headline": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+          "snippet": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+          "url": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+          "published_at": "2026-12-23T07:07:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658"
+        },
+        {
+          "id": "20c389147c3c",
+          "outlet_id": "bbc",
+          "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "snippet": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+          "published_at": "2026-12-23T08:04:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"
+        },
+        {
+          "id": "7ac8746b04f9",
+          "outlet_id": "guardian",
+          "headline": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "snippet": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to…",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+          "published_at": "2026-12-23T10:30:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/9d1182fdbc1c0de1acd3d97532db93ab5201b532/990_0_5042_4034/master/5042.jpg?width=460&quality=85&auto=format&fit=max&s=112a2e33a6c3b898c7d71dbeb84dda46"
+        },
+        {
+          "id": "661a733a6900",
+          "outlet_id": "dailymail",
+          "headline": "Police guard Hong Kong hospital treating British democracy champion Jimmy Lai as China accuses foreign forces of 'exploiting' case",
+          "snippet": "Police officers are guarding the hospital in Hong Kong where the jailed pro-democracy media tycoon Jimmy Lai is being treated.",
+          "url": "https://www.dailymail.com/news/article-16390555/Police-guard-Hong-Kong-hospital-treating-Jimmy-Lai-US-urges-China-release-British-democracy-champion-jail.html",
+          "published_at": "2026-12-23T11:21:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/10/113247113-0-image-a-2_1798021401914.jpg"
+        },
+        {
+          "id": "29966c6b792c",
+          "outlet_id": "japantimes",
+          "headline": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
+          "snippet": "The self-made millionaire was arrested the year after Hong Kong's massive 2019 pro-democracy protests .",
+          "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
+          "published_at": "2026-12-23T11:25:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/thumbs/400x400/580813.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Jimmy Lai has been taken to hospital in Hong Kong.",
+          "sources": [
+            "b16886a872cb",
+            "20c389147c3c",
+            "7ac8746b04f9",
+            "661a733a6900",
+            "29966c6b792c"
+          ]
+        },
+        {
+          "text": "Lai is serving a 20-year prison sentence in Hong Kong.",
+          "sources": [
+            "b16886a872cb",
+            "7ac8746b04f9"
+          ]
+        },
+        {
+          "text": "The report of his hospitalisation is attributed to the Financial Times.",
+          "sources": [
+            "b16886a872cb",
+            "29966c6b792c"
+          ]
+        },
+        {
+          "text": "The UK has called for Lai's release.",
+          "sources": [
+            "b16886a872cb",
+            "20c389147c3c"
+          ]
+        },
+        {
+          "text": "Lai is described as a pro-democracy activist or media tycoon.",
+          "sources": [
+            "b16886a872cb",
+            "7ac8746b04f9",
+            "661a733a6900",
+            "29966c6b792c"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "7ac8746b04f9",
+              "quote": "Burnham urged to act",
+              "field": "headline"
+            },
+            {
+              "article_id": "7ac8746b04f9",
+              "quote": "Campaigners say they fear for life of Jimmy Lai",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with pressure on Burnham and the UK government from campaigners and Conservative politicians.",
+              "sources": [
+                "7ac8746b04f9"
+              ]
+            },
+            {
+              "text": "Notes the sentence was imposed under the Beijing-imposed national security law.",
+              "sources": [
+                "7ac8746b04f9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b16886a872cb",
+              "quote": "UK calls for release of Jimmy Lai",
+              "field": "headline"
+            },
+            {
+              "article_id": "20c389147c3c",
+              "quote": "UK renews calls for release of Jimmy Lai",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the UK government's call for Lai's release.",
+              "sources": [
+                "b16886a872cb",
+                "20c389147c3c"
+              ]
+            },
+            {
+              "text": "Notes his family's repeated warnings about his deteriorating health.",
+              "sources": [
+                "20c389147c3c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "661a733a6900",
+              "quote": "Police guard Hong Kong hospital treating British democracy champion Jimmy Lai",
+              "field": "headline"
+            },
+            {
+              "article_id": "661a733a6900",
+              "quote": "China accuses foreign forces of 'exploiting' case",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with police guarding the hospital and describes Lai as a British democracy champion.",
+              "sources": [
+                "661a733a6900"
+              ]
+            },
+            {
+              "text": "Reports China's accusation that foreign forces are exploiting the case.",
+              "sources": [
+                "661a733a6900"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the UK government's call for Lai's release.",
+          "sources": [
+            "b16886a872cb",
+            "20c389147c3c"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention China's accusation that foreign forces are exploiting the case.",
+          "sources": [
+            "661a733a6900"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b16886a872cb",
+              "quote": "UK calls for release of Jimmy Lai",
+              "field": "headline"
+            },
+            {
+              "article_id": "661a733a6900",
+              "quote": "British democracy champion Jimmy Lai",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds UK calls for release, campaigners' fears for his life and police guarding the hospital.",
+              "sources": [
+                "b16886a872cb",
+                "20c389147c3c",
+                "7ac8746b04f9",
+                "661a733a6900"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "29966c6b792c",
+              "quote": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the hospitalisation via the FT and notes Lai's arrest the year after the 2019 protests.",
+              "sources": [
+                "29966c6b792c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Jailed pro-democracy media tycoon Jimmy Lai, serving a 20-year sentence in Hong Kong, has been taken to hospital, according to reports citing the Financial Times. The UK has called for his release, while police guard the hospital and China accuses foreign forces of 'exploiting' the case.",
+        "sources": [
+          "b16886a872cb",
+          "20c389147c3c",
+          "7ac8746b04f9",
+          "661a733a6900",
+          "29966c6b792c"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that Jimmy Lai has been taken to hospital in Hong Kong. Centre outlets lead with UK calls for release, the left with campaigners urging Burnham to act, and the right with police at the hospital and China's accusation of foreign exploitation. No claims are contested between sides.",
+        "sources": [
+          "b16886a872cb",
+          "20c389147c3c",
+          "7ac8746b04f9",
+          "661a733a6900",
+          "29966c6b792c"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "7ed3ad4acb64",
+      "title": "Hezbollah supporters block roads in Beirut in escalating protests",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "03caf1407dd7",
+          "outlet_id": "dw",
+          "headline": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+          "snippet": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
+          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-22T17:11:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b8fa2cb22890",
+          "outlet_id": "aljazeera",
+          "headline": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+          "snippet": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+          "published_at": "2026-12-23T06:07:12Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "88d67b7bebec",
+          "outlet_id": "thenational",
+          "headline": "Iran-backed Hezbollah seeks to paralyse Beirut before Christmas",
+          "snippet": "Lebanese militant group Hezbollah blocked major roads in Beirut and surrounding suburbs on Wednesday, disrupting traffic and daily life as the capital was gearing up for the Christmas holidays…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/23/hezbollah-seeks-to-paralyse-beirut-ahead-of-christmas-as-festive-tree-set-ablaze/",
+          "published_at": "2026-12-23T06:25:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/BZBVUX4XB2MKZQY6XPE2E4RTEM.jpg?auth=05514648d831c06a90048c84e835ad0bd9a832437d640f7a208b04fc036c5df7&smart=true&width=8192&height=5464"
+        },
+        {
+          "id": "1b9e2a969b7d",
+          "outlet_id": "france24",
+          "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+          "snippet": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed…",
+          "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+          "published_at": "2026-12-23T08:10:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg"
+        },
+        {
+          "id": "a0fcb5286d9c",
+          "outlet_id": "nyt",
+          "headline": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "snippet": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+          "published_at": "2026-12-23T12:49:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-lebanon-hezbollah-0-mwzp/23int-lebanon-hezbollah-0-mwzp-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Roads were blocked across Beirut on Wednesday amid Hezbollah-linked protests.",
+          "sources": [
+            "b8fa2cb22890",
+            "88d67b7bebec",
+            "1b9e2a969b7d",
+            "a0fcb5286d9c"
+          ]
+        },
+        {
+          "text": "The protests are escalating or growing.",
+          "sources": [
+            "03caf1407dd7",
+            "b8fa2cb22890",
+            "1b9e2a969b7d",
+            "a0fcb5286d9c"
+          ]
+        },
+        {
+          "text": "The Lebanese government is seeking to disarm Hezbollah.",
+          "sources": [
+            "03caf1407dd7",
+            "1b9e2a969b7d",
+            "a0fcb5286d9c"
+          ]
+        },
+        {
+          "text": "Traffic in the capital was severely disrupted, described as near-total paralysis or a near standstill.",
+          "sources": [
+            "b8fa2cb22890",
+            "88d67b7bebec",
+            "a0fcb5286d9c"
+          ]
+        },
+        {
+          "text": "Hezbollah is described as Iran-backed.",
+          "sources": [
+            "03caf1407dd7",
+            "88d67b7bebec",
+            "1b9e2a969b7d"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "a0fcb5286d9c",
+              "quote": "Protests Bring Beirut to Near Standstill",
+              "field": "headline"
+            },
+            {
+              "article_id": "a0fcb5286d9c",
+              "quote": "a growing dilemma for the Lebanese government",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a0fcb5286d9c",
+              "quote": "without igniting an internal conflict",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the dilemma the government faces in disarming Hezbollah without triggering internal conflict.",
+              "sources": [
+                "a0fcb5286d9c"
+              ]
+            },
+            {
+              "text": "Notes the protests are in their third week.",
+              "sources": [
+                "a0fcb5286d9c"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "03caf1407dd7",
+              "quote": "Hezbollah calls on Lebanon's prime minister and president to step down",
+              "field": "snippet"
+            },
+            {
+              "article_id": "03caf1407dd7",
+              "quote": "Lebanon, Israel push disarmament",
+              "field": "headline"
+            },
+            {
+              "article_id": "1b9e2a969b7d",
+              "quote": "escalated anti-government protests",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the confrontation over disarmament, including Hezbollah's call for the prime minister and president to step down.",
+              "sources": [
+                "03caf1407dd7"
+              ]
+            },
+            {
+              "text": "Frames the protests as anti-government and mentions Israel alongside Lebanon pushing disarmament.",
+              "sources": [
+                "03caf1407dd7",
+                "1b9e2a969b7d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention Hezbollah's call for Lebanon's prime minister and president to step down.",
+          "sources": [
+            "03caf1407dd7"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not describe Hezbollah as Iran-backed.",
+          "sources": [
+            "03caf1407dd7",
+            "1b9e2a969b7d"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention that the protests are in their third week.",
+          "sources": [
+            "a0fcb5286d9c"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The roadblocks are attributed to Hezbollah as a group rather than to its supporters.",
+          "asserted_by": [
+            "88d67b7bebec"
+          ],
+          "disputed_by": [
+            "b8fa2cb22890",
+            "1b9e2a969b7d",
+            "a0fcb5286d9c"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "03caf1407dd7",
+              "quote": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+              "field": "headline"
+            },
+            {
+              "article_id": "1b9e2a969b7d",
+              "quote": "escalated anti-government protests in Beirut",
+              "field": "headline"
+            },
+            {
+              "article_id": "a0fcb5286d9c",
+              "quote": "Escalate Government Standoff",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the political standoff with the government over efforts to disarm Hezbollah.",
+              "sources": [
+                "03caf1407dd7",
+                "1b9e2a969b7d",
+                "a0fcb5286d9c"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b8fa2cb22890",
+              "quote": "near-total paralysis of traffic in the capital",
+              "field": "snippet"
+            },
+            {
+              "article_id": "88d67b7bebec",
+              "quote": "Iran-backed Hezbollah seeks to paralyse Beirut before Christmas",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the disruption to traffic and daily life, including shut bridges and highways.",
+              "sources": [
+                "b8fa2cb22890",
+                "88d67b7bebec"
+              ]
+            },
+            {
+              "text": "Notes the timing as Beirut prepared for the Christmas holidays.",
+              "sources": [
+                "88d67b7bebec"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Hezbollah supporters blocked roads across Beirut on Wednesday, escalating protests against the Lebanese government, which is seeking to disarm the Iran-backed group. Coverage reports traffic brought to near standstill, with bridges and highways shut. The protests are described as in their third week.",
+        "sources": [
+          "b8fa2cb22890",
+          "88d67b7bebec",
+          "1b9e2a969b7d",
+          "a0fcb5286d9c",
+          "03caf1407dd7"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report escalating Hezbollah-linked roadblocks in Beirut. West-bloc outlets frame it around the disarmament standoff with the government, while East-bloc outlets lead with traffic paralysis and Christmas timing. One outlet attributes the roadblocks to Hezbollah itself, others to its supporters.",
+        "sources": [
+          "03caf1407dd7",
+          "1b9e2a969b7d",
+          "a0fcb5286d9c",
+          "b8fa2cb22890",
+          "88d67b7bebec"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "584df11cc3d9",
+      "title": "Ukraine says homegrown FP-7 ballistic missile hits Russian target",
+      "rank": 10,
+      "outlet_count": 4,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "fb51d6b405c3",
+          "outlet_id": "mirror",
+          "headline": "Ukraine hits Russian target with new ballistic missile as Zelensky hails 'warriors' behind strike",
+          "snippet": "Ukraine's president Volodymyr Zelensky claimed the country's own FP-7 ballistic missile had successfully hit a Russian military target, describing it as the first \"100% effective strike\" with the…",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-ballistic-missile-fp7-37940312",
+          "published_at": "2026-12-22T09:23:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38002098.ece/ALTERNATES/s615/0_Screenshot-2026-12-22-at-091159.png"
+        },
+        {
+          "id": "1aa36785fc92",
+          "outlet_id": "mirror",
+          "headline": "Why Ukraine's huge missile breakthrough could be a Christmas gift for Britain and Europe",
+          "snippet": "ANALYSIS: Zelensky praises new missile - but Ukraine's innovations are about far more than the battlefield",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-missile-fp7-russia-war-38003028",
+          "published_at": "2026-12-22T13:08:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38003319.ece/ALTERNATES/s615/0_PAY-Homegrown-FP-7-ballistic-missile-6-East2west-News.jpg"
+        },
+        {
+          "id": "4572262910b1",
+          "outlet_id": "thehindu",
+          "headline": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+          "snippet": "Ukraine has raced to develop its capabilities since Russia's full-scale invasion nearly five years ago",
+          "url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+          "published_at": "2026-12-22T16:49:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/mixnte/article71846455.ece/alternates/LANDSCAPE_1200/Belgium_EU_Ukraine_7_38.jpg"
+        },
+        {
+          "id": "3d473f85422f",
+          "outlet_id": "bbc",
+          "headline": "What we know about Ukraine's new ballistic missile",
+          "snippet": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+          "published_at": "2026-12-22T20:04:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "728bed97cd48",
+          "outlet_id": "fox",
+          "headline": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+          "snippet": "President Volodymyr Zelenskyy announced Ukraine's FP-7 ballistic missile hit a Russian military target in the Kherson region, with Fire Point confirming.",
+          "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+          "published_at": "2026-12-22T20:37:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/missile.jpg?ve=1&tl=1"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Zelensky says a Ukrainian-developed ballistic missile hit a Russian target.",
+          "sources": [
+            "fb51d6b405c3",
+            "4572262910b1",
+            "3d473f85422f",
+            "728bed97cd48"
+          ]
+        },
+        {
+          "text": "The strike is described as the first successful or first '100% effective' strike with the missile.",
+          "sources": [
+            "fb51d6b405c3",
+            "4572262910b1",
+            "3d473f85422f",
+            "728bed97cd48"
+          ]
+        },
+        {
+          "text": "The missile is named as the FP-7 and the target as a Russian military target.",
+          "sources": [
+            "fb51d6b405c3",
+            "728bed97cd48"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "fb51d6b405c3",
+              "quote": "Zelensky hails 'warriors' behind strike",
+              "field": "headline"
+            },
+            {
+              "article_id": "1aa36785fc92",
+              "quote": "could be a Christmas gift for Britain and Europe",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Zelensky's praise for those behind the strike.",
+              "sources": [
+                "fb51d6b405c3"
+              ]
+            },
+            {
+              "text": "Presents the missile as a breakthrough with significance for Britain and Europe beyond the battlefield.",
+              "sources": [
+                "1aa36785fc92"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "3d473f85422f",
+              "quote": "What we know about Ukraine's new ballistic missile",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the story as an explainer and attributes the success claim to Zelensky.",
+              "sources": [
+                "3d473f85422f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "728bed97cd48",
+              "quote": "Ukraine unleashes homegrown",
+              "field": "headline"
+            },
+            {
+              "article_id": "728bed97cd48",
+              "quote": "hit a Russian military target in the Kherson region",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Compares the missile to the ATACMS and names the Kherson region as the target area.",
+              "sources": [
+                "728bed97cd48"
+              ]
+            },
+            {
+              "text": "Reports that Fire Point confirmed the strike.",
+              "sources": [
+                "728bed97cd48"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention the Kherson region location or Fire Point's confirmation.",
+          "sources": [
+            "728bed97cd48"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention the Kherson region location or Fire Point's confirmation.",
+          "sources": [
+            "728bed97cd48"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not name the missile as the FP-7.",
+          "sources": [
+            "fb51d6b405c3",
+            "728bed97cd48"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A Mirror analysis argues Ukraine's missile innovations matter beyond the battlefield and could benefit Britain and Europe.",
+          "sources": [
+            "1aa36785fc92"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "fb51d6b405c3",
+              "quote": "Ukraine hits Russian target with new ballistic missile",
+              "field": "headline"
+            },
+            {
+              "article_id": "3d473f85422f",
+              "quote": "What we know about Ukraine's new ballistic missile",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names the FP-7, quotes the '100% effective' description and adds details such as Kherson and Fire Point's confirmation.",
+              "sources": [
+                "fb51d6b405c3",
+                "728bed97cd48"
+              ]
+            },
+            {
+              "text": "Includes analysis of implications for Britain and Europe.",
+              "sources": [
+                "1aa36785fc92"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "4572262910b1",
+              "quote": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+              "field": "headline"
+            },
+            {
+              "article_id": "4572262910b1",
+              "quote": "Ukraine has raced to develop its capabilities",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the success to Zelenskyy's claim and places it in the context of Ukraine's weapons development since Russia's full-scale invasion.",
+              "sources": [
+                "4572262910b1"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Ukraine's President Volodymyr Zelensky said a ballistic missile developed in Ukraine, named as the FP-7 in some reports, hit a Russian target successfully for the first time. One report places the target in the Kherson region and says manufacturer Fire Point confirmed the strike.",
+        "sources": [
+          "fb51d6b405c3",
+          "4572262910b1",
+          "3d473f85422f",
+          "728bed97cd48",
+          "1aa36785fc92"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Zelensky's claim that a Ukrainian-made ballistic missile hit a Russian target for the first time. The left adds analysis of benefits for Europe, the right adds Kherson and Fire Point details, and the East-bloc report stresses development since the invasion; no claims are disputed.",
+        "sources": [
+          "fb51d6b405c3",
+          "1aa36785fc92",
+          "3d473f85422f",
+          "728bed97cd48",
+          "4572262910b1"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
