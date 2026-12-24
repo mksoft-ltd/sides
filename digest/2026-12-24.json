@@ -1,0 +1,4236 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T13:48:47.595297Z",
+  "date": "2026-12-24",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.883118,
+    "outlets_polled": 29,
+    "articles_collected": 614,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 317,
+      "dropped_by_reason": {
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "6ea834da4aed",
+      "title": "Russia-Ukraine 48-hour Christmas ceasefire begins after deadly Russian strikes",
+      "rank": 1,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 4,
+          "right": 2
+        },
+        "bloc": {
+          "west": 10,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "19bd4a103277",
+          "outlet_id": "mirror",
+          "headline": "Deadly Russian air strikes kill at least 16 in Ukraine on eve of Christmas ceasefire",
+          "snippet": "Horror Russian air strikes have killed at least 16 people and plunged cities into darkness hours before a Christmas ceasefire between Ukraine and Russia is due to start",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-war-latest-ceasefire-38005500",
+          "published_at": "2026-12-23T09:21:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38005700.ece/ALTERNATES/s615/0_TOPSHOT-UKRAINE-RUSSIA-CONFLICT-WAR.jpg"
+        },
+        {
+          "id": "ce5b6a0a84d4",
+          "outlet_id": "moscowtimes",
+          "headline": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+          "snippet": "Russia’s Defense Ministry said it intercepted 852 Ukrainian drones over 18 Russian regions and annexed Crimea overnight.",
+          "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+          "published_at": "2026-12-23T10:31:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/b4/434880333-765128929133521-4887485434934602654-n.jpg"
+        },
+        {
+          "id": "06ca66054fae",
+          "outlet_id": "huffpost",
+          "headline": "Russian Missile Barrages Kill Civilians In Ukrainian Cities On Eve Of Christmas Ceasefire",
+          "snippet": "Moscow claimed it struck military targets as it showed no sign of easing its relentless bombardments of Ukraine.",
+          "url": "https://www.huffpost.com/entry/russia-ukraine-attacks-christmas-ceasefire-eve_n_6b2bc39ce4b0b00ab0500963",
+          "published_at": "2026-12-23T12:57:43Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2893d0dedea6",
+          "outlet_id": "dw",
+          "headline": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "snippet": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-23T13:17:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5b37da27a2b9",
+          "outlet_id": "bbc",
+          "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "snippet": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
+          "published_at": "2026-12-23T14:08:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "cfcf50bc665f",
+          "outlet_id": "mirror",
+          "headline": "'Ukraine ceasefire predictably ends in bloodbath as Russia aims to cause maximum damage before deadlines'",
+          "snippet": "OPINION: In the build-up to the first of three ceasefire periods in the Ukraine war, a major flare-up has resulted in the deaths of more civilians - but this always happens before the guns go silent",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-russia-ceasefire-war-bloodbath-38007389",
+          "published_at": "2026-12-23T14:18:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38007461.ece/ALTERNATES/s615/2_Ukraine-says-9-killed-27-injured-in-Russian-strikes.jpg"
+        },
+        {
+          "id": "e6055a67fb6b",
+          "outlet_id": "fox",
+          "headline": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+          "snippet": "Russian missile attacks killed civilians in Ukraine hours before a planned Christmas ceasefire, as Volodymyr Zelenskyy slammed Vladimir Putin.",
+          "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+          "published_at": "2026-12-23T15:19:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyiv-russian-aerial-attack-ukraine.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "fcc2e32aba0b",
+          "outlet_id": "thehindu",
+          "headline": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+          "snippet": "The attacks came the night before Russia and Ukraine were set to begin the first of three ceasefires to coincide with Christmas and New Year",
+          "url": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+          "published_at": "2026-12-23T16:27:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gj97ul/article71848004.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000008B.jpg"
+        },
+        {
+          "id": "1f0eaaac4c95",
+          "outlet_id": "axios",
+          "headline": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+          "snippet": "Ukrainian President Volodymyr Zelensky told Axios in an interview Wednesday that he warned President Trump that Russia was planning a massive attack against Ukraine ahead of a Christmas ceasefire…",
+          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+          "published_at": "2026-12-23T19:19:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/mbqRjlAkdMwXHcI_rMIToYZJ3io=/0x0:5529x3110/1366x768/2026/12/23/1798050103369.jpeg"
+        },
+        {
+          "id": "d779cbae1744",
+          "outlet_id": "france24",
+          "headline": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
+          "snippet": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both…",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+          "published_at": "2026-12-23T23:38:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/c3becd58-fed8-11f1-8135-93f4f5b28d02/w:1024/p:16x9/2026-12-23T123929Z-792971432-RC2ODPA325ZO-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg"
+        },
+        {
+          "id": "94cfbc83cb30",
+          "outlet_id": "nbc",
+          "headline": "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
+          "snippet": "A temporary holiday truce brokered with U.S. involvement comes just hours after a brutal wave of Russian strikes that killed at least 20 civilians in Ukraine. NBC News’ Daniele Hamamdjian reports.",
+          "url": "https://www.nbcnews.com/nightly-news/video/ukraine-and-russia-begin-christmas-ceasefire-after-deadly-barrage-275814469933",
+          "published_at": "2026-12-24T00:10:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798071054818_nn_dha_ukraine_ceasefire_starts_261223_S3_1920x1080-di6ivs.jpg"
+        },
+        {
+          "id": "9fe5c1089e1c",
+          "outlet_id": "fox",
+          "headline": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+          "snippet": "President Donald Trump says the Christmas ceasefire between Russia and Ukraine is in effect through Dec. 26, with New Year's and Orthodox Christmas pauses ahead.",
+          "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+          "published_at": "2026-12-24T01:07:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-g20-presser.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "c27a300f7ca3",
+          "outlet_id": "thehindu",
+          "headline": "Ukraine truce starts after day of massive Russian attacks",
+          "snippet": "Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement",
+          "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+          "published_at": "2026-12-24T01:38:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/xura4a/article71851297.ece/alternates/LANDSCAPE_1200/AFP_E3BZ8CQ.jpg"
+        },
+        {
+          "id": "ecc45e048ba9",
+          "outlet_id": "aljazeera",
+          "headline": "Why I find little comfort in the Christmas truce in Ukraine",
+          "snippet": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+          "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine",
+          "published_at": "2026-12-24T06:46:27Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3c594780ed00",
+          "outlet_id": "moscowtimes",
+          "headline": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
+          "snippet": "Ukrainian drone strikes killed 2 people and injured another 6 in Russia's Rostov and Bryansk regions overnight Thursday.",
+          "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+          "published_at": "2026-12-24T08:38:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/17/photo-2026-12-24-11-26-20.jpg"
+        },
+        {
+          "id": "b70423583ff6",
+          "outlet_id": "nyt",
+          "headline": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "snippet": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "published_at": "2026-12-24T08:58:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "7a0b1a37178c",
+          "outlet_id": "dailymail",
+          "headline": "A split second from death: Russian missile is caught on camera just before killing Ukrainian civilians... just hours before Xmas ceasefire began",
+          "snippet": "One chilling dash cam image from Kyiv caught the suspected Iskander-M ballistic missile plunging vertically towards a queue of unsuspecting motorists.",
+          "url": "https://www.dailymail.com/news/article-16392575/A-split-second-death-Russian-missile-caught-camera-just-killing-Ukrainian-civilians-just-hours-Xmas-ceasefire-began.html",
+          "published_at": "2026-12-24T09:27:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/24/07/113264603-0-image-m-18_1798098748445.jpg"
+        },
+        {
+          "id": "0e2146f0ae39",
+          "outlet_id": "france24",
+          "headline": "Christmas truce takes effect in war-weary Ukraine",
+          "snippet": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent…",
+          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+          "published_at": "2026-12-24T09:53:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/b85668a0-ff7c-11f1-9941-93f4f5b28d02/w:1024/p:16x9/EN-20261224-100115-100323-CS.jpg"
+        },
+        {
+          "id": "3bd825506ade",
+          "outlet_id": "dailymail",
+          "headline": "Putin's Christmas blitz: Ceasefire begins just hours after 20 killed in Ukraine",
+          "snippet": "At least 20 people were killed and two dozen injured in the air attacks on Kyiv, Zaporizhzhia and Dnipro, which began overnight on Tuesday.",
+          "url": "https://www.dailymail.com/news/article-16392001/Putins-Christmas-blitz-killed-Ukraine-ceasefire.html",
+          "published_at": "2026-12-24T10:00:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/22/113245047-0-image-m-55_1798065423653.jpg"
+        },
+        {
+          "id": "0a8e6b01a8da",
+          "outlet_id": "mirror",
+          "headline": "Ukraine death toll rises to 20 after Russia attack on pre-ceasefire day of horror - as guns now fall silent",
+          "snippet": "As the first of three Christmas ceasefires appears to hold across Ukraine, Kyiv appeals for an extension to save lives - and a NATO official believes another Russian attack is \"unlikely\"",
+          "url": "https://www.mirror.co.uk/news/world-news/ukraine-ceasefire-russia-putin-zelensky-38009811",
+          "published_at": "2026-12-24T10:29:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38009824.ece/ALTERNATES/s615/0_TOPSHOT-UKRAINE-RUSSIA-CONFLICT-WAR.jpg"
+        },
+        {
+          "id": "f43d6787c0c5",
+          "outlet_id": "aljazeera",
+          "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "snippet": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+          "published_at": "2026-12-24T10:34:32Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4789556ff141",
+          "outlet_id": "france24",
+          "headline": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
+          "snippet": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is…",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+          "published_at": "2026-12-24T11:03:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/da9f980a-ff86-11f1-a57a-b345180e84f4/w:1024/p:16x9/EN-20261224-110153-110344-CS.jpg"
+        },
+        {
+          "id": "4d9c015c87dc",
+          "outlet_id": "thehindu",
+          "headline": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+          "snippet": "A fragile 48-hour Christmas ceasefire between Russia and Ukraine is set to begin following deadly Russian missile and drone attacks across Ukraine. The strikes reportedly killed several people…",
+          "url": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+          "published_at": "2026-12-24T11:31:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/4fz2w0/article71852572.ece/alternates/LANDSCAPE_1200/Russian%20missile%20and%20drone%20attacks%20across%20Ukraine.jpg.jpeg"
+        },
+        {
+          "id": "7470b73f243f",
+          "outlet_id": "bbc",
+          "headline": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+          "snippet": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+          "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+          "published_at": "2026-12-24T12:22:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A Christmas ceasefire between Russia and Ukraine, described as 48 hours or two days long, took effect.",
+          "sources": [
+            "d779cbae1744",
+            "94cfbc83cb30",
+            "9fe5c1089e1c",
+            "c27a300f7ca3",
+            "f43d6787c0c5",
+            "4789556ff141",
+            "4d9c015c87dc",
+            "0e2146f0ae39",
+            "7470b73f243f",
+            "3c594780ed00",
+            "3bd825506ade"
+          ]
+        },
+        {
+          "text": "Russian strikes killed people in Ukraine in the hours before the ceasefire began.",
+          "sources": [
+            "19bd4a103277",
+            "06ca66054fae",
+            "e6055a67fb6b",
+            "fcc2e32aba0b",
+            "d779cbae1744",
+            "94cfbc83cb30",
+            "b70423583ff6",
+            "7a0b1a37178c",
+            "0e2146f0ae39",
+            "3bd825506ade",
+            "0a8e6b01a8da",
+            "f43d6787c0c5",
+            "4789556ff141",
+            "4d9c015c87dc",
+            "c27a300f7ca3",
+            "5b37da27a2b9",
+            "ce5b6a0a84d4"
+          ]
+        },
+        {
+          "text": "Reported death tolls from the Russian attacks range from at least 12 to at least 20, with later reports giving 20.",
+          "sources": [
+            "d779cbae1744",
+            "4789556ff141",
+            "19bd4a103277",
+            "fcc2e32aba0b",
+            "94cfbc83cb30",
+            "0e2146f0ae39",
+            "3bd825506ade",
+            "0a8e6b01a8da",
+            "f43d6787c0c5"
+          ]
+        },
+        {
+          "text": "The Christmas truce is the first of three planned pauses covering Christmas, New Year and Orthodox Christmas.",
+          "sources": [
+            "2893d0dedea6",
+            "fcc2e32aba0b",
+            "9fe5c1089e1c",
+            "0e2146f0ae39",
+            "0a8e6b01a8da",
+            "cfcf50bc665f"
+          ]
+        },
+        {
+          "text": "The attacks hit Kyiv, damaging buildings and knocking out electricity.",
+          "sources": [
+            "b70423583ff6",
+            "5b37da27a2b9",
+            "19bd4a103277",
+            "3bd825506ade",
+            "7a0b1a37178c"
+          ]
+        },
+        {
+          "text": "The ceasefire was brokered with US involvement.",
+          "sources": [
+            "94cfbc83cb30",
+            "0e2146f0ae39",
+            "9fe5c1089e1c"
+          ]
+        },
+        {
+          "text": "On Thursday the truce appeared to be holding.",
+          "sources": [
+            "0e2146f0ae39",
+            "0a8e6b01a8da",
+            "7470b73f243f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "19bd4a103277",
+              "quote": "Horror Russian air strikes",
+              "field": "snippet"
+            },
+            {
+              "article_id": "06ca66054fae",
+              "quote": "relentless bombardments of Ukraine",
+              "field": "snippet"
+            },
+            {
+              "article_id": "94cfbc83cb30",
+              "quote": "brutal wave of Russian strikes",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0a8e6b01a8da",
+              "quote": "pre-ceasefire day of horror",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with civilian deaths and cities plunged into darkness by Russian strikes.",
+              "sources": [
+                "19bd4a103277",
+                "06ca66054fae",
+                "94cfbc83cb30",
+                "b70423583ff6"
+              ]
+            },
+            {
+              "text": "Reports Moscow's claim that it struck military targets.",
+              "sources": [
+                "06ca66054fae"
+              ]
+            },
+            {
+              "text": "Reports Kyiv's appeal for an extension and a NATO official's view that another Russian attack is unlikely.",
+              "sources": [
+                "0a8e6b01a8da"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d779cbae1744",
+              "quote": "Fragile Christmas truce begins",
+              "field": "headline"
+            },
+            {
+              "article_id": "2893d0dedea6",
+              "quote": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+              "field": "headline"
+            },
+            {
+              "article_id": "1f0eaaac4c95",
+              "quote": "Zelensky says he warned Trump hours before massive Russian attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "7470b73f243f",
+              "quote": "We wish it could last longer",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the fragility of the truce and whether it could lead to a longer ceasefire.",
+              "sources": [
+                "d779cbae1744",
+                "4789556ff141",
+                "2893d0dedea6"
+              ]
+            },
+            {
+              "text": "Reports Zelensky's account that he warned Trump of a planned massive Russian attack.",
+              "sources": [
+                "1f0eaaac4c95"
+              ]
+            },
+            {
+              "text": "Describes Ukrainians experiencing calm and the truce appearing to hold.",
+              "sources": [
+                "7470b73f243f",
+                "0e2146f0ae39"
+              ]
+            },
+            {
+              "text": "Reports a Russian missile damaging residential buildings and a kindergarten in Kyiv.",
+              "sources": [
+                "5b37da27a2b9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3bd825506ade",
+              "quote": "Putin's Christmas blitz",
+              "field": "headline"
+            },
+            {
+              "article_id": "9fe5c1089e1c",
+              "quote": "step forward toward PEACE",
+              "field": "headline"
+            },
+            {
+              "article_id": "7a0b1a37178c",
+              "quote": "A split second from death",
+              "field": "headline"
+            },
+            {
+              "article_id": "e6055a67fb6b",
+              "quote": "Volodymyr Zelenskyy slammed Vladimir Putin",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's announcement that the ceasefire is in effect, calling it a step toward peace.",
+              "sources": [
+                "9fe5c1089e1c"
+              ]
+            },
+            {
+              "text": "Features dash cam footage of a suspected Iskander-M missile striking near motorists in Kyiv.",
+              "sources": [
+                "7a0b1a37178c"
+              ]
+            },
+            {
+              "text": "Attributes the strikes to Putin and reports attacks on Kyiv, Zaporizhzhia and Dnipro.",
+              "sources": [
+                "3bd825506ade",
+                "e6055a67fb6b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the truce appeared to be holding on Thursday.",
+          "sources": [
+            "0e2146f0ae39",
+            "7470b73f243f",
+            "0a8e6b01a8da"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Kyiv's appeal for an extension of the ceasefire.",
+          "sources": [
+            "0a8e6b01a8da"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Kyiv's appeal for an extension of the ceasefire.",
+          "sources": [
+            "0a8e6b01a8da"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Zelensky's account of warning Trump about the attack.",
+          "sources": [
+            "1f0eaaac4c95"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "A Daily Mirror opinion piece argues a flare-up killing civilians always happens before the guns go silent.",
+          "sources": [
+            "cfcf50bc665f"
+          ]
+        },
+        {
+          "text": "An Al Jazeera personal piece says the truce offers little comfort given memories of war and fear of what comes next.",
+          "sources": [
+            "ecc45e048ba9"
+          ]
+        },
+        {
+          "text": "Al Jazeera states that history suggests such ceasefire deals rarely hold.",
+          "sources": [
+            "f43d6787c0c5"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3bd825506ade",
+              "quote": "Putin's Christmas blitz",
+              "field": "headline"
+            },
+            {
+              "article_id": "19bd4a103277",
+              "quote": "Deadly Russian air strikes kill at least 16 in Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "9fe5c1089e1c",
+              "quote": "step forward toward PEACE",
+              "field": "headline"
+            },
+            {
+              "article_id": "0e2146f0ae39",
+              "quote": "three US-brokered holiday ceasefires",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds civilian deaths and damage from Russian strikes before the truce.",
+              "sources": [
+                "19bd4a103277",
+                "06ca66054fae",
+                "e6055a67fb6b",
+                "5b37da27a2b9",
+                "7a0b1a37178c",
+                "3bd825506ade"
+              ]
+            },
+            {
+              "text": "Highlights the US and Trump role in the ceasefire.",
+              "sources": [
+                "94cfbc83cb30",
+                "0e2146f0ae39",
+                "9fe5c1089e1c",
+                "1f0eaaac4c95"
+              ]
+            },
+            {
+              "text": "Reports the truce appearing to hold and calls to extend it.",
+              "sources": [
+                "0e2146f0ae39",
+                "7470b73f243f",
+                "0a8e6b01a8da"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ce5b6a0a84d4",
+              "quote": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+              "field": "headline"
+            },
+            {
+              "article_id": "3c594780ed00",
+              "quote": "Two Dead in Ukrainian Drone Strikes on Russia as Christmas Truce Takes Effect",
+              "field": "headline"
+            },
+            {
+              "article_id": "c27a300f7ca3",
+              "quote": "both Kyiv and Moscow vowed to retaliate immediately",
+              "field": "snippet"
+            },
+            {
+              "article_id": "f43d6787c0c5",
+              "quote": "History suggests these deals rarely hold",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Ukrainian drone attacks on Russia, including 852 drones Russia says it intercepted and two people killed.",
+              "sources": [
+                "ce5b6a0a84d4",
+                "3c594780ed00"
+              ]
+            },
+            {
+              "text": "Notes both sides vowed to retaliate if the other violated the truce.",
+              "sources": [
+                "c27a300f7ca3"
+              ]
+            },
+            {
+              "text": "Reports Russian attacks killing 17 to 20 people in Ukraine before the truce.",
+              "sources": [
+                "fcc2e32aba0b",
+                "f43d6787c0c5",
+                "4d9c015c87dc"
+              ]
+            },
+            {
+              "text": "Carries scepticism about whether the truce will last.",
+              "sources": [
+                "f43d6787c0c5",
+                "ecc45e048ba9"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late on Wednesday, the first of three holiday pauses. It followed a wave of Russian missile and drone attacks that killed at least 12 to 20 people across Ukraine, according to different reports. By Thursday the truce appeared to be holding.",
+        "sources": [
+          "d779cbae1744",
+          "4789556ff141",
+          "0e2146f0ae39",
+          "94cfbc83cb30",
+          "3bd825506ade",
+          "f43d6787c0c5",
+          "fcc2e32aba0b",
+          "0a8e6b01a8da",
+          "7470b73f243f"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the 48-hour truce began after deadly Russian strikes on Ukraine, with tolls rising to at least 20. West coverage stresses civilian deaths, the US role and the truce holding; East coverage adds Ukrainian drone strikes on Russia and mutual retaliation vows. No incompatible claims appear between sides.",
+        "sources": [
+          "d779cbae1744",
+          "94cfbc83cb30",
+          "0a8e6b01a8da",
+          "f43d6787c0c5",
+          "9fe5c1089e1c",
+          "0e2146f0ae39",
+          "ce5b6a0a84d4",
+          "3c594780ed00",
+          "c27a300f7ca3"
+        ]
+      },
+      "validation": {
+        "kept": 53,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "1a012ed1639a",
+      "title": "US and China extend trade truce by six months to July",
+      "rank": 2,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "6b92383442ed",
+          "outlet_id": "examiner",
+          "headline": "Trump, Xi agree to six-month extension of US-China trade deal",
+          "snippet": "Trump and Xi buy six more months of trade peace as he resists a China chip crackdown that could reignite the tariff war. Read the deal.",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
+          "published_at": "2026-12-23T21:56:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26349845310368.jpg?w=1024"
+        },
+        {
+          "id": "6a1642ac2cf8",
+          "outlet_id": "nbc",
+          "headline": "Trump announces extension of Chinese trade deal",
+          "snippet": "President Trump said the trade truce with China would extend another six months. The announcement coming on the heels of Congress passing a bill tightening export controls on chips. NBC News’ Julie…",
+          "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
+          "published_at": "2026-12-24T00:40:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798072826065_nn_jts_Trump_chips_China_trade_deal_261223_S3_1920x1080-9jhndf.jpg"
+        },
+        {
+          "id": "6852c23d4318",
+          "outlet_id": "france24",
+          "headline": "US and China extend trade truce by six months, freezing tariffs until July",
+          "snippet": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest…",
+          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+          "published_at": "2026-12-24T00:54:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1024/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg"
+        },
+        {
+          "id": "4cb0c768a9f3",
+          "outlet_id": "japantimes",
+          "headline": "U.S. and China agree to extend trade truce by another six months",
+          "snippet": "The move marks a fresh attempt at detente between the world's two largest economies on trade.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
+          "published_at": "2026-12-24T01:31:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580832.jpg"
+        },
+        {
+          "id": "b29bd03b4c93",
+          "outlet_id": "thehindu",
+          "headline": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+          "snippet": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027",
+          "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+          "published_at": "2026-12-24T01:39:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/gniea7/article71850521.ece/alternates/LANDSCAPE_1200/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP.JPG"
+        },
+        {
+          "id": "79b35a055187",
+          "outlet_id": "bbc",
+          "headline": "US and China agree to extend trade truce by six months",
+          "snippet": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "published_at": "2026-12-24T04:50:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
+        },
+        {
+          "id": "7fdd138a7ec6",
+          "outlet_id": "thenational",
+          "headline": "US and China extend trade truce for further six months",
+          "snippet": "The US and China have agreed to extend their trade truce by six months, giving the countries more time to negotiate over thorny disagreements about tariffs. The announcement comes as the Nvidia…",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/",
+          "published_at": "2026-12-24T05:47:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/2WRDCXSGE6AZUNYBCW34SAV5TM.jpg?auth=4747dbad8733bfafc1b472622af25683a9759b428e3d4c534b961cdb40289e22&smart=true&width=4000&height=2667"
+        },
+        {
+          "id": "19e8fc50ad0b",
+          "outlet_id": "thehindu",
+          "headline": "U.S., China agree to extend their trade truce for 6 months until July",
+          "snippet": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports",
+          "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+          "published_at": "2026-12-24T06:06:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/4a14cu/article71851750.ece/alternates/LANDSCAPE_1200/2026-12-15T233315Z_1451594026_RC2N8PA84E5B_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "id": "62e1f784a4e4",
+          "outlet_id": "npr",
+          "headline": "U.S. and China agree to extend their trade truce for 6 months",
+          "snippet": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging…",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "published_at": "2026-12-24T06:33:05Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4a05793d0ba4",
+          "outlet_id": "guardian",
+          "headline": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+          "snippet": "Bill aimed at blocking Beijing’s access to US-manufactured AI tech risks derailing extended agreement. Plus put your tin-foil hats on for the conspiracy theories that ran amok in the US this year…",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+          "published_at": "2026-12-24T10:41:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/b5a6fdec459fc05bc7022aec6574722d04016fb4/0_0_4081_3266/master/4081.jpg?width=460&quality=85&auto=format&fit=max&s=7a99473709574650b38121639de26783"
+        },
+        {
+          "id": "7846ddc4f6a2",
+          "outlet_id": "nbc",
+          "headline": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+          "snippet": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10. This comes as President…",
+          "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
+          "published_at": "2026-12-24T12:28:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798115305755_tdy_news_7a_haake_trump_china_trade_truce_261224_S3_1920x1080-spin6z.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The US and China agreed to extend their trade truce by six months.",
+          "sources": [
+            "6b92383442ed",
+            "6a1642ac2cf8",
+            "6852c23d4318",
+            "4cb0c768a9f3",
+            "b29bd03b4c93",
+            "79b35a055187",
+            "7fdd138a7ec6",
+            "19e8fc50ad0b",
+            "62e1f784a4e4",
+            "4a05793d0ba4",
+            "7846ddc4f6a2"
+          ]
+        },
+        {
+          "text": "The extended truce runs until 10 July.",
+          "sources": [
+            "6852c23d4318",
+            "b29bd03b4c93",
+            "19e8fc50ad0b",
+            "7846ddc4f6a2"
+          ]
+        },
+        {
+          "text": "The extension was announced by Trump or his administration.",
+          "sources": [
+            "6a1642ac2cf8",
+            "b29bd03b4c93",
+            "7846ddc4f6a2"
+          ]
+        },
+        {
+          "text": "The extension coincides with US moves on tighter chip export controls.",
+          "sources": [
+            "6b92383442ed",
+            "6a1642ac2cf8",
+            "79b35a055187",
+            "4a05793d0ba4",
+            "7846ddc4f6a2"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4a05793d0ba4",
+              "quote": "risks derailing extended agreement",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7846ddc4f6a2",
+              "quote": "Trump Weighs AI Chip Export Bill",
+              "field": "headline"
+            },
+            {
+              "article_id": "6a1642ac2cf8",
+              "quote": "Trump announces extension of Chinese trade deal",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the chip export bill and the risk it poses to the extended agreement.",
+              "sources": [
+                "4a05793d0ba4",
+                "7846ddc4f6a2",
+                "6a1642ac2cf8"
+              ]
+            },
+            {
+              "text": "Notes Congress passed a bill tightening chip export controls.",
+              "sources": [
+                "6a1642ac2cf8"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6852c23d4318",
+              "quote": "freezing tariffs until July",
+              "field": "headline"
+            },
+            {
+              "article_id": "79b35a055187",
+              "quote": "a move criticised by Beijing",
+              "field": "snippet"
+            },
+            {
+              "article_id": "62e1f784a4e4",
+              "quote": "ease export restrictions",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises tariffs being held at current or low levels and averting escalation.",
+              "sources": [
+                "6852c23d4318",
+                "62e1f784a4e4"
+              ]
+            },
+            {
+              "text": "Mentions easing of export restrictions, including on China's rare earth elements.",
+              "sources": [
+                "62e1f784a4e4"
+              ]
+            },
+            {
+              "text": "Notes Beijing's criticism of tighter US chip restrictions.",
+              "sources": [
+                "79b35a055187"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "6b92383442ed",
+              "quote": "buy six more months of trade peace",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6b92383442ed",
+              "quote": "could reignite the tariff war",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the deal as agreed by Trump and Xi and describes Trump as resisting a China chip crackdown.",
+              "sources": [
+                "6b92383442ed"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the truce's 10 July end date.",
+          "sources": [
+            "6852c23d4318",
+            "7846ddc4f6a2"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the easing of export restrictions such as on rare earth elements.",
+          "sources": [
+            "62e1f784a4e4"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Trump's stance on chip export restrictions: described as resisting a China chip crackdown versus considering or weighing tighter restrictions.",
+          "asserted_by": [
+            "6b92383442ed"
+          ],
+          "disputed_by": [
+            "79b35a055187",
+            "7846ddc4f6a2"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4a05793d0ba4",
+              "quote": "US-China trade ‘truce’ extended amid chip law tension",
+              "field": "headline"
+            },
+            {
+              "article_id": "6852c23d4318",
+              "quote": "averting a fresh escalation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the US chip export bill alongside the extension.",
+              "sources": [
+                "6b92383442ed",
+                "6a1642ac2cf8",
+                "79b35a055187",
+                "4a05793d0ba4",
+                "7846ddc4f6a2"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "4cb0c768a9f3",
+              "quote": "a fresh attempt at detente",
+              "field": "snippet"
+            },
+            {
+              "article_id": "7fdd138a7ec6",
+              "quote": "more time to negotiate over thorny disagreements about tariffs",
+              "field": "snippet"
+            },
+            {
+              "article_id": "19e8fc50ad0b",
+              "quote": "came after Trump waged a trade war in early 2025",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the extension as detente and time for further tariff negotiations.",
+              "sources": [
+                "4cb0c768a9f3",
+                "7fdd138a7ec6"
+              ]
+            },
+            {
+              "text": "Attributes the announcement to the Trump administration and recalls the 2025 trade war.",
+              "sources": [
+                "b29bd03b4c93",
+                "19e8fc50ad0b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "The US and China agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July 2027, the Trump administration announced. The extension comes as Trump weighs a bill tightening US export controls on AI chips, a move criticised by Beijing.",
+        "sources": [
+          "6852c23d4318",
+          "b29bd03b4c93",
+          "19e8fc50ad0b",
+          "7846ddc4f6a2",
+          "6a1642ac2cf8",
+          "79b35a055187",
+          "4a05793d0ba4"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees the truce was extended by six months, with several outlets giving a 10 July end date. West-bloc outlets foreground the chip export bill, while East-bloc outlets stress detente and negotiation time. Outlets characterise Trump's chip stance differently, as resisting or as weighing tighter curbs.",
+        "sources": [
+          "6852c23d4318",
+          "b29bd03b4c93",
+          "7846ddc4f6a2",
+          "4a05793d0ba4",
+          "4cb0c768a9f3",
+          "7fdd138a7ec6",
+          "6b92383442ed",
+          "79b35a055187"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "b2003aeb6684",
+      "title": "Suicide bombing at funeral in Pakistan's Khyber Pakhtunkhwa kills at least 27",
+      "rank": 3,
+      "outlet_count": 9,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "a44b87568585",
+          "outlet_id": "aljazeera",
+          "headline": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+          "snippet": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
+          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+          "published_at": "2026-12-24T07:41:07Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c1433aaa7267",
+          "outlet_id": "aljazeera",
+          "headline": "Suicide attack kills several at funeral in Pakistan",
+          "snippet": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan",
+          "published_at": "2026-12-24T08:46:50Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5c2d2a159380",
+          "outlet_id": "thenational",
+          "headline": "Suicide bombing at funeral in Pakistan kills at least 27",
+          "snippet": "At least 27 people were killed and many others injured in a suicide bombing during funeral prayers in the Khyber district of north-western ​Pakistan on Thursday, local media reported. Samar Haroon…",
+          "url": "https://www.thenationalnews.com/news/2026/12/24/suicide-blast-at-funeral-in-pakistan-kills-13-and-injures-24/",
+          "published_at": "2026-12-24T09:08:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/HNOFXPE257DFRAYSQ2EHB5HRDM.jpg?auth=2b2bb39b86bb7b79d995707919f70164a451e931719b3f0eb10d525ec41ca72d&smart=true&width=5184&height=3456"
+        },
+        {
+          "id": "34f620f7b84f",
+          "outlet_id": "scmp",
+          "headline": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
+          "snippet": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20 others in one of…",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+          "published_at": "2026-12-24T09:50:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/614cad0a-d7a7-40df-bfbb-54278b052f5d_7e40cb54.jpg?itok=9SW37Ohm&v=1798105821"
+        },
+        {
+          "id": "df9bd3e4fc7a",
+          "outlet_id": "france24",
+          "headline": "At least 27 killed in suicide bombing in northwest Pakistan",
+          "snippet": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said…",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "published_at": "2026-12-24T10:07:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/0724b90e-ff8d-11f1-a43c-dda51d11c6f2/w:1024/p:16x9/79f163dec492bbe2ca6060d0e559796bdaf8ed1b.jpg"
+        },
+        {
+          "id": "a4f15b428732",
+          "outlet_id": "toi",
+          "headline": "'Suicide attack' at funeral in Pakistan's Khyber; at least 27 dead, over 30 injured",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/suicide-attack-at-funeral-in-pakistans-khyber-at-least-27-dead-over-30-injured/articleshow/137012934.cms",
+          "published_at": "2026-12-24T11:07:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-137013088,imgsize-164921.cms"
+        },
+        {
+          "id": "d8edc0cbc90e",
+          "outlet_id": "npr",
+          "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "snippet": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "published_at": "2026-12-24T11:13:06Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "75611ff89478",
+          "outlet_id": "mirror",
+          "headline": "Suicide bomber kills at least 27 after detonating vest at funeral in Pakistan",
+          "snippet": "At least 27 people have been killed and several others wounded after a suicide bomber detonated his explosive vest at a funeral in Qambar Khel, northwestern Pakistan",
+          "url": "https://www.mirror.co.uk/news/world-news/suicide-bomber-funeral-qambar-khel-38009560",
+          "published_at": "2026-12-24T11:31:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38010341.ece/ALTERNATES/s615/1_Pakistan-Bombing-26358398701452.jpg"
+        },
+        {
+          "id": "3e933d759603",
+          "outlet_id": "thesun",
+          "headline": "Suicide bomber kills at least 27 after detonating explosive-laden vest during funeral as dozens injured in deadly ambush",
+          "snippet": "AT LEAST 27 people have been killed after a suicide bomber detonated his explosive vest at a funeral in Pakistan. The blast wounded at least 20 others and triggered a major emergency response…",
+          "url": "https://www.thesun.co.uk/news/41499078/suicide-bomber-kills-dozens-funeral/",
+          "published_at": "2026-12-24T11:44:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-ckdsh5qux-1798112676417.jpg?quality%3D90%26"
+        },
+        {
+          "id": "d38d554df7ad",
+          "outlet_id": "thehindu",
+          "headline": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+          "snippet": "",
+          "url": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+          "published_at": "2026-12-24T12:52:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/azfsjr/article71852130.ece/alternates/LANDSCAPE_1200/2026-12-24T081909Z_1294534113_RC28EPAP9M7K_RTRMADP_3_PAKISTAN-ATTACK.JPG"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "At least 27 people were killed in the attack.",
+          "sources": [
+            "a44b87568585",
+            "5c2d2a159380",
+            "34f620f7b84f",
+            "df9bd3e4fc7a",
+            "a4f15b428732",
+            "d8edc0cbc90e",
+            "75611ff89478",
+            "3e933d759603",
+            "d38d554df7ad"
+          ]
+        },
+        {
+          "text": "The attack was a suicide bombing at a funeral.",
+          "sources": [
+            "a44b87568585",
+            "c1433aaa7267",
+            "5c2d2a159380",
+            "34f620f7b84f",
+            "df9bd3e4fc7a",
+            "a4f15b428732",
+            "d8edc0cbc90e",
+            "75611ff89478",
+            "3e933d759603"
+          ]
+        },
+        {
+          "text": "The bomber detonated an explosive vest among mourners.",
+          "sources": [
+            "34f620f7b84f",
+            "d8edc0cbc90e",
+            "75611ff89478",
+            "3e933d759603"
+          ]
+        },
+        {
+          "text": "The attack took place in north-western Pakistan, in Khyber Pakhtunkhwa province.",
+          "sources": [
+            "a44b87568585",
+            "5c2d2a159380",
+            "34f620f7b84f",
+            "df9bd3e4fc7a",
+            "d8edc0cbc90e",
+            "75611ff89478",
+            "d38d554df7ad"
+          ]
+        },
+        {
+          "text": "The attack happened on Thursday.",
+          "sources": [
+            "5c2d2a159380",
+            "34f620f7b84f",
+            "df9bd3e4fc7a"
+          ]
+        },
+        {
+          "text": "The village where the funeral took place is named as Qambar Khel.",
+          "sources": [
+            "a44b87568585",
+            "75611ff89478"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "75611ff89478",
+              "quote": "Suicide bomber kills at least 27 after detonating vest at funeral in Pakistan",
+              "field": "headline"
+            },
+            {
+              "article_id": "75611ff89478",
+              "quote": "in Qambar Khel, northwestern Pakistan",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the bomber detonating a vest and names the village of Qambar Khel.",
+              "sources": [
+                "75611ff89478"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d8edc0cbc90e",
+              "quote": "in one of the deadliest attacks in the country in recent years, officials said",
+              "field": "snippet"
+            },
+            {
+              "article_id": "df9bd3e4fc7a",
+              "quote": "regional authorities said",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the figures to officials and regional authorities.",
+              "sources": [
+                "df9bd3e4fc7a",
+                "d8edc0cbc90e"
+              ]
+            },
+            {
+              "text": "Describes the attack as one of the deadliest in the country in recent years.",
+              "sources": [
+                "d8edc0cbc90e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3e933d759603",
+              "quote": "as dozens injured in deadly ambush",
+              "field": "headline"
+            },
+            {
+              "article_id": "3e933d759603",
+              "quote": "triggered a major emergency response",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the attack as a deadly ambush and highlights the major emergency response it triggered.",
+              "sources": [
+                "3e933d759603"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention that the attack took place in north-western Pakistan.",
+          "sources": [
+            "df9bd3e4fc7a",
+            "d8edc0cbc90e",
+            "75611ff89478"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention officials describing it as one of the deadliest attacks in the country in recent years.",
+          "sources": [
+            "d8edc0cbc90e"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention officials describing it as one of the deadliest attacks in the country in recent years.",
+          "sources": [
+            "d8edc0cbc90e"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "About 20 people were wounded in the attack.",
+          "asserted_by": [
+            "34f620f7b84f",
+            "d8edc0cbc90e"
+          ],
+          "disputed_by": [
+            "a4f15b428732",
+            "df9bd3e4fc7a"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "d8edc0cbc90e",
+              "quote": "one of the deadliest attacks in the country in recent years",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3e933d759603",
+              "quote": "deadly ambush",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the bomber detonating a vest and attributes figures to officials and regional authorities.",
+              "sources": [
+                "df9bd3e4fc7a",
+                "d8edc0cbc90e",
+                "75611ff89478",
+                "3e933d759603"
+              ]
+            },
+            {
+              "text": "Mentions the emergency response and the scale of the attack relative to recent years.",
+              "sources": [
+                "d8edc0cbc90e",
+                "3e933d759603"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "a44b87568585",
+              "quote": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a4f15b428732",
+              "quote": "'Suicide attack' at funeral in Pakistan's Khyber",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the description of the attack to a local official or local media.",
+              "sources": [
+                "a44b87568585",
+                "5c2d2a159380"
+              ]
+            },
+            {
+              "text": "An earlier report gave a toll of at least 12 killed near Peshawar.",
+              "sources": [
+                "c1433aaa7267"
+              ]
+            },
+            {
+              "text": "Names the Khyber district or Khyber Pakhtunkhwa province as the location.",
+              "sources": [
+                "a44b87568585",
+                "5c2d2a159380",
+                "a4f15b428732",
+                "d38d554df7ad"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A suicide bomber detonated an explosive vest among mourners at a funeral in north-western Pakistan's Khyber Pakhtunkhwa province on Thursday, killing at least 27 people. Reported numbers of wounded range from about 20 to over 30.",
+        "sources": [
+          "a44b87568585",
+          "5c2d2a159380",
+          "34f620f7b84f",
+          "df9bd3e4fc7a",
+          "a4f15b428732",
+          "d8edc0cbc90e",
+          "75611ff89478",
+          "3e933d759603",
+          "d38d554df7ad"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report a suicide bombing at a funeral in north-western Pakistan killing at least 27. Centre outlets cite officials calling it one of the deadliest recent attacks, the right-leaning outlet calls it a deadly ambush, and some East outlets attribute the account to local officials or media. Wounded figures differ, from about 20 to over 30.",
+        "sources": [
+          "a44b87568585",
+          "5c2d2a159380",
+          "34f620f7b84f",
+          "df9bd3e4fc7a",
+          "a4f15b428732",
+          "d8edc0cbc90e",
+          "75611ff89478",
+          "3e933d759603",
+          "d38d554df7ad"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f80108c3c09f",
+      "title": "Clint Eastwood dies aged 96",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "28b586050e25",
+          "outlet_id": "sky",
+          "headline": "Hollywood stars - and Trump - pay tribute to Clint Eastwood after his death",
+          "snippet": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
+          "url": "https://news.sky.com/story/hollywood-stars-and-trump-pay-tribute-to-clint-eastwood-after-his-death-13626938",
+          "published_at": "2026-12-23T01:41:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433"
+        },
+        {
+          "id": "8581845555da",
+          "outlet_id": "dw",
+          "headline": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "snippet": "From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning director, Clint Eastwood carved out a unique place in Hollywood. He died peacefully of natural causes.",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-23T04:01:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "138d7dac7571",
+          "outlet_id": "dw",
+          "headline": "Clint Eastwood, Hollywood star and director, dies at 96",
+          "snippet": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
+          "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-23T07:57:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6fd2b7ee8920",
+          "outlet_id": "thehindu",
+          "headline": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+          "snippet": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel…",
+          "url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+          "published_at": "2026-12-23T09:32:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1cym09/article71848365.ece/alternates/LANDSCAPE_1200/explainer%20thumb.png"
+        },
+        {
+          "id": "5e39e740b96f",
+          "outlet_id": "thehindu",
+          "headline": "Clint, the icon of Baby Boomers, Gen X and Millennials, bids adieu",
+          "snippet": "The 96-year-old passed away peacefully on December 22, 2026, at his home in Carmel, California, leaving behind heartbroken fans spanning at least three generations",
+          "url": "https://www.thehindu.com/entertainment/movies/clint-the-icon-of-baby-boomers-gen-x-and-millennials-bids-adieu/article71848616.ece",
+          "published_at": "2026-12-23T12:18:56Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/9h8a5j/article71848609.ece/alternates/LANDSCAPE_1200/AP12_23_2026_000165B.jpg"
+        },
+        {
+          "id": "c9ea48371772",
+          "outlet_id": "nbc",
+          "headline": "Remembering Clint Eastwood’s Time on TODAY",
+          "snippet": "Hollywood icon Clint Eastwood was a frequent guest on TODAY over the decades. Carson Daly shares a look back on some of his revealing interviews over the years.",
+          "url": "https://www.today.com/video/remembering-clint-eastwood-s-time-on-today-275781189657",
+          "published_at": "2026-12-23T12:45:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798029908778_tdy_news_7a_daly_remembering_eastwood_261223_S3_1920x1080-mhl3v7.jpg"
+        },
+        {
+          "id": "9fb18f878fdb",
+          "outlet_id": "bbc",
+          "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "snippet": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+          "published_at": "2026-12-23T16:02:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "1bd68daaaf7d",
+          "outlet_id": "nyt",
+          "headline": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+          "snippet": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+          "published_at": "2026-12-23T17:23:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/world/23int-spain-clint-000001/23int-spain-clint-000001-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "fc5377a60f80",
+          "outlet_id": "bbc",
+          "headline": "The complicated politics of Clint Eastwood",
+          "snippet": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+          "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o",
+          "published_at": "2026-12-23T22:56:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "aa07df8e555b",
+          "outlet_id": "dailymail",
+          "headline": "The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America",
+          "snippet": "If any anecdote epitomised Clint Eastwood's un-PC approach, it was his response to Marlon Brando's decision to appoint an activist to turn down his Oscar at the 1973 Academy Awards.",
+          "url": "https://www.dailymail.com/news/article-16390435/Death-Hollywood-colossus-Clint-Eastwood-winner-four-Oscars-father-eight-children-six-different-women-passes-aged-96.html",
+          "published_at": "2026-12-24T10:27:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/23/09/113245615-0-image-m-27_1798019793048.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Clint Eastwood died at the age of 96.",
+          "sources": [
+            "28b586050e25",
+            "8581845555da",
+            "138d7dac7571",
+            "6fd2b7ee8920",
+            "5e39e740b96f",
+            "9fb18f878fdb"
+          ]
+        },
+        {
+          "text": "He died peacefully of natural causes.",
+          "sources": [
+            "8581845555da",
+            "6fd2b7ee8920",
+            "5e39e740b96f"
+          ]
+        },
+        {
+          "text": "He rose to fame in spaghetti westerns and became an Oscar-winning director and actor.",
+          "sources": [
+            "8581845555da",
+            "138d7dac7571",
+            "9fb18f878fdb",
+            "1bd68daaaf7d"
+          ]
+        },
+        {
+          "text": "Hollywood stars have paid tribute to him after his death.",
+          "sources": [
+            "28b586050e25",
+            "9fb18f878fdb"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c9ea48371772",
+              "quote": "Remembering Clint Eastwood’s Time on TODAY",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bd68daaaf7d",
+              "quote": "Put This Spanish Village on the Map",
+              "field": "headline"
+            },
+            {
+              "article_id": "1bd68daaaf7d",
+              "quote": "hit us like a bucket of cold water",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Looks back on Eastwood's interviews as a frequent guest on TODAY over the decades.",
+              "sources": [
+                "c9ea48371772"
+              ]
+            },
+            {
+              "text": "Focuses on the Spanish village near which he filmed \"The Good, the Bad and the Ugly\" and residents' reaction to his death.",
+              "sources": [
+                "1bd68daaaf7d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "28b586050e25",
+              "quote": "Hollywood stars - and Trump - pay tribute to Clint Eastwood",
+              "field": "headline"
+            },
+            {
+              "article_id": "9fb18f878fdb",
+              "quote": "Hollywood remembers 'extraordinary' Clint Eastwood",
+              "field": "headline"
+            },
+            {
+              "article_id": "8581845555da",
+              "quote": "He died peacefully of natural causes.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fc5377a60f80",
+              "quote": "The complicated politics of Clint Eastwood",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with tributes from Hollywood stars, Arnold Schwarzenegger and Trump.",
+              "sources": [
+                "28b586050e25",
+                "9fb18f878fdb"
+              ]
+            },
+            {
+              "text": "Traces his career from spaghetti western star to Oscar-winning director who kept directing until 2024.",
+              "sources": [
+                "8581845555da",
+                "138d7dac7571"
+              ]
+            },
+            {
+              "text": "Examines his political legacy and the split between his on-screen persona and personal politics.",
+              "sources": [
+                "fc5377a60f80"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "aa07df8e555b",
+              "quote": "The ultimate Hollywood cowboy who never used ten words when one would do",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa07df8e555b",
+              "quote": "kept his last bullet to take a shot at woke, liberal America",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa07df8e555b",
+              "quote": "Clint Eastwood's un-PC approach",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds his \"un-PC approach\" and stance towards \"woke, liberal America\".",
+              "sources": [
+                "aa07df8e555b"
+              ]
+            },
+            {
+              "text": "Recounts his response to Marlon Brando having an activist turn down his Oscar at the 1973 Academy Awards.",
+              "sources": [
+                "aa07df8e555b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention his age at death or that he died of natural causes.",
+          "sources": [
+            "28b586050e25",
+            "8581845555da",
+            "9fb18f878fdb"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the tributes paid by Hollywood stars or his age at death.",
+          "sources": [
+            "28b586050e25",
+            "9fb18f878fdb"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "The BBC's Nada Tawfik examines his political legacy and the split between his on-screen persona and his personal politics.",
+          "sources": [
+            "fc5377a60f80"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "28b586050e25",
+              "quote": "Hollywood stars - and Trump - pay tribute",
+              "field": "headline"
+            },
+            {
+              "article_id": "fc5377a60f80",
+              "quote": "The complicated politics of Clint Eastwood",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa07df8e555b",
+              "quote": "take a shot at woke, liberal America",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises tributes, his career arc and, in some pieces, his politics.",
+              "sources": [
+                "28b586050e25",
+                "9fb18f878fdb",
+                "8581845555da",
+                "fc5377a60f80",
+                "aa07df8e555b"
+              ]
+            },
+            {
+              "text": "Includes personal angles such as TV interviews and a Spanish filming location.",
+              "sources": [
+                "c9ea48371772",
+                "1bd68daaaf7d"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "6fd2b7ee8920",
+              "quote": "Remembering the Hollywood legend’s life and legacy",
+              "field": "headline"
+            },
+            {
+              "article_id": "5e39e740b96f",
+              "quote": "the icon of Baby Boomers, Gen X and Millennials, bids adieu",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives the date and place of death, 22 December 2026 in Carmel, California, citing a family spokesperson.",
+              "sources": [
+                "6fd2b7ee8920",
+                "5e39e740b96f"
+              ]
+            },
+            {
+              "text": "Stresses his appeal to fans spanning at least three generations.",
+              "sources": [
+                "5e39e740b96f"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Actor and director Clint Eastwood has died aged 96. The Hindu reports he died on 22 December 2026, peacefully of natural causes, in Carmel, California. Hollywood stars including Arnold Schwarzenegger, as well as Trump, have paid tribute.",
+        "sources": [
+          "28b586050e25",
+          "8581845555da",
+          "138d7dac7571",
+          "6fd2b7ee8920",
+          "5e39e740b96f",
+          "9fb18f878fdb"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Eastwood's death at 96, and coverage agrees on the basic facts. Centre outlets lead with tributes and his career, left outlets with TV interviews and a Spanish village, the right outlet with his un-PC stance, and The Hindu with his cross-generational appeal. No claims are contested.",
+        "sources": [
+          "28b586050e25",
+          "8581845555da",
+          "9fb18f878fdb",
+          "c9ea48371772",
+          "1bd68daaaf7d",
+          "aa07df8e555b",
+          "6fd2b7ee8920",
+          "5e39e740b96f"
+        ]
+      },
+      "validation": {
+        "kept": 35,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "15e709c4e61c",
+      "title": "Trump hosts Israeli PM Eisenkot, says no immediate plan for Iran strikes",
+      "rank": 5,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f7cab4836b0f",
+          "outlet_id": "axios",
+          "headline": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+          "snippet": "President Trump and Israeli Prime Minister Gadi Eisenkot agreed during their first in-person meeting Tuesday not to allow Iran to develop chemical weapons and to revive a joint effort to refocus…",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+          "published_at": "2026-12-23T05:40:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/gKeICCCD1kxvWB4bkPWjhNimYSw=/0x0:3000x1688/1366x768/2026/12/23/1798004017436.jpeg"
+        },
+        {
+          "id": "e66a2a7431ee",
+          "outlet_id": "guardian",
+          "headline": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "snippet": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other…",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "published_at": "2026-12-23T11:55:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=460&quality=85&auto=format&fit=max&s=b14a9c771ddc420923fa95e1950dca95"
+        },
+        {
+          "id": "8a5c9a3f97b3",
+          "outlet_id": "guardian",
+          "headline": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "snippet": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military…",
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+          "published_at": "2026-12-23T14:22:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/164_70_1288_1030/master/1288.jpg?width=460&quality=85&auto=format&fit=max&s=bc3573ce3413694898c5b4da292e27aa"
+        },
+        {
+          "id": "4bb54d37a1da",
+          "outlet_id": "bbc",
+          "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "published_at": "2026-12-23T15:26:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "05332c6a159f",
+          "outlet_id": "fox",
+          "headline": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+          "snippet": "Lianne Pollak-David says Gadi Eisenkot will press Iran with economic leverage and trade routes that reduce the Strait of Hormuz's importance.",
+          "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
+          "published_at": "2026-12-23T19:18:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/gadi-eisenkot-donald-trump.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "80e596d5fb13",
+          "outlet_id": "axios",
+          "headline": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+          "snippet": "President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for renewed strikes against Iran. \"We are not looking…",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+          "published_at": "2026-12-23T19:44:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/jqVp_8MgkBmiPhixOVSixikr_R8=/0x0:5760x3240/1366x768/2026/12/23/1797986420228.jpeg"
+        },
+        {
+          "id": "77de8e757c24",
+          "outlet_id": "fox",
+          "headline": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+          "snippet": "Donald Trump and Gadi Eisenkot reportedly agreed to expand their Iran strategy beyond nuclear weapons, and Eisenkot vowed chemical weapons use will pay a price.",
+          "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+          "published_at": "2026-12-23T20:56:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/iran-missile.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "e5f1d152a370",
+          "outlet_id": "japantimes",
+          "headline": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+          "snippet": "The meeting at Trump's Mar-a-Lago estate in Florida has opened a new chapter in relations between the allies.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+          "published_at": "2026-12-24T01:15:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/24/thumbs/400x400/580828.jpg"
+        },
+        {
+          "id": "5c1ac4db46bd",
+          "outlet_id": "nyt",
+          "headline": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "snippet": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+          "published_at": "2026-12-24T02:24:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump and Eisenkot held their first in-person meeting, with Eisenkot as Israel's new prime minister.",
+          "sources": [
+            "f7cab4836b0f",
+            "e66a2a7431ee",
+            "4bb54d37a1da",
+            "80e596d5fb13",
+            "5c1ac4db46bd"
+          ]
+        },
+        {
+          "text": "Trump said there was no immediate plan for US military strikes on Iran.",
+          "sources": [
+            "8a5c9a3f97b3",
+            "4bb54d37a1da",
+            "80e596d5fb13"
+          ]
+        },
+        {
+          "text": "Trump and Eisenkot agreed to act against Iran's chemical weapons programme.",
+          "sources": [
+            "f7cab4836b0f",
+            "77de8e757c24"
+          ]
+        },
+        {
+          "text": "The meeting took place at Trump's Mar-a-Lago estate.",
+          "sources": [
+            "e66a2a7431ee",
+            "e5f1d152a370"
+          ]
+        },
+        {
+          "text": "Eisenkot succeeded Benjamin Netanyahu as Israel's prime minister.",
+          "sources": [
+            "e66a2a7431ee",
+            "5c1ac4db46bd"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "e66a2a7431ee",
+              "quote": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+              "field": "headline"
+            },
+            {
+              "article_id": "5c1ac4db46bd",
+              "quote": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+              "field": "headline"
+            },
+            {
+              "article_id": "8a5c9a3f97b3",
+              "quote": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the contrast between Eisenkot and his predecessor Netanyahu and Trump's shift away from Netanyahu.",
+              "sources": [
+                "e66a2a7431ee",
+                "5c1ac4db46bd"
+              ]
+            },
+            {
+              "text": "Reports the oil market reaction, with Brent crude slipping about 3% to $91.01 a barrel.",
+              "sources": [
+                "8a5c9a3f97b3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "4bb54d37a1da",
+              "quote": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+              "field": "headline"
+            },
+            {
+              "article_id": "80e596d5fb13",
+              "quote": "Trump tells Axios Iran strikes \"not urgent\"",
+              "field": "headline"
+            },
+            {
+              "article_id": "f7cab4836b0f",
+              "quote": "agreed to thwart Iran's chemical weapons program",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's statement that there is no immediate plan for strikes on Iran.",
+              "sources": [
+                "4bb54d37a1da",
+                "80e596d5fb13"
+              ]
+            },
+            {
+              "text": "Reports the agreement to stop Iran developing chemical weapons.",
+              "sources": [
+                "f7cab4836b0f"
+              ]
+            },
+            {
+              "text": "Notes Eisenkot described Trump as the \"best friend of Israel\".",
+              "sources": [
+                "4bb54d37a1da"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "05332c6a159f",
+              "quote": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "77de8e757c24",
+              "quote": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on an Eisenkot adviser's description of economic leverage and trade routes to pressure Iran.",
+              "sources": [
+                "05332c6a159f"
+              ]
+            },
+            {
+              "text": "Links the killing of an Iranian scientist to Iran's suspected chemical weapons programme and Eisenkot's vow that its use will pay a price.",
+              "sources": [
+                "77de8e757c24"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Trump's statement that there is no immediate plan for strikes on Iran.",
+          "sources": [
+            "8a5c9a3f97b3",
+            "4bb54d37a1da",
+            "80e596d5fb13"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the agreement on Iran's chemical weapons programme.",
+          "sources": [
+            "f7cab4836b0f",
+            "77de8e757c24"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4bb54d37a1da",
+              "quote": "No immediate plan for further military action in Iran",
+              "field": "headline"
+            },
+            {
+              "article_id": "e66a2a7431ee",
+              "quote": "Trump ready to move on from Netanyahu",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Centres on Iran: the absence of immediate strike plans, chemical weapons and strategy towards Tehran.",
+              "sources": [
+                "f7cab4836b0f",
+                "8a5c9a3f97b3",
+                "4bb54d37a1da",
+                "05332c6a159f",
+                "80e596d5fb13",
+                "77de8e757c24"
+              ]
+            },
+            {
+              "text": "Highlights the change from Netanyahu to Eisenkot in relations with Trump.",
+              "sources": [
+                "e66a2a7431ee",
+                "5c1ac4db46bd"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e5f1d152a370",
+              "quote": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+              "field": "headline"
+            },
+            {
+              "article_id": "e5f1d152a370",
+              "quote": "opened a new chapter in relations between the allies",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Israel's agreement to a dialogue with Syria and describes a new chapter in relations between the allies.",
+              "sources": [
+                "e5f1d152a370"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US President Donald Trump hosted new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago for their first in-person meeting. Afterwards Trump said there was no immediate plan for renewed strikes on Iran, and the two agreed not to allow Iran to develop chemical weapons.",
+        "sources": [
+          "f7cab4836b0f",
+          "e66a2a7431ee",
+          "8a5c9a3f97b3",
+          "4bb54d37a1da",
+          "80e596d5fb13",
+          "77de8e757c24",
+          "e5f1d152a370",
+          "5c1ac4db46bd"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Trump and Eisenkot met for the first time and that Trump said there was no immediate plan for Iran strikes. Left outlets stress the break from Netanyahu, centre outlets Trump's statement, right outlets Iran's chemical weapons and strategy, and the East-bloc article a Syria dialogue. No claims are disputed between them.",
+        "sources": [
+          "f7cab4836b0f",
+          "e66a2a7431ee",
+          "8a5c9a3f97b3",
+          "4bb54d37a1da",
+          "05332c6a159f",
+          "80e596d5fb13",
+          "77de8e757c24",
+          "e5f1d152a370",
+          "5c1ac4db46bd"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e9d5d268a950",
+      "title": "SpaceX acknowledges restricting Ukraine's Starlink service over drone use",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 3,
+          "right": 2
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "6c58795d918d",
+          "outlet_id": "axios",
+          "headline": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+          "snippet": "Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday…",
+          "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+          "published_at": "2026-12-24T00:11:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/qO3S9vSsycH0j_dCLtHVTHkKRjs=/1366x768/smart/2023/09/04/172050-1693848050404.jpg"
+        },
+        {
+          "id": "50c21f7587b2",
+          "outlet_id": "dailymail",
+          "headline": "Elon Musk's SpaceX admits it restricted Starlink in Ukraine because of their drone attacks against Russia",
+          "snippet": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX's contracts.",
+          "url": "https://www.dailymail.com/news/article-16392647/Elon-Musks-SpaceX-admits-restricted-Starlink-Ukraine-drone-attacks-against-Russia.html",
+          "published_at": "2026-12-24T10:24:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/24/09/113265413-0-image-a-11_1798105255718.jpg"
+        },
+        {
+          "id": "61fecb5e1812",
+          "outlet_id": "france24",
+          "headline": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "snippet": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected…",
+          "url": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+          "published_at": "2026-12-24T11:08:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7afa044c-ff88-11f1-a9f1-b345180e84f4/w:1024/p:16x9/EN-20261224-110357-110754-CS.jpg"
+        },
+        {
+          "id": "a2955b2b264e",
+          "outlet_id": "nypost",
+          "headline": "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
+          "snippet": "In a lengthy statement, the Texas-based company claimed it provides about 3,500 Starshield roaming lines through a contract with the US Air Force.",
+          "url": "https://nypost.com/2026/12/24/us-news/spacex-claims-ukraine-cant-use-its-systems-for-drone-warfare-in-first-throttling-explanation/",
+          "published_at": "2026-12-24T11:56:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fartilleryman-special-rifle-police-battalion-153009954.jpg?w%3D1024"
+        },
+        {
+          "id": "047197671f96",
+          "outlet_id": "thehindu",
+          "headline": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+          "snippet": "The Texas-based firm said it imposed the limits after learning that Ukraine was using the systems with drones, which it said was not permitted in SpaceX’s contracts",
+          "url": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+          "published_at": "2026-12-24T12:35:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/yz88s9/article71852255.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Starlink__6793.jpg"
+        },
+        {
+          "id": "731f9efa730a",
+          "outlet_id": "bbc",
+          "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "snippet": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "published_at": "2026-12-24T12:52:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "SpaceX acknowledged that it had restricted or slowed Ukraine's Starlink service.",
+          "sources": [
+            "6c58795d918d",
+            "50c21f7587b2",
+            "61fecb5e1812",
+            "a2955b2b264e",
+            "047197671f96",
+            "731f9efa730a"
+          ]
+        },
+        {
+          "text": "SpaceX tied the restrictions to Ukraine's use of the systems with drones.",
+          "sources": [
+            "50c21f7587b2",
+            "61fecb5e1812",
+            "a2955b2b264e",
+            "047197671f96",
+            "731f9efa730a"
+          ]
+        },
+        {
+          "text": "SpaceX said drone use was not permitted or was unauthorised under its arrangements.",
+          "sources": [
+            "50c21f7587b2",
+            "61fecb5e1812",
+            "a2955b2b264e",
+            "047197671f96",
+            "731f9efa730a"
+          ]
+        },
+        {
+          "text": "The restrictions took the form of speed limits on the service.",
+          "sources": [
+            "61fecb5e1812",
+            "047197671f96",
+            "731f9efa730a"
+          ]
+        },
+        {
+          "text": "The acknowledgement came in a statement on Wednesday, after restrictions first imposed around October.",
+          "sources": [
+            "6c58795d918d",
+            "61fecb5e1812"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6c58795d918d",
+              "quote": "hampering its defenses",
+              "field": "headline"
+            },
+            {
+              "article_id": "61fecb5e1812",
+              "quote": "over unauthorized drone use",
+              "field": "headline"
+            },
+            {
+              "article_id": "731f9efa730a",
+              "quote": "unauthorised drone activity",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the effect of the throttling on Ukraine's defences.",
+              "sources": [
+                "6c58795d918d"
+              ]
+            },
+            {
+              "text": "Notes this was the first acknowledgement, two months after restrictions began in October.",
+              "sources": [
+                "6c58795d918d",
+                "61fecb5e1812"
+              ]
+            },
+            {
+              "text": "Attributes to SpaceX the characterisation of Ukraine's drone use as unauthorised.",
+              "sources": [
+                "61fecb5e1812",
+                "731f9efa730a"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "50c21f7587b2",
+              "quote": "because of their drone attacks against Russia",
+              "field": "headline"
+            },
+            {
+              "article_id": "a2955b2b264e",
+              "quote": "first ‘throttling’ explanation",
+              "field": "headline"
+            },
+            {
+              "article_id": "a2955b2b264e",
+              "quote": "3,500 Starshield roaming lines",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the drone use as attacks against Russia.",
+              "sources": [
+                "50c21f7587b2"
+              ]
+            },
+            {
+              "text": "Reports SpaceX's claim that it provides about 3,500 Starshield roaming lines through a US Air Force contract.",
+              "sources": [
+                "a2955b2b264e"
+              ]
+            },
+            {
+              "text": "Emphasises SpaceX's position that its contracts do not permit drone use.",
+              "sources": [
+                "50c21f7587b2",
+                "a2955b2b264e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the effect of the restrictions on Ukraine's defences.",
+          "sources": [
+            "6c58795d918d"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the restrictions were first imposed in October, two months earlier.",
+          "sources": [
+            "6c58795d918d",
+            "61fecb5e1812"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the Starshield roaming lines provided through a US Air Force contract.",
+          "sources": [
+            "a2955b2b264e"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6c58795d918d",
+              "quote": "SpaceX admits to throttling Ukraine's Starlink",
+              "field": "headline"
+            },
+            {
+              "article_id": "50c21f7587b2",
+              "quote": "because of their drone attacks against Russia",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Includes the effect on Ukraine's defences and the description of the drone use as attacks against Russia.",
+              "sources": [
+                "6c58795d918d",
+                "50c21f7587b2"
+              ]
+            },
+            {
+              "text": "Reports the US Air Force Starshield contract detail from SpaceX's statement.",
+              "sources": [
+                "a2955b2b264e"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "047197671f96",
+              "quote": "satellite speed restrictions in Ukraine are tied to drone warfare use",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports SpaceX's explanation that drone use was not permitted in its contracts.",
+              "sources": [
+                "047197671f96"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "SpaceX has acknowledged restricting the speed of Starlink satellite internet used by Ukraine, saying in a statement on Wednesday that it acted over Ukraine's use of the systems with drones. The company said drone use was not permitted under its contracts. The restrictions were first imposed in October.",
+        "sources": [
+          "6c58795d918d",
+          "50c21f7587b2",
+          "61fecb5e1812",
+          "a2955b2b264e",
+          "047197671f96",
+          "731f9efa730a"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that SpaceX acknowledged restricting Ukraine's Starlink speeds and tied this to drone use. Centre outlets add the impact on Ukraine's defences and the October timing, while right-leaning outlets add drone attacks on Russia and a US Air Force contract. No outlet disputes another, and the East-bloc report matches the West.",
+        "sources": [
+          "6c58795d918d",
+          "50c21f7587b2",
+          "61fecb5e1812",
+          "a2955b2b264e",
+          "047197671f96",
+          "731f9efa730a"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8c38df06807f",
+      "title": "Death toll from El Niño-linked Peru mudslide rises to 61",
+      "rank": 7,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "597a735b03da",
+          "outlet_id": "mirror",
+          "headline": "Peru landslide kills at least 23 including children as cars and buses buried during El Nino storm",
+          "snippet": "Heavy rains brought by El Nino caused a huge stretch of ground to slip onto a remote highway linking Peru's coastal cities to Brazil",
+          "url": "https://www.mirror.co.uk/news/world-news/peru-landslide-puno-san-gaban-38005517",
+          "published_at": "2026-12-23T07:40:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38005520.ece/ALTERNATES/s615/0_PERU-CLIMATE-AVALANCHE-EL-NINO.jpg"
+        },
+        {
+          "id": "bacaad1c9376",
+          "outlet_id": "thehindu",
+          "headline": "Death toll from landslide in southern Peru climbs to 34",
+          "snippet": "December 21 ​landslide struck ‌a 200-metre stretch of Peru's Interoceanic Highway, blocking transport between Puno and the country's Amazonian Madre de Dios ‌region.",
+          "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+          "published_at": "2026-12-23T13:23:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/e6ogvz/article71849114.ece/alternates/LANDSCAPE_1200/2026-12-22T233437Z_556628900_UP1EMCM1THLVW_RTRMADP_3_PERU-WEATHER.JPG"
+        },
+        {
+          "id": "c700337b5865",
+          "outlet_id": "france24",
+          "headline": "Death toll from Peru mudslide linked to El Nino rises to 61",
+          "snippet": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, after the disaster triggered by rains linked to the El Nino weather phenomenon. There are now 61…",
+          "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+          "published_at": "2026-12-23T21:29:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f5c6f926-ff17-11f1-9f37-93f4f5b28d02/w:1024/p:16x9/fded83c759e83105c76a20cf32945442a6593b6b.jpg"
+        },
+        {
+          "id": "d975b86e2400",
+          "outlet_id": "france24",
+          "headline": "Dozens killed by El Niño-fueled heavy rain in Peru",
+          "snippet": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the…",
+          "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+          "published_at": "2026-12-24T03:31:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1024/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg"
+        },
+        {
+          "id": "4101c24e9fe6",
+          "outlet_id": "scmp",
+          "headline": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+          "snippet": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenomenon. There are now…",
+          "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+          "published_at": "2026-12-24T05:46:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/0e837718-84f7-4908-8af3-c3d547d4d579_1c5736ff.jpg?itok=bKLP-2Xn&v=1798091202"
+        },
+        {
+          "id": "2952214740d6",
+          "outlet_id": "thehindu",
+          "headline": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+          "snippet": "Authorities have declared a “state of emergency” in the San Gaban district because of the danger posed by ongoing heavy rains",
+          "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+          "published_at": "2026-12-24T06:26:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qi0plq/article71851805.ece/alternates/LANDSCAPE_1200/2026-11-11T020603Z_1736441952_RC239OAA1R3Q_RTRMADP_3_CLIMATE-COP31-DISASTER-WARNING.JPG"
+        },
+        {
+          "id": "eab5ce5c6fa3",
+          "outlet_id": "france24",
+          "headline": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+          "snippet": "In San Bagan, southeastern Peru, heavy rain triggered a mudslide that destroyed a two-kilometre stretch of highway. At least 61 people are confirmed dead, according to civil defence officials.",
+          "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+          "published_at": "2026-12-24T12:22:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/527dc2e4-ff90-11f1-9c81-216aed18483f/w:1024/p:16x9/Peru-mudslide0.png"
+        },
+        {
+          "id": "1736097aeca1",
+          "outlet_id": "bbc",
+          "headline": "Peru landslide death toll jumps as rescue efforts continue",
+          "snippet": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+          "published_at": "2026-12-24T13:07:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The death toll rose to 61.",
+          "sources": [
+            "c700337b5865",
+            "4101c24e9fe6",
+            "2952214740d6",
+            "eab5ce5c6fa3"
+          ]
+        },
+        {
+          "text": "The disaster was triggered by heavy rains linked to the El Niño weather phenomenon.",
+          "sources": [
+            "597a735b03da",
+            "c700337b5865",
+            "d975b86e2400",
+            "4101c24e9fe6",
+            "2952214740d6",
+            "eab5ce5c6fa3",
+            "1736097aeca1"
+          ]
+        },
+        {
+          "text": "The slide hit a road or highway in southeastern or southern Peru.",
+          "sources": [
+            "597a735b03da",
+            "bacaad1c9376",
+            "c700337b5865",
+            "d975b86e2400",
+            "4101c24e9fe6",
+            "eab5ce5c6fa3",
+            "1736097aeca1"
+          ]
+        },
+        {
+          "text": "Vehicles were buried by the slide.",
+          "sources": [
+            "597a735b03da",
+            "d975b86e2400",
+            "1736097aeca1"
+          ]
+        },
+        {
+          "text": "Homes were destroyed.",
+          "sources": [
+            "d975b86e2400",
+            "1736097aeca1"
+          ]
+        },
+        {
+          "text": "Dozens of people remain missing.",
+          "sources": [
+            "d975b86e2400",
+            "4101c24e9fe6"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "597a735b03da",
+              "quote": "kills at least 23 including children",
+              "field": "headline"
+            },
+            {
+              "article_id": "597a735b03da",
+              "quote": "cars and buses buried during El Nino storm",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with children among the dead and cars and buses being buried.",
+              "sources": [
+                "597a735b03da"
+              ]
+            },
+            {
+              "text": "Describes the road as a remote highway linking Peru's coastal cities to Brazil.",
+              "sources": [
+                "597a735b03da"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "c700337b5865",
+              "quote": "Death toll from Peru mudslide linked to El Nino rises to 61",
+              "field": "headline"
+            },
+            {
+              "article_id": "d975b86e2400",
+              "quote": "60 remain missing",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1736097aeca1",
+              "quote": "death toll jumps as rescue efforts continue",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the rising death toll, attributed to civil defence officials.",
+              "sources": [
+                "c700337b5865",
+                "eab5ce5c6fa3",
+                "1736097aeca1"
+              ]
+            },
+            {
+              "text": "Notes people still missing and ongoing rescue efforts.",
+              "sources": [
+                "d975b86e2400",
+                "1736097aeca1"
+              ]
+            },
+            {
+              "text": "Describes destroyed homes and highway.",
+              "sources": [
+                "d975b86e2400",
+                "eab5ce5c6fa3",
+                "1736097aeca1"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention people missing or a death toll of 61.",
+          "sources": [
+            "c700337b5865",
+            "d975b86e2400",
+            "eab5ce5c6fa3"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention children among the dead.",
+          "sources": [
+            "597a735b03da"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Length of the highway stretch hit: the Hindu says 200 metres, while France 24 says a two-kilometre stretch was destroyed.",
+          "asserted_by": [
+            "bacaad1c9376"
+          ],
+          "disputed_by": [
+            "eab5ce5c6fa3"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "597a735b03da",
+              "quote": "cars and buses buried during El Nino storm",
+              "field": "headline"
+            },
+            {
+              "article_id": "1736097aeca1",
+              "quote": "rescue efforts continue",
+              "field": "headline"
+            },
+            {
+              "article_id": "d975b86e2400",
+              "quote": "Dozens killed by El Niño-fueled heavy rain in Peru",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the El Niño link, buried vehicles and destroyed homes.",
+              "sources": [
+                "597a735b03da",
+                "d975b86e2400",
+                "1736097aeca1"
+              ]
+            },
+            {
+              "text": "Reports the toll rising to 61 per civil defence officials.",
+              "sources": [
+                "c700337b5865",
+                "eab5ce5c6fa3"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "bacaad1c9376",
+              "quote": "blocking transport between Puno and the country's Amazonian Madre de Dios",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4101c24e9fe6",
+              "quote": "Dozens missing in Peru",
+              "field": "headline"
+            },
+            {
+              "article_id": "2952214740d6",
+              "quote": "declared a “state of emergency” in the San Gaban district",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes the slide hit the Interoceanic Highway, blocking transport between Puno and Madre de Dios.",
+              "sources": [
+                "bacaad1c9376"
+              ]
+            },
+            {
+              "text": "Reports a state of emergency declared in San Gaban district over ongoing heavy rains.",
+              "sources": [
+                "2952214740d6"
+              ]
+            },
+            {
+              "text": "Leads with dozens missing.",
+              "sources": [
+                "4101c24e9fe6"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [
+        {
+          "topic": "Length of the highway stretch affected.",
+          "west": {
+            "text": "The mudslide destroyed a two-kilometre stretch of highway.",
+            "sources": [
+              "eab5ce5c6fa3"
+            ]
+          },
+          "east": {
+            "text": "The landslide struck a 200-metre stretch of the Interoceanic Highway.",
+            "sources": [
+              "bacaad1c9376"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "text": "A mud-and-rock avalanche triggered by heavy rains linked to El Niño struck a highway in southeastern Peru, burying vehicles and destroying homes. Reported deaths rose from at least 23 to 61, with dozens more missing.",
+        "sources": [
+          "597a735b03da",
+          "bacaad1c9376",
+          "c700337b5865",
+          "d975b86e2400",
+          "4101c24e9fe6",
+          "2952214740d6",
+          "eab5ce5c6fa3",
+          "1736097aeca1"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report an El Niño-linked rain-triggered slide on a Peruvian highway, with the toll rising to 61. Left coverage leads with children and buried buses, centre with the rising toll and rescue, East with blocked transport and a state of emergency. The length of the stretch hit differs: 200 metres versus two kilometres.",
+        "sources": [
+          "597a735b03da",
+          "c700337b5865",
+          "1736097aeca1",
+          "bacaad1c9376",
+          "2952214740d6",
+          "4101c24e9fe6",
+          "eab5ce5c6fa3"
+        ]
+      },
+      "validation": {
+        "kept": 33,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "2ccd41bc957d",
+      "title": "Winter storms disrupt US holiday travel",
+      "rank": 8,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "01c7e97d2d6b",
+          "outlet_id": "cgtn",
+          "headline": "Severe weather threatens record US holiday travel",
+          "snippet": "",
+          "url": "https://newsus.cgtn.com/news/2026-12-24/Severe-weather-threatens-record-US-holiday-travel-1T7QPkwAhvq/p.html",
+          "published_at": "2026-12-23T23:15:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://newsus.cgtn.com/news/2026-12-24/Severe-weather-threatens-record-US-holiday-travel-1T7QPkwAhvq/img/dd580d28c01044308c04c07e3414220b/dd580d28c01044308c04c07e3414220b-1280.jpeg"
+        },
+        {
+          "id": "d9a0dc97dfd8",
+          "outlet_id": "france24",
+          "headline": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+          "snippet": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to…",
+          "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+          "published_at": "2026-12-24T07:39:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1024/p:16x9/AP26357482611643.jpg"
+        },
+        {
+          "id": "258a995d7d00",
+          "outlet_id": "aljazeera",
+          "headline": "Holiday travellers face delays as storms sweep across US",
+          "snippet": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
+          "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
+          "published_at": "2026-12-24T09:59:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8d65210a81ec",
+          "outlet_id": "bbc",
+          "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "snippet": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+          "published_at": "2026-12-24T11:15:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3401/live/a9730cb0-ff97-11f1-9dfe-497ae87e6995.jpg"
+        },
+        {
+          "id": "a68530e89123",
+          "outlet_id": "france24",
+          "headline": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+          "snippet": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous…",
+          "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+          "published_at": "2026-12-24T11:40:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/362e5bf0-ff8e-11f1-8d01-93f4f5b28d02/w:1024/p:16x9/EN-20261224-121307-121455-CS.jpg"
+        },
+        {
+          "id": "c623366fe6a9",
+          "outlet_id": "nbc",
+          "headline": "Deadly holiday storm hits East Coast after pummeling Midwest",
+          "snippet": "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s…",
+          "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
+          "published_at": "2026-12-24T13:06:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tm-tdy-cln-weather-pd5o5h.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Severe winter storms are disrupting holiday travel across the United States.",
+          "sources": [
+            "01c7e97d2d6b",
+            "d9a0dc97dfd8",
+            "258a995d7d00",
+            "8d65210a81ec",
+            "a68530e89123",
+            "c623366fe6a9"
+          ]
+        },
+        {
+          "text": "Flights have been delayed or cancelled in large numbers.",
+          "sources": [
+            "d9a0dc97dfd8",
+            "8d65210a81ec"
+          ]
+        },
+        {
+          "text": "Heavy rain is part of the weather, with flooding or flood warnings expected in the east.",
+          "sources": [
+            "d9a0dc97dfd8",
+            "8d65210a81ec",
+            "a68530e89123"
+          ]
+        },
+        {
+          "text": "Millions of Americans are affected by the travel disruption.",
+          "sources": [
+            "8d65210a81ec",
+            "a68530e89123"
+          ]
+        },
+        {
+          "text": "The disruption is hitting the East Coast or eastern US on Christmas Eve.",
+          "sources": [
+            "d9a0dc97dfd8",
+            "8d65210a81ec",
+            "c623366fe6a9"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c623366fe6a9",
+              "quote": "Deadly holiday storm hits East Coast after pummeling Midwest",
+              "field": "headline"
+            },
+            {
+              "article_id": "c623366fe6a9",
+              "quote": "tornadoes in Texas",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the storm being deadly and traces its path from the Midwest to the East Coast.",
+              "sources": [
+                "c623366fe6a9"
+              ]
+            },
+            {
+              "text": "Highlights the range of weather, from snowstorms in Minneapolis to tornadoes in Texas.",
+              "sources": [
+                "c623366fe6a9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d9a0dc97dfd8",
+              "quote": "Heavy rain and snow disrupt holiday air travel",
+              "field": "headline"
+            },
+            {
+              "article_id": "8d65210a81ec",
+              "quote": "hundreds more flights are delayed or cancelled",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a68530e89123",
+              "quote": "the busiest day of the year at US airports",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on air travel, with flight delays and cancellations.",
+              "sources": [
+                "d9a0dc97dfd8",
+                "8d65210a81ec",
+                "a68530e89123"
+              ]
+            },
+            {
+              "text": "Notes heavy rain and flood warnings in the north-east.",
+              "sources": [
+                "d9a0dc97dfd8",
+                "8d65210a81ec"
+              ]
+            },
+            {
+              "text": "Notes the disruption fell on the busiest day of the year at US airports.",
+              "sources": [
+                "a68530e89123"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not describe the storm as deadly.",
+          "sources": [
+            "c623366fe6a9"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention tornadoes in Texas.",
+          "sources": [
+            "c623366fe6a9"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention flight delays or cancellations.",
+          "sources": [
+            "d9a0dc97dfd8",
+            "8d65210a81ec"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8d65210a81ec",
+              "quote": "more travel disruption ahead for millions of Americans",
+              "field": "headline"
+            },
+            {
+              "article_id": "c623366fe6a9",
+              "quote": "Deadly holiday storm",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Gives regional detail on flooding, flight cancellations and the storm's path across the country.",
+              "sources": [
+                "d9a0dc97dfd8",
+                "8d65210a81ec",
+                "a68530e89123",
+                "c623366fe6a9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "01c7e97d2d6b",
+              "quote": "Severe weather threatens record US holiday travel",
+              "field": "headline"
+            },
+            {
+              "article_id": "258a995d7d00",
+              "quote": "Holiday travellers face delays as storms sweep across US",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the story in general terms as storms disrupting holiday travel, with one headline noting record travel volumes.",
+              "sources": [
+                "01c7e97d2d6b",
+                "258a995d7d00"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Storms bringing snow, heavy rain and fierce winds disrupted US holiday travel on Christmas Eve, with flight delays and cancellations nationwide. Flood warnings were issued in parts of the North East, and one outlet describes the storm system as deadly after it moved from the Midwest to the East Coast.",
+        "sources": [
+          "01c7e97d2d6b",
+          "d9a0dc97dfd8",
+          "258a995d7d00",
+          "8d65210a81ec",
+          "a68530e89123",
+          "c623366fe6a9"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 25,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "856057baed24",
+      "title": "Sheikh Hasina plans return to Bangladesh despite death sentence",
+      "rank": 9,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0683ca3407c8",
+          "outlet_id": "guardian",
+          "headline": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+          "snippet": "Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on protesters in 2024 Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from exile on…",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+          "published_at": "2026-12-24T02:00:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=460&quality=85&auto=format&fit=max&s=77febe2585f2041ac1a479ca75dbdead"
+        },
+        {
+          "id": "099a0188d2d2",
+          "outlet_id": "thehindu",
+          "headline": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+          "snippet": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the…",
+          "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
+          "published_at": "2026-12-24T02:49:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ivz943/article71850345.ece/alternates/LANDSCAPE_1200/HG_670_Mrs_Hasina_Shekh-003.jpg"
+        },
+        {
+          "id": "75281c5b6315",
+          "outlet_id": "thehindu",
+          "headline": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
+          "snippet": "Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War. She later deferred her return to an unspecified…",
+          "url": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece",
+          "published_at": "2026-12-24T07:09:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/cd4e6t/article71851940.ece/alternates/LANDSCAPE_1200/Nearby1_G39GVIU2C.1G39GVJAVL.3.jpg"
+        },
+        {
+          "id": "8a2f72d9de6a",
+          "outlet_id": "thehindu",
+          "headline": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+          "snippet": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West…",
+          "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+          "published_at": "2026-12-24T09:54:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/national/sbmgt2/article71851506.ece/alternates/LANDSCAPE_1200/SheikhHasina.jpg"
+        },
+        {
+          "id": "849b3834c39b",
+          "outlet_id": "france24",
+          "headline": "Bangladesh: Hasina plans return despite death sentence",
+          "snippet": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity…",
+          "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
+          "published_at": "2026-12-24T11:37:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/be7b787e-ff8b-11f1-93fe-93f4f5b28d02/w:1024/p:16x9/EN-20261224-120751-120943-CS.jpg"
+        },
+        {
+          "id": "0fbe4c68476e",
+          "outlet_id": "bbc",
+          "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "snippet": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "published_at": "2026-12-24T12:46:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
+        },
+        {
+          "id": "d117dddd7bf6",
+          "outlet_id": "nyt",
+          "headline": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+          "snippet": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+          "published_at": "2026-12-24T13:11:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Sheikh Hasina, Bangladesh's ousted former prime minister, has said she plans to return to the country.",
+          "sources": [
+            "0683ca3407c8",
+            "75281c5b6315",
+            "8a2f72d9de6a",
+            "849b3834c39b",
+            "0fbe4c68476e",
+            "d117dddd7bf6"
+          ]
+        },
+        {
+          "text": "She faces a death sentence in Bangladesh.",
+          "sources": [
+            "0683ca3407c8",
+            "849b3834c39b",
+            "0fbe4c68476e",
+            "d117dddd7bf6"
+          ]
+        },
+        {
+          "text": "The death sentence was for crimes against humanity.",
+          "sources": [
+            "0683ca3407c8",
+            "849b3834c39b"
+          ]
+        },
+        {
+          "text": "She has been living in exile in India.",
+          "sources": [
+            "8a2f72d9de6a",
+            "849b3834c39b",
+            "d117dddd7bf6"
+          ]
+        },
+        {
+          "text": "Her planned return is reported for Saturday or for 26 December.",
+          "sources": [
+            "0683ca3407c8",
+            "849b3834c39b",
+            "8a2f72d9de6a"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0683ca3407c8",
+              "quote": "Fugitive Bangladeshi former prime minister Sheikh Hasina",
+              "field": "snippet"
+            },
+            {
+              "article_id": "0683ca3407c8",
+              "quote": "her aide says",
+              "field": "headline"
+            },
+            {
+              "article_id": "d117dddd7bf6",
+              "quote": "Bangladesh Tightens Security",
+              "field": "headline"
+            },
+            {
+              "article_id": "d117dddd7bf6",
+              "quote": "following a student-led revolution",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the death sentence in the context of a 2024 crackdown on protesters and a student-led revolution.",
+              "sources": [
+                "0683ca3407c8",
+                "d117dddd7bf6"
+              ]
+            },
+            {
+              "text": "Reports that Bangladesh has tightened security after her vow to return.",
+              "sources": [
+                "d117dddd7bf6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "849b3834c39b",
+              "quote": "Hasina plans return despite death sentence",
+              "field": "headline"
+            },
+            {
+              "article_id": "0fbe4c68476e",
+              "quote": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death sentence she faces on return.",
+              "sources": [
+                "849b3834c39b",
+                "0fbe4c68476e"
+              ]
+            },
+            {
+              "text": "Describes her vow to return as dividing Bangladesh.",
+              "sources": [
+                "0fbe4c68476e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that Bangladesh has tightened security in response to her vow to return.",
+          "sources": [
+            "d117dddd7bf6"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the 2024 crackdown on protesters or student-led revolution behind her exile and sentence.",
+          "sources": [
+            "0683ca3407c8",
+            "d117dddd7bf6"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "849b3834c39b",
+              "quote": "Hasina plans return despite death sentence",
+              "field": "headline"
+            },
+            {
+              "article_id": "d117dddd7bf6",
+              "quote": "Bangladesh Tightens Security",
+              "field": "headline"
+            },
+            {
+              "article_id": "0683ca3407c8",
+              "quote": "sentenced to death in absentia for crimes against humanity",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death sentence and the 2024 events surrounding her ouster.",
+              "sources": [
+                "0683ca3407c8",
+                "849b3834c39b",
+                "0fbe4c68476e",
+                "d117dddd7bf6"
+              ]
+            },
+            {
+              "text": "Covers domestic reaction in Bangladesh, including security measures and division.",
+              "sources": [
+                "0fbe4c68476e",
+                "d117dddd7bf6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "75281c5b6315",
+              "quote": "spirit of good neighbourly relations",
+              "field": "headline"
+            },
+            {
+              "article_id": "8a2f72d9de6a",
+              "quote": "plans to end exile in India, return home on Dec. 26",
+              "field": "headline"
+            },
+            {
+              "article_id": "099a0188d2d2",
+              "quote": "a look back at Sheikh Hasina’s first homecoming in 1981",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the India–Bangladesh dimension, including a UN call for both to resolve the issue.",
+              "sources": [
+                "75281c5b6315"
+              ]
+            },
+            {
+              "text": "Details logistics: an initial 16 December plan later deferred, and supporters asked to gather at the Jashore border.",
+              "sources": [
+                "75281c5b6315",
+                "8a2f72d9de6a"
+              ]
+            },
+            {
+              "text": "Recalls her 1981 return to Dhaka after six years in exile.",
+              "sources": [
+                "099a0188d2d2"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Sheikh Hasina, Bangladesh's ousted former prime minister in exile in India, plans to return home, with reports citing Saturday or 26 December. She was sentenced to death in absentia for crimes against humanity over a 2024 crackdown on protesters. Bangladesh has tightened security, and the UN urged India and Bangladesh to resolve the issue.",
+        "sources": [
+          "0683ca3407c8",
+          "8a2f72d9de6a",
+          "849b3834c39b",
+          "d117dddd7bf6",
+          "75281c5b6315",
+          "0fbe4c68476e"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report that Hasina plans to return to Bangladesh from exile in India. West-bloc outlets lead with her death sentence and domestic reaction, while East-bloc coverage, all from The Hindu, stresses India–Bangladesh relations, a UN appeal, return logistics and her 1981 homecoming. No direct contradictions appear.",
+        "sources": [
+          "0683ca3407c8",
+          "849b3834c39b",
+          "0fbe4c68476e",
+          "d117dddd7bf6",
+          "75281c5b6315",
+          "8a2f72d9de6a",
+          "099a0188d2d2"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "891b819370d2",
+      "title": "US chip export curbs bill draws pushback from Trump, allies and China",
+      "rank": 10,
+      "outlet_count": 4,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "82ed5e66f1b4",
+          "outlet_id": "cgtn",
+          "headline": "'Unnecessary and ill-advised': US allies push back on chip controls",
+          "snippet": "The European Union and the Netherlands have voiced strong opposition to a new US export control legislation, which they say could undermine their regulatory autonomy and disrupt global semiconductor…",
+          "url": "https://news.cgtn.com/news/2026-12-23/-Unnecessary-and-ill-advised-US-allies-push-back-on-chip-controls-1T6rj6lbiTK/p.html",
+          "published_at": "2026-12-23T04:18:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-23/-Unnecessary-and-ill-advised-US-allies-push-back-on-chip-controls-1T6rj6lbiTK/img/c6eab7eb029341fa889ac74e3ecea236/c6eab7eb029341fa889ac74e3ecea236-750.png"
+        },
+        {
+          "id": "25ce4eb63ee3",
+          "outlet_id": "cgtn",
+          "headline": "A 331-0 vote: Why US chip curbs could backfire",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-23/A-331-0-vote-Why-US-chip-curbs-could-backfire-1T6srKwv2Vy/p.html",
+          "published_at": "2026-12-23T05:00:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-23/A-331-0-vote-Why-US-chip-curbs-could-backfire-1T6srKwv2Vy/img/4f47143bac544efc893df208f80693e2/4f47143bac544efc893df208f80693e2-750.png"
+        },
+        {
+          "id": "8e3867fe7667",
+          "outlet_id": "huffpost",
+          "headline": "China Weighs Broader Rare Earth Export Curbs In Showdown Over U.S. Chips Bill, Sources Say",
+          "snippet": "Donald Trump declined to say whether he would sign legislation to limit Beijing’s access to advanced artificial intelligence chips.",
+          "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a",
+          "published_at": "2026-12-23T10:55:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "016189376c44",
+          "outlet_id": "axios",
+          "headline": "Trump warns China chip curbs could force trade war, hinting at veto",
+          "snippet": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. Why it…",
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+          "published_at": "2026-12-23T12:34:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/CP3edCfbCmW9_YdNnuMZnFtHaAc=/0x622:7260x4705/1366x768/2026/12/23/1798026173639.jpeg"
+        },
+        {
+          "id": "82d1ddcbddc5",
+          "outlet_id": "guardian",
+          "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "snippet": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions…",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "published_at": "2026-12-23T17:14:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=460&quality=85&auto=format&fit=max&s=97f6d70ba2302ef06ea530fe73beb702"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "New US legislation would curb exports of chips, described as advanced AI chips, to China.",
+          "sources": [
+            "8e3867fe7667",
+            "016189376c44",
+            "82d1ddcbddc5",
+            "82ed5e66f1b4",
+            "25ce4eb63ee3"
+          ]
+        },
+        {
+          "text": "China is reportedly considering new or broader rare earth export restrictions in response to the US chip curbs.",
+          "sources": [
+            "8e3867fe7667",
+            "82d1ddcbddc5"
+          ]
+        },
+        {
+          "text": "Trump has not committed to signing the bill.",
+          "sources": [
+            "8e3867fe7667",
+            "016189376c44"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "8e3867fe7667",
+              "quote": "China Weighs Broader Rare Earth Export Curbs In Showdown Over U.S. Chips Bill",
+              "field": "headline"
+            },
+            {
+              "article_id": "82d1ddcbddc5",
+              "quote": "Beijing has shown it is willing to weaponise its dominance of critical minerals",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with China's reported consideration of rare earth export restrictions as a response to the chips bill.",
+              "sources": [
+                "8e3867fe7667",
+                "82d1ddcbddc5"
+              ]
+            },
+            {
+              "text": "Notes Trump declined to say whether he would sign the legislation.",
+              "sources": [
+                "8e3867fe7667"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "016189376c44",
+              "quote": "Trump warns China chip curbs could force trade war, hinting at veto",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's warning that the curbs could hurt the stock market and cause a trade war, and his hints at a veto.",
+              "sources": [
+                "016189376c44"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's warning that the curbs could hurt the stock market or cause a trade war.",
+          "sources": [
+            "016189376c44"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention China's reported consideration of rare earth export restrictions.",
+          "sources": [
+            "8e3867fe7667",
+            "82d1ddcbddc5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "82d1ddcbddc5",
+              "quote": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "field": "headline"
+            },
+            {
+              "article_id": "016189376c44",
+              "quote": "hinting at veto",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds China's possible rare earth retaliation and Trump's reluctance to sign the bill.",
+              "sources": [
+                "8e3867fe7667",
+                "82d1ddcbddc5",
+                "016189376c44"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "82ed5e66f1b4",
+              "quote": "'Unnecessary and ill-advised': US allies push back on chip controls",
+              "field": "headline"
+            },
+            {
+              "article_id": "25ce4eb63ee3",
+              "quote": "Why US chip curbs could backfire",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds opposition from the EU and the Netherlands, who say the law could undermine their regulatory autonomy.",
+              "sources": [
+                "82ed5e66f1b4"
+              ]
+            },
+            {
+              "text": "Highlights the 331-0 vote and frames the curbs as potentially backfiring.",
+              "sources": [
+                "25ce4eb63ee3"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A US bill to curb advanced AI chip exports to China, which CGTN says passed 331-0, has drawn pushback. Trump warned it could cause a trade war and hinted at a veto, the EU and Netherlands voiced opposition, and China is reportedly weighing rare earth export curbs.",
+        "sources": [
+          "25ce4eb63ee3",
+          "016189376c44",
+          "8e3867fe7667",
+          "82ed5e66f1b4",
+          "82d1ddcbddc5"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a US chip export curbs bill meeting resistance. Left outlets lead with China's reported rare earth response, the centre outlet with Trump's trade war warning and veto hints, and the East-bloc outlet with EU and Dutch opposition and the 331-0 vote. No direct contradictions appear.",
+        "sources": [
+          "8e3867fe7667",
+          "82d1ddcbddc5",
+          "016189376c44",
+          "82ed5e66f1b4",
+          "25ce4eb63ee3"
+        ]
+      },
+      "validation": {
+        "kept": 20,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
