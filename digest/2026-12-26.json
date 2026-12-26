@@ -1,0 +1,3928 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T12:43:41.229853Z",
+  "date": "2026-12-26",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.577806,
+    "outlets_polled": 29,
+    "articles_collected": 537,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 294,
+      "dropped_by_reason": {
+        "untrusted_text": 2
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "a38ea1ed9f70",
+      "title": "Russia strikes Kyiv with missiles shortly after Christmas ceasefire ends",
+      "rank": 1,
+      "outlet_count": 16,
+      "coverage": {
+        "lean": {
+          "left": 5,
+          "centre": 3,
+          "right": 4
+        },
+        "bloc": {
+          "west": 12,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "189003f16ef9",
+          "outlet_id": "nbc",
+          "headline": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+          "snippet": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
+          "url": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
+          "published_at": "2026-12-25T23:50:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798242614021_nn_rsa_christmas_ceasefire_ends_261225_S3_1920x1080-20l3do.jpg"
+        },
+        {
+          "id": "7593cc2fc637",
+          "outlet_id": "huffpost",
+          "headline": "Russia Wastes No Time Returning To War After U.S.-Brokered Ceasefire Ends",
+          "snippet": "The mayor of Kyiv said Ukraine’s capital city was hit by missiles just after the 48-hour Christmas ceasefire ended at midnight.",
+          "url": "https://www.huffpost.com/entry/russia-ukraine-war-christmas-ceasefire-ends_n_6b2f04ece4b08783e2773b3c",
+          "published_at": "2026-12-26T00:14:40Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2f11faff0313",
+          "outlet_id": "japantimes",
+          "headline": "Russian missiles target Kyiv after Christmas truce ends",
+          "snippet": "The ceasefire, which started late Wednesday, had seen a marked drop-off in large-scale attacks, though each side had accused the other of violations.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+          "published_at": "2026-12-26T00:28:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/thumbs/400x400/581225.jpg"
+        },
+        {
+          "id": "bed8f4c9615f",
+          "outlet_id": "scmp",
+          "headline": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+          "snippet": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At least two explosions…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+          "published_at": "2026-12-26T02:00:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/33beb5bc-c098-409e-b4ea-91a6373af427_6c371ff7.jpg?itok=vgck38T6&v=1798250426"
+        },
+        {
+          "id": "b76243d8d392",
+          "outlet_id": "thehindu",
+          "headline": "Russian missiles target Kyiv after Christmas truce ends",
+          "snippet": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "published_at": "2026-12-26T02:56:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/d91hzr/article71858318.ece/alternates/LANDSCAPE_1200/AFP_E3EF6WG.jpg"
+        },
+        {
+          "id": "4897063e26e6",
+          "outlet_id": "nypost",
+          "headline": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+          "snippet": "Kyiv was hit about 10 minutes after the first of three 48-hour cease-fires expired, leaving a residential building damaged and 11 people injured, the Kyiv Independent reported, citing city officials.",
+          "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+          "published_at": "2026-12-26T04:28:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffirefighter-extinguishes-fire-building-housing-152976140.jpg?w%3D1024"
+        },
+        {
+          "id": "6c94ba60d8c7",
+          "outlet_id": "mirror",
+          "headline": "Kyiv left without water as Russia strikes Ukrainian capital an hour after ceasefire ends",
+          "snippet": "At least two people have been killed and 15 others have been injured after Russia unleashed overnight strikes on Ukraine hours after a 48-hour Christmas ceasefire ended",
+          "url": "https://www.mirror.co.uk/news/world-news/russia-strikes-ukraine-power-plants-38013516",
+          "published_at": "2026-12-26T05:51:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38013685.ece/ALTERNATES/s615/0_UKRAINE-RUSSIA-CONFLICT-WAR.jpg"
+        },
+        {
+          "id": "3ba950f6ddf5",
+          "outlet_id": "france24",
+          "headline": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+          "snippet": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents…",
+          "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+          "published_at": "2026-12-26T06:05:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg"
+        },
+        {
+          "id": "bedc095c4669",
+          "outlet_id": "examiner",
+          "headline": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+          "snippet": "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at…",
+          "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "published_at": "2026-12-26T06:07:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/image-collage-t3znexeaa-1798265003511-e1798265049818.jpg?1798247058&w=1023"
+        },
+        {
+          "id": "4fe1ab4349b5",
+          "outlet_id": "thesun",
+          "headline": "Putin blitzes Ukraine with missile strike killing two and leaving 23 injured just an hour after Christmas ceasefire ends",
+          "snippet": "VLADIMIR Putin has bombarded Ukraine just one hour after the end of a Christmas truce. Russian ballistic missiles and drones rained down on Kyiv, Zaporizhzhia and other cities overnight, killing at…",
+          "url": "https://www.thesun.co.uk/news/41506168/putin-blitzes-kyiv-missiles-after-ceasefire/",
+          "published_at": "2026-12-26T07:27:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-iy5qas4o9-1798270003126.jpg?quality%3D90%26"
+        },
+        {
+          "id": "ca89950e8c39",
+          "outlet_id": "npr",
+          "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "snippet": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "published_at": "2026-12-26T09:09:57Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "9a1367442d24",
+          "outlet_id": "bbc",
+          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "snippet": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "published_at": "2026-12-26T09:35:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"
+        },
+        {
+          "id": "5d58fd50af79",
+          "outlet_id": "moscowtimes",
+          "headline": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+          "snippet": "The first of three planned 48-hour ceasefires ended just over an hour before Kyiv mayor Vitali Klitschko reported the attack.",
+          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+          "published_at": "2026-12-26T10:11:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/f0/2026-12-26t092113z-1638305501-rc2kfpaybrha-rtrmadp-3-ukraine.jpg"
+        },
+        {
+          "id": "5882d1ec5385",
+          "outlet_id": "dailymail",
+          "headline": "Russia strikes Ukraine hour after Christmas ceasefire ends: 'Ballistic missile attack' leaves one dead and 13 injured",
+          "snippet": "Vitali Klitschko, the mayor of Ukraine's capital Kyiv, told residents to seek shelter as missiles began to hit the city at around 10pm.",
+          "url": "https://www.dailymail.com/news/article-16394569/Russia-strikes-Ukraine-hour-Christmas-ceasefire.html",
+          "published_at": "2026-12-26T10:42:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/26/09/113284745-0-image-a-12_1798276517550.jpg"
+        },
+        {
+          "id": "211d188ee7ee",
+          "outlet_id": "nbc",
+          "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "snippet": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+          "published_at": "2026-12-26T11:17:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26359481498546-7604e8.jpg"
+        },
+        {
+          "id": "6a20083cc081",
+          "outlet_id": "guardian",
+          "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "snippet": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly…",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published_at": "2026-12-26T11:31:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=460&quality=85&auto=format&fit=max&s=cab20c95f0ac8dfc5f8f84bdf9d814ae"
+        },
+        {
+          "id": "f09b4c2aa74b",
+          "outlet_id": "nyt",
+          "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "snippet": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "published_at": "2026-12-26T11:36:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia struck Kyiv with missiles soon after a Christmas ceasefire ended.",
+          "sources": [
+            "189003f16ef9",
+            "7593cc2fc637",
+            "2f11faff0313",
+            "bed8f4c9615f",
+            "b76243d8d392",
+            "4897063e26e6",
+            "6c94ba60d8c7",
+            "3ba950f6ddf5",
+            "bedc095c4669",
+            "4fe1ab4349b5",
+            "ca89950e8c39",
+            "9a1367442d24",
+            "5d58fd50af79",
+            "5882d1ec5385",
+            "211d188ee7ee",
+            "6a20083cc081",
+            "f09b4c2aa74b"
+          ]
+        },
+        {
+          "text": "The ceasefire lasted 48 hours.",
+          "sources": [
+            "189003f16ef9",
+            "7593cc2fc637",
+            "b76243d8d392",
+            "4897063e26e6",
+            "6c94ba60d8c7",
+            "3ba950f6ddf5",
+            "bedc095c4669",
+            "211d188ee7ee",
+            "5d58fd50af79"
+          ]
+        },
+        {
+          "text": "The missiles used were described as ballistic.",
+          "sources": [
+            "bed8f4c9615f",
+            "4897063e26e6",
+            "3ba950f6ddf5",
+            "bedc095c4669",
+            "4fe1ab4349b5",
+            "5882d1ec5385"
+          ]
+        },
+        {
+          "text": "At least one person was killed in the strikes.",
+          "sources": [
+            "3ba950f6ddf5",
+            "9a1367442d24",
+            "5d58fd50af79",
+            "5882d1ec5385",
+            "6a20083cc081",
+            "6c94ba60d8c7",
+            "4fe1ab4349b5"
+          ]
+        },
+        {
+          "text": "The truce was the first of three planned holiday ceasefires.",
+          "sources": [
+            "4897063e26e6",
+            "5d58fd50af79",
+            "6a20083cc081",
+            "f09b4c2aa74b"
+          ]
+        },
+        {
+          "text": "Kyiv mayor Vitali Klitschko reported the attack on the capital.",
+          "sources": [
+            "7593cc2fc637",
+            "5d58fd50af79",
+            "5882d1ec5385",
+            "6a20083cc081"
+          ]
+        },
+        {
+          "text": "The strikes cut water supply in Kyiv.",
+          "sources": [
+            "6c94ba60d8c7",
+            "ca89950e8c39"
+          ]
+        },
+        {
+          "text": "Attacks were also reported in other cities, including Zaporizhzhia.",
+          "sources": [
+            "4fe1ab4349b5",
+            "9a1367442d24"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "7593cc2fc637",
+              "quote": "Russia Wastes No Time Returning To War",
+              "field": "headline"
+            },
+            {
+              "article_id": "f09b4c2aa74b",
+              "quote": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "6c94ba60d8c7",
+              "quote": "Kyiv left without water",
+              "field": "headline"
+            },
+            {
+              "article_id": "211d188ee7ee",
+              "quote": "Russian strikes pummel Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that the ceasefire was brokered by the US, specifically the Trump administration.",
+              "sources": [
+                "7593cc2fc637",
+                "f09b4c2aa74b"
+              ]
+            },
+            {
+              "text": "Leads with the speed of Russia's return to attacks after the respite.",
+              "sources": [
+                "189003f16ef9",
+                "7593cc2fc637"
+              ]
+            },
+            {
+              "text": "Highlights loss of water supply in Kyiv.",
+              "sources": [
+                "6c94ba60d8c7"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "9a1367442d24",
+              "quote": "Russia resumes strikes across Ukraine after ceasefire ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "ca89950e8c39",
+              "quote": "taking out the water supply in large parts of the city",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3ba950f6ddf5",
+              "quote": "At least one killed in Russian missiles strikes on Kyiv",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports casualty figures of one killed and 13 injured.",
+              "sources": [
+                "3ba950f6ddf5",
+                "9a1367442d24"
+              ]
+            },
+            {
+              "text": "Mentions strikes beyond Kyiv, in Zaporizhzhia and Odessa.",
+              "sources": [
+                "9a1367442d24"
+              ]
+            },
+            {
+              "text": "Highlights the loss of water supply across large parts of Kyiv.",
+              "sources": [
+                "ca89950e8c39"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "4fe1ab4349b5",
+              "quote": "Putin blitzes Ukraine with missile strike killing two and leaving 23 injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "4897063e26e6",
+              "quote": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "5882d1ec5385",
+              "quote": "'Ballistic missile attack' leaves one dead and 13 injured",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the attack to Vladimir Putin by name.",
+              "sources": [
+                "4fe1ab4349b5"
+              ]
+            },
+            {
+              "text": "Stresses the ballistic nature of the missiles and the short gap after the truce ended.",
+              "sources": [
+                "4897063e26e6",
+                "bedc095c4669",
+                "5882d1ec5385"
+              ]
+            },
+            {
+              "text": "Reports a damaged residential building.",
+              "sources": [
+                "4897063e26e6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the ceasefire was brokered by the US.",
+          "sources": [
+            "7593cc2fc637",
+            "f09b4c2aa74b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention that the ceasefire was brokered by the US.",
+          "sources": [
+            "7593cc2fc637",
+            "f09b4c2aa74b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the loss of water supply in Kyiv.",
+          "sources": [
+            "6c94ba60d8c7",
+            "ca89950e8c39"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that this was the first of three planned ceasefires.",
+          "sources": [
+            "4897063e26e6",
+            "6a20083cc081",
+            "f09b4c2aa74b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not name other cities hit, such as Zaporizhzhia or Odessa.",
+          "sources": [
+            "4fe1ab4349b5",
+            "9a1367442d24"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "At least two people were killed in the strikes.",
+          "asserted_by": [
+            "6c94ba60d8c7",
+            "4fe1ab4349b5"
+          ],
+          "disputed_by": [
+            "3ba950f6ddf5",
+            "9a1367442d24",
+            "5882d1ec5385",
+            "6a20083cc081",
+            "5d58fd50af79"
+          ]
+        },
+        {
+          "claim": "Kyiv was hit about 10 minutes after the ceasefire expired.",
+          "asserted_by": [
+            "4897063e26e6"
+          ],
+          "disputed_by": [
+            "3ba950f6ddf5",
+            "6c94ba60d8c7",
+            "4fe1ab4349b5",
+            "5882d1ec5385",
+            "b76243d8d392"
+          ]
+        },
+        {
+          "claim": "The number injured: 11, 12, 13, 15 or 23, depending on the report.",
+          "asserted_by": [
+            "4897063e26e6",
+            "6a20083cc081"
+          ],
+          "disputed_by": [
+            "3ba950f6ddf5",
+            "9a1367442d24",
+            "5882d1ec5385",
+            "6c94ba60d8c7",
+            "4fe1ab4349b5"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "f09b4c2aa74b",
+              "quote": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "4fe1ab4349b5",
+              "quote": "Putin blitzes Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "7593cc2fc637",
+              "quote": "U.S.-Brokered Ceasefire Ends",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports casualties, water outages and strikes on several cities.",
+              "sources": [
+                "3ba950f6ddf5",
+                "9a1367442d24",
+                "6c94ba60d8c7",
+                "ca89950e8c39",
+                "4fe1ab4349b5"
+              ]
+            },
+            {
+              "text": "Notes US involvement in brokering the truce.",
+              "sources": [
+                "7593cc2fc637",
+                "f09b4c2aa74b"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "2f11faff0313",
+              "quote": "Russian missiles target Kyiv after Christmas truce ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "bed8f4c9615f",
+              "quote": "ignoring calls to extend a Christmas truce",
+              "field": "snippet"
+            },
+            {
+              "article_id": "2f11faff0313",
+              "quote": "each side had accused the other of violations",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes the truce brought a marked drop in large-scale attacks, while both sides accused each other of violations.",
+              "sources": [
+                "2f11faff0313",
+                "bed8f4c9615f"
+              ]
+            },
+            {
+              "text": "Reports that Russia ignored calls to extend the truce.",
+              "sources": [
+                "bed8f4c9615f"
+              ]
+            },
+            {
+              "text": "Gives timing details of explosions around midnight and the mayor's report.",
+              "sources": [
+                "b76243d8d392",
+                "5d58fd50af79"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russia struck Kyiv with missiles shortly after a 48-hour Christmas ceasefire ended at midnight, with attacks also reported in other Ukrainian cities. Most reports say at least one person was killed and a dozen or more injured, and parts of Kyiv lost water supply.",
+        "sources": [
+          "189003f16ef9",
+          "7593cc2fc637",
+          "b76243d8d392",
+          "3ba950f6ddf5",
+          "9a1367442d24",
+          "4fe1ab4349b5",
+          "6a20083cc081",
+          "5882d1ec5385",
+          "ca89950e8c39",
+          "6c94ba60d8c7",
+          "5d58fd50af79"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Russian missile strikes on Kyiv soon after the 48-hour Christmas truce expired. Left outlets note the US-brokered truce, right headlines stress speed and name Putin, and East outlets mention violation accusations and calls to extend. Death tolls, injury counts and the gap after the truce (10 minutes or an hour) differ.",
+        "sources": [
+          "189003f16ef9",
+          "3ba950f6ddf5",
+          "7593cc2fc637",
+          "f09b4c2aa74b",
+          "4fe1ab4349b5",
+          "4897063e26e6",
+          "2f11faff0313",
+          "bed8f4c9615f",
+          "6c94ba60d8c7",
+          "9a1367442d24",
+          "5882d1ec5385"
+        ]
+      },
+      "validation": {
+        "kept": 48,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "655a0adf165e",
+      "title": "US warship spotted off Cuba amid fears of possible US military action",
+      "rank": 2,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 3
+        },
+        "bloc": {
+          "west": 7,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2cfeeba501e4",
+          "outlet_id": "bbc",
+          "headline": "Why are tensions high between the US and Cuba right now?",
+          "snippet": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+          "published_at": "2026-12-25T14:55:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+        },
+        {
+          "id": "b794c15c82a3",
+          "outlet_id": "fox",
+          "headline": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+          "snippet": "Cuba is reportedly conducting air-raid drills and deploying troops as President Donald Trump weighs possible U.S. military action against the island.",
+          "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+          "published_at": "2026-12-26T01:09:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1"
+        },
+        {
+          "id": "4ea592d4a1f4",
+          "outlet_id": "huffpost",
+          "headline": "U.S. Warship Spotted Off Coast Of Cuba",
+          "snippet": "The sighting comes amid mounting tensions between Washington and Havana and rumors of a potential U.S. military strike on Cuba.",
+          "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+          "published_at": "2026-12-26T01:33:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "3e28e2cffaf8",
+          "outlet_id": "japantimes",
+          "headline": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "snippet": "The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+          "published_at": "2026-12-26T01:43:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/thumbs/400x400/581231.jpg"
+        },
+        {
+          "id": "51d121d4c162",
+          "outlet_id": "nypost",
+          "headline": "US warship spotted off Cuba over Christmas amid potential military strike",
+          "snippet": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.",
+          "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+          "published_at": "2026-12-26T03:33:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F6009737-coordinates-video-filmed-located-153076312.jpg?w%3D1024"
+        },
+        {
+          "id": "4305020ae938",
+          "outlet_id": "mirror",
+          "headline": "US warship Hershel Woody Williams spotted near Cuba as invasion fears soar",
+          "snippet": "A US Navy warship has been spotted off the coast of Cuba over Christmas sparking fears of a military move, as Havana deploys camouflaged rocket launchers and steps up military preparations",
+          "url": "https://www.mirror.co.uk/news/world-news/warship-cuba-invasion-fears-soar-38013510",
+          "published_at": "2026-12-26T05:11:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/news/world-news/article38013509.ece/ALTERNATES/s615/0_US-Navy-warship-Hershel-Woody-Williams.jpg"
+        },
+        {
+          "id": "1dc99fb55dba",
+          "outlet_id": "thehindu",
+          "headline": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "snippet": "Ship tracking data shows the U.S. vessel passed right along the MS Volendam ‌cruise ship, from which the footage was filmed. Reuters ‌confirmed ⁠the warship’s identity by matching its stern and deck…",
+          "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+          "published_at": "2026-12-26T05:15:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG"
+        },
+        {
+          "id": "de25511b7871",
+          "outlet_id": "aljazeera",
+          "headline": "US warship spotted near Cuba as military tensions escalate",
+          "snippet": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions",
+          "published_at": "2026-12-26T05:16:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5a28fcb6cda0",
+          "outlet_id": "dailymail",
+          "headline": "US warship spotted off Cuba amid growing tensions over possible military action",
+          "snippet": "A US Navy warship was spotted just seven and a half miles off Cuba's coast on Christmas Eve as fears of American military intervention intensified.",
+          "url": "https://www.dailymail.com/news/article-16394533/US-warship-Cuba-possible-military-action.html",
+          "published_at": "2026-12-26T08:09:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/26/07/113284241-0-The_USS_Hershel_Woody_Williams_was_spotted_at_sea_just_off_the_c-a-1_1798271147960.jpg"
+        },
+        {
+          "id": "da512b3a448a",
+          "outlet_id": "aljazeera",
+          "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "snippet": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+          "published_at": "2026-12-26T09:35:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "5862643b7018",
+          "outlet_id": "france24",
+          "headline": "US warship spotted off Cuban coast",
+          "snippet": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen…",
+          "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+          "published_at": "2026-12-26T10:48:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg"
+        },
+        {
+          "id": "a59e05f70679",
+          "outlet_id": "france24",
+          "headline": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "snippet": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The…",
+          "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+          "published_at": "2026-12-26T11:11:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg"
+        },
+        {
+          "id": "c9a2ab596d68",
+          "outlet_id": "aljazeera",
+          "headline": "As the US threatens Cuba, what are the possible scenarios?",
+          "snippet": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+          "published_at": "2026-12-26T12:17:42Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A US warship was spotted off the coast of Cuba.",
+          "sources": [
+            "4ea592d4a1f4",
+            "3e28e2cffaf8",
+            "51d121d4c162",
+            "4305020ae938",
+            "1dc99fb55dba",
+            "de25511b7871",
+            "5a28fcb6cda0",
+            "da512b3a448a",
+            "5862643b7018",
+            "a59e05f70679"
+          ]
+        },
+        {
+          "text": "The vessel is identified as the US Navy warship Hershel \"Woody\" Williams.",
+          "sources": [
+            "51d121d4c162",
+            "4305020ae938",
+            "de25511b7871",
+            "da512b3a448a",
+            "5862643b7018",
+            "a59e05f70679"
+          ]
+        },
+        {
+          "text": "The ship was seen over the Christmas period.",
+          "sources": [
+            "51d121d4c162",
+            "4305020ae938",
+            "5a28fcb6cda0",
+            "a59e05f70679",
+            "3e28e2cffaf8"
+          ]
+        },
+        {
+          "text": "The sighting came amid mounting tensions and fears of a possible US military strike or intervention.",
+          "sources": [
+            "4ea592d4a1f4",
+            "3e28e2cffaf8",
+            "51d121d4c162",
+            "4305020ae938",
+            "1dc99fb55dba",
+            "de25511b7871",
+            "5a28fcb6cda0",
+            "5862643b7018",
+            "a59e05f70679",
+            "2cfeeba501e4"
+          ]
+        },
+        {
+          "text": "The warship was seen from a cruise ship, from which footage was filmed.",
+          "sources": [
+            "1dc99fb55dba",
+            "a59e05f70679"
+          ]
+        },
+        {
+          "text": "Cuba is reported to be stepping up military preparations, including drills and deployments.",
+          "sources": [
+            "b794c15c82a3",
+            "4305020ae938"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4305020ae938",
+              "quote": "invasion fears soar",
+              "field": "headline"
+            },
+            {
+              "article_id": "4ea592d4a1f4",
+              "quote": "rumors of a potential U.S. military strike on Cuba",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with invasion fears and Havana deploying camouflaged rocket launchers.",
+              "sources": [
+                "4305020ae938"
+              ]
+            },
+            {
+              "text": "Places the sighting amid mounting tensions and rumours of a potential strike.",
+              "sources": [
+                "4ea592d4a1f4"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2cfeeba501e4",
+              "quote": "Trump's escalating threats of military action",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5862643b7018",
+              "quote": "fuelling speculation about a possible military intervention on the communist-run island",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a59e05f70679",
+              "quote": "by cruise ship passengers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes high tensions to economic sanctions and Trump's escalating threats of military action.",
+              "sources": [
+                "2cfeeba501e4"
+              ]
+            },
+            {
+              "text": "Describes the sighting as fuelling speculation about intervention and notes it was seen by cruise ship passengers.",
+              "sources": [
+                "5862643b7018",
+                "a59e05f70679"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "b794c15c82a3",
+              "quote": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+              "field": "headline"
+            },
+            {
+              "article_id": "51d121d4c162",
+              "quote": "spotted 12 kilometers off the coast of Cuba",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5a28fcb6cda0",
+              "quote": "just seven and a half miles off Cuba's coast on Christmas Eve",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises how close to the Cuban coast the warship was.",
+              "sources": [
+                "51d121d4c162",
+                "5a28fcb6cda0"
+              ]
+            },
+            {
+              "text": "Leads with Cuba's air-raid drills and troop deployments as Trump weighs possible military action.",
+              "sources": [
+                "b794c15c82a3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's threats or his weighing of military action.",
+          "sources": [
+            "2cfeeba501e4",
+            "b794c15c82a3"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Cuba's military preparations such as drills or rocket launcher deployments.",
+          "sources": [
+            "b794c15c82a3",
+            "4305020ae938"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention that the warship was seen by cruise ship passengers.",
+          "sources": [
+            "a59e05f70679"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [
+        {
+          "text": "Analysts say the possibility of US military action against Cuba in the near future is 'very real'.",
+          "sources": [
+            "c9a2ab596d68"
+          ]
+        }
+      ],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4305020ae938",
+              "quote": "invasion fears soar",
+              "field": "headline"
+            },
+            {
+              "article_id": "2cfeeba501e4",
+              "quote": "Trump's escalating threats of military action",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b794c15c82a3",
+              "quote": "Cuba braces for possible US military strike",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Cuba's military preparations in response to fears of a strike.",
+              "sources": [
+                "b794c15c82a3",
+                "4305020ae938"
+              ]
+            },
+            {
+              "text": "Links tensions to sanctions and Trump's threats or deliberations over military action.",
+              "sources": [
+                "2cfeeba501e4",
+                "b794c15c82a3"
+              ]
+            },
+            {
+              "text": "Highlights the ship's proximity to the Cuban coast.",
+              "sources": [
+                "51d121d4c162",
+                "5a28fcb6cda0"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "3e28e2cffaf8",
+              "quote": "rumors of potential U.S. strikes unsettling Cubans ahead of Christmas",
+              "field": "snippet"
+            },
+            {
+              "article_id": "1dc99fb55dba",
+              "quote": "Ship tracking data shows the U.S. vessel passed right along the MS Volendam",
+              "field": "snippet"
+            },
+            {
+              "article_id": "da512b3a448a",
+              "quote": "days after reports of US military drills close to Guantanamo Bay",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Details how the sighting was verified through ship tracking data and Reuters matching the ship's features.",
+              "sources": [
+                "1dc99fb55dba"
+              ]
+            },
+            {
+              "text": "Connects the sighting to Trump's latest threat and earlier reports of US drills near Guantanamo Bay.",
+              "sources": [
+                "da512b3a448a"
+              ]
+            },
+            {
+              "text": "Notes the effect of strike rumours on Cubans and analysts' scenarios for possible US action.",
+              "sources": [
+                "3e28e2cffaf8",
+                "c9a2ab596d68"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A US Navy warship, the Hershel \"Woody\" Williams, was spotted off Cuba's coast over Christmas, with footage filmed from a cruise ship. The sighting came amid mounting tensions between Washington and Havana and fears of a US military strike, as Cuba reportedly stepped up military preparations.",
+        "sources": [
+          "4ea592d4a1f4",
+          "3e28e2cffaf8",
+          "51d121d4c162",
+          "4305020ae938",
+          "1dc99fb55dba",
+          "de25511b7871",
+          "5a28fcb6cda0",
+          "da512b3a448a",
+          "5862643b7018",
+          "a59e05f70679",
+          "b794c15c82a3"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the Hershel \"Woody\" Williams sighting off Cuba amid fears of a US strike. Centre and some right outlets cite Trump's threats, left and right outlets add Cuba's military preparations, and East outlets add verification details, prior drills near Guantanamo and analysts' view that action is 'very real'. No contradictions appear.",
+        "sources": [
+          "2cfeeba501e4",
+          "b794c15c82a3",
+          "4305020ae938",
+          "1dc99fb55dba",
+          "da512b3a448a",
+          "c9a2ab596d68",
+          "51d121d4c162",
+          "de25511b7871",
+          "5862643b7018"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "04453a282a6d",
+      "title": "Pope Leo XIV decries suffering in Ukraine, Gaza and Sudan in Christmas message",
+      "rank": 3,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "a658a6afb410",
+          "outlet_id": "thehindu",
+          "headline": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+          "snippet": "Pope Leo XIV has warned against prioritizing economic interests over human life in a Christmas Day homily",
+          "url": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
+          "published_at": "2026-12-25T10:53:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/y3yvb7/article71856217.ece/alternates/LANDSCAPE_1200/2026-12-25T104701Z_1672638632_RC2YEPAVZK4K_RTRMADP_3_CHRISTMAS-SEASON-POPE.JPG"
+        },
+        {
+          "id": "84d8e47901c2",
+          "outlet_id": "france24",
+          "headline": "Pope seeks end to humanity's darkness",
+          "snippet": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated…",
+          "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+          "published_at": "2026-12-25T12:18:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg"
+        },
+        {
+          "id": "f62e8afc8c8d",
+          "outlet_id": "npr",
+          "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "snippet": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "published_at": "2026-12-25T12:21:37Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7087e6c0c23a",
+          "outlet_id": "thenational",
+          "headline": "Pope Leo XIV decries suffering in Gaza, Sudan and Ukraine in Christmas message",
+          "snippet": "Pope Leo XIV appealed for an end to the “darkness of humanity” in his Christmas message, as he decried the suffering of civilians caught up in wars in Gaza, Ukraine and Sudan. The pontiff used his…",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/25/pope-leo-xiv-decries-suffering-in-gaza-sudan-and-ukraine-in-christmas-message/",
+          "published_at": "2026-12-25T13:10:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/22U7X5IOK5B6VMQV7I73OU5DYI.jpg?auth=ccdadf7b1d8b42982e99019b951681c9de596d23be5efc62526685ae780d56d4&smart=true&width=5392&height=3592"
+        },
+        {
+          "id": "dc70399ea7e4",
+          "outlet_id": "nyt",
+          "headline": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+          "snippet": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+          "published_at": "2026-12-25T15:50:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "653611946de2",
+          "outlet_id": "bbc",
+          "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "snippet": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "published_at": "2026-12-25T16:09:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "f38ed728a4e8",
+          "outlet_id": "huffpost",
+          "headline": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+          "snippet": "Pope Leo sounded the alarm about artificial intelligence in a Christmas sermon.",
+          "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+          "published_at": "2026-12-25T18:57:09Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "034691123842",
+          "outlet_id": "scmp",
+          "headline": "Pope Leo urges awakening of the world’s conscience in Christmas message",
+          "snippet": "Pope Leo called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake…",
+          "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+          "published_at": "2026-12-26T06:00:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/9cd0e1cc-c4c0-417c-83d6-1bb1f2ffebc9_24dbe73e.jpg?itok=UB9RZGYS&v=1798262546"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "In his Christmas message, Pope Leo XIV highlighted the suffering of children or civilians caught up in wars, naming Ukraine, Gaza and Sudan.",
+          "sources": [
+            "84d8e47901c2",
+            "f62e8afc8c8d",
+            "7087e6c0c23a",
+            "653611946de2",
+            "034691123842",
+            "dc70399ea7e4"
+          ]
+        },
+        {
+          "text": "The Pope warned about artificial intelligence in his Christmas remarks.",
+          "sources": [
+            "a658a6afb410",
+            "dc70399ea7e4",
+            "f38ed728a4e8"
+          ]
+        },
+        {
+          "text": "He called for an awakening of the world's conscience, described by one outlet as a 'wake-up' call.",
+          "sources": [
+            "f62e8afc8c8d",
+            "034691123842",
+            "f38ed728a4e8"
+          ]
+        },
+        {
+          "text": "He spoke of darkness, appealing for an end to the \"darkness of humanity\" or lamenting \"the darkness and cold\" suffered by children.",
+          "sources": [
+            "84d8e47901c2",
+            "7087e6c0c23a",
+            "f62e8afc8c8d",
+            "034691123842",
+            "653611946de2"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "dc70399ea7e4",
+              "quote": "Tells Humanity to ‘Rediscover the Meaning of Life’",
+              "field": "headline"
+            },
+            {
+              "article_id": "f38ed728a4e8",
+              "quote": "Christmas 'Wake-up' Call Over AI And Global Wars",
+              "field": "headline"
+            },
+            {
+              "article_id": "f38ed728a4e8",
+              "quote": "sounded the alarm about artificial intelligence",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Pope's warning about artificial intelligence alongside wars.",
+              "sources": [
+                "dc70399ea7e4",
+                "f38ed728a4e8"
+              ]
+            },
+            {
+              "text": "Refers to children in war zones and global wars in general terms.",
+              "sources": [
+                "dc70399ea7e4",
+                "f38ed728a4e8"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "84d8e47901c2",
+              "quote": "Pope seeks end to humanity's darkness",
+              "field": "headline"
+            },
+            {
+              "article_id": "f62e8afc8c8d",
+              "quote": "laments suffering of children in Ukraine, Gaza and Sudan",
+              "field": "headline"
+            },
+            {
+              "article_id": "653611946de2",
+              "quote": "prays for children in Ukraine, Gaza and Sudan",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the suffering of children and the conflicts in Ukraine, Gaza and Sudan.",
+              "sources": [
+                "84d8e47901c2",
+                "f62e8afc8c8d",
+                "653611946de2"
+              ]
+            },
+            {
+              "text": "Mentions the darkness experienced by the lonely and the homeless.",
+              "sources": [
+                "653611946de2"
+              ]
+            },
+            {
+              "text": "Notes the setting of the traditional \"Urbi et Orbi\" blessing.",
+              "sources": [
+                "84d8e47901c2"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the Pope's warning about artificial intelligence.",
+          "sources": [
+            "dc70399ea7e4",
+            "f38ed728a4e8"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not name Ukraine, Gaza or Sudan specifically.",
+          "sources": [
+            "84d8e47901c2",
+            "f62e8afc8c8d",
+            "653611946de2"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "f62e8afc8c8d",
+              "quote": "laments suffering of children in Ukraine, Gaza and Sudan",
+              "field": "headline"
+            },
+            {
+              "article_id": "f38ed728a4e8",
+              "quote": "Christmas 'Wake-up' Call Over AI And Global Wars",
+              "field": "headline"
+            },
+            {
+              "article_id": "84d8e47901c2",
+              "quote": "Pope seeks end to humanity's darkness",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with children in conflict zones, with some outlets also foregrounding artificial intelligence.",
+              "sources": [
+                "f62e8afc8c8d",
+                "653611946de2",
+                "dc70399ea7e4",
+                "f38ed728a4e8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "a658a6afb410",
+              "quote": "highlights challenges of AI in Christmas appeal for human dignity",
+              "field": "headline"
+            },
+            {
+              "article_id": "7087e6c0c23a",
+              "quote": "decries suffering in Gaza, Sudan and Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "034691123842",
+              "quote": "urges awakening of the world’s conscience",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "One outlet leads with AI, human dignity and a warning against prioritising economic interests over human life.",
+              "sources": [
+                "a658a6afb410"
+              ]
+            },
+            {
+              "text": "Others lead with the suffering of civilians and children in Gaza, Sudan and Ukraine and the call to awaken conscience.",
+              "sources": [
+                "7087e6c0c23a",
+                "034691123842"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Pope Leo XIV used his Christmas Day message and \"Urbi et Orbi\" blessing to lament the suffering of children and civilians in wars in Ukraine, Gaza and Sudan, praying for an end to the \"darkness of humanity\". He also called for an awakening of the world's conscience and warned about artificial intelligence.",
+        "sources": [
+          "84d8e47901c2",
+          "f62e8afc8c8d",
+          "7087e6c0c23a",
+          "653611946de2",
+          "034691123842",
+          "dc70399ea7e4",
+          "f38ed728a4e8",
+          "a658a6afb410"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that Pope Leo XIV's Christmas message lamented suffering in Ukraine, Gaza and Sudan. Centre outlets lead with children in those conflicts, while left outlets and The Hindu give prominence to his AI warning. No claims are disputed between leans or blocs.",
+        "sources": [
+          "84d8e47901c2",
+          "f62e8afc8c8d",
+          "653611946de2",
+          "7087e6c0c23a",
+          "034691123842",
+          "dc70399ea7e4",
+          "f38ed728a4e8",
+          "a658a6afb410"
+        ]
+      },
+      "validation": {
+        "kept": 28,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "79bcc3e836bc",
+      "title": "King Charles warns about AI in annual Christmas message",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "cb2d77d0691d",
+          "outlet_id": "nbc",
+          "headline": "King Charles delivers Christmas message from his home for the first time",
+          "snippet": "King Charles III called for “selfless humanity” in the face of rapid technological progress as he delivered his annual Christmas message to the United Kingdom and the Commonwealth from his private…",
+          "url": "https://www.nbcnews.com/world/united-kingdom/king-charles-christmas-message-private-home-highgrove-rcna616276",
+          "published_at": "2026-12-25T15:01:40Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261224-king-charles-christmas-mb-1327-de4cdc.jpg"
+        },
+        {
+          "id": "e935585606fa",
+          "outlet_id": "thenational",
+          "headline": "King Charles hails 'compassion and selflessness' of world's religions",
+          "snippet": "King Charles III has hailed the “compassion and selflessness” of all the world’s “great religions”, in an address that included a warning to prevent artificial intelligence from eclipsing humanity…",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/25/king-charles-hails-compassion-and-selflessness-of-all-the-worlds-great-religions/",
+          "published_at": "2026-12-25T16:07:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/KP5CDHRNIVDSBFY42HAQABAK3I.jpg?auth=420c5904b69630c5be9a96a8f6ee8a16aa3c2d63f4ed0c695fd5afa2f8f8b481&smart=true&width=6000&height=4000"
+        },
+        {
+          "id": "9d8839a79d82",
+          "outlet_id": "scmp",
+          "headline": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "snippet": "Britain’s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the “white heat of technology” should never be allowed…",
+          "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+          "published_at": "2026-12-25T16:56:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/fbac7632-0857-4f11-b338-ae65a301a481_a8dbd1b3.jpg?itok=zbfutLhr&v=1798217801"
+        },
+        {
+          "id": "d369925ba73d",
+          "outlet_id": "france24",
+          "headline": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "snippet": "Britain's King Charles III warned that new technologies must not be allowed to \"eclipse\" the \"light of humanity\" and described the desire to help those in need as \"the very essence ... of what it…",
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+          "published_at": "2026-12-25T17:18:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg"
+        },
+        {
+          "id": "4f36a0d64424",
+          "outlet_id": "nyt",
+          "headline": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "snippet": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "published_at": "2026-12-25T19:26:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "def1571c050f",
+          "outlet_id": "dailymail",
+          "headline": "Charles uses Christmas message to issue stark public warning on the perils of AI, declaring it is now an issue of 'man' versus 'machine'",
+          "snippet": "Speaking in his annual Christmas broadcast to the nation, Charles cautioned that technology had the power 'both for tremendous good and also for great harm'.",
+          "url": "https://www.dailymail.com/news/article-16394059/Charles-Christmas-message-stark-warning-perils-AI.html",
+          "published_at": "2026-12-26T09:14:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/25/14/113279123-0-image-a-59_1798207637947.jpg"
+        },
+        {
+          "id": "4a73994075fb",
+          "outlet_id": "toi",
+          "headline": "‘Don’t let AI eclipse humanity’: King Charles warns of ‘great harm’ in Christmas speech",
+          "snippet": "",
+          "url": "https://timesofindia.indiatimes.com/world/uk/dont-let-ai-eclipse-humanity-king-charles-warns-of-great-harm-in-christmas-speech/articleshow/137059258.cms",
+          "published_at": "2026-12-26T10:16:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-137059438,imgsize-44148.cms"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "King Charles III delivered his annual Christmas message or address.",
+          "sources": [
+            "cb2d77d0691d",
+            "e935585606fa",
+            "9d8839a79d82",
+            "d369925ba73d",
+            "4f36a0d64424",
+            "def1571c050f",
+            "4a73994075fb"
+          ]
+        },
+        {
+          "text": "He warned that artificial intelligence or technology must not eclipse humanity.",
+          "sources": [
+            "e935585606fa",
+            "9d8839a79d82",
+            "d369925ba73d",
+            "4f36a0d64424",
+            "4a73994075fb"
+          ]
+        },
+        {
+          "text": "He spoke of the dangers or potential harm of AI and technology.",
+          "sources": [
+            "4f36a0d64424",
+            "def1571c050f",
+            "4a73994075fb"
+          ]
+        },
+        {
+          "text": "He referred to the \"light of humanity\".",
+          "sources": [
+            "d369925ba73d",
+            "4f36a0d64424"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "cb2d77d0691d",
+              "quote": "from his home for the first time",
+              "field": "headline"
+            },
+            {
+              "article_id": "4f36a0d64424",
+              "quote": "King Charles Warns of A.I. Dangers in Christmas Address",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the message being delivered from his home for the first time and his call for \"selfless humanity\".",
+              "sources": [
+                "cb2d77d0691d"
+              ]
+            },
+            {
+              "text": "Leads with AI dangers and notes the speech lasted eight minutes.",
+              "sources": [
+                "4f36a0d64424"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "d369925ba73d",
+              "quote": "technology must not 'eclipse' humanity",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the warning about new technologies and his description of helping those in need as an essential value.",
+              "sources": [
+                "d369925ba73d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "def1571c050f",
+              "quote": "stark public warning on the perils of AI",
+              "field": "headline"
+            },
+            {
+              "article_id": "def1571c050f",
+              "quote": "an issue of 'man' versus 'machine'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the warning as a contest between man and machine and cites technology's power for both great good and great harm.",
+              "sources": [
+                "def1571c050f"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention his phrasing that technology must not eclipse the light of humanity.",
+          "sources": [
+            "d369925ba73d",
+            "4f36a0d64424"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "cb2d77d0691d",
+              "quote": "from his home for the first time",
+              "field": "headline"
+            },
+            {
+              "article_id": "def1571c050f",
+              "quote": "an issue of 'man' versus 'machine'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Includes the setting of the message at his home for the first time.",
+              "sources": [
+                "cb2d77d0691d"
+              ]
+            },
+            {
+              "text": "Emphasises the dangers of AI and the light of humanity within us.",
+              "sources": [
+                "d369925ba73d",
+                "4f36a0d64424",
+                "def1571c050f"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e935585606fa",
+              "quote": "hails 'compassion and selflessness' of world's religions",
+              "field": "headline"
+            },
+            {
+              "article_id": "9d8839a79d82",
+              "quote": "white heat of technology",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4a73994075fb",
+              "quote": "‘Don’t let AI eclipse humanity’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "One outlet leads with his praise for the compassion and selflessness of the world's religions.",
+              "sources": [
+                "e935585606fa"
+              ]
+            },
+            {
+              "text": "Describes the speech as another warning about the rise of AI and highlights the risk of great harm.",
+              "sources": [
+                "9d8839a79d82",
+                "4a73994075fb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "King Charles III used his annual Christmas message to warn that artificial intelligence and new technology must not be allowed to eclipse humanity. NBC News reports he delivered it from his home for the first time, and other outlets cite his references to religions' compassion and to technology's potential for great harm.",
+        "sources": [
+          "cb2d77d0691d",
+          "e935585606fa",
+          "9d8839a79d82",
+          "d369925ba73d",
+          "4f36a0d64424",
+          "def1571c050f",
+          "4a73994075fb"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "4ef443d36923",
+      "title": "Landslides and floods kill at least 17 in Ecuador",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "4ec7ea14676e",
+          "outlet_id": "bbc",
+          "headline": "Rescuers search for survivors after deadly Ecuador landslides",
+          "snippet": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+          "published_at": "2026-12-26T03:50:18Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "beff92ab6cb9",
+          "outlet_id": "scmp",
+          "headline": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "snippet": "At ‌least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grappled with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on…",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+          "published_at": "2026-12-26T04:15:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/3ac3dbd6-191a-47be-b727-3df3ba876d7c_b5407802.jpg?itok=TksrHaEK&v=1798256429"
+        },
+        {
+          "id": "5d06a1c27842",
+          "outlet_id": "aljazeera",
+          "headline": "17 people killed in landslides and floods in Ecuador",
+          "snippet": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador",
+          "published_at": "2026-12-26T06:13:54Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "32b5b7d31f20",
+          "outlet_id": "guardian",
+          "headline": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "snippet": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to…",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "published_at": "2026-12-26T07:27:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=460&quality=85&auto=format&fit=max&s=eb468b55e3a1eb560eba85634baa691f"
+        },
+        {
+          "id": "3c7695282f9b",
+          "outlet_id": "sky",
+          "headline": "Landslides in South America kill dozens",
+          "snippet": "Dozens of people have died following landslides in Peru and Ecuador.",
+          "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+          "published_at": "2026-12-26T07:45:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957"
+        },
+        {
+          "id": "4e7af36c64fe",
+          "outlet_id": "france24",
+          "headline": "El Nino-linked landslides kill at least 17 in Ecuador",
+          "snippet": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
+          "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+          "published_at": "2026-12-26T08:25:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg"
+        },
+        {
+          "id": "d2e5492616fd",
+          "outlet_id": "thesun",
+          "headline": "At least 17 dead after horror landslides as Ecuador declares national emergency – and rescuers search for survivors",
+          "snippet": "AT least 17 people have been killed after landslides triggered by torrential rain in Ecuador. Shocking images showed the aftermath of the nightmare, with emergency services and locals searching…",
+          "url": "https://www.thesun.co.uk/news/41506375/ecuador-landslides-death-flood-rain/",
+          "published_at": "2026-12-26T08:53:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FGETTY_El-Nino-Brings-Flooding-Rains-To-Esmeraldas-In-Ecuador_NEW_GYI2310750859jpg-JS1131479192.jpg?quality%3D90%26"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "At least 17 people have been killed in landslides in Ecuador.",
+          "sources": [
+            "4ec7ea14676e",
+            "beff92ab6cb9",
+            "5d06a1c27842",
+            "32b5b7d31f20",
+            "4e7af36c64fe",
+            "d2e5492616fd"
+          ]
+        },
+        {
+          "text": "The landslides were triggered by heavy or torrential rain.",
+          "sources": [
+            "4ec7ea14676e",
+            "beff92ab6cb9",
+            "32b5b7d31f20",
+            "4e7af36c64fe",
+            "d2e5492616fd"
+          ]
+        },
+        {
+          "text": "The disaster is linked to the El Niño weather phenomenon.",
+          "sources": [
+            "beff92ab6cb9",
+            "5d06a1c27842",
+            "32b5b7d31f20",
+            "4e7af36c64fe"
+          ]
+        },
+        {
+          "text": "The deaths occurred in northern Ecuador, with the Esmeraldas province or region named.",
+          "sources": [
+            "4ec7ea14676e",
+            "beff92ab6cb9",
+            "5d06a1c27842",
+            "4e7af36c64fe"
+          ]
+        },
+        {
+          "text": "The death toll is attributed to Ecuador's government or officials.",
+          "sources": [
+            "4ec7ea14676e",
+            "beff92ab6cb9",
+            "4e7af36c64fe"
+          ]
+        },
+        {
+          "text": "Ecuador is under a national emergency.",
+          "sources": [
+            "5d06a1c27842",
+            "d2e5492616fd"
+          ]
+        },
+        {
+          "text": "Rescuers are searching for survivors.",
+          "sources": [
+            "4ec7ea14676e",
+            "d2e5492616fd"
+          ]
+        },
+        {
+          "text": "Deadly landslides or mudslides also struck Peru.",
+          "sources": [
+            "32b5b7d31f20",
+            "3c7695282f9b"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "32b5b7d31f20",
+              "quote": "mudslide death toll in Peru climbs over 70",
+              "field": "headline"
+            },
+            {
+              "article_id": "32b5b7d31f20",
+              "quote": "El Niño-related weather disasters have caused havoc in Latin America",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the Ecuador deaths within a wider set of El Niño-related disasters in Latin America, including a Peru mudslide toll above 70.",
+              "sources": [
+                "32b5b7d31f20"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "4ec7ea14676e",
+              "quote": "Rescuers search for survivors after deadly Ecuador landslides",
+              "field": "headline"
+            },
+            {
+              "article_id": "3c7695282f9b",
+              "quote": "Landslides in South America kill dozens",
+              "field": "headline"
+            },
+            {
+              "article_id": "4e7af36c64fe",
+              "quote": "El Nino-linked landslides kill at least 17 in Ecuador",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names Esmeraldas as the affected area and attributes the toll to the government or officials.",
+              "sources": [
+                "4ec7ea14676e",
+                "4e7af36c64fe"
+              ]
+            },
+            {
+              "text": "Leads with the rescue search, the El Niño link, or a combined regional toll for Peru and Ecuador.",
+              "sources": [
+                "4ec7ea14676e",
+                "4e7af36c64fe",
+                "3c7695282f9b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "d2e5492616fd",
+              "quote": "horror landslides as Ecuador declares national emergency",
+              "field": "headline"
+            },
+            {
+              "article_id": "d2e5492616fd",
+              "quote": "Shocking images showed the aftermath of the nightmare",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the national emergency declaration and images of emergency services and locals searching after the landslides.",
+              "sources": [
+                "d2e5492616fd"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention El Niño as a factor.",
+          "sources": [
+            "32b5b7d31f20",
+            "4e7af36c64fe"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the deaths in Peru.",
+          "sources": [
+            "32b5b7d31f20",
+            "3c7695282f9b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention rescuers searching for survivors.",
+          "sources": [
+            "4ec7ea14676e",
+            "d2e5492616fd"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4ec7ea14676e",
+              "quote": "Rescuers search for survivors after deadly Ecuador landslides",
+              "field": "headline"
+            },
+            {
+              "article_id": "32b5b7d31f20",
+              "quote": "mudslide death toll in Peru climbs over 70",
+              "field": "headline"
+            },
+            {
+              "article_id": "d2e5492616fd",
+              "quote": "horror landslides as Ecuador declares national emergency",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the search for survivors, the Esmeraldas location and the parallel deaths in Peru.",
+              "sources": [
+                "4ec7ea14676e",
+                "4e7af36c64fe",
+                "32b5b7d31f20",
+                "3c7695282f9b",
+                "d2e5492616fd"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "beff92ab6cb9",
+              "quote": "the country grappled with the El Nino weather phenomenon",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5d06a1c27842",
+              "quote": "amid a national emergency over El Nino",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the deaths in the context of El Niño and a national emergency, citing Infrastructure Minister Roberto Luque for the toll.",
+              "sources": [
+                "beff92ab6cb9",
+                "5d06a1c27842"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "At least 17 people have been killed in landslides and floods in northern Ecuador, including the Esmeraldas province, after torrential rains that several outlets link to El Niño. Rescuers are searching for survivors, and a national emergency is in place; deadly mudslides were also reported in Peru.",
+        "sources": [
+          "4ec7ea14676e",
+          "beff92ab6cb9",
+          "5d06a1c27842",
+          "32b5b7d31f20",
+          "3c7695282f9b",
+          "4e7af36c64fe",
+          "d2e5492616fd"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report at least 17 deaths in Ecuador landslides after heavy rain, with Sky giving a combined Peru-Ecuador toll of dozens. Western outlets add rescue efforts and Peru's toll; Eastern outlets lead with El Niño and the national emergency. No claims are disputed between leans or blocs.",
+        "sources": [
+          "4ec7ea14676e",
+          "beff92ab6cb9",
+          "5d06a1c27842",
+          "32b5b7d31f20",
+          "3c7695282f9b",
+          "4e7af36c64fe",
+          "d2e5492616fd"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "4b37ba0325f9",
+      "title": "Finland says downed object was likely a Russian cruise missile",
+      "rank": 6,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b863e272864f",
+          "outlet_id": "moscowtimes",
+          "headline": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile",
+          "snippet": "Finnish President Alexander Stubb said his country was not facing a direct military threat, but the incident was very serious.",
+          "url": "https://www.themoscowtimes.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-russian-cruise-missile-a812617",
+          "published_at": "2026-12-25T12:09:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/22/2026-12-25t111144z-1735525218-rc2zepaeom94-rtrmadp-3-ukraine.jpg"
+        },
+        {
+          "id": "cab951b97084",
+          "outlet_id": "huffpost",
+          "headline": "Finnish President Says Downed Object Was Likely A Russian Cruise Missile",
+          "snippet": "Finnish President Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far.” He said the…",
+          "url": "https://www.huffpost.com/entry/finland-russia-downed-object_n_6b2e617ee4b08783e2772782",
+          "published_at": "2026-12-25T12:36:33Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fa5f3ffbbe02",
+          "outlet_id": "thehindu",
+          "headline": "Finnish President says downed object was likely Russian cruise missile",
+          "snippet": "Alexander Stubb said at a news conference that there was “no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far",
+          "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+          "published_at": "2026-12-25T14:34:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ioqkgx/article71856857.ece/alternates/LANDSCAPE_1200/2026-12-25T111132Z_976989630_RC2YEPAR6FY2_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA.JPG"
+        },
+        {
+          "id": "2ca2f9fbc422",
+          "outlet_id": "france24",
+          "headline": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+          "snippet": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an…",
+          "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+          "published_at": "2026-12-25T14:42:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg"
+        },
+        {
+          "id": "3dbdcdd72fcd",
+          "outlet_id": "mirror",
+          "headline": "Finnish fighter jets down 'likely' Russian missile carrying explosives in NATO territory",
+          "snippet": "Finland has said that the object its fighter jets shot down over its territory on Wednesday was 'highly likely' a Russian cruise missile carrying explosives.",
+          "url": "https://www.mirror.co.uk/news/world-news/russia-finland-nato-missile-ukraine-38013102",
+          "published_at": "2026-12-25T16:51:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.dailystar.co.uk/incoming/article38013116.ece/ALTERNATES/s615/2_Finland-Drone-Shot-Down-26357548312890.jpg"
+        },
+        {
+          "id": "e0c2a7f62e29",
+          "outlet_id": "nyt",
+          "headline": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "snippet": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "published_at": "2026-12-25T17:47:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "569bca5f7e19",
+          "outlet_id": "guardian",
+          "headline": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "snippet": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland…",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "published_at": "2026-12-25T22:54:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=460&quality=85&auto=format&fit=max&s=8b42a2fe462a22bdc86db7b4a29b7ea7"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The object shot down over Finland was likely, or suspected to be, a Russian cruise missile.",
+          "sources": [
+            "b863e272864f",
+            "cab951b97084",
+            "fa5f3ffbbe02",
+            "3dbdcdd72fcd",
+            "e0c2a7f62e29",
+            "569bca5f7e19"
+          ]
+        },
+        {
+          "text": "President Alexander Stubb said the incident did not appear to be a deliberate act directed against Finland.",
+          "sources": [
+            "cab951b97084",
+            "fa5f3ffbbe02",
+            "e0c2a7f62e29"
+          ]
+        },
+        {
+          "text": "A Finnish fighter jet or jets shot the object down.",
+          "sources": [
+            "2ca2f9fbc422",
+            "3dbdcdd72fcd"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "3dbdcdd72fcd",
+              "quote": "Russian missile carrying explosives in NATO territory",
+              "field": "headline"
+            },
+            {
+              "article_id": "569bca5f7e19",
+              "quote": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+              "field": "headline"
+            },
+            {
+              "article_id": "cab951b97084",
+              "quote": "“no reason to believe” the incident was a “deliberate directed act against Finland, at least not so far.”",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Stubb's statement that the incident did not seem to be a deliberate attack.",
+              "sources": [
+                "cab951b97084",
+                "e0c2a7f62e29"
+              ]
+            },
+            {
+              "text": "Notes the missile was carrying explosives and came down in Nato territory.",
+              "sources": [
+                "3dbdcdd72fcd"
+              ]
+            },
+            {
+              "text": "Foregrounds Nato's pledge to strengthen its eastern flank.",
+              "sources": [
+                "569bca5f7e19"
+              ]
+            },
+            {
+              "text": "Places the incident among cases of the Russia-Ukraine war spilling into other countries.",
+              "sources": [
+                "e0c2a7f62e29"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2ca2f9fbc422",
+              "quote": "Finland summons Russian ambassador",
+              "field": "headline"
+            },
+            {
+              "article_id": "2ca2f9fbc422",
+              "quote": "'serious and exceptional' violation of country's airspace",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the diplomatic response: the foreign ministry summoning Russia's ambassador over an airspace violation.",
+              "sources": [
+                "2ca2f9fbc422"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Finland summoning Russia's ambassador.",
+          "sources": [
+            "2ca2f9fbc422"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Stubb's statement that the incident did not appear deliberate.",
+          "sources": [
+            "cab951b97084",
+            "e0c2a7f62e29"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "2ca2f9fbc422",
+              "quote": "Finland summons Russian ambassador",
+              "field": "headline"
+            },
+            {
+              "article_id": "569bca5f7e19",
+              "quote": "Nato to bolster defences",
+              "field": "headline"
+            },
+            {
+              "article_id": "e0c2a7f62e29",
+              "quote": "this did not seem to be a deliberate attack",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the diplomatic and Nato responses alongside Stubb's assessment.",
+              "sources": [
+                "2ca2f9fbc422",
+                "569bca5f7e19",
+                "e0c2a7f62e29",
+                "cab951b97084"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b863e272864f",
+              "quote": "his country was not facing a direct military threat, but the incident was very serious",
+              "field": "snippet"
+            },
+            {
+              "article_id": "fa5f3ffbbe02",
+              "quote": "Finnish President says downed object was likely Russian cruise missile",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Centres on Stubb's statements: no direct military threat or deliberate act so far, but a very serious incident.",
+              "sources": [
+                "b863e272864f",
+                "fa5f3ffbbe02"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Finland says an object its fighter jets shot down over its territory this week was likely a Russian cruise missile. President Alexander Stubb said there was no reason so far to believe it was a deliberate act against Finland. Finland summoned Russia's ambassador, and Nato said it would strengthen its eastern defences.",
+        "sources": [
+          "b863e272864f",
+          "cab951b97084",
+          "fa5f3ffbbe02",
+          "2ca2f9fbc422",
+          "3dbdcdd72fcd",
+          "e0c2a7f62e29",
+          "569bca5f7e19"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Finland identifying the downed object as likely a Russian cruise missile. Left outlets add explosives and Nato's response, the centre outlet leads with the ambassador's summoning, and East-bloc outlets centre on Stubb's statements. No claims are disputed between sides.",
+        "sources": [
+          "b863e272864f",
+          "cab951b97084",
+          "fa5f3ffbbe02",
+          "2ca2f9fbc422",
+          "3dbdcdd72fcd",
+          "e0c2a7f62e29",
+          "569bca5f7e19"
+        ]
+      },
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "c9acc7e6b0cb",
+      "title": "Russia and Ukraine trade accusations of Christmas truce violations",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e1e91fff657b",
+          "outlet_id": "moscowtimes",
+          "headline": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+          "snippet": "The Kremlin claimed that Russian troops were strictly observing the temporary truce despite Ukrainian President Zelensky reporting civilian deaths near the front lines.",
+          "url": "https://www.themoscowtimes.com/2026/12/25/russia-accuses-ukraine-of-3-210-ceasefire-violations-a812613",
+          "published_at": "2026-12-25T09:19:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/d6/2026-12-24t084249z-2132290894-rc2vdpaaxyyv-rtrmadp-3-ukraine.jpg"
+        },
+        {
+          "id": "b8a9e3c177f1",
+          "outlet_id": "france24",
+          "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+          "snippet": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the…",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "published_at": "2026-12-25T11:33:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg"
+        },
+        {
+          "id": "aa8ac6b40606",
+          "outlet_id": "mirror",
+          "headline": "Fragile peace across Ukraine but clock ticks on ceasefire deadline",
+          "snippet": "Ukrainian civilians enjoy a relatively peaceful Christmas as tonight's ceasefire deadline looms and Zelensky appeals for an extension and hopes for \"days, weeks and months of peace..'",
+          "url": "https://www.mirror.co.uk/news/world-news/zelensky-putin-russia-ukraine-kherson-38012346",
+          "published_at": "2026-12-25T11:52:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38012362.ece/ALTERNATES/s615/0_Christmas-Mass-In-Kyiv-2026-Kyiv-Oblast-Ukraine-25-Dec-2026.jpg"
+        },
+        {
+          "id": "25ac227b7d04",
+          "outlet_id": "thehindu",
+          "headline": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "snippet": "The U.S.-brokered ceasefire was scheduled to run from 11:01 p.m. December 23 to 11:01 p.m. December 25, Christmas Day",
+          "url": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
+          "published_at": "2026-12-25T12:51:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/7vqxjb/article71856453.ece/alternates/LANDSCAPE_1200/Russia_Ukraine_War_Christmas_968_7.jpg"
+        },
+        {
+          "id": "14d0df291b69",
+          "outlet_id": "fox",
+          "headline": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+          "snippet": "Volodymyr Zelenskyy says Russia used drones, artillery and firearms along the line of contact as the U.S.-brokered Christmas ceasefire appeared to unravel.",
+          "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+          "published_at": "2026-12-25T15:27:46Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/russian-tanks-kyiv.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "2cd91785c5f4",
+          "outlet_id": "guardian",
+          "headline": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "snippet": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although…",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "published_at": "2026-12-25T21:54:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=460&quality=85&auto=format&fit=max&s=ea8cbc8d4a7d6fefd8778c798c9d5efa"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia and Ukraine accused each other of violating the Christmas truce.",
+          "sources": [
+            "e1e91fff657b",
+            "b8a9e3c177f1",
+            "25ac227b7d04",
+            "14d0df291b69",
+            "2cd91785c5f4"
+          ]
+        },
+        {
+          "text": "The Christmas ceasefire was brokered by the US.",
+          "sources": [
+            "b8a9e3c177f1",
+            "25ac227b7d04",
+            "14d0df291b69"
+          ]
+        },
+        {
+          "text": "The ceasefire was temporary, running for 48 hours and ending on the evening of Christmas Day.",
+          "sources": [
+            "b8a9e3c177f1",
+            "25ac227b7d04",
+            "2cd91785c5f4",
+            "aa8ac6b40606"
+          ]
+        },
+        {
+          "text": "The question of extending the truce was raised, with Zelensky appealing for an extension and Moscow rejecting calls for one.",
+          "sources": [
+            "aa8ac6b40606",
+            "2cd91785c5f4"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "aa8ac6b40606",
+              "quote": "Fragile peace across Ukraine but clock ticks on ceasefire deadline",
+              "field": "headline"
+            },
+            {
+              "article_id": "2cd91785c5f4",
+              "quote": "ceasefire ends with accusations of breaches but no major strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "2cd91785c5f4",
+              "quote": "Moscow rejects calls for extension",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with relative calm for Ukrainian civilians and the absence of major strikes.",
+              "sources": [
+                "aa8ac6b40606",
+                "2cd91785c5f4"
+              ]
+            },
+            {
+              "text": "Foregrounds the deadline and whether the truce would be extended.",
+              "sources": [
+                "aa8ac6b40606",
+                "2cd91785c5f4"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "b8a9e3c177f1",
+              "quote": "Kyiv, Moscow trade blame over ceasefire violations",
+              "field": "headline"
+            },
+            {
+              "article_id": "b8a9e3c177f1",
+              "quote": "was largely holding between Kyiv and Moscow",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises mutual blame alongside the truce largely holding.",
+              "sources": [
+                "b8a9e3c177f1"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "14d0df291b69",
+              "quote": "trade blame over drone strikes violating Christmas ceasefire",
+              "field": "headline"
+            },
+            {
+              "article_id": "14d0df291b69",
+              "quote": "appeared to unravel",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Zelenskyy's account of Russian drones, artillery and firearms along the line of contact.",
+              "sources": [
+                "14d0df291b69"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the ceasefire was brokered by the US.",
+          "sources": [
+            "b8a9e3c177f1",
+            "14d0df291b69"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the appeal for or rejection of an extension of the truce.",
+          "sources": [
+            "aa8ac6b40606",
+            "2cd91785c5f4"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the appeal for or rejection of an extension of the truce.",
+          "sources": [
+            "aa8ac6b40606",
+            "2cd91785c5f4"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The Christmas truce largely held.",
+          "asserted_by": [
+            "b8a9e3c177f1",
+            "2cd91785c5f4"
+          ],
+          "disputed_by": [
+            "14d0df291b69"
+          ]
+        },
+        {
+          "claim": "Russian troops strictly observed the temporary truce, as the Kremlin claimed.",
+          "asserted_by": [
+            "e1e91fff657b"
+          ],
+          "disputed_by": [
+            "14d0df291b69",
+            "25ac227b7d04"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b8a9e3c177f1",
+              "quote": "Kyiv, Moscow trade blame over ceasefire violations",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa8ac6b40606",
+              "quote": "Fragile peace across Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "14d0df291b69",
+              "quote": "appeared to unravel",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises whether the truce held, its US brokering and the question of an extension.",
+              "sources": [
+                "b8a9e3c177f1",
+                "aa8ac6b40606",
+                "14d0df291b69",
+                "2cd91785c5f4"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e1e91fff657b",
+              "quote": "Russia Accuses Ukraine of 3,210 Ceasefire Violations",
+              "field": "headline"
+            },
+            {
+              "article_id": "25ac227b7d04",
+              "quote": "Russian attack kills 2",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Russia's count of Ukrainian violations and the Kremlin's claim of observing the truce.",
+              "sources": [
+                "e1e91fff657b"
+              ]
+            },
+            {
+              "text": "Leads with deaths from a Russian attack and the exact schedule of the ceasefire.",
+              "sources": [
+                "25ac227b7d04"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A US-brokered 48-hour Christmas ceasefire between Russia and Ukraine ran until the evening of 25 December, with each side accusing the other of violations. Russia cited 3,210 violations, while Zelensky reported Russian drone and artillery use and civilian deaths; one report says a Russian attack killed two.",
+        "sources": [
+          "b8a9e3c177f1",
+          "25ac227b7d04",
+          "e1e91fff657b",
+          "14d0df291b69"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Russia and Ukraine trading accusations over the US-brokered Christmas truce. Left and centre outlets describe it as largely holding, Fox News says it appeared to unravel, and East-bloc outlets lead with Russia's violation count and a deadly Russian attack. The Kremlin's claim that its troops observed the truce is contradicted by Ukrainian reports.",
+        "sources": [
+          "b8a9e3c177f1",
+          "2cd91785c5f4",
+          "14d0df291b69",
+          "e1e91fff657b",
+          "25ac227b7d04",
+          "aa8ac6b40606"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "53d4d97e8fef",
+      "title": "Boko Haram attack kills 56 Chadian soldiers in Lake Chad region",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "cd86bc124504",
+          "outlet_id": "france24",
+          "headline": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "snippet": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than…",
+          "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+          "published_at": "2026-12-26T07:15:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg"
+        },
+        {
+          "id": "5a3c6d8e1187",
+          "outlet_id": "guardian",
+          "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "snippet": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the…",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published_at": "2026-12-26T07:15:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=460&quality=85&auto=format&fit=max&s=8f880688215293ca7ea5efc7d9da7fec"
+        },
+        {
+          "id": "6203e8bbfdbf",
+          "outlet_id": "bbc",
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "snippet": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "published_at": "2026-12-26T08:34:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg"
+        },
+        {
+          "id": "061a203bf69e",
+          "outlet_id": "aljazeera",
+          "headline": "Chad says 56 soldiers killed in Boko Haram attack",
+          "snippet": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+          "published_at": "2026-12-26T09:08:28Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bd087980892a",
+          "outlet_id": "thehindu",
+          "headline": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+          "snippet": "The attack happened on December 24th in the Lake Chad region when the armed group stormed a military patrol in one of the deadliest attacks against the military of the central African country",
+          "url": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
+          "published_at": "2026-12-26T11:02:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/sd4ouv/article71858811.ece/alternates/LANDSCAPE_1200/Chad_Soldiers_Killed_36327.jpg"
+        },
+        {
+          "id": "4fd980a8f928",
+          "outlet_id": "npr",
+          "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+          "snippet": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+          "published_at": "2026-12-26T11:32:03Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A Boko Haram attack killed 56 Chadian soldiers; NPR describes the toll as dozens.",
+          "sources": [
+            "cd86bc124504",
+            "5a3c6d8e1187",
+            "6203e8bbfdbf",
+            "061a203bf69e",
+            "bd087980892a",
+            "4fd980a8f928"
+          ]
+        },
+        {
+          "text": "The attack took place in the Lake Chad region.",
+          "sources": [
+            "cd86bc124504",
+            "5a3c6d8e1187",
+            "6203e8bbfdbf",
+            "bd087980892a"
+          ]
+        },
+        {
+          "text": "The attack targeted a military patrol.",
+          "sources": [
+            "cd86bc124504",
+            "5a3c6d8e1187",
+            "061a203bf69e",
+            "bd087980892a"
+          ]
+        },
+        {
+          "text": "The toll is attributed to the Chadian army.",
+          "sources": [
+            "cd86bc124504",
+            "5a3c6d8e1187",
+            "6203e8bbfdbf",
+            "061a203bf69e"
+          ]
+        },
+        {
+          "text": "145 soldiers were wounded.",
+          "sources": [
+            "cd86bc124504",
+            "5a3c6d8e1187"
+          ]
+        },
+        {
+          "text": "Around 200 Boko Haram fighters were also killed, according to the army.",
+          "sources": [
+            "5a3c6d8e1187",
+            "061a203bf69e",
+            "bd087980892a"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "5a3c6d8e1187",
+              "quote": "amid surge in jihadist violence",
+              "field": "headline"
+            },
+            {
+              "article_id": "5a3c6d8e1187",
+              "quote": "Army says it killed more than 200 of jihadist group’s fighters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the attack within a surge in jihadist violence.",
+              "sources": [
+                "5a3c6d8e1187"
+              ]
+            },
+            {
+              "text": "Reports the army's claim of more than 200 militants killed.",
+              "sources": [
+                "5a3c6d8e1187"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "cd86bc124504",
+              "quote": "kills more than 50 Chadian soldiers",
+              "field": "headline"
+            },
+            {
+              "article_id": "6203e8bbfdbf",
+              "quote": "near Niger border, army says",
+              "field": "headline"
+            },
+            {
+              "article_id": "4fd980a8f928",
+              "quote": "Nigeria-based armed groups carrying out transborder attacks",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Cites army spokesman General Chanane Issakha Acheikh.",
+              "sources": [
+                "cd86bc124504"
+              ]
+            },
+            {
+              "text": "Locates the attack near the Niger border and links it to a resurgence of jihadist violence in several West African nations.",
+              "sources": [
+                "6203e8bbfdbf"
+              ]
+            },
+            {
+              "text": "Describes Chad as facing a heavy threat from transborder attacks by Nigeria-based armed groups.",
+              "sources": [
+                "4fd980a8f928"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the army's claim that around 200 Boko Haram fighters were killed.",
+          "sources": [
+            "5a3c6d8e1187"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the attack occurred near the Niger border.",
+          "sources": [
+            "6203e8bbfdbf"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6203e8bbfdbf",
+              "quote": "resurgence of jihadist violence affecting several West African nations",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4fd980a8f928",
+              "quote": "Boko Haram attack kills dozens of Chadian soldiers",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the attack within a regional rise in jihadist and transborder violence.",
+              "sources": [
+                "5a3c6d8e1187",
+                "6203e8bbfdbf",
+                "4fd980a8f928"
+              ]
+            },
+            {
+              "text": "Reports 145 soldiers wounded.",
+              "sources": [
+                "cd86bc124504",
+                "5a3c6d8e1187"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "061a203bf69e",
+              "quote": "Chad says 56 soldiers killed in Boko Haram attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "bd087980892a",
+              "quote": "some 200 militia members dead",
+              "field": "headline"
+            },
+            {
+              "article_id": "bd087980892a",
+              "quote": "one of the deadliest attacks against the military of the central African country",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the army's figure of around 200 Boko Haram fighters killed alongside the soldiers' deaths.",
+              "sources": [
+                "061a203bf69e",
+                "bd087980892a"
+              ]
+            },
+            {
+              "text": "Dates the attack to 24 December and describes it as one of the deadliest against Chad's military.",
+              "sources": [
+                "bd087980892a"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers, according to the army. France 24 and The Guardian report 145 wounded. The army also says around 200 Boko Haram fighters were killed.",
+        "sources": [
+          "cd86bc124504",
+          "5a3c6d8e1187",
+          "6203e8bbfdbf",
+          "061a203bf69e",
+          "bd087980892a",
+          "4fd980a8f928"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report a Boko Haram attack that killed Chadian soldiers in the Lake Chad region, with most citing 56 dead. West-bloc outlets place it in a regional surge of jihadist violence, while East-bloc outlets lead with the army's figure of about 200 militants killed. No figures or attributions are disputed.",
+        "sources": [
+          "cd86bc124504",
+          "5a3c6d8e1187",
+          "6203e8bbfdbf",
+          "061a203bf69e",
+          "bd087980892a",
+          "4fd980a8f928"
+        ]
+      },
+      "validation": {
+        "kept": 29,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "f29e6a5b4c5f",
+      "title": "China warns of retaliation as Trump plans to sign US chip export control bill",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": "centre",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "646e6097cfe3",
+          "outlet_id": "koreaherald",
+          "headline": "Trump says he will sign a bill curbing China&apos;s access to advanced US computing chips",
+          "snippet": "WASHINGTON (AP) — US President Donald Trump on Thursday said he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential…",
+          "url": "https://www.koreaherald.com/article/10980280",
+          "published_at": "2026-12-25T02:04:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/25/rcv.YNA.20261225.PGT20261225013701009_T1.jpg"
+        },
+        {
+          "id": "ff38d86906be",
+          "outlet_id": "japantimes",
+          "headline": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+          "snippet": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+          "published_at": "2026-12-25T06:26:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/thumbs/400x400/581050.jpg"
+        },
+        {
+          "id": "59d88df072f6",
+          "outlet_id": "npr",
+          "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "snippet": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "published_at": "2026-12-25T10:56:42Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "49d81f715a80",
+          "outlet_id": "thehindu",
+          "headline": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+          "snippet": "U.S. Presidents says he will sign the Export Controls Modernisation Act, which Congress unanimously passed this week",
+          "url": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+          "published_at": "2026-12-25T11:48:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/sxvrz3/article71856311.ece/alternates/LANDSCAPE_1200/2025-06-19T091036Z_2099902202_RC2V4CAB1L4V_RTRMADP_3_IRAN-NUCLEAR-CHINA-ISRAEL.JPG"
+        },
+        {
+          "id": "ca88fefbc272",
+          "outlet_id": "bbc",
+          "headline": "China warns of global economic chaos over US chip law",
+          "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "published_at": "2026-12-25T14:01:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "7c3c87919948",
+          "outlet_id": "cgtn",
+          "headline": "China: US bears responsibility for shocks if chip bill takes effect",
+          "snippet": "The US bill passed by Congress to tighten semiconductor export controls, if implemented, will inevitably cause tremendous shocks and chaos in international industrial and supply chains, and the US…",
+          "url": "https://news.cgtn.com/news/2026-12-25/China-US-bears-responsibility-for-shocks-if-chip-bill-takes-effect-1Tawj6zsH5e/p.html",
+          "published_at": "2026-12-25T14:21:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-25/China-US-bears-responsibility-for-shocks-if-chip-bill-takes-effect-1Tawj6zsH5e/img/a9c4aaaca25c48ceb213e2715d98f0e8/a9c4aaaca25c48ceb213e2715d98f0e8-750.png"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump said he will sign a bill restricting China's access to advanced US computing or AI chips.",
+          "sources": [
+            "646e6097cfe3",
+            "ff38d86906be",
+            "59d88df072f6",
+            "49d81f715a80"
+          ]
+        },
+        {
+          "text": "China has warned of retaliation, countermeasures or economic chaos over the US chip legislation.",
+          "sources": [
+            "ff38d86906be",
+            "49d81f715a80",
+            "ca88fefbc272",
+            "7c3c87919948"
+          ]
+        },
+        {
+          "text": "Trump will use presidential discretion, as allowed by the bill, to decide which chips to sell.",
+          "sources": [
+            "646e6097cfe3",
+            "59d88df072f6"
+          ]
+        },
+        {
+          "text": "The bill has been passed by Congress.",
+          "sources": [
+            "49d81f715a80",
+            "7c3c87919948"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "59d88df072f6",
+              "quote": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "field": "headline"
+            },
+            {
+              "article_id": "ca88fefbc272",
+              "quote": "China warns of global economic chaos over US chip law",
+              "field": "headline"
+            },
+            {
+              "article_id": "ca88fefbc272",
+              "quote": "likely cause a large-scale trade war, and worse",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Trump's stated intention to sign and his use of presidential discretion over which chips to sell.",
+              "sources": [
+                "59d88df072f6"
+              ]
+            },
+            {
+              "text": "Reports China's warning of global economic chaos and Trump's acknowledgement that the law would likely cause a large-scale trade war.",
+              "sources": [
+                "ca88fefbc272"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "59d88df072f6",
+              "quote": "use presidential discretion as allowed by the bill to decide which chips to sell",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ca88fefbc272",
+              "quote": "China warns of global economic chaos over US chip law",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Trump's discretion over chip sales and his acknowledgement that the law would likely cause a large-scale trade war.",
+              "sources": [
+                "59d88df072f6",
+                "ca88fefbc272"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "ff38d86906be",
+              "quote": "as Beijing threatens retaliation",
+              "field": "headline"
+            },
+            {
+              "article_id": "49d81f715a80",
+              "quote": "warns of 'resolute' countermeasures",
+              "field": "headline"
+            },
+            {
+              "article_id": "7c3c87919948",
+              "quote": "US bears responsibility for shocks if chip bill takes effect",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds China's warnings of retaliation and countermeasures and its call for Trump to block the bill.",
+              "sources": [
+                "ff38d86906be",
+                "49d81f715a80"
+              ]
+            },
+            {
+              "text": "Attributes responsibility to the US for shocks and chaos in international industrial and supply chains if the bill is implemented.",
+              "sources": [
+                "7c3c87919948"
+              ]
+            },
+            {
+              "text": "Notes the bill, named the Export Controls Modernisation Act, passed Congress unanimously and raises the prospect of renewed trade tensions.",
+              "sources": [
+                "49d81f715a80",
+                "ff38d86906be"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US President Donald Trump said he will sign legislation restricting China's access to advanced US computing chips, while using presidential discretion under the bill to decide which chips to sell. China has warned of countermeasures, retaliation and economic chaos if the bill, passed by Congress, takes effect.",
+        "sources": [
+          "646e6097cfe3",
+          "ff38d86906be",
+          "59d88df072f6",
+          "49d81f715a80",
+          "ca88fefbc272",
+          "7c3c87919948"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees that Trump says he will sign the chip export bill and that China has warned of retaliation or chaos. Western outlets emphasise Trump's discretion and his trade-war acknowledgement, while Eastern outlets foreground Beijing's countermeasures and its assignment of responsibility to the US. No incompatible claims appear.",
+        "sources": [
+          "646e6097cfe3",
+          "ff38d86906be",
+          "59d88df072f6",
+          "49d81f715a80",
+          "ca88fefbc272",
+          "7c3c87919948"
+        ]
+      },
+      "validation": {
+        "kept": 20,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "ebcb67ed7902",
+      "title": "Kim Jong Un opens ski resort near Chinese border with daughter",
+      "rank": 10,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 0,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": "right",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "d6d1d8a62d97",
+          "outlet_id": "scmp",
+          "headline": "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’",
+          "snippet": "North Korean leader Kim Jong-un attended the grand ⁠opening of a ⁠ski resort with his family, celebrating what state media said on Saturday was a reminder of the “level of civilised life” he wants…",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+          "published_at": "2026-12-26T01:30:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/eb17bb24-31aa-4c89-a86d-560ada19dc59_1bc51ec6.jpg?itok=rNuCNG8n&v=1798247447"
+        },
+        {
+          "id": "aa82ee98fe72",
+          "outlet_id": "koreaherald",
+          "headline": "Kim Jong-un opens new ski resort near Chinese border",
+          "snippet": "North Korean leader Kim Jong-un attended the opening of a new ski resort near the Chinese border Thursday, accompanied by his wife Ri Sol-ju and daughter Kim Ju-ae, state media reported Saturday…",
+          "url": "https://www.koreaherald.com/article/10980531",
+          "published_at": "2026-12-26T02:51:57Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/26/news-p.v1.20261226.aa1408772bf84116941b63f4af3ea968_T1.jpg"
+        },
+        {
+          "id": "8e2693316131",
+          "outlet_id": "japantimes",
+          "headline": "North Korea’s Kim opens ski resort as daughter hits slopes",
+          "snippet": "The country has been stepping up efforts to develop its tourist destinations as it seeks to secure new sources of revenue for its sanctions-hit economy.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+          "published_at": "2026-12-26T03:57:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/thumbs/400x400/581234.jpg"
+        },
+        {
+          "id": "0e6ff6d18e02",
+          "outlet_id": "fox",
+          "headline": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+          "snippet": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a \"level of civilized life.\"",
+          "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+          "published_at": "2026-12-26T04:11:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "5183560e95e4",
+          "outlet_id": "aljazeera",
+          "headline": "North Korea’s leader attends opening of ski resort with daughter in tow",
+          "snippet": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+          "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+          "published_at": "2026-12-26T05:32:04Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "a4224ab5d8a5",
+          "outlet_id": "dailymail",
+          "headline": "Kim Jong Un's smile stretches ear-to-ear as he watches his daughter ski down slope at resort opening",
+          "snippet": "The usually stern-faced dictator grinned from ear to ear as his daughter, known as Kim Ju Ae, glided across the snow dressed in a long leather coat before coming to a stop in front of her parents.",
+          "url": "https://www.dailymail.com/news/article-16394399/Kim-Jong-Uns-smile-daughter-ski-slope-resort.html",
+          "published_at": "2026-12-26T09:27:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/26/01/113283093-0-North_Korean_leader_Kim_Jong_Un_looks_on_as_his_daughter_Kim_Ju_-m-16_1798248300857.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Kim Jong Un attended the opening of a new ski resort.",
+          "sources": [
+            "d6d1d8a62d97",
+            "aa82ee98fe72",
+            "8e2693316131",
+            "0e6ff6d18e02",
+            "5183560e95e4",
+            "a4224ab5d8a5"
+          ]
+        },
+        {
+          "text": "His daughter, Kim Ju Ae, was with him at the opening.",
+          "sources": [
+            "aa82ee98fe72",
+            "8e2693316131",
+            "0e6ff6d18e02",
+            "5183560e95e4",
+            "a4224ab5d8a5"
+          ]
+        },
+        {
+          "text": "The resort is near the Chinese border.",
+          "sources": [
+            "aa82ee98fe72",
+            "0e6ff6d18e02"
+          ]
+        },
+        {
+          "text": "Kim's wife also attended the opening.",
+          "sources": [
+            "aa82ee98fe72",
+            "0e6ff6d18e02"
+          ]
+        },
+        {
+          "text": "State media linked the resort to the 'level of civilised life'.",
+          "sources": [
+            "d6d1d8a62d97",
+            "0e6ff6d18e02"
+          ]
+        },
+        {
+          "text": "Kim's daughter skied on the slopes at the opening.",
+          "sources": [
+            "8e2693316131",
+            "a4224ab5d8a5"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "0e6ff6d18e02",
+              "quote": "Kim Jong Un touts 'civilized life' at new ski resort opening",
+              "field": "headline"
+            },
+            {
+              "article_id": "a4224ab5d8a5",
+              "quote": "Kim Jong Un's smile stretches ear-to-ear as he watches his daughter ski down slope",
+              "field": "headline"
+            },
+            {
+              "article_id": "a4224ab5d8a5",
+              "quote": "The usually stern-faced dictator grinned from ear to ear",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the state media 'civilized life' message and names the resort as Samjiyon.",
+              "sources": [
+                "0e6ff6d18e02"
+              ]
+            },
+            {
+              "text": "Foregrounds Kim's smiling expression as he watched his daughter ski, describing him as a dictator.",
+              "sources": [
+                "a4224ab5d8a5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0e6ff6d18e02",
+              "quote": "Kim Jong Un touts 'civilized life'",
+              "field": "headline"
+            },
+            {
+              "article_id": "a4224ab5d8a5",
+              "quote": "Kim Jong Un's smile stretches ear-to-ear",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the state media 'civilized life' message and the Samjiyon resort name.",
+              "sources": [
+                "0e6ff6d18e02"
+              ]
+            },
+            {
+              "text": "Emphasises Kim's personal reaction to his daughter skiing and her appearance in a long leather coat.",
+              "sources": [
+                "a4224ab5d8a5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "d6d1d8a62d97",
+              "quote": "hails it as mark of ‘civilised life’",
+              "field": "headline"
+            },
+            {
+              "article_id": "8e2693316131",
+              "quote": "North Korea’s Kim opens ski resort as daughter hits slopes",
+              "field": "headline"
+            },
+            {
+              "article_id": "5183560e95e4",
+              "quote": "widely seen as his heir",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Places the resort in the context of North Korea developing tourism to secure revenue for its sanctions-hit economy.",
+              "sources": [
+                "8e2693316131"
+              ]
+            },
+            {
+              "text": "Notes that Kim Ju Ae is widely seen as his heir and increasingly appears at his side.",
+              "sources": [
+                "5183560e95e4"
+              ]
+            },
+            {
+              "text": "Attributes the account to state media, which reported the Thursday opening on Saturday.",
+              "sources": [
+                "d6d1d8a62d97",
+                "aa82ee98fe72"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "North Korean leader Kim Jong Un attended the opening of a new ski resort near the Chinese border, accompanied by his wife Ri Sol-ju and daughter Kim Ju Ae, state media reported. State media described the resort as a mark of the 'level of civilised life', and his daughter was shown skiing.",
+        "sources": [
+          "d6d1d8a62d97",
+          "aa82ee98fe72",
+          "8e2693316131",
+          "0e6ff6d18e02",
+          "5183560e95e4",
+          "a4224ab5d8a5"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    }
+  ]
+}
