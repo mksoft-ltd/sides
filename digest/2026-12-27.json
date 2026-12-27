@@ -1,0 +1,4135 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T12:55:00.894814Z",
+  "date": "2026-12-27",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.632166,
+    "outlets_polled": 29,
+    "articles_collected": 537,
+    "warnings": [
+      "1 feed(s) failed during collect"
+    ],
+    "validation": {
+      "kept": 304,
+      "dropped_by_reason": {
+        "untrusted_text": 4
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "56518edf51a2",
+      "title": "Pro-Netanyahu protest against Israel's new government turns violent in Tel Aviv",
+      "rank": 1,
+      "outlet_count": 14,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 4,
+          "right": 1
+        },
+        "bloc": {
+          "west": 9,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "9c50ca9313e4",
+          "outlet_id": "thehindu",
+          "headline": "Former Israeli PM Benjamin Netanyahu calls fresh anti-government protest one week after violent clashes",
+          "snippet": "Netanyahu has condemned violence at previous anti-government protests, while continuing to allege that the new government is \"controlled by supporters of terrorism who want to bring an end to the…",
+          "url": "https://www.thehindu.com/news/international/former-israeli-pm-benjamin-netanyahu-calls-fresh-anti-government-protest-one-week-after-violent-clashes/article71858965.ece",
+          "published_at": "2026-12-26T11:52:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/924shz/article71858989.ece/alternates/LANDSCAPE_1200/Israel_Politics_96136.jpg"
+        },
+        {
+          "id": "37c8b8dd4c2e",
+          "outlet_id": "huffpost",
+          "headline": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires",
+          "snippet": "Netanyahu called on demonstrators to protest against Israel’s new government, before protesters clashed with police and blocked a main highway in Tel Aviv on Saturday.",
+          "url": "https://www.huffpost.com/entry/israel-netanyahu-protest-fires_n_6b3025ade4b03813b7a7043a",
+          "published_at": "2026-12-26T20:42:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "fc22c340fca4",
+          "outlet_id": "scmp",
+          "headline": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+          "snippet": "Thousands of Israelis gathered for the latest anti-government protests on Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement”…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+          "published_at": "2026-12-26T21:43:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/05e5b9a4-afa0-4579-bf14-6f2014bedec0_0dae13c2.jpg?itok=rVIi_WuU&v=1798320003"
+        },
+        {
+          "id": "4c01362ceb47",
+          "outlet_id": "japantimes",
+          "headline": "Thousands rally against Israel’s new government, sparking clashes with police",
+          "snippet": "Police said that 31 officers were wounded and 29 protesters had been arrested during the altercations as protests turned violent.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+          "published_at": "2026-12-27T01:12:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581273.jpg"
+        },
+        {
+          "id": "40d627de6df3",
+          "outlet_id": "thehindu",
+          "headline": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+          "snippet": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
+          "url": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+          "published_at": "2026-12-27T02:04:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/h3juxp/article71861177.ece/alternates/LANDSCAPE_1200/2026-12-26T233832Z_1960935907_RC2ZFPA4TVJM_RTRMADP_3_ISRAEL-PROTESTS.JPG"
+        },
+        {
+          "id": "4490c9e256c4",
+          "outlet_id": "huffpost",
+          "headline": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+          "snippet": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway.",
+          "url": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932",
+          "published_at": "2026-12-27T02:49:47Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "26465754cc28",
+          "outlet_id": "koreaherald",
+          "headline": "Israeli protest against new government turns violent",
+          "snippet": "TEL AVIV, Israel (AP) — Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned…",
+          "url": "https://www.koreaherald.com/article/10980858",
+          "published_at": "2026-12-27T03:44:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PRU20261227087301009_T1.jpg"
+        },
+        {
+          "id": "fee994d8da3f",
+          "outlet_id": "npr",
+          "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "snippet": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a…",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+          "published_at": "2026-12-27T04:25:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8d97455d6db4",
+          "outlet_id": "thenational",
+          "headline": "Dozens of police wounded as Netanyahu-backed protests turn violent in Israel",
+          "snippet": "More than 120 people including officers were wounded as police clashed with supporters of Israel's former prime minister Benjamin Netanyahu during protests in Tel Aviv on Saturday night. Israel's…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+          "published_at": "2026-12-27T05:55:47Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/WOW6AFI7LVDMP5JPUYVFQRC5NM.jpg?auth=0b49a994160b0f9afc644e293c0ebed2c4d4387d18a58a93c9feddf275f1e6bc&smart=true&width=4892&height=3263"
+        },
+        {
+          "id": "6bb63a2fd66f",
+          "outlet_id": "mirror",
+          "headline": "Tel Aviv violence as 74 people injured and 100 arrested in protests against new government",
+          "snippet": "Police reported \"severe violence\" while struggling to contain a major anti-government demonstration in Tel Aviv, as Netanyahu-backed protesters flooded the city's main motorway",
+          "url": "https://www.mirror.co.uk/news/world-news/tel-aviv-violence-74-people-38015274",
+          "published_at": "2026-12-27T06:22:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/news/world-news/article38015272.ece/ALTERNATES/s615/0_Demonstrators-light-a-bonfire-as-they-block-a-highway-during-a-protest-against-Prime-Minister-Gadi-Eisenkots-governm.jpg"
+        },
+        {
+          "id": "c583f9ced2e5",
+          "outlet_id": "nyt",
+          "headline": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "snippet": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’…",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "published_at": "2026-12-27T07:17:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "e06fc2028146",
+          "outlet_id": "dw",
+          "headline": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "snippet": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for…",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-27T08:44:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "83ded0d3ac74",
+          "outlet_id": "bbc",
+          "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "snippet": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+          "published_at": "2026-12-27T09:13:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+        },
+        {
+          "id": "1463d9832176",
+          "outlet_id": "guardian",
+          "headline": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "snippet": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan…",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published_at": "2026-12-27T09:45:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/da6429711ead8ac290ec47746ce2c5f0665c7bb9/190_0_5840_4672/master/5840.jpg?width=460&quality=85&auto=format&fit=max&s=d31bca812761629fd8c63eb9cec28c74"
+        },
+        {
+          "id": "c935e34149b1",
+          "outlet_id": "france24",
+          "headline": "Pro-Netanyahu supporters clash with police, set fires",
+          "snippet": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after…",
+          "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+          "published_at": "2026-12-27T09:51:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ec602920-01d8-11f2-827e-b345180e84f4/w:1024/p:16x9/EN-20261227-100433-100629-CS.jpg"
+        },
+        {
+          "id": "4c454c024bf7",
+          "outlet_id": "france24",
+          "headline": "Israel: Gadi Eisenkot holds emergency meeting",
+          "snippet": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after…",
+          "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+          "published_at": "2026-12-27T09:52:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/312f6912-01d9-11f2-b7cd-93f4f5b28d02/w:1024/p:16x9/EN-20261227-100641-101024-CS.jpg"
+        },
+        {
+          "id": "be6171f7ac89",
+          "outlet_id": "dailymail",
+          "headline": "Israel's night of violence: One hundred arrested and more than 30 cops injured as demonstrators torch police vans during Netanyahu-led protest against new government",
+          "snippet": "Thousands of demonstrators smashed through security perimeters yesterday to reach Ayalon Highway, where they let off flares in fresh protests against the country's new government.",
+          "url": "https://www.dailymail.com/news/article-16395831/Israels-night-violence-Hundreds-injured-Netanyahu-protest.html",
+          "published_at": "2026-12-27T12:11:44Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/27/08/113293549-0-image-m-9_1798360195809.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A protest against Israel's new government turned violent, with protesters clashing with police.",
+          "sources": [
+            "37c8b8dd4c2e",
+            "fc22c340fca4",
+            "4c01362ceb47",
+            "40d627de6df3",
+            "4490c9e256c4",
+            "26465754cc28",
+            "8d97455d6db4",
+            "c583f9ced2e5",
+            "e06fc2028146",
+            "83ded0d3ac74",
+            "be6171f7ac89"
+          ]
+        },
+        {
+          "text": "Former prime minister Benjamin Netanyahu called on or backed the protesters.",
+          "sources": [
+            "9c50ca9313e4",
+            "37c8b8dd4c2e",
+            "c583f9ced2e5",
+            "e06fc2028146",
+            "1463d9832176",
+            "8d97455d6db4",
+            "6bb63a2fd66f",
+            "be6171f7ac89"
+          ]
+        },
+        {
+          "text": "Protesters reached or blocked Tel Aviv's main highway.",
+          "sources": [
+            "37c8b8dd4c2e",
+            "40d627de6df3",
+            "4490c9e256c4",
+            "6bb63a2fd66f",
+            "83ded0d3ac74",
+            "be6171f7ac89"
+          ]
+        },
+        {
+          "text": "Prime Minister Gadi Eisenkot warned against incitement.",
+          "sources": [
+            "fc22c340fca4",
+            "40d627de6df3",
+            "4490c9e256c4",
+            "fee994d8da3f",
+            "c935e34149b1",
+            "4c454c024bf7"
+          ]
+        },
+        {
+          "text": "Some protesters lit fires, fireworks or flares, or set police vans alight.",
+          "sources": [
+            "37c8b8dd4c2e",
+            "fc22c340fca4",
+            "1463d9832176",
+            "c935e34149b1",
+            "be6171f7ac89"
+          ]
+        },
+        {
+          "text": "Eisenkot was holding an emergency or special meeting after the violence.",
+          "sources": [
+            "1463d9832176",
+            "c935e34149b1",
+            "4c454c024bf7"
+          ]
+        },
+        {
+          "text": "Police reported \"severe violence\" at the protest.",
+          "sources": [
+            "26465754cc28",
+            "6bb63a2fd66f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "37c8b8dd4c2e",
+              "quote": "Pro-Netanyahu Protesters Clash With Israeli Police, Set Fires",
+              "field": "headline"
+            },
+            {
+              "article_id": "c583f9ced2e5",
+              "quote": "some chanting anti-Arab slogans",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6bb63a2fd66f",
+              "quote": "74 people injured and 100 arrested",
+              "field": "headline"
+            },
+            {
+              "article_id": "1463d9832176",
+              "quote": "Israeli minister to hold emergency meeting with PM",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Netanyahu's call to protest preceding the clashes.",
+              "sources": [
+                "37c8b8dd4c2e",
+                "c583f9ced2e5",
+                "1463d9832176"
+              ]
+            },
+            {
+              "text": "Notes anti-Arab slogans chanted by right-wing protesters.",
+              "sources": [
+                "c583f9ced2e5"
+              ]
+            },
+            {
+              "text": "Reports injury and arrest figures and the emergency meeting.",
+              "sources": [
+                "6bb63a2fd66f",
+                "1463d9832176"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "83ded0d3ac74",
+              "quote": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+              "field": "headline"
+            },
+            {
+              "article_id": "83ded0d3ac74",
+              "quote": "Riot police use stun grenades",
+              "field": "snippet"
+            },
+            {
+              "article_id": "e06fc2028146",
+              "quote": "Benjamin Netanyahu has urged nonviolence but appealed for",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c935e34149b1",
+              "quote": "violence and incitement of hatred in Israeli society",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Eisenkot's warning against incitement and his special meeting.",
+              "sources": [
+                "fee994d8da3f",
+                "c935e34149b1",
+                "4c454c024bf7"
+              ]
+            },
+            {
+              "text": "Notes anti-Arab sentiment in the demonstrations.",
+              "sources": [
+                "fee994d8da3f"
+              ]
+            },
+            {
+              "text": "Reports that Netanyahu urged nonviolence.",
+              "sources": [
+                "e06fc2028146"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "be6171f7ac89",
+              "quote": "Israel's night of violence",
+              "field": "headline"
+            },
+            {
+              "article_id": "be6171f7ac89",
+              "quote": "demonstrators torch police vans during Netanyahu-led protest",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with arrests, injured officers and protesters setting police vans alight and breaking through security perimeters.",
+              "sources": [
+                "be6171f7ac89"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention Eisenkot's warning against incitement.",
+          "sources": [
+            "4490c9e256c4",
+            "fee994d8da3f",
+            "c935e34149b1",
+            "4c454c024bf7"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention anti-Arab slogans or sentiment at the protests.",
+          "sources": [
+            "c583f9ced2e5",
+            "fee994d8da3f"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention that Netanyahu urged nonviolence.",
+          "sources": [
+            "e06fc2028146"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "About 100 people were arrested during the protest.",
+          "asserted_by": [
+            "6bb63a2fd66f",
+            "be6171f7ac89"
+          ],
+          "disputed_by": [
+            "4c01362ceb47"
+          ]
+        },
+        {
+          "claim": "74 people were injured in the protests.",
+          "asserted_by": [
+            "6bb63a2fd66f"
+          ],
+          "disputed_by": [
+            "8d97455d6db4"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c583f9ced2e5",
+              "quote": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+              "field": "headline"
+            },
+            {
+              "article_id": "be6171f7ac89",
+              "quote": "Israel's night of violence",
+              "field": "headline"
+            },
+            {
+              "article_id": "4c454c024bf7",
+              "quote": "Israel: Gadi Eisenkot holds emergency meeting",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Netanyahu's role in calling the protest and Eisenkot's response.",
+              "sources": [
+                "37c8b8dd4c2e",
+                "c583f9ced2e5",
+                "1463d9832176",
+                "4c454c024bf7",
+                "c935e34149b1"
+              ]
+            },
+            {
+              "text": "Notes anti-Arab slogans and sentiment.",
+              "sources": [
+                "c583f9ced2e5",
+                "fee994d8da3f"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "8d97455d6db4",
+              "quote": "Dozens of police wounded as Netanyahu-backed protests turn violent in Israel",
+              "field": "headline"
+            },
+            {
+              "article_id": "9c50ca9313e4",
+              "quote": "controlled by supporters of terrorism",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4c01362ceb47",
+              "quote": "31 officers were wounded and 29 protesters had been arrested",
+              "field": "snippet"
+            },
+            {
+              "article_id": "40d627de6df3",
+              "quote": "police, who deployed 2,000 officers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports police figures on wounded officers, arrests and deployment.",
+              "sources": [
+                "4c01362ceb47",
+                "40d627de6df3",
+                "8d97455d6db4"
+              ]
+            },
+            {
+              "text": "Reports Netanyahu's allegation about the new government alongside his condemnation of violence.",
+              "sources": [
+                "9c50ca9313e4"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [
+        {
+          "topic": "Number of arrests",
+          "west": {
+            "text": "100 people were arrested.",
+            "sources": [
+              "6bb63a2fd66f",
+              "be6171f7ac89"
+            ]
+          },
+          "east": {
+            "text": "29 protesters were arrested, according to police.",
+            "sources": [
+              "4c01362ceb47"
+            ]
+          }
+        },
+        {
+          "topic": "Number of injured",
+          "west": {
+            "text": "74 people were injured.",
+            "sources": [
+              "6bb63a2fd66f"
+            ]
+          },
+          "east": {
+            "text": "More than 120 people including officers were wounded.",
+            "sources": [
+              "8d97455d6db4"
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "text": "A Netanyahu-backed protest against Israel's new government turned violent in Tel Aviv on Saturday night, as thousands clashed with police, lit fires and blocked the main highway. Prime Minister Gadi Eisenkot warned against incitement and held a special meeting. Reported injury and arrest figures differ between outlets.",
+        "sources": [
+          "37c8b8dd4c2e",
+          "fc22c340fca4",
+          "4490c9e256c4",
+          "40d627de6df3",
+          "8d97455d6db4",
+          "6bb63a2fd66f",
+          "be6171f7ac89",
+          "c935e34149b1",
+          "4c454c024bf7",
+          "4c01362ceb47"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report violent clashes at a Netanyahu-backed protest and Eisenkot's warning against incitement. Left and centre outlets note anti-Arab slogans, the centre notes Netanyahu urged nonviolence, and the right-leaning outlet leads with arrests and torched vans. Arrest and injury figures differ between outlets and blocs.",
+        "sources": [
+          "c583f9ced2e5",
+          "fee994d8da3f",
+          "e06fc2028146",
+          "be6171f7ac89",
+          "6bb63a2fd66f",
+          "4c01362ceb47",
+          "8d97455d6db4",
+          "fc22c340fca4",
+          "4490c9e256c4"
+        ]
+      },
+      "validation": {
+        "kept": 44,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "27da9ac31d3a",
+      "title": "Israeli strike kills Hezbollah chief of staff Bilal Abu Issa near Beirut",
+      "rank": 2,
+      "outlet_count": 14,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 3,
+          "right": 3
+        },
+        "bloc": {
+          "west": 9,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "22234279bb0b",
+          "outlet_id": "thenational",
+          "headline": "Lebanon condemns Israeli strike that killed Hezbollah military chief",
+          "snippet": "Lebanon condemned an Israeli air strike that killed Hezbollah's chief of staff in an apartment building south of Beirut, describing it as a dangerous escalation. President Joseph Aoun also condemned…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/",
+          "published_at": "2026-12-26T20:13:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/6WK62HGXZBF5LF45NDQZUD7AH4?auth=cdb0db5c2976c8bf3f70171db43f709fb8120987026111ebffd76b5f6dd2ffc5&smart=true&width=5142&height=2892"
+        },
+        {
+          "id": "f341231b5f84",
+          "outlet_id": "nyt",
+          "headline": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "snippet": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+          "published_at": "2026-12-26T22:26:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "62058ded0569",
+          "outlet_id": "scmp",
+          "headline": "Israel says it killed Hezbollah chief of staff in Lebanon",
+          "snippet": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the…",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+          "published_at": "2026-12-26T22:40:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/644aedc0-3673-4278-98cf-362cbdbbde5e_3253019f.jpg?itok=QGwNhDxJ&v=1798324737"
+        },
+        {
+          "id": "243cfe9ee3d7",
+          "outlet_id": "fox",
+          "headline": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+          "snippet": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+          "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+          "published_at": "2026-12-27T02:42:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "fc4972bb76ba",
+          "outlet_id": "koreaherald",
+          "headline": "Israel says it targets Hezbollah official in Lebanon",
+          "snippet": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital…",
+          "url": "https://www.koreaherald.com/article/10980862",
+          "published_at": "2026-12-27T03:52:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PAP20261227025301009_T1.jpg"
+        },
+        {
+          "id": "ed51338ae36d",
+          "outlet_id": "axios",
+          "headline": "Hezbollah confirms its top military commander was assassinated by Israel",
+          "snippet": "The Israeli Defense Forces tried to assassinate Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the…",
+          "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+          "published_at": "2026-12-27T04:22:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/-uQYznN8Us54zKbor0ViEXZJowk=/0x0:6944x3906/1366x768/2026/12/26/1798317930356.jpeg"
+        },
+        {
+          "id": "b49b80b74c35",
+          "outlet_id": "guardian",
+          "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "snippet": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant…",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published_at": "2026-12-27T05:40:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=460&quality=85&auto=format&fit=max&s=3101890e3a8aadac99a1f1ea5c7fb13b"
+        },
+        {
+          "id": "690350c85382",
+          "outlet_id": "thehindu",
+          "headline": "Hezbollah senior commander killed in Israeli strike, armed group confirms",
+          "snippet": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+          "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+          "published_at": "2026-12-27T07:07:59Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/qedn9d/article71861208.ece/alternates/LANDSCAPE_1200/APTOPIX_Lebanon_Israel_Hezbollah_48189.jpg"
+        },
+        {
+          "id": "529677e3805d",
+          "outlet_id": "thesun",
+          "headline": "Hezbollah top commander Bilal Abu Issa killed in massive airstrike in Beirut",
+          "snippet": "HEZBOLLAH'S chief of staff has been killed in an Israeli airstrike south of Beirut, according to the terror group. Bilal Abu Issa, a senior commander for the Iranian proxy in Lebanon, was taken out…",
+          "url": "https://www.thesun.co.uk/news/41524463/hezbollah-top-commander-killed-airstrike/",
+          "published_at": "2026-12-27T07:19:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FLebanon_Israel_Hezbollah_7373_-28359jpg-JS1131605990.jpg?quality%3D90%26"
+        },
+        {
+          "id": "eaecfa1127fd",
+          "outlet_id": "mirror",
+          "headline": "Middle East tensions rise as Hezbollah’s top commander killed in Israel strike",
+          "snippet": "Fears of wider conflict are surging in the Middle East after a deadly blast rocked an apartment block outside Beirut, and killed Hezbollah's military chief of staff.",
+          "url": "https://www.mirror.co.uk/news/world-news/middle-east-conflict-israel-hezbollah-38015365",
+          "published_at": "2026-12-27T08:47:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38015370.ece/ALTERNATES/s615/1_Lebanon-Israel-Hezbollah-26360761084818.jpg"
+        },
+        {
+          "id": "5337fa6e0b41",
+          "outlet_id": "aljazeera",
+          "headline": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+          "snippet": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+          "published_at": "2026-12-27T09:15:20Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4f0ec2b50850",
+          "outlet_id": "france24",
+          "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
+          "snippet": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a…",
+          "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+          "published_at": "2026-12-27T09:31:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/732be554-01d7-11f2-bf28-b345180e84f4/w:1024/p:16x9/EN-20261227-100150-100308-CS.jpg"
+        },
+        {
+          "id": "15704858c6da",
+          "outlet_id": "dailymail",
+          "headline": "Israel kills Hezbollah commander in Beirut: IDF vows further strikes with 'iron fist and without mercy' as Lebanon condemns 'dangerous escalation'",
+          "snippet": "Bilal Abu Issa, the Iran-backed Islamist group's chief of staff, died on Saturday following the strike 'on a hideout' in the Mount Lebanon region, around 10 miles south of the country's capital city.",
+          "url": "https://www.dailymail.com/news/article-16395829/Israel-kills-Hezbollah-commander-Beirut.html",
+          "published_at": "2026-12-27T12:12:35Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/27/09/113294189-0-image-m-25_1798364426772.jpg"
+        },
+        {
+          "id": "b04bd4d54ec3",
+          "outlet_id": "bbc",
+          "headline": "Hezbollah's top military commander killed in Israeli air strike",
+          "snippet": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "published_at": "2026-12-27T12:36:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "An Israeli strike killed Hezbollah's chief of staff, described as its top military commander.",
+          "sources": [
+            "62058ded0569",
+            "b49b80b74c35",
+            "529677e3805d",
+            "4f0ec2b50850",
+            "15704858c6da",
+            "b04bd4d54ec3",
+            "22234279bb0b",
+            "eaecfa1127fd",
+            "690350c85382",
+            "5337fa6e0b41",
+            "ed51338ae36d"
+          ]
+        },
+        {
+          "text": "The commander targeted was Bilal Abu Issa.",
+          "sources": [
+            "f341231b5f84",
+            "62058ded0569",
+            "243cfe9ee3d7",
+            "529677e3805d",
+            "4f0ec2b50850",
+            "15704858c6da",
+            "b49b80b74c35",
+            "5337fa6e0b41"
+          ]
+        },
+        {
+          "text": "Hezbollah confirmed that its commander was killed.",
+          "sources": [
+            "ed51338ae36d",
+            "b49b80b74c35",
+            "690350c85382",
+            "529677e3805d",
+            "4f0ec2b50850"
+          ]
+        },
+        {
+          "text": "The strike hit south of Beirut, in the Mount Lebanon area.",
+          "sources": [
+            "22234279bb0b",
+            "243cfe9ee3d7",
+            "fc4972bb76ba",
+            "b49b80b74c35",
+            "690350c85382",
+            "4f0ec2b50850",
+            "15704858c6da",
+            "529677e3805d"
+          ]
+        },
+        {
+          "text": "The strike took place on Saturday.",
+          "sources": [
+            "62058ded0569",
+            "fc4972bb76ba",
+            "ed51338ae36d",
+            "15704858c6da"
+          ]
+        },
+        {
+          "text": "It was the first or most significant strike on a senior Hezbollah figure since Gadi Eisenkot became Israel's prime minister.",
+          "sources": [
+            "243cfe9ee3d7",
+            "b49b80b74c35",
+            "b04bd4d54ec3"
+          ]
+        },
+        {
+          "text": "Lebanon condemned the strike as a dangerous escalation.",
+          "sources": [
+            "22234279bb0b",
+            "15704858c6da"
+          ]
+        },
+        {
+          "text": "The strike hit an apartment building outside Beirut.",
+          "sources": [
+            "22234279bb0b",
+            "eaecfa1127fd"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f341231b5f84",
+              "quote": "Israel Targets Senior Hezbollah Leader in Lebanon",
+              "field": "headline"
+            },
+            {
+              "article_id": "b49b80b74c35",
+              "quote": "first such strike on a senior Hezbollah figure under Israel’s new leadership",
+              "field": "snippet"
+            },
+            {
+              "article_id": "eaecfa1127fd",
+              "quote": "Fears of wider conflict are surging in the Middle East",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with rising regional tensions and fears of a wider conflict.",
+              "sources": [
+                "eaecfa1127fd"
+              ]
+            },
+            {
+              "text": "Attributes the strike to the Israeli military's account and notes Hezbollah did not immediately comment.",
+              "sources": [
+                "f341231b5f84"
+              ]
+            },
+            {
+              "text": "Places the strike under Israel's new leadership.",
+              "sources": [
+                "b49b80b74c35"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ed51338ae36d",
+              "quote": "assassinated by Israel",
+              "field": "headline"
+            },
+            {
+              "article_id": "4f0ec2b50850",
+              "quote": "Hezbollah confirms death of chief of staff",
+              "field": "headline"
+            },
+            {
+              "article_id": "b04bd4d54ec3",
+              "quote": "the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Hezbollah's confirmation of the death.",
+              "sources": [
+                "ed51338ae36d",
+                "4f0ec2b50850"
+              ]
+            },
+            {
+              "text": "Emphasises the strike's significance under the new Israeli prime minister.",
+              "sources": [
+                "b04bd4d54ec3"
+              ]
+            },
+            {
+              "text": "Attributes the attempt to two Israeli officials and describes it as an assassination.",
+              "sources": [
+                "ed51338ae36d"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "529677e3805d",
+              "quote": "massive airstrike in Beirut",
+              "field": "headline"
+            },
+            {
+              "article_id": "15704858c6da",
+              "quote": "'iron fist and without mercy'",
+              "field": "headline"
+            },
+            {
+              "article_id": "243cfe9ee3d7",
+              "quote": "major strike south of Beirut",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes Hezbollah as a terror group and an Iranian proxy.",
+              "sources": [
+                "529677e3805d"
+              ]
+            },
+            {
+              "text": "Reports the IDF vow of further strikes alongside Lebanon's condemnation.",
+              "sources": [
+                "15704858c6da"
+              ]
+            },
+            {
+              "text": "Describes the strike's scale as major or massive.",
+              "sources": [
+                "529677e3805d",
+                "243cfe9ee3d7"
+              ]
+            },
+            {
+              "text": "Notes it was the first strike on a senior figure since Eisenkot became prime minister.",
+              "sources": [
+                "243cfe9ee3d7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention Lebanon's condemnation of the strike.",
+          "sources": [
+            "15704858c6da"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention Lebanon's condemnation of the strike.",
+          "sources": [
+            "15704858c6da"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the IDF vow of further strikes.",
+          "sources": [
+            "15704858c6da"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the IDF vow of further strikes.",
+          "sources": [
+            "15704858c6da"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "15704858c6da",
+              "quote": "IDF vows further strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "eaecfa1127fd",
+              "quote": "Middle East tensions rise",
+              "field": "headline"
+            },
+            {
+              "article_id": "4f0ec2b50850",
+              "quote": "Hezbollah confirms death of chief of staff",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Hezbollah's confirmation and the strike's place under Israel's new prime minister.",
+              "sources": [
+                "4f0ec2b50850",
+                "ed51338ae36d",
+                "b49b80b74c35",
+                "b04bd4d54ec3",
+                "243cfe9ee3d7"
+              ]
+            },
+            {
+              "text": "Reports IDF threats of further strikes and fears of wider conflict.",
+              "sources": [
+                "15704858c6da",
+                "eaecfa1127fd"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "22234279bb0b",
+              "quote": "Lebanon condemns Israeli strike that killed Hezbollah military chief",
+              "field": "headline"
+            },
+            {
+              "article_id": "fc4972bb76ba",
+              "quote": "the closest Israeli attack to the Lebanese capital",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5337fa6e0b41",
+              "quote": "Lebanon protests suspended",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Lebanese condemnation, including by President Joseph Aoun.",
+              "sources": [
+                "22234279bb0b"
+              ]
+            },
+            {
+              "text": "Notes the strike was the closest to the capital since a US-brokered ceasefire in June.",
+              "sources": [
+                "fc4972bb76ba",
+                "690350c85382"
+              ]
+            },
+            {
+              "text": "Links the killing to Hezbollah protests against the Lebanese government, now suspended.",
+              "sources": [
+                "5337fa6e0b41"
+              ]
+            },
+            {
+              "text": "Cites Lebanese security sources reporting at least one death.",
+              "sources": [
+                "62058ded0569"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israel's military said it killed Hezbollah chief of staff Bilal Abu Issa in an air strike on Saturday in the Mount Lebanon area south of Beirut, and Hezbollah confirmed his death. Lebanon condemned the strike as a dangerous escalation.",
+        "sources": [
+          "62058ded0569",
+          "4f0ec2b50850",
+          "ed51338ae36d",
+          "b49b80b74c35",
+          "690350c85382",
+          "15704858c6da",
+          "22234279bb0b",
+          "fc4972bb76ba",
+          "243cfe9ee3d7"
+        ]
+      },
+      "conclusion": {
+        "text": "Outlets agree an Israeli strike south of Beirut killed Hezbollah chief of staff Bilal Abu Issa, which Hezbollah confirmed. West outlets stress the new Israeli leadership and further strikes, while East outlets stress Lebanese condemnation, proximity to the capital and suspended protests. No claims are directly contradicted.",
+        "sources": [
+          "62058ded0569",
+          "4f0ec2b50850",
+          "b49b80b74c35",
+          "243cfe9ee3d7",
+          "b04bd4d54ec3",
+          "15704858c6da",
+          "22234279bb0b",
+          "fc4972bb76ba",
+          "690350c85382",
+          "5337fa6e0b41"
+        ]
+      },
+      "validation": {
+        "kept": 45,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "dd5b7e702c5f",
+      "title": "Russian missiles strike Kyiv after Christmas ceasefire ends",
+      "rank": 3,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 5,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 7,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "b76243d8d392",
+          "outlet_id": "thehindu",
+          "headline": "Russian missiles target Kyiv after Christmas truce ends",
+          "snippet": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished",
+          "url": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+          "published_at": "2026-12-26T02:56:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/d91hzr/article71858318.ece/alternates/LANDSCAPE_1200/AFP_E3EF6WG.jpg"
+        },
+        {
+          "id": "6c94ba60d8c7",
+          "outlet_id": "mirror",
+          "headline": "Kyiv left without water as Russia strikes Ukrainian capital an hour after ceasefire ends",
+          "snippet": "At least three people have been killed and more than a dozen injured after Russia launched overnight strikes on Ukraine about an hour after a Christmas ceasefire ended",
+          "url": "https://www.mirror.co.uk/news/world-news/russia-strikes-ukraine-power-plants-38013516",
+          "published_at": "2026-12-26T05:51:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38013685.ece/ALTERNATES/s615/0_UKRAINE-RUSSIA-CONFLICT-WAR.jpg"
+        },
+        {
+          "id": "5d58fd50af79",
+          "outlet_id": "moscowtimes",
+          "headline": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+          "snippet": "The first of three planned 48-hour ceasefires ended just over an hour before Kyiv mayor Vitali Klitschko reported the attack.",
+          "url": "https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620",
+          "published_at": "2026-12-26T10:11:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/f0/2026-12-26t092113z-1638305501-rc2kfpaybrha-rtrmadp-3-ukraine.jpg"
+        },
+        {
+          "id": "211d188ee7ee",
+          "outlet_id": "nbc",
+          "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+          "snippet": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+          "published_at": "2026-12-26T11:17:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261226-russian-strike-ch-0800-49b02a.jpg"
+        },
+        {
+          "id": "0228439450b5",
+          "outlet_id": "france24",
+          "headline": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+          "snippet": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents…",
+          "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+          "published_at": "2026-12-26T12:55:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f1a7f87c-0129-11f2-b36e-c96e65c7c051/w:1024/p:16x9/EN-20261226-130133-130746-CS.jpg"
+        },
+        {
+          "id": "0b1c227d51d6",
+          "outlet_id": "fox",
+          "headline": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+          "snippet": "Kyiv Mayor Vitali Klitschko says a deadly Russian ballistic missile attack struck the capital an hour after the Trump-brokered Christmas ceasefire ended.",
+          "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+          "published_at": "2026-12-26T13:06:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Ukraine-attack-Vladimir-Putin.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "4707b7fc25a0",
+          "outlet_id": "france24",
+          "headline": "Russia restarts strikes across Ukraine",
+          "snippet": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been killed and 13 wounded…",
+          "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "published_at": "2026-12-26T14:18:37Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/4dba28a4-0136-11f2-8268-dda51d11c6f2/w:1024/p:16x9/EN-20261226-150142-150433-CS.jpg"
+        },
+        {
+          "id": "6a20083cc081",
+          "outlet_id": "guardian",
+          "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "snippet": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12…",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published_at": "2026-12-26T14:39:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=460&quality=85&auto=format&fit=max&s=cab20c95f0ac8dfc5f8f84bdf9d814ae"
+        },
+        {
+          "id": "c440b53b2f4e",
+          "outlet_id": "huffpost",
+          "headline": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
+          "snippet": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities.",
+          "url": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18",
+          "published_at": "2026-12-26T15:38:41Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "83758de3aa8c",
+          "outlet_id": "france24",
+          "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "snippet": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents…",
+          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+          "published_at": "2026-12-26T16:58:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg"
+        },
+        {
+          "id": "f09b4c2aa74b",
+          "outlet_id": "nyt",
+          "headline": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "snippet": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "published_at": "2026-12-26T17:51:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "b7fd3abf072b",
+          "outlet_id": "france24",
+          "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "snippet": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned…",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "published_at": "2026-12-26T21:11:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg"
+        },
+        {
+          "id": "87016ad4a0d0",
+          "outlet_id": "koreaherald",
+          "headline": "Russia hits Kyiv with missiles after Christmas truce",
+          "snippet": "KYIV, Ukraine (AP) — Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a…",
+          "url": "https://www.koreaherald.com/article/10980861",
+          "published_at": "2026-12-27T03:52:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PAP20261226071601009_T1.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russian missiles struck Kyiv after a Christmas ceasefire ended.",
+          "sources": [
+            "b76243d8d392",
+            "6c94ba60d8c7",
+            "5d58fd50af79",
+            "211d188ee7ee",
+            "0228439450b5",
+            "0b1c227d51d6",
+            "4707b7fc25a0",
+            "6a20083cc081",
+            "c440b53b2f4e",
+            "83758de3aa8c",
+            "f09b4c2aa74b",
+            "b7fd3abf072b",
+            "87016ad4a0d0"
+          ]
+        },
+        {
+          "text": "The ceasefire lasted 48 hours and the strikes came about an hour after it ended.",
+          "sources": [
+            "b76243d8d392",
+            "6c94ba60d8c7",
+            "5d58fd50af79",
+            "211d188ee7ee",
+            "0228439450b5",
+            "0b1c227d51d6",
+            "83758de3aa8c",
+            "b7fd3abf072b"
+          ]
+        },
+        {
+          "text": "One person was killed and more than a dozen wounded, according to Ukrainian authorities.",
+          "sources": [
+            "5d58fd50af79",
+            "0228439450b5",
+            "4707b7fc25a0",
+            "6a20083cc081",
+            "c440b53b2f4e",
+            "83758de3aa8c",
+            "b7fd3abf072b",
+            "87016ad4a0d0"
+          ]
+        },
+        {
+          "text": "The truce was the first of three planned for the holiday season.",
+          "sources": [
+            "5d58fd50af79",
+            "6a20083cc081",
+            "f09b4c2aa74b",
+            "b7fd3abf072b"
+          ]
+        },
+        {
+          "text": "The ceasefire was negotiated or backed by the US or the Trump administration.",
+          "sources": [
+            "0b1c227d51d6",
+            "f09b4c2aa74b",
+            "b7fd3abf072b"
+          ]
+        },
+        {
+          "text": "Kyiv mayor Vitali Klitschko reported the attack.",
+          "sources": [
+            "5d58fd50af79",
+            "0b1c227d51d6",
+            "6a20083cc081"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6c94ba60d8c7",
+              "quote": "Kyiv left without water",
+              "field": "headline"
+            },
+            {
+              "article_id": "211d188ee7ee",
+              "quote": "Russian strikes pummel Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "f09b4c2aa74b",
+              "quote": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "c440b53b2f4e",
+              "quote": "Killing 1",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that Kyiv was left without water after the strikes.",
+              "sources": [
+                "6c94ba60d8c7"
+              ]
+            },
+            {
+              "text": "Describes strikes by drones and missiles across Ukraine, prompting warnings across the country.",
+              "sources": [
+                "211d188ee7ee"
+              ]
+            },
+            {
+              "text": "Notes the truce was negotiated by the Trump administration and was the first of three.",
+              "sources": [
+                "f09b4c2aa74b",
+                "6a20083cc081"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "0228439450b5",
+              "quote": "Russian ballistic missiles struck Kyiv",
+              "field": "snippet"
+            },
+            {
+              "article_id": "4707b7fc25a0",
+              "quote": "Russia restarts strikes across Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "83758de3aa8c",
+              "quote": "One killed, 13 wounded in Kyiv",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with casualty figures of one killed and 13 wounded.",
+              "sources": [
+                "0228439450b5",
+                "4707b7fc25a0",
+                "83758de3aa8c",
+                "b7fd3abf072b"
+              ]
+            },
+            {
+              "text": "Specifies ballistic missiles and notes the ceasefire was US-backed with two more truces planned.",
+              "sources": [
+                "0228439450b5",
+                "83758de3aa8c",
+                "b7fd3abf072b"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "0b1c227d51d6",
+              "quote": "deadly ballistic missile attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "0b1c227d51d6",
+              "quote": "immediately after Christmas ceasefire ends",
+              "field": "headline"
+            },
+            {
+              "article_id": "0b1c227d51d6",
+              "quote": "the Trump-brokered Christmas ceasefire",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the timing of the attack and describes the ceasefire as Trump-brokered.",
+              "sources": [
+                "0b1c227d51d6"
+              ]
+            },
+            {
+              "text": "Attributes the account to Kyiv Mayor Vitali Klitschko.",
+              "sources": [
+                "0b1c227d51d6"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not give a specific death or injury count.",
+          "sources": [
+            "6c94ba60d8c7",
+            "0228439450b5",
+            "6a20083cc081",
+            "c440b53b2f4e",
+            "83758de3aa8c",
+            "b7fd3abf072b"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention that the truce was the first of three planned.",
+          "sources": [
+            "6a20083cc081",
+            "f09b4c2aa74b",
+            "b7fd3abf072b"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not specify that the missiles were ballistic.",
+          "sources": [
+            "0228439450b5",
+            "83758de3aa8c",
+            "0b1c227d51d6"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "At least three people were killed in the overnight strikes.",
+          "asserted_by": [
+            "6c94ba60d8c7"
+          ],
+          "disputed_by": [
+            "5d58fd50af79",
+            "0228439450b5",
+            "6a20083cc081",
+            "c440b53b2f4e",
+            "83758de3aa8c",
+            "b7fd3abf072b",
+            "87016ad4a0d0"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "0b1c227d51d6",
+              "quote": "the Trump-brokered Christmas ceasefire",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6c94ba60d8c7",
+              "quote": "Kyiv left without water",
+              "field": "headline"
+            },
+            {
+              "article_id": "211d188ee7ee",
+              "quote": "Russian strikes pummel Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes the US or Trump administration role in the ceasefire.",
+              "sources": [
+                "0b1c227d51d6",
+                "f09b4c2aa74b",
+                "b7fd3abf072b"
+              ]
+            },
+            {
+              "text": "Reports casualties and wider strikes across Ukraine.",
+              "sources": [
+                "6c94ba60d8c7",
+                "211d188ee7ee",
+                "0228439450b5",
+                "4707b7fc25a0",
+                "6a20083cc081",
+                "c440b53b2f4e",
+                "83758de3aa8c"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b76243d8d392",
+              "quote": "At least two explosions were heard",
+              "field": "snippet"
+            },
+            {
+              "article_id": "5d58fd50af79",
+              "quote": "One Killed as Kyiv Hit by Missiles After Christmas Ceasefire",
+              "field": "headline"
+            },
+            {
+              "article_id": "87016ad4a0d0",
+              "quote": "Russia hits Kyiv with missiles after Christmas truce",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports explosions heard in Kyiv about an hour after the 48-hour truce finished.",
+              "sources": [
+                "b76243d8d392",
+                "5d58fd50af79"
+              ]
+            },
+            {
+              "text": "Reports one killed and more than a dozen wounded, citing Ukrainian authorities or the Kyiv mayor.",
+              "sources": [
+                "5d58fd50af79",
+                "87016ad4a0d0"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Russian missiles struck Kyiv about an hour after a 48-hour Christmas ceasefire ended late Friday. Ukrainian authorities said at least one person was killed and more than a dozen wounded. The truce, described as US-backed or Trump-brokered, was the first of three planned for the holiday season.",
+        "sources": [
+          "b76243d8d392",
+          "5d58fd50af79",
+          "0228439450b5",
+          "0b1c227d51d6",
+          "6a20083cc081",
+          "c440b53b2f4e",
+          "83758de3aa8c",
+          "f09b4c2aa74b",
+          "b7fd3abf072b",
+          "87016ad4a0d0"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "a0277545823c",
+      "title": "US Navy warship spotted off Cuba as military action is weighed",
+      "rank": 4,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "4ea592d4a1f4",
+          "outlet_id": "huffpost",
+          "headline": "U.S. Warship Spotted Off Coast Of Cuba",
+          "snippet": "The sighting comes amid mounting tensions between Washington and Havana and rumors of a potential U.S. military strike on Cuba.",
+          "url": "https://www.huffpost.com/entry/us-warship-off-coast-of-cuba_n_6b2f1700e4b08783e277427c",
+          "published_at": "2026-12-26T01:33:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "4305020ae938",
+          "outlet_id": "mirror",
+          "headline": "US warship Hershel Woody Williams spotted near Cuba as invasion fears soar",
+          "snippet": "A US Navy warship has been spotted off the coast of Cuba over Christmas sparking fears of a military move, as Havana deploys camouflaged rocket launchers and steps up military preparations",
+          "url": "https://www.mirror.co.uk/news/world-news/warship-cuba-invasion-fears-soar-38013510",
+          "published_at": "2026-12-26T05:11:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/news/world-news/article38013509.ece/ALTERNATES/s615/0_US-Navy-warship-Hershel-Woody-Williams.jpg"
+        },
+        {
+          "id": "1dc99fb55dba",
+          "outlet_id": "thehindu",
+          "headline": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "snippet": "Ship tracking data shows the U.S. vessel passed right along the MS Volendam ‌cruise ship, from which the footage was filmed. Reuters ‌confirmed ⁠the warship’s identity by matching its stern and deck…",
+          "url": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+          "published_at": "2026-12-26T05:15:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ejbtig/article71858414.ece/alternates/LANDSCAPE_1200/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA.JPG"
+        },
+        {
+          "id": "5862643b7018",
+          "outlet_id": "france24",
+          "headline": "US warship spotted off Cuban coast",
+          "snippet": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen…",
+          "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+          "published_at": "2026-12-26T10:48:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg"
+        },
+        {
+          "id": "a59e05f70679",
+          "outlet_id": "france24",
+          "headline": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "snippet": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The…",
+          "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+          "published_at": "2026-12-26T11:11:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg"
+        },
+        {
+          "id": "dda2d43eda47",
+          "outlet_id": "fox",
+          "headline": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+          "snippet": "The USS Hershel \"Woody\" Williams was filmed off Cuba near Playa Covarrubias carrying at least four MH-60 helicopters, fueling invasion fears.",
+          "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+          "published_at": "2026-12-26T13:32:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/us-warship-cuba.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "b6787d68cd7d",
+          "outlet_id": "cgtn",
+          "headline": "US warship spotted off Cuba amid growing fears of military action",
+          "snippet": "A US Navy warship was spotted sailing off eastern Cuba on Thursday, ratcheting up tensions as the White House and the Pentagon reportedly mull over military action against the island nation.",
+          "url": "https://news.cgtn.com/news/2026-12-26/US-warship-spotted-off-Cuba-amid-growing-fears-of-military-action-1Tc4EYdveuI/p.html",
+          "published_at": "2026-12-26T14:49:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-26/US-warship-spotted-off-Cuba-amid-growing-fears-of-military-action-1Tc4EYdveuI/img/8fa06b8d509744f1a90ee2684a81a30d/8fa06b8d509744f1a90ee2684a81a30d-750.png"
+        },
+        {
+          "id": "da183e18f0ad",
+          "outlet_id": "nbc",
+          "headline": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "snippet": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was…",
+          "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+          "published_at": "2026-12-26T23:41:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A US warship was spotted off the coast of Cuba.",
+          "sources": [
+            "4ea592d4a1f4",
+            "4305020ae938",
+            "1dc99fb55dba",
+            "5862643b7018",
+            "a59e05f70679",
+            "dda2d43eda47",
+            "b6787d68cd7d",
+            "da183e18f0ad"
+          ]
+        },
+        {
+          "text": "The vessel is identified as the Hershel “Woody” Williams.",
+          "sources": [
+            "4305020ae938",
+            "5862643b7018",
+            "a59e05f70679",
+            "dda2d43eda47",
+            "da183e18f0ad"
+          ]
+        },
+        {
+          "text": "The sighting has fuelled fears or speculation of US military action, a strike or an invasion.",
+          "sources": [
+            "4ea592d4a1f4",
+            "4305020ae938",
+            "1dc99fb55dba",
+            "5862643b7018",
+            "dda2d43eda47",
+            "b6787d68cd7d",
+            "da183e18f0ad"
+          ]
+        },
+        {
+          "text": "The sighting comes amid mounting tensions between Washington and Havana.",
+          "sources": [
+            "4ea592d4a1f4",
+            "a59e05f70679",
+            "b6787d68cd7d"
+          ]
+        },
+        {
+          "text": "The ship was seen over the Christmas period.",
+          "sources": [
+            "4305020ae938",
+            "a59e05f70679",
+            "dda2d43eda47"
+          ]
+        },
+        {
+          "text": "The footage was filmed from a cruise ship.",
+          "sources": [
+            "1dc99fb55dba",
+            "a59e05f70679"
+          ]
+        },
+        {
+          "text": "US leaders are reported to be weighing military action against Cuba.",
+          "sources": [
+            "b6787d68cd7d",
+            "da183e18f0ad"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "4305020ae938",
+              "quote": "invasion fears soar",
+              "field": "headline"
+            },
+            {
+              "article_id": "4ea592d4a1f4",
+              "quote": "rumors of a potential U.S. military strike on Cuba",
+              "field": "snippet"
+            },
+            {
+              "article_id": "da183e18f0ad",
+              "quote": "as Trump weighs military action",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with invasion fears and rumours of a US strike.",
+              "sources": [
+                "4ea592d4a1f4",
+                "4305020ae938"
+              ]
+            },
+            {
+              "text": "Reports Havana deploying camouflaged rocket launchers and stepping up military preparations.",
+              "sources": [
+                "4305020ae938"
+              ]
+            },
+            {
+              "text": "Attributes the weighing of military action to Trump and notes US maritime and amphibious drills in the area.",
+              "sources": [
+                "da183e18f0ad"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "5862643b7018",
+              "quote": "fuelling speculation about a possible military intervention on the communist-run island",
+              "field": "snippet"
+            },
+            {
+              "article_id": "a59e05f70679",
+              "quote": "spotted off the Cuban coast over the Christmas holidays by cruise ship passengers",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the outcome as speculation about a possible military intervention and calls Cuba a communist-run island.",
+              "sources": [
+                "5862643b7018"
+              ]
+            },
+            {
+              "text": "Notes the ship was spotted by cruise ship passengers amid mounting tensions.",
+              "sources": [
+                "a59e05f70679"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "dda2d43eda47",
+              "quote": "spotted off Cuba on Christmas Eve as invasion fears mount",
+              "field": "headline"
+            },
+            {
+              "article_id": "dda2d43eda47",
+              "quote": "carrying at least four MH-60 helicopters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Details the ship's location near Playa Covarrubias and that it carried at least four MH-60 helicopters.",
+              "sources": [
+                "dda2d43eda47"
+              ]
+            },
+            {
+              "text": "Leads with invasion fears.",
+              "sources": [
+                "dda2d43eda47"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention tensions between Washington and Havana.",
+          "sources": [
+            "4ea592d4a1f4",
+            "a59e05f70679"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention that Trump or US leaders are weighing military action.",
+          "sources": [
+            "da183e18f0ad"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention that the ship was spotted by cruise ship passengers.",
+          "sources": [
+            "a59e05f70679"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "4305020ae938",
+              "quote": "invasion fears soar",
+              "field": "headline"
+            },
+            {
+              "article_id": "5862643b7018",
+              "quote": "the communist-run island",
+              "field": "snippet"
+            },
+            {
+              "article_id": "dda2d43eda47",
+              "quote": "carrying at least four MH-60 helicopters",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names the ship and details its helicopters and location, and Cuban military preparations.",
+              "sources": [
+                "4305020ae938",
+                "5862643b7018",
+                "dda2d43eda47",
+                "da183e18f0ad"
+              ]
+            },
+            {
+              "text": "Leads with invasion fears and speculation about intervention.",
+              "sources": [
+                "4305020ae938",
+                "5862643b7018",
+                "dda2d43eda47"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "1dc99fb55dba",
+              "quote": "U.S. warship spotted off Cuba as fears of military strike mount",
+              "field": "headline"
+            },
+            {
+              "article_id": "b6787d68cd7d",
+              "quote": "the White House and the Pentagon reportedly mull over military action against the island nation",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes how the sighting was verified, citing ship tracking data and Reuters matching the warship's stern and deck.",
+              "sources": [
+                "1dc99fb55dba"
+              ]
+            },
+            {
+              "text": "Attributes deliberation over military action to the White House and the Pentagon and says the sighting ratcheted up tensions.",
+              "sources": [
+                "b6787d68cd7d"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A US Navy warship, identified by several outlets as the USS Hershel “Woody” Williams, was spotted and filmed off the coast of Cuba over Christmas. The sighting comes amid mounting tensions between Washington and Havana and fears or speculation of a US military strike or invasion.",
+        "sources": [
+          "4ea592d4a1f4",
+          "4305020ae938",
+          "1dc99fb55dba",
+          "5862643b7018",
+          "a59e05f70679",
+          "dda2d43eda47",
+          "b6787d68cd7d",
+          "da183e18f0ad"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 34,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "5be12e5d71ee",
+      "title": "Kataib Hezbollah warns residents near US embassy in Baghdad; Iraq on alert",
+      "rank": 5,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 0,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": "left",
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "5d7a04e237c7",
+          "outlet_id": "cgtn",
+          "headline": "Iraq's Kata'ib Hezbollah warns residents near US embassy to move away",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-26/news-1Tc1UNufBDO/p.html",
+          "published_at": "2026-12-26T11:29:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-26/news-1Tc1UNufBDO/img/338f6d67784742b385d66e4548200553/338f6d67784742b385d66e4548200553-1280.jpeg"
+        },
+        {
+          "id": "b34355a503de",
+          "outlet_id": "thenational",
+          "headline": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
+          "snippet": "Iraq's Kataib Hezbollah militia said on Saturday that several of its members had been arrested by the government, with the group threatening to attack the US embassy in Baghdad. A security official…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+          "published_at": "2026-12-26T12:57:39Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/R3Q6RLT257S4XU4EXALI5DQHOI.jpg?auth=20ec847c4648b575fa9bb35829ff4611030981c3f969c5b6e74b7ee5f8733b1f&smart=true&width=7008&height=3944"
+        },
+        {
+          "id": "8bae00ecb404",
+          "outlet_id": "huffpost",
+          "headline": "Iraq Militia Warns Residents Near U.S. Embassy To Move Away, Security Tightened In Baghdad",
+          "snippet": "Iraq’s heavily armed Kataib Hezbollah militia on Saturday warned people living near the US embassy in Baghdad to move away",
+          "url": "https://www.huffpost.com/entry/iraq-militia-us-embassy-baghdad_n_6b2fbd56e4b08783e2775c04",
+          "published_at": "2026-12-26T13:17:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "057b3f97e982",
+          "outlet_id": "thehindu",
+          "headline": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+          "snippet": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned…",
+          "url": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
+          "published_at": "2026-12-26T16:45:26Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/otk7zv/article71860075.ece/alternates/LANDSCAPE_1200/2026-12-26T145436Z_1898432319_RC29APASLL5L_RTRMADP_3_IRAQ-SECURITY.JPG"
+        },
+        {
+          "id": "aedcba995a82",
+          "outlet_id": "nyt",
+          "headline": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+          "snippet": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+          "published_at": "2026-12-26T18:51:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "28ad527b7c46",
+          "outlet_id": "japantimes",
+          "headline": "Iraq puts security forces on highest alert after militia threat",
+          "snippet": "In response to Kataib Hezbollah's statement, Iraqi Interior Minister Yasser al-Maliki ordered the deployment of security forces across the capital.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
+          "published_at": "2026-12-27T00:12:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/27/thumbs/400x400/581257.jpg"
+        },
+        {
+          "id": "bed99cb10d78",
+          "outlet_id": "koreaherald",
+          "headline": "Iraq puts security forces on highest alert",
+          "snippet": "Iraq put its security and military forces on the ‌highest alert on Saturday after the militia Kataib Hezbollah told people living near the US Embassy in Baghdad to move away and threatened business…",
+          "url": "https://www.koreaherald.com/article/10980859",
+          "published_at": "2026-12-27T03:46:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261220.PRU20261220247101009_T1.jpg"
+        },
+        {
+          "id": "135e95de3a94",
+          "outlet_id": "thenational",
+          "headline": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+          "snippet": "Iraq's Kataib Hezbollah militia on Sunday ordered its fighters to stand down until further orders, as mediation efforts were under way to defuse its confrontation with the government. “Please hold…",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+          "published_at": "2026-12-27T08:56:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/4CEMDEQJW7YL67ZZNVQ277J6PU.jpg?auth=f054bd51e04933284a09566295f9c3332d64fd7fbea98f01b500719728bb27ce&smart=true&width=5500&height=3714"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Kataib Hezbollah warned residents living near the US embassy in Baghdad to move away.",
+          "sources": [
+            "5d7a04e237c7",
+            "8bae00ecb404",
+            "aedcba995a82",
+            "bed99cb10d78"
+          ]
+        },
+        {
+          "text": "Iraqi authorities tightened security, putting security forces on highest alert or deploying them across the capital.",
+          "sources": [
+            "8bae00ecb404",
+            "28ad527b7c46",
+            "bed99cb10d78"
+          ]
+        },
+        {
+          "text": "The warning was issued on Saturday.",
+          "sources": [
+            "8bae00ecb404",
+            "b34355a503de",
+            "bed99cb10d78"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "aedcba995a82",
+              "quote": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+              "field": "headline"
+            },
+            {
+              "article_id": "8bae00ecb404",
+              "quote": "Iraq’s heavily armed Kataib Hezbollah militia",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8bae00ecb404",
+              "quote": "Security Tightened In Baghdad",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the group as Iran-allied and heavily armed.",
+              "sources": [
+                "aedcba995a82",
+                "8bae00ecb404"
+              ]
+            },
+            {
+              "text": "Places the threat within the group's dispute with the US and the Iraqi government's move to disarm militias.",
+              "sources": [
+                "aedcba995a82"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "aedcba995a82",
+              "quote": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+              "field": "headline"
+            },
+            {
+              "article_id": "8bae00ecb404",
+              "quote": "Security Tightened In Baghdad",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the evacuation warning and the group's ties to Iran.",
+              "sources": [
+                "aedcba995a82",
+                "8bae00ecb404"
+              ]
+            },
+            {
+              "text": "Mentions the Iraqi government's effort to disarm militias.",
+              "sources": [
+                "aedcba995a82"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b34355a503de",
+              "quote": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
+              "field": "headline"
+            },
+            {
+              "article_id": "057b3f97e982",
+              "quote": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+              "field": "headline"
+            },
+            {
+              "article_id": "135e95de3a94",
+              "quote": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports that several Kataib Hezbollah members had been arrested by the government.",
+              "sources": [
+                "b34355a503de"
+              ]
+            },
+            {
+              "text": "Reports Iraqi vows to respond 'with iron fist' and Tehran's call for restraint on both sides.",
+              "sources": [
+                "057b3f97e982"
+              ]
+            },
+            {
+              "text": "Notes the threat extended to business or the financial interests and associates of Prime Minister Ali al-Zaidi.",
+              "sources": [
+                "057b3f97e982",
+                "bed99cb10d78"
+              ]
+            },
+            {
+              "text": "Reports Interior Minister Yasser al-Maliki ordering deployment of forces across the capital and the highest alert.",
+              "sources": [
+                "28ad527b7c46",
+                "bed99cb10d78"
+              ]
+            },
+            {
+              "text": "Reports the group's Sunday stand-down order amid mediation.",
+              "sources": [
+                "135e95de3a94"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "On Saturday, Iraq's Kataib Hezbollah militia warned people living near the US embassy in Baghdad to move away, and Iraq put its security forces on highest alert. On Sunday the group ordered its fighters to stand down while mediation efforts were under way.",
+        "sources": [
+          "5d7a04e237c7",
+          "8bae00ecb404",
+          "aedcba995a82",
+          "bed99cb10d78",
+          "28ad527b7c46",
+          "b34355a503de",
+          "135e95de3a94"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Kataib Hezbollah warned residents near the US embassy in Baghdad to move away and that Iraq heightened security. Western outlets stress the group's Iran ties and disarmament push; Eastern outlets add arrests, an 'iron fist' vow, Tehran's call for restraint and a later stand-down. No claims are contested.",
+        "sources": [
+          "5d7a04e237c7",
+          "8bae00ecb404",
+          "aedcba995a82",
+          "bed99cb10d78",
+          "28ad527b7c46",
+          "b34355a503de",
+          "057b3f97e982",
+          "135e95de3a94"
+        ]
+      },
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "c2fd37462bed",
+      "title": "Crowd crushes at Christmas charity events in Nigeria kill dozens",
+      "rank": 6,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "63cb6b8b94df",
+          "outlet_id": "thehindu",
+          "headline": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "snippet": "City Boy Movement is a youth-led group seeking the reelection of President Bola Tinubu in January's election. The group said that although its premises were used for the event, it did not organise it",
+          "url": "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+          "published_at": "2026-12-26T02:29:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/itt4u3/article71858330.ece/alternates/LANDSCAPE_1200/2026-12-25T202707Z_1781159866_RC28FPARV4W8_RTRMADP_3_NIGERIA-ACCIDENT.JPG"
+        },
+        {
+          "id": "03dcf39738fa",
+          "outlet_id": "mirror",
+          "headline": "Stampede at Christmas Day charity event in Nigeria leaves 19 dead and 16 injured",
+          "snippet": "Preliminary information indicates that 19 people have lost their lives, while 16 others sustained injuries and are currently receiving medical attention",
+          "url": "https://www.mirror.co.uk/news/world-news/nigeria-christmas-stampede-19-dead-38013498",
+          "published_at": "2026-12-26T03:29:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38013502.ece/ALTERNATES/s615/2_cn2.jpg"
+        },
+        {
+          "id": "23f2886457f7",
+          "outlet_id": "nyt",
+          "headline": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "snippet": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "published_at": "2026-12-26T15:45:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "95a795fddb76",
+          "outlet_id": "sky",
+          "headline": "Almost 40 people killed in crushes in Nigeria",
+          "snippet": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+          "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+          "published_at": "2026-12-26T16:32:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727"
+        },
+        {
+          "id": "d3a7a6c9e371",
+          "outlet_id": "bbc",
+          "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "snippet": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+          "published_at": "2026-12-26T20:45:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
+        },
+        {
+          "id": "503b4e0efff2",
+          "outlet_id": "aljazeera",
+          "headline": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+          "snippet": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria",
+          "published_at": "2026-12-27T08:36:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A stampede at a Christmas charity event in Nigeria left at least 19 people dead.",
+          "sources": [
+            "63cb6b8b94df",
+            "03dcf39738fa",
+            "23f2886457f7",
+            "d3a7a6c9e371"
+          ]
+        },
+        {
+          "text": "Two crowd crushes in Nigeria over the Christmas period killed almost 40 people, at least 39.",
+          "sources": [
+            "95a795fddb76",
+            "503b4e0efff2"
+          ]
+        },
+        {
+          "text": "Crowds had gathered expecting to receive food, gifts or holiday packages.",
+          "sources": [
+            "23f2886457f7",
+            "d3a7a6c9e371"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "03dcf39738fa",
+              "quote": "leaves 19 dead and 16 injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "23f2886457f7",
+              "quote": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Christmas Day stampede and its toll of 19 dead, with 16 others injured and receiving medical attention.",
+              "sources": [
+                "03dcf39738fa",
+                "23f2886457f7"
+              ]
+            },
+            {
+              "text": "Notes that police were investigating what set off the stampede in Calabar.",
+              "sources": [
+                "23f2886457f7"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "95a795fddb76",
+              "quote": "Almost 40 people killed in crushes in Nigeria",
+              "field": "headline"
+            },
+            {
+              "article_id": "d3a7a6c9e371",
+              "quote": "Crowd crush kills 21 people waiting for food and Christmas gifts",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the combined toll of two crushes over the Christmas period.",
+              "sources": [
+                "95a795fddb76"
+              ]
+            },
+            {
+              "text": "Foregrounds the second crush, which killed 21 people a day after the first incidents.",
+              "sources": [
+                "d3a7a6c9e371"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the second crush or the combined toll of almost 40 deaths.",
+          "sources": [
+            "95a795fddb76",
+            "d3a7a6c9e371"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the 16 injured or that police were investigating the cause of the stampede.",
+          "sources": [
+            "03dcf39738fa",
+            "23f2886457f7"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "03dcf39738fa",
+              "quote": "Stampede at Christmas Day charity event in Nigeria leaves 19 dead and 16 injured",
+              "field": "headline"
+            },
+            {
+              "article_id": "95a795fddb76",
+              "quote": "Almost 40 people killed in crushes in Nigeria",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the death tolls of the individual incidents, injuries and the police investigation.",
+              "sources": [
+                "03dcf39738fa",
+                "23f2886457f7",
+                "d3a7a6c9e371",
+                "95a795fddb76"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "63cb6b8b94df",
+              "quote": "it did not organise it",
+              "field": "snippet"
+            },
+            {
+              "article_id": "503b4e0efff2",
+              "quote": "have killed at least 39 people in two days",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that City Boy Movement, a youth group backing President Bola Tinubu's reelection, said its premises were used but it did not organise the event.",
+              "sources": [
+                "63cb6b8b94df"
+              ]
+            },
+            {
+              "text": "Reports the combined toll of at least 39 deaths in two days.",
+              "sources": [
+                "503b4e0efff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A Christmas Day stampede at a charity event in Nigeria killed at least 19 people after a crowd gathered in Calabar expecting food and holiday packages. A day later a second crowd crush killed 21 people waiting for food and gifts, bringing the toll from two crushes to almost 40.",
+        "sources": [
+          "63cb6b8b94df",
+          "03dcf39738fa",
+          "23f2886457f7",
+          "d3a7a6c9e371",
+          "95a795fddb76",
+          "503b4e0efff2"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 21,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "104788015a2a",
+      "title": "Sheikh Hasina plans return to Bangladesh as Dhaka threatens arrest",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 0
+        },
+        "bloc": {
+          "west": 2,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "0dc198ba8731",
+          "outlet_id": "thehindu",
+          "headline": "Bangladesh witnesses fresh unrest after Hasina’s party announces December 28 return",
+          "snippet": "Local media reported attacks on Bangladesh Nationalist Party (BNP) activists, arson targeting vehicles, clashes involving Awami League supporters and security personnel",
+          "url": "https://www.thehindu.com/news/international/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return/article71858961.ece",
+          "published_at": "2026-12-26T11:22:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/mrbyyg/article71858974.ece/alternates/LANDSCAPE_1200/2026-12-26T105247Z_1860859716_RC2MFPAF798Z_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG"
+        },
+        {
+          "id": "84b6bff14f40",
+          "outlet_id": "bbc",
+          "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "snippet": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+          "published_at": "2026-12-26T16:14:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bff6/live/8eaca4c0-01c9-11f2-a4e0-91bc7e36df38.jpg"
+        },
+        {
+          "id": "18a346804aec",
+          "outlet_id": "thehindu",
+          "headline": "‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina",
+          "snippet": "Dhaka sends team headed by the ICT Chief Prosecutor to arrest Ms. Hasina and her team at border crossing in Jessore; the ICT has issued a death sentence against the deposed PM, who dismissed it as a…",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+          "published_at": "2026-12-26T17:31:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/za1tdq/article71858998.ece/alternates/LANDSCAPE_1200/2026-12-26T083953Z_292874747_RC2HFPAWY4MG_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG"
+        },
+        {
+          "id": "5234dab4b2b0",
+          "outlet_id": "koreaherald",
+          "headline": "Bangladesh&apos;s ousted leader to return home as tensions rise",
+          "snippet": "DHAKA, Bangladesh (AP) — Bangladesh’s ousted Prime Minister Sheikh Hasina will attempt to return to her country Monday through a land border, possibly ending more than two years of exile in India at…",
+          "url": "https://www.koreaherald.com/article/10980860",
+          "published_at": "2026-12-27T03:51:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/rcv.YNA.20261227.PAF20261226084801009_T1.jpg"
+        },
+        {
+          "id": "d31c15c898a9",
+          "outlet_id": "toi",
+          "headline": "Hasina Extradition: Bangladesh seeks return through formal process; security tightened nationwide",
+          "snippet": "Bangladesh told India it would seek Sheikh Hasina’s return through formal extradition as officials reviewed security. After Rahman and Salahuddin met, agencies were directed to prevent Hasina and…",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/bangladesh-tells-india-it-will-accept-sheikh-hasina-only-through-legal-extradition-report/articleshow/137074650.cms",
+          "published_at": "2026-12-27T04:20:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.toiimg.com/photo/msid-137074841,imgsize-98266.cms"
+        },
+        {
+          "id": "58e6d5efb964",
+          "outlet_id": "thehindu",
+          "headline": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor",
+          "snippet": "Officials and Bangladeshi newspapers reported that clashes spread to at least eight districts, disrupting road connectivity between Dhaka and 21 southern and southwestern districts through the…",
+          "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+          "published_at": "2026-12-27T07:03:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/8o312m/article71861325.ece/alternates/LANDSCAPE_1200/2026-12-27T043954Z_1964098448_RC22GPAIX74G_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG"
+        },
+        {
+          "id": "ea493c6981f5",
+          "outlet_id": "guardian",
+          "headline": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "snippet": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina…",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "published_at": "2026-12-27T07:15:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=460&quality=85&auto=format&fit=max&s=9a6922eeeb0e0d4d40ea46d6240d6655"
+        },
+        {
+          "id": "df06475f2999",
+          "outlet_id": "aljazeera",
+          "headline": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+          "snippet": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+          "published_at": "2026-12-27T07:17:03Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "c7acb5046e63",
+          "outlet_id": "thehindu",
+          "headline": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+          "snippet": "Cultural organisation erects stage in Petrapole for Sheikh Hasina’s address; Awami League yet to confirm if it will take place",
+          "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+          "published_at": "2026-12-27T10:01:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/hmci0d/article71861433.ece/alternates/LANDSCAPE_1200/AFP_E3E322E.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Sheikh Hasina plans to return to Bangladesh, with the return set for Monday, 28 December.",
+          "sources": [
+            "0dc198ba8731",
+            "84b6bff14f40",
+            "5234dab4b2b0",
+            "ea493c6981f5",
+            "df06475f2999",
+            "c7acb5046e63"
+          ]
+        },
+        {
+          "text": "Bangladeshi prosecutors say Hasina will be arrested immediately if she returns.",
+          "sources": [
+            "58e6d5efb964",
+            "ea493c6981f5",
+            "df06475f2999",
+            "18a346804aec"
+          ]
+        },
+        {
+          "text": "Hasina has been living in exile in India since her government was toppled in 2024.",
+          "sources": [
+            "5234dab4b2b0",
+            "ea493c6981f5",
+            "df06475f2999"
+          ]
+        },
+        {
+          "text": "Unrest, clashes or rising tensions are reported in Bangladesh ahead of the planned return.",
+          "sources": [
+            "0dc198ba8731",
+            "84b6bff14f40",
+            "58e6d5efb964",
+            "5234dab4b2b0"
+          ]
+        },
+        {
+          "text": "Security has been increased in Bangladesh ahead of the return.",
+          "sources": [
+            "84b6bff14f40",
+            "d31c15c898a9"
+          ]
+        },
+        {
+          "text": "Hasina has been sentenced to death by a Bangladeshi tribunal.",
+          "sources": [
+            "18a346804aec",
+            "df06475f2999"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "ea493c6981f5",
+              "quote": "faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the prosecutor's warning of immediate arrest and notes her exile in India since fleeing a mass uprising in 2024.",
+              "sources": [
+                "ea493c6981f5"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "84b6bff14f40",
+              "quote": "Unrest grows in Bangladesh border town",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with unrest in a border town, with Awami League activists erecting barricades and police boosting security.",
+              "sources": [
+                "84b6bff14f40"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention unrest or barricades in the border town ahead of the return.",
+          "sources": [
+            "84b6bff14f40"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the prosecutor's warning that Hasina will be arrested immediately.",
+          "sources": [
+            "ea493c6981f5"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "84b6bff14f40",
+              "quote": "Unrest grows in Bangladesh border town",
+              "field": "headline"
+            },
+            {
+              "article_id": "ea493c6981f5",
+              "quote": "faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on border-town unrest and the prosecutor's arrest warning.",
+              "sources": [
+                "84b6bff14f40",
+                "ea493c6981f5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "18a346804aec",
+              "quote": "I have no fear",
+              "field": "headline"
+            },
+            {
+              "article_id": "58e6d5efb964",
+              "quote": "clashes spread to at least eight districts",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d31c15c898a9",
+              "quote": "Bangladesh seeks return through formal process",
+              "field": "headline"
+            },
+            {
+              "article_id": "df06475f2999",
+              "quote": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports clashes spreading to at least eight districts, attacks on BNP activists and arson.",
+              "sources": [
+                "0dc198ba8731",
+                "58e6d5efb964"
+              ]
+            },
+            {
+              "text": "Quotes Hasina saying she has no fear, and reports a team led by the ICT Chief Prosecutor sent to arrest her at the Jessore border.",
+              "sources": [
+                "18a346804aec"
+              ]
+            },
+            {
+              "text": "Reports Bangladesh told India it would seek Hasina's return through formal extradition.",
+              "sources": [
+                "d31c15c898a9"
+              ]
+            },
+            {
+              "text": "Reports logistics of the return, including arrival in Kolkata and a stage erected in Petrapole for her address.",
+              "sources": [
+                "c7acb5046e63"
+              ]
+            },
+            {
+              "text": "Highlights the death sentence against Hasina.",
+              "sources": [
+                "df06475f2999",
+                "18a346804aec"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Ousted Bangladeshi prime minister Sheikh Hasina plans to return from exile in India on Monday via a land border, and Bangladesh's chief prosecutor says she will be arrested immediately. Unrest and clashes have been reported ahead of the planned return, and security has been tightened.",
+        "sources": [
+          "5234dab4b2b0",
+          "ea493c6981f5",
+          "58e6d5efb964",
+          "df06475f2999",
+          "0dc198ba8731",
+          "84b6bff14f40",
+          "d31c15c898a9"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees Hasina plans to return from India on Monday and faces arrest, amid reported unrest. West-bloc outlets lead with the arrest warning and border-town unrest, while East-bloc outlets add the death sentence, extradition requests, spreading clashes and Hasina's own words. No direct contradictions appear.",
+        "sources": [
+          "ea493c6981f5",
+          "84b6bff14f40",
+          "5234dab4b2b0",
+          "df06475f2999",
+          "d31c15c898a9",
+          "58e6d5efb964",
+          "18a346804aec"
+        ]
+      },
+      "validation": {
+        "kept": 26,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "8b2278b08586",
+      "title": "Serbia holds presidential election after deadly factory blasts",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "03e0026dca0b",
+          "outlet_id": "france24",
+          "headline": "Serbia to hold presidential election",
+          "snippet": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least…",
+          "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+          "published_at": "2026-12-26T17:00:48Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg"
+        },
+        {
+          "id": "e9a11cacb4b5",
+          "outlet_id": "aljazeera",
+          "headline": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "snippet": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+          "published_at": "2026-12-27T03:55:34Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6cb3c3a6a6f6",
+          "outlet_id": "nyt",
+          "headline": "Will Serbia’s New Government Take On Russia?",
+          "snippet": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "published_at": "2026-12-27T05:01:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "631a325784e7",
+          "outlet_id": "npr",
+          "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "snippet": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following…",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "published_at": "2026-12-27T07:31:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d1077b9d1c51",
+          "outlet_id": "thehindu",
+          "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "snippet": "Voting is underway in Serbia’s presidential election, with a student movement expected to win",
+          "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+          "published_at": "2026-12-27T07:44:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/i0l66e/article71861471.ece/alternates/LANDSCAPE_1200/2026-12-27T062045Z_356858387_RC26GPA7LW4B_RTRMADP_3_SERBIA-ELECTION-PRESIDENT.JPG"
+        },
+        {
+          "id": "ff672a341ddd",
+          "outlet_id": "france24",
+          "headline": "Polls open for Serbian presidential vote in wake of deadly factory blast",
+          "snippet": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has…",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "published_at": "2026-12-27T07:54:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg"
+        },
+        {
+          "id": "25fd93f0e1cb",
+          "outlet_id": "dw",
+          "headline": "Serbia votes for president in shadow of factory blasts",
+          "snippet": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-27T09:46:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "f7cf74d3e282",
+          "outlet_id": "france24",
+          "headline": "Serbia to choose a president",
+          "snippet": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s…",
+          "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+          "published_at": "2026-12-27T11:16:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Serbia held a presidential election on Sunday.",
+          "sources": [
+            "03e0026dca0b",
+            "e9a11cacb4b5",
+            "6cb3c3a6a6f6",
+            "631a325784e7",
+            "d1077b9d1c51",
+            "ff672a341ddd",
+            "25fd93f0e1cb",
+            "f7cf74d3e282"
+          ]
+        },
+        {
+          "text": "The vote took place in the wake of deadly factory blasts.",
+          "sources": [
+            "03e0026dca0b",
+            "e9a11cacb4b5",
+            "631a325784e7",
+            "d1077b9d1c51",
+            "ff672a341ddd",
+            "25fd93f0e1cb"
+          ]
+        },
+        {
+          "text": "A student movement or student-backed candidate was expected to win or seen as frontrunner.",
+          "sources": [
+            "e9a11cacb4b5",
+            "d1077b9d1c51",
+            "25fd93f0e1cb"
+          ]
+        },
+        {
+          "text": "The student-led movement won a historic October victory over the long-ruling nationalist party.",
+          "sources": [
+            "ff672a341ddd",
+            "f7cf74d3e282"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "6cb3c3a6a6f6",
+              "quote": "Will Serbia’s New Government Take On Russia?",
+              "field": "headline"
+            },
+            {
+              "article_id": "6cb3c3a6a6f6",
+              "quote": "Accusations that Moscow bombed a Serbian factory",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Serbia's relationship with Russia and accusations that Moscow bombed a Serbian factory.",
+              "sources": [
+                "6cb3c3a6a6f6"
+              ]
+            },
+            {
+              "text": "Describes the election as likely to usher in a new political order.",
+              "sources": [
+                "6cb3c3a6a6f6"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "631a325784e7",
+              "quote": "after toppling the government of strongman Aleksandar Vucic",
+              "field": "snippet"
+            },
+            {
+              "article_id": "ff672a341ddd",
+              "quote": "seeking to cement its historic October electoral victory",
+              "field": "snippet"
+            },
+            {
+              "article_id": "03e0026dca0b",
+              "quote": "overshadowed by a deadly explosion at an arms factory",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the student movement's rise, including its October victory and the toppling of Aleksandar Vucic's government.",
+              "sources": [
+                "631a325784e7",
+                "ff672a341ddd",
+                "f7cf74d3e282"
+              ]
+            },
+            {
+              "text": "Names Radomir Saicic as the frontrunner and notes more than six million expected voters.",
+              "sources": [
+                "25fd93f0e1cb",
+                "03e0026dca0b"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the student movement or its candidate being expected to win.",
+          "sources": [
+            "631a325784e7",
+            "ff672a341ddd",
+            "25fd93f0e1cb",
+            "f7cf74d3e282"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention accusations that Moscow bombed a Serbian factory.",
+          "sources": [
+            "6cb3c3a6a6f6"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "6cb3c3a6a6f6",
+              "quote": "Accusations that Moscow bombed a Serbian factory",
+              "field": "snippet"
+            },
+            {
+              "article_id": "631a325784e7",
+              "quote": "strongman Aleksandar Vucic",
+              "field": "snippet"
+            },
+            {
+              "article_id": "25fd93f0e1cb",
+              "quote": "Serbia votes for president in shadow of factory blasts",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the student movement's October victory and the toppling of Vucic's government, as well as accusations against Moscow.",
+              "sources": [
+                "631a325784e7",
+                "ff672a341ddd",
+                "f7cf74d3e282",
+                "6cb3c3a6a6f6"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "e9a11cacb4b5",
+              "quote": "Student-backed candidate seen as frontrunner",
+              "field": "snippet"
+            },
+            {
+              "article_id": "d1077b9d1c51",
+              "quote": "with a student movement expected to win",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the student-backed candidate as frontrunner and notes the blasts disrupted campaigning.",
+              "sources": [
+                "e9a11cacb4b5",
+                "d1077b9d1c51"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Serbia held a presidential election on Sunday, overshadowed by deadly factory blasts, including an explosion at an arms factory weeks earlier. A student-led movement, which defeated the long-ruling nationalist party in October, was expected to win, with Radomir Saicic seen as frontrunner.",
+        "sources": [
+          "03e0026dca0b",
+          "e9a11cacb4b5",
+          "631a325784e7",
+          "d1077b9d1c51",
+          "ff672a341ddd",
+          "25fd93f0e1cb",
+          "f7cf74d3e282"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Serbia voting for president after deadly factory blasts, and most describe a student movement as expected to win. The left-leaning outlet alone leads with accusations that Moscow bombed a factory; no outlets contradict one another.",
+        "sources": [
+          "03e0026dca0b",
+          "e9a11cacb4b5",
+          "6cb3c3a6a6f6",
+          "631a325784e7",
+          "d1077b9d1c51",
+          "ff672a341ddd",
+          "25fd93f0e1cb",
+          "f7cf74d3e282"
+        ]
+      },
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "378cdd4abaed",
+      "title": "Suspected Russian drone breaches Polish airspace and crashes",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 0,
+          "right": 2
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "f9528367f06e",
+          "outlet_id": "huffpost",
+          "headline": "Polish Army Says Airspace Breached By Russian Drone",
+          "snippet": "Polish airspace was breached by a Russian drone on Saturday, the Polish army said.",
+          "url": "https://www.huffpost.com/entry/poland-russia-airspace-breach-drone_n_6b302363e4b03813b7a70422",
+          "published_at": "2026-12-26T20:32:30Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bdb48f66eacd",
+          "outlet_id": "moscowtimes",
+          "headline": "Polish Army Says Airspace Breached by Russian Drone",
+          "snippet": "The army said that a search team had been sent out to look for the object, which they believed had fallen around 12 km south of Hrubieszow in southeastern Poland.",
+          "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+          "published_at": "2026-12-26T20:55:51Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/d1/image-26-12-2026-at-20-28.jpg"
+        },
+        {
+          "id": "37332b577559",
+          "outlet_id": "scmp",
+          "headline": "Poland says Russian drone crashed on its territory",
+          "snippet": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions from Finland to…",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory",
+          "published_at": "2026-12-26T22:15:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/4c348cf6-029d-47d9-a38f-db15cfe28230_61abddfc.jpg?itok=PfWeJdZB&v=1798323272"
+        },
+        {
+          "id": "3bc7ef7e2e5f",
+          "outlet_id": "examiner",
+          "headline": "Another Russian drone enters NATO airspace, Poland says",
+          "snippet": "A Russian drone entered Polish airspace on Saturday, according to Polish officials. “A drone, probably Russian, violated Polish airspace near Hrubieszow,” Polish Prime Minister Donald Tusk said on…",
+          "url": "https://www.washingtonexaminer.com/news/world/4844942/another-russian-drone-enters-nato-airspace-poland-says/",
+          "published_at": "2026-12-26T23:06:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26357380102299_eecb81.jpg?w=1024"
+        },
+        {
+          "id": "eb5d7a2ed8fb",
+          "outlet_id": "cgtn",
+          "headline": "Suspected Russian drone crashes in Poland, says defense minister",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/p.html",
+          "published_at": "2026-12-27T01:16:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-27/Suspected-Russian-drone-crashes-in-Poland-says-defense-minister-1TcXXhceias/img/6e11ecfc83d24773b9b29a5a0c39dc8a/6e11ecfc83d24773b9b29a5a0c39dc8a-1920.png"
+        },
+        {
+          "id": "407d49e907de",
+          "outlet_id": "dailymail",
+          "headline": "Russia breaches Poland's airspace: Drone crashes in village amid growing fears of conflict on Nato territory",
+          "snippet": "The drone struck the southeastern border village of Mietkie-Kolonia after its flight path was 'likely disrupted' by the Ukrainian military's electronic warfare, Polish intelligence believes.",
+          "url": "https://www.dailymail.com/news/article-16395845/Russia-drone-breaches-Polands-airspace.html",
+          "published_at": "2026-12-27T10:47:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2026/12/27/09/113294097-0-image-a-12_1798364027960.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Polish authorities said a Russian drone breached Polish airspace on Saturday.",
+          "sources": [
+            "f9528367f06e",
+            "bdb48f66eacd",
+            "37332b577559",
+            "3bc7ef7e2e5f"
+          ]
+        },
+        {
+          "text": "The drone crashed or fell on Polish territory.",
+          "sources": [
+            "bdb48f66eacd",
+            "37332b577559",
+            "eb5d7a2ed8fb",
+            "407d49e907de"
+          ]
+        },
+        {
+          "text": "The incident took place in south-eastern Poland, near Hrubieszow.",
+          "sources": [
+            "bdb48f66eacd",
+            "3bc7ef7e2e5f",
+            "407d49e907de"
+          ]
+        },
+        {
+          "text": "Some Polish officials described the drone as probably or suspected Russian rather than confirmed.",
+          "sources": [
+            "3bc7ef7e2e5f",
+            "eb5d7a2ed8fb"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f9528367f06e",
+              "quote": "Polish Army Says Airspace Breached By Russian Drone",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Polish army's statement that a Russian drone breached Polish airspace.",
+              "sources": [
+                "f9528367f06e"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "3bc7ef7e2e5f",
+              "quote": "Another Russian drone enters NATO airspace",
+              "field": "headline"
+            },
+            {
+              "article_id": "407d49e907de",
+              "quote": "amid growing fears of conflict on Nato territory",
+              "field": "headline"
+            },
+            {
+              "article_id": "407d49e907de",
+              "quote": "'likely disrupted' by the Ukrainian military's electronic warfare",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Frames the incident as a repeat entry into NATO airspace and links it to fears of conflict on Nato territory.",
+              "sources": [
+                "3bc7ef7e2e5f",
+                "407d49e907de"
+              ]
+            },
+            {
+              "text": "Quotes Prime Minister Donald Tusk saying the drone was probably Russian and violated airspace near Hrubieszow.",
+              "sources": [
+                "3bc7ef7e2e5f"
+              ]
+            },
+            {
+              "text": "Reports Polish intelligence's belief that Ukrainian electronic warfare likely disrupted the drone's flight path before it struck the village of Mietkie-Kolonia.",
+              "sources": [
+                "407d49e907de"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that the drone crashed on Polish territory.",
+          "sources": [
+            "407d49e907de"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention where in Poland the incident occurred.",
+          "sources": [
+            "3bc7ef7e2e5f",
+            "407d49e907de"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the incident being one of several or part of wider concern on NATO territory.",
+          "sources": [
+            "3bc7ef7e2e5f",
+            "407d49e907de"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "3bc7ef7e2e5f",
+              "quote": "“A drone, probably Russian, violated Polish airspace near Hrubieszow,”",
+              "field": "snippet"
+            },
+            {
+              "article_id": "407d49e907de",
+              "quote": "Russia breaches Poland's airspace",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds statements by the Polish army and Prime Minister Donald Tusk.",
+              "sources": [
+                "f9528367f06e",
+                "3bc7ef7e2e5f"
+              ]
+            },
+            {
+              "text": "Highlights the crash in a border village and the reported role of Ukrainian electronic warfare.",
+              "sources": [
+                "407d49e907de"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "37332b577559",
+              "quote": "amid rising tensions on Nato’s eastern flank after a series of similar incidents",
+              "field": "snippet"
+            },
+            {
+              "article_id": "eb5d7a2ed8fb",
+              "quote": "Suspected Russian drone crashes in Poland, says defense minister",
+              "field": "headline"
+            },
+            {
+              "article_id": "bdb48f66eacd",
+              "quote": "a search team had been sent out to look for the object",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the search for the object, believed to have fallen about 12 km south of Hrubieszow.",
+              "sources": [
+                "bdb48f66eacd"
+              ]
+            },
+            {
+              "text": "Places the incident within rising tensions on NATO's eastern flank and a series of similar incidents.",
+              "sources": [
+                "37332b577559"
+              ]
+            },
+            {
+              "text": "Attributes the account to Poland's defence minister and describes the drone as suspected Russian.",
+              "sources": [
+                "eb5d7a2ed8fb"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Poland said a Russian drone breached its airspace on Saturday and came down on its territory in the south-east, near Hrubieszow. Polish officials described the drone as probably or suspected Russian, and a search team was sent to find it.",
+        "sources": [
+          "f9528367f06e",
+          "bdb48f66eacd",
+          "37332b577559",
+          "3bc7ef7e2e5f",
+          "eb5d7a2ed8fb",
+          "407d49e907de"
+        ]
+      },
+      "conclusion": {
+        "text": "All coverage agrees that Poland reported a Russian or suspected Russian drone breaching its airspace and coming down in the south-east. Right-leaning outlets add a repeat-incursion frame, fears of conflict and reported Ukrainian electronic warfare, while the left article reports only the army's statement. West and East accounts do not contradict each other.",
+        "sources": [
+          "f9528367f06e",
+          "bdb48f66eacd",
+          "37332b577559",
+          "3bc7ef7e2e5f",
+          "eb5d7a2ed8fb",
+          "407d49e907de"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "3d955cc9aff0",
+      "title": "Christmas Day fire at retirement home in southern Brazil kills 14",
+      "rank": 10,
+      "outlet_count": 5,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 1,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c1dcddceb807",
+          "outlet_id": "guardian",
+          "headline": "At least 14 die in retirement home fire in Brazil",
+          "snippet": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a…",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published_at": "2026-12-26T05:27:33Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=460&quality=85&auto=format&fit=max&s=11cdcb9b797122ac80e423b2e4299bdd"
+        },
+        {
+          "id": "94e5469c8e1c",
+          "outlet_id": "thehindu",
+          "headline": "Retirement home fire kills 14, injures eight in Brazil",
+          "snippet": "The Santa Catarina Military Fire Department responded to the fire in southern Brazil, reporting that the fire \"is now under control\"",
+          "url": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
+          "published_at": "2026-12-26T06:27:19Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/th5094/article71858460.ece/alternates/LANDSCAPE_1200/AFP_E3EP6G3.jpg"
+        },
+        {
+          "id": "a531e6539e5f",
+          "outlet_id": "bbc",
+          "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "snippet": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "published_at": "2026-12-26T12:10:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg"
+        },
+        {
+          "id": "8f71d12587b0",
+          "outlet_id": "fox",
+          "headline": "Fire rips through retirement home, killing 14 on Christmas Day: report",
+          "snippet": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people after oxygen cylinders for oxygen therapy fueled the spread.",
+          "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+          "published_at": "2026-12-26T21:17:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1"
+        },
+        {
+          "id": "952c5ca6152d",
+          "outlet_id": "aljazeera",
+          "headline": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+          "snippet": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents",
+          "published_at": "2026-12-27T10:33:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "At least 14 people were killed in a fire at a retirement home in southern Brazil.",
+          "sources": [
+            "c1dcddceb807",
+            "94e5469c8e1c",
+            "a531e6539e5f",
+            "8f71d12587b0",
+            "952c5ca6152d"
+          ]
+        },
+        {
+          "text": "The fire happened on Christmas Day.",
+          "sources": [
+            "c1dcddceb807",
+            "8f71d12587b0",
+            "952c5ca6152d"
+          ]
+        },
+        {
+          "text": "Eight other people were injured.",
+          "sources": [
+            "c1dcddceb807",
+            "94e5469c8e1c"
+          ]
+        },
+        {
+          "text": "The home is in Santa Catarina state.",
+          "sources": [
+            "94e5469c8e1c",
+            "a531e6539e5f"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c1dcddceb807",
+              "quote": "under investigation by local authorities",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death toll and notes eight injured and an investigation by local authorities.",
+              "sources": [
+                "c1dcddceb807"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "a531e6539e5f",
+              "quote": "At least 14 elderly people killed",
+              "field": "headline"
+            },
+            {
+              "article_id": "a531e6539e5f",
+              "quote": "A number of others were rescued from the facility",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the victims as elderly and reports, citing officials, that others were rescued.",
+              "sources": [
+                "a531e6539e5f"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "8f71d12587b0",
+              "quote": "Fire rips through retirement home",
+              "field": "headline"
+            },
+            {
+              "article_id": "8f71d12587b0",
+              "quote": "oxygen cylinders for oxygen therapy fueled the spread",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Names Porto Belo as the location and attributes the fire's spread to oxygen therapy cylinders.",
+              "sources": [
+                "8f71d12587b0"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Does not mention oxygen cylinders as a factor in the fire's spread.",
+          "sources": [
+            "8f71d12587b0"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention oxygen cylinders as a factor in the fire's spread.",
+          "sources": [
+            "8f71d12587b0"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention that the fire occurred on Christmas Day.",
+          "sources": [
+            "c1dcddceb807",
+            "8f71d12587b0"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention the eight injured or the investigation by local authorities.",
+          "sources": [
+            "c1dcddceb807"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c1dcddceb807",
+              "quote": "At least 14 die in retirement home fire in Brazil",
+              "field": "headline"
+            },
+            {
+              "article_id": "8f71d12587b0",
+              "quote": "killing 14 on Christmas Day",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the investigation, the rescue of others and the role of oxygen cylinders.",
+              "sources": [
+                "c1dcddceb807",
+                "a531e6539e5f",
+                "8f71d12587b0"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "94e5469c8e1c",
+              "quote": "reporting that the fire \"is now under control\"",
+              "field": "snippet"
+            },
+            {
+              "article_id": "952c5ca6152d",
+              "quote": "killing more than a dozen residents",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports the Santa Catarina Military Fire Department's response and that the fire was brought under control.",
+              "sources": [
+                "94e5469c8e1c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A fire at a retirement home in southern Brazil killed at least 14 people on Christmas Day. Some reports say eight others were injured and that the fire is under investigation by local authorities.",
+        "sources": [
+          "c1dcddceb807",
+          "94e5469c8e1c",
+          "a531e6539e5f",
+          "8f71d12587b0",
+          "952c5ca6152d"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 23,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    }
+  ]
+}
