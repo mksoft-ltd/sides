@@ -1,0 +1,4404 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-01T14:46:02.229085Z",
+  "date": "2027-01-01",
+  "meta": {
+    "model": "claude-opus-5-5",
+    "cost_usd": 0.66748,
+    "outlets_polled": 29,
+    "articles_collected": 637,
+    "warnings": [],
+    "validation": {
+      "kept": 317,
+      "dropped_by_reason": {
+        "contested_same_outlet": 1,
+        "untrusted_text": 1
+      }
+    }
+  },
+  "outlets": [
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.theguardian.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "independent",
+      "name": "The Independent",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.independent.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "mirror",
+      "name": "Daily Mirror",
+      "lean": "left",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.mirror.co.uk/",
+      "rating_basis": "Ad Fontes Media bias rating (Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United Kingdom",
+      "home_url": "https://www.bbc.co.uk/news",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "lean": "centre",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://news.sky.com/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "telegraph",
+      "name": "The Telegraph",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.telegraph.co.uk/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "dailymail",
+      "name": "Daily Mail",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.dailymail.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "thesun",
+      "name": "The Sun",
+      "lean": "right",
+      "region": "uk",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United Kingdom",
+      "home_url": "https://www.thesun.co.uk/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nyt",
+      "name": "The New York Times",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nytimes.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "nbc",
+      "name": "NBC News",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.nbcnews.com/",
+      "rating_basis": "AllSides media bias rating (Lean Left), checked Oct 2026"
+    },
+    {
+      "id": "huffpost",
+      "name": "HuffPost",
+      "lean": "left",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.huffpost.com/",
+      "rating_basis": "AllSides media bias rating (Left), checked Oct 2026"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "United States",
+      "home_url": "https://www.npr.org/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle / Skews Left), checked Oct 2026"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "lean": "centre",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.axios.com/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.foxnews.com/",
+      "rating_basis": "AllSides media bias rating (Right), checked Oct 2026"
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://nypost.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "examiner",
+      "name": "Washington Examiner",
+      "lean": "right",
+      "region": "us",
+      "bloc": "west",
+      "ownership": "independent",
+      "country": "United States",
+      "home_url": "https://www.washingtonexaminer.com/",
+      "rating_basis": "AllSides media bias rating (Lean Right), checked Oct 2026"
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "France",
+      "home_url": "https://www.france24.com/en/",
+      "rating_basis": "Ad Fontes Media bias rating (Middle), checked Oct 2026"
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "lean": "centre",
+      "region": "europe",
+      "bloc": "west",
+      "ownership": "public-service",
+      "country": "Germany",
+      "home_url": "https://www.dw.com/en/",
+      "rating_basis": "AllSides media bias rating (Center), checked Oct 2026"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera English",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "state-funded",
+      "country": "Qatar",
+      "home_url": "https://www.aljazeera.com/",
+      "rating_basis": "Funded by the State of Qatar; no left/right tag applied"
+    },
+    {
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "United Arab Emirates",
+      "home_url": "https://www.thenationalnews.com/",
+      "rating_basis": "Owned by International Media Investments (Abu Dhabi); no left/right tag applied"
+    },
+    {
+      "id": "timesofisrael",
+      "name": "The Times of Israel",
+      "lean": null,
+      "region": "middle_east",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Israel",
+      "home_url": "https://www.timesofisrael.com/",
+      "rating_basis": "Privately owned; no left/right tag applied"
+    },
+    {
+      "id": "cgtn",
+      "name": "CGTN",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.cgtn.com/",
+      "rating_basis": "China Global Television Network, part of state broadcaster China Media Group"
+    },
+    {
+      "id": "ecns",
+      "name": "ECNS (China News Service)",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "state-controlled",
+      "country": "China",
+      "home_url": "https://www.ecns.cn/",
+      "rating_basis": "English service of China News Service, a state news agency"
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Hong Kong",
+      "home_url": "https://www.scmp.com/",
+      "rating_basis": "Owned by Alibaba Group; no left/right tag applied"
+    },
+    {
+      "id": "toi",
+      "name": "The Times of India",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://timesofindia.indiatimes.com/",
+      "rating_basis": "Privately owned (Bennett, Coleman & Co.); no left/right tag applied"
+    },
+    {
+      "id": "thehindu",
+      "name": "The Hindu",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "India",
+      "home_url": "https://www.thehindu.com/",
+      "rating_basis": "Privately owned (The Hindu Group); no left/right tag applied"
+    },
+    {
+      "id": "moscowtimes",
+      "name": "The Moscow Times",
+      "lean": null,
+      "region": "europe",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Russia",
+      "home_url": "https://www.themoscowtimes.com/",
+      "rating_basis": "Independent, Amsterdam-based since 2022; designated \"undesirable\" by Russia; no left/right tag applied"
+    },
+    {
+      "id": "japantimes",
+      "name": "The Japan Times",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "Japan",
+      "home_url": "https://www.japantimes.co.jp/",
+      "rating_basis": "Privately owned (News2u Holdings); no left/right tag applied"
+    },
+    {
+      "id": "koreaherald",
+      "name": "The Korea Herald",
+      "lean": null,
+      "region": "asia",
+      "bloc": "east",
+      "ownership": "independent",
+      "country": "South Korea",
+      "home_url": "https://www.koreaherald.com/",
+      "rating_basis": "Privately owned (Herald Corporation); no left/right tag applied"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ecf02d7d9084",
+      "title": "Iran says it is ready for war as Trump weighs renewed strikes",
+      "rank": 1,
+      "outlet_count": 13,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 3,
+          "right": 2
+        },
+        "bloc": {
+          "west": 9,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "7efdde9b3374",
+          "outlet_id": "axios",
+          "headline": "Trump meets with national security team to weigh fresh strikes on Iran",
+          "snippet": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat…",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+          "published_at": "2026-12-31T03:11:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/D79zkzx9FHQe2Kkz3059nDZJO6k=/0x0:6668x3751/1366x768/2026/12/30/1798663929379.jpeg"
+        },
+        {
+          "id": "8783927e031c",
+          "outlet_id": "guardian",
+          "headline": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "snippet": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes…",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "published_at": "2026-12-31T11:43:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=460&quality=85&auto=format&fit=max&s=124eb87760c6906136d235940a006157"
+        },
+        {
+          "id": "43a117f02969",
+          "outlet_id": "bbc",
+          "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "snippet": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "published_at": "2026-12-31T12:33:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "0eae1c086dce",
+          "outlet_id": "huffpost",
+          "headline": "Iran Warns It Is ‘Ready’ For Renewed War As Trump Weighs Resuming Strikes",
+          "snippet": "“Do not threaten us. We are ready for war, more ready than any time before,” said Foreign Minister Abbas Araqchi.",
+          "url": "https://www.huffpost.com/entry/iran-warns-ready-return-war-trump-said-mull-resuming-strikes_n_6b364cd1e4b0a1b65003dd99",
+          "published_at": "2026-12-31T12:46:38Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "e4fe2130390e",
+          "outlet_id": "nyt",
+          "headline": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "snippet": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "published_at": "2026-12-31T15:08:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "30fe6032b4c8",
+          "outlet_id": "mirror",
+          "headline": "Iran warns US it is ready for war as Donald Trump weighs fresh strikes",
+          "snippet": "Iran's foreign minister warned the US that his country is \"locked and loaded\" amid reports Donald Trump could launch fresh strikes to force Tehran back to the negotiating table",
+          "url": "https://www.mirror.co.uk/news/world-news/iran-warning-donald-trump-war-38027684",
+          "published_at": "2026-12-31T15:52:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38027931.ece/ALTERNATES/s615/0_US-POLITICS-DIPLOMACY-TRUMP.jpg"
+        },
+        {
+          "id": "dd9c5c95266f",
+          "outlet_id": "fox",
+          "headline": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+          "snippet": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+          "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+          "published_at": "2026-12-31T16:00:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/iran-tehran-rally.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "3f7ddc086b87",
+          "outlet_id": "guardian",
+          "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting…",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "published_at": "2026-12-31T17:05:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=460&quality=85&auto=format&fit=max&s=41717124fb1148e55031c328c042d261"
+        },
+        {
+          "id": "91a12c45eaf5",
+          "outlet_id": "axios",
+          "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "snippet": "President Trump told Axios in a brief phone call Thursday that he hasn't decided yet whether to relaunch major strikes against Iran. Why it matters: Trump is considering a new military campaign…",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+          "published_at": "2026-12-31T17:55:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/a5fSzKpNUad7mD4CCqtmt5y9RE0=/0x0:6000x3375/1366x768/2026/12/31/1798735904898.jpeg"
+        },
+        {
+          "id": "9bc2c694005e",
+          "outlet_id": "axios",
+          "headline": "Trump names Lee Zeldin as new UN ambassador",
+          "snippet": "President Trump said Thursday that Environmental Protection Agency administrator Lee Zeldin will double as acting U.S. ambassador to the United Nations, effective immediately. Why it matters: The…",
+          "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+          "published_at": "2026-12-31T22:25:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://images.axios.com/HDapBXwyXlwfYHJJl3RJtOq8ZmM=/0x0:4000x2250/1366x768/2026/12/31/1798751580119.jpeg"
+        },
+        {
+          "id": "32b8e4f551a8",
+          "outlet_id": "fox",
+          "headline": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+          "snippet": "Iran's military leaders say revenge for former Supreme Leader Ali Khamenei's killing is \"certain,\" warning U.S. strikes would trigger unlimited war.",
+          "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+          "published_at": "2027-01-01T00:13:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/931/523/donald-trump-ali-khamenei-1.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "018d297a96cc",
+          "outlet_id": "cgtn",
+          "headline": "Iran warns US it’s ready for war as Trump weighs fresh strikes",
+          "snippet": "",
+          "url": "https://newsus.cgtn.com/news/2027-01-01/Iran-warns-US-it-s-ready-for-war-as-Trump-weighs-fresh-strikes-1TleRsgsvUk/p.html",
+          "published_at": "2027-01-01T00:46:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/resource/default/img/breaking.png"
+        },
+        {
+          "id": "dc74749f240a",
+          "outlet_id": "thenational",
+          "headline": "Iran responds to war threats, Al Zaidi welcomes militias' pledge and Dubai economy rebounds",
+          "snippet": "Today on Trending Middle East, Iranian Foreign Minister Abbas Araghchi has warned that his country is prepared for war in response to reports that US President Donald Trump is considering fresh…",
+          "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2027/01/01/iran-responds-to-war-threats-al-zaidi-welcomes-militias-pledge-and-dubai-economy-rebounds/",
+          "published_at": "2027-01-01T01:55:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/UUKDPB5D627UGXEGQ7HL54ASFM.jpg?auth=2ab12bc8d01fc84110c8ece96e66f223b28dab4f45f8dd62c06b07a9a08385f6&smart=true&width=8192&height=5464"
+        },
+        {
+          "id": "dca58a41c99b",
+          "outlet_id": "japantimes",
+          "headline": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+          "snippet": "Trump has repeatedly said he could resume strikes on Iran. At his Mar-a-Lago club on Wednesday, national security officials discussed options.",
+          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+          "published_at": "2027-01-01T03:22:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582035.jpg"
+        },
+        {
+          "id": "5c57819a629a",
+          "outlet_id": "thenational",
+          "headline": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+          "snippet": "US President Donald Trump addresses attendees at a New Year's Eve celebration at his Mar-a-Lago residence in Palm Beach, Florida, on December 31, 2026. (Photo by Mandel NGAN / AFP)",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+          "published_at": "2027-01-01T04:39:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/KNGGLZYHU5C7HKDXOSNTO5VB4E?auth=ab33cc7de92317292cc45ec563ca7722f02af656bf85c8c3d44fa04c8fe1aa14&smart=true&width=3840&height=2160"
+        },
+        {
+          "id": "b2beb475b698",
+          "outlet_id": "thehindu",
+          "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+          "snippet": "Trump’s remarks followed combative statements from Tehran after media reports that Trump was considering fresh strikes",
+          "url": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
+          "published_at": "2027-01-01T05:29:17Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/i9cqil/article71878976.ece/alternates/LANDSCAPE_1200/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP.JPG"
+        },
+        {
+          "id": "3c721d5ad12e",
+          "outlet_id": "bbc",
+          "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+          "published_at": "2027-01-01T06:13:43Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "id": "d36f4f7e1f06",
+          "outlet_id": "thenational",
+          "headline": "Brent posts biggest annual gain in five years as Iran looms over 2027",
+          "snippet": "Brent crude closed 2026 with its biggest annual gain in five years, but enters 2027 with Iran as the market's biggest unknown, with Washington considering new strikes and the country's oil exports…",
+          "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+          "published_at": "2027-01-01T07:17:50Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/FX22QLJ565GYLFCPE6T6IHW6XQ.jpg?auth=65391738e64987ebaddaa11b1f299795ebd34f57c57eddf3dc0b04ad7f57c232&smart=true&width=6720&height=4480"
+        },
+        {
+          "id": "25816d276b85",
+          "outlet_id": "thenational",
+          "headline": "'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+          "snippet": "US President Donald Trump has expressed his frustration with Iran, but played down reports that more strikes are imminent as the conflict enters its 11th month. His remarks followed combative…",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+          "published_at": "2027-01-01T07:52:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/BDTCC3YPDU4H2QGZQU57VTU5VU.jpg?auth=d8c3a5c0e746d1b16609864ac7aaf4f663b7e72d68667d9888b6bc5f628ef2a7&smart=true&width=5500&height=3667"
+        },
+        {
+          "id": "6d24bb7858a0",
+          "outlet_id": "npr",
+          "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "snippet": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "published_at": "2027-01-01T12:23:19Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "898ad48c29ac",
+          "outlet_id": "examiner",
+          "headline": "Trump says no ‘imminent’ strikes planned for Iran and won’t rule out ground troops in Cuba",
+          "snippet": "President Donald Trump left open the possibility of renewed fighting with Iran in New Year’s Eve remarks but said that he wasn’t planning any “imminent” strikes. The president has been in Florida…",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+          "published_at": "2027-01-01T13:42:45Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/AP27001088942216.jpg?w=1024"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump is weighing or considering renewed strikes on Iran.",
+          "sources": [
+            "7efdde9b3374",
+            "8783927e031c",
+            "43a117f02969",
+            "0eae1c086dce",
+            "e4fe2130390e",
+            "30fe6032b4c8",
+            "dd9c5c95266f",
+            "3f7ddc086b87",
+            "91a12c45eaf5",
+            "32b8e4f551a8",
+            "018d297a96cc",
+            "dc74749f240a",
+            "b2beb475b698",
+            "d36f4f7e1f06",
+            "6d24bb7858a0"
+          ]
+        },
+        {
+          "text": "Iran's foreign minister, Abbas Araghchi, said Iran is ready for war, also described as 'locked and loaded'.",
+          "sources": [
+            "8783927e031c",
+            "43a117f02969",
+            "0eae1c086dce",
+            "e4fe2130390e",
+            "30fe6032b4c8",
+            "dd9c5c95266f",
+            "018d297a96cc",
+            "dc74749f240a",
+            "5c57819a629a",
+            "3c721d5ad12e"
+          ]
+        },
+        {
+          "text": "Trump met national security officials on Wednesday to discuss options on Iran.",
+          "sources": [
+            "7efdde9b3374",
+            "43a117f02969",
+            "3f7ddc086b87",
+            "dca58a41c99b"
+          ]
+        },
+        {
+          "text": "Trump said no strikes on Iran were 'imminent'.",
+          "sources": [
+            "dca58a41c99b",
+            "5c57819a629a",
+            "b2beb475b698",
+            "3c721d5ad12e",
+            "25816d276b85",
+            "898ad48c29ac"
+          ]
+        },
+        {
+          "text": "Oil prices rose on the reports of possible strikes.",
+          "sources": [
+            "43a117f02969",
+            "3f7ddc086b87",
+            "d36f4f7e1f06"
+          ]
+        },
+        {
+          "text": "Trump accused Iran of 'misbehaving'.",
+          "sources": [
+            "3c721d5ad12e",
+            "25816d276b85"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "0eae1c086dce",
+              "quote": "We are ready for war, more ready than any time before",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8783927e031c",
+              "quote": "more prepared for war than at any time since conflict began in February",
+              "field": "snippet"
+            },
+            {
+              "article_id": "30fe6032b4c8",
+              "quote": "force Tehran back to the negotiating table",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Iranian foreign minister's warning that Iran is ready for war.",
+              "sources": [
+                "8783927e031c",
+                "0eae1c086dce",
+                "e4fe2130390e",
+                "30fe6032b4c8"
+              ]
+            },
+            {
+              "text": "Reports that strikes could aim to force Tehran back to negotiations.",
+              "sources": [
+                "30fe6032b4c8"
+              ]
+            },
+            {
+              "text": "Covers the oil price jump, noting Brent on track to close the year 45% higher.",
+              "sources": [
+                "3f7ddc086b87"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "91a12c45eaf5",
+              "quote": "We haven't made a decision",
+              "field": "headline"
+            },
+            {
+              "article_id": "43a117f02969",
+              "quote": "Oil prices jump more than 6%",
+              "field": "snippet"
+            },
+            {
+              "article_id": "3c721d5ad12e",
+              "quote": "'Nothing imminent' planned against Iran",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's deliberations, including his national security meeting and his statement that no decision had been made.",
+              "sources": [
+                "7efdde9b3374",
+                "91a12c45eaf5"
+              ]
+            },
+            {
+              "text": "Reports Trump's 'nothing imminent' remark and his accusation that Iran was 'misbehaving'.",
+              "sources": [
+                "3c721d5ad12e"
+              ]
+            },
+            {
+              "text": "Notes uncertainty over whether diplomatic talks can prevent escalation.",
+              "sources": [
+                "6d24bb7858a0"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "dd9c5c95266f",
+              "quote": "Iran declares it's 'ready for war'",
+              "field": "headline"
+            },
+            {
+              "article_id": "32b8e4f551a8",
+              "quote": "revenge for Khamenei killing is 'certain'",
+              "field": "headline"
+            },
+            {
+              "article_id": "898ad48c29ac",
+              "quote": "won’t rule out ground troops in Cuba",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Iranian military leaders saying revenge for Ali Khamenei's killing is certain and that US strikes would trigger unlimited war.",
+              "sources": [
+                "32b8e4f551a8"
+              ]
+            },
+            {
+              "text": "Reports Trump leaving renewed fighting open while saying no strikes were imminent, alongside remarks on Cuba.",
+              "sources": [
+                "898ad48c29ac"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Trump's statement that no strikes were imminent.",
+          "sources": [
+            "3c721d5ad12e",
+            "898ad48c29ac"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the rise in oil prices.",
+          "sources": [
+            "43a117f02969",
+            "3f7ddc086b87"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "8783927e031c",
+              "quote": "ready to wage war if Donald Trump goes",
+              "field": "snippet"
+            },
+            {
+              "article_id": "32b8e4f551a8",
+              "quote": "warning U.S. strikes would trigger unlimited war",
+              "field": "snippet"
+            },
+            {
+              "article_id": "91a12c45eaf5",
+              "quote": "We haven't made a decision",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Iran's readiness for war and Trump's deliberations over resuming major combat.",
+              "sources": [
+                "8783927e031c",
+                "43a117f02969",
+                "0eae1c086dce",
+                "e4fe2130390e",
+                "dd9c5c95266f",
+                "7efdde9b3374"
+              ]
+            },
+            {
+              "text": "Includes Iranian military vows of revenge for Khamenei's killing.",
+              "sources": [
+                "32b8e4f551a8"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "dca58a41c99b",
+              "quote": "Tehran seeks regional talks",
+              "field": "headline"
+            },
+            {
+              "article_id": "25816d276b85",
+              "quote": "Trump coy about renewed strikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "d36f4f7e1f06",
+              "quote": "Brent posts biggest annual gain in five years",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds Trump's 'nothing imminent' remark alongside Iran's readiness warning.",
+              "sources": [
+                "dca58a41c99b",
+                "5c57819a629a",
+                "b2beb475b698",
+                "25816d276b85"
+              ]
+            },
+            {
+              "text": "Reports that Tehran is seeking regional talks.",
+              "sources": [
+                "dca58a41c99b",
+                "b2beb475b698"
+              ]
+            },
+            {
+              "text": "Notes the conflict is entering its 11th month and Iran looms over oil markets in 2027.",
+              "sources": [
+                "25816d276b85",
+                "d36f4f7e1f06"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Iran's foreign minister, Abbas Araghchi, said Iran is ready for war after reports that President Trump met his national security team to weigh renewed strikes. Trump later said nothing was 'imminent' and accused Iran of 'misbehaving'. Oil prices rose on the reports.",
+        "sources": [
+          "7efdde9b3374",
+          "8783927e031c",
+          "0eae1c086dce",
+          "e4fe2130390e",
+          "dd9c5c95266f",
+          "dc74749f240a",
+          "3c721d5ad12e",
+          "25816d276b85",
+          "dca58a41c99b",
+          "43a117f02969",
+          "3f7ddc086b87"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report Iran's warning that it is ready for war as Trump weighs renewed strikes. Left outlets lead with Iran's warning and oil prices, centre with Trump's deliberations, right adds Iranian vows of revenge for Khamenei, and East outlets stress 'nothing imminent' and regional talks. No contradictions appear between blocs.",
+        "sources": [
+          "8783927e031c",
+          "3f7ddc086b87",
+          "7efdde9b3374",
+          "91a12c45eaf5",
+          "32b8e4f551a8",
+          "dca58a41c99b",
+          "b2beb475b698",
+          "25816d276b85"
+        ]
+      },
+      "validation": {
+        "kept": 38,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "55e4a1d30466",
+      "title": "Avalanche buries village in Indian-administered Kashmir, killing at least 65",
+      "rank": 2,
+      "outlet_count": 12,
+      "coverage": {
+        "lean": {
+          "left": 4,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 7,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c128c820ab45",
+          "outlet_id": "cgtn",
+          "headline": "Dozens feared trapped in avalanche in Indian-controlled Kashmir: media",
+          "snippet": "",
+          "url": "https://news.cgtn.com/news/2026-12-31/news-1Tk3rlPxcWY/p.html",
+          "published_at": "2026-12-31T07:31:30Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/resource/default/img/breaking.png"
+        },
+        {
+          "id": "15095d655fba",
+          "outlet_id": "mirror",
+          "headline": "India avalanche: At least 65 dead after remote village buried under heavy snow",
+          "snippet": "The avalanche struck a remote village in Kashmir, India on Thursday morning",
+          "url": "https://www.mirror.co.uk/news/world-news/india-avalanche-snow-gurez-kashmir-38025750",
+          "published_at": "2026-12-31T08:27:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38025848.ece/ALTERNATES/s615/0_Avalanche-Tulail-Valley-in-Gurez.jpg"
+        },
+        {
+          "id": "9245868a5751",
+          "outlet_id": "japantimes",
+          "headline": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+          "snippet": "Heavy snowfall has led to multiple avalanches in the Himalayan region, cutting off crucial access routes and leaving thousands stranded.",
+          "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+          "published_at": "2026-12-31T08:36:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581986.jpg"
+        },
+        {
+          "id": "91ec9bb791b5",
+          "outlet_id": "koreaherald",
+          "headline": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+          "snippet": "SRINAGAR, India (AP) — At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday. Jitendra Singh, the minister of…",
+          "url": "https://www.koreaherald.com/article/10985753",
+          "published_at": "2026-12-31T11:29:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/31/rcv.YNA.20261231.PRU20261231163701009_T1.jpg"
+        },
+        {
+          "id": "591eeaf205ef",
+          "outlet_id": "guardian",
+          "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+          "snippet": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed…",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "published_at": "2026-12-31T14:46:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=460&quality=85&auto=format&fit=max&s=b22a3b21afb08637f69034378ea57b87"
+        },
+        {
+          "id": "70df7f1abf0c",
+          "outlet_id": "nyt",
+          "headline": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+          "snippet": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+          "published_at": "2026-12-31T20:02:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "2d6cbef5ea1d",
+          "outlet_id": "scmp",
+          "headline": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+          "snippet": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche…",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+          "published_at": "2027-01-01T06:18:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/804a7814-800d-4dd6-a071-a9531727a2d5_a901f7f5.jpg?itok=1qvX6_3U&v=1798784333"
+        },
+        {
+          "id": "b0c5fe534a3b",
+          "outlet_id": "aljazeera",
+          "headline": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+          "snippet": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche",
+          "published_at": "2027-01-01T08:43:39Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "aa3d614360b9",
+          "outlet_id": "france24",
+          "headline": "Avalache in Indian Kashmir buries Himalaya village",
+          "snippet": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died…",
+          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+          "published_at": "2027-01-01T09:28:10Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/f944067c-05c3-11f2-a438-b345180e84f4/w:1024/p:16x9/EN-20270101-091554-091717-CS.jpg"
+        },
+        {
+          "id": "e0a4fa8e084d",
+          "outlet_id": "thesun",
+          "headline": "Boy, 7, found ALIVE after days buried under snow as horror avalanche swamps entire village killing at least 65 people",
+          "snippet": "A CHILD has been found alive after spending days trapped under snow and debris following a deadly avalanche that buried an entire village. Rescuers pulled Suhail, seven, from the debris in Gund Gul…",
+          "url": "https://www.thesun.co.uk/news/41577470/boy-alive-avalanche-india/",
+          "published_at": "2027-01-01T10:11:58Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2027%2F01%2Fnewspress-collage-hikzs85kk-1798798279811.jpg?quality%3D90%26"
+        },
+        {
+          "id": "b5df69a332ef",
+          "outlet_id": "mirror",
+          "headline": "Boy, 7, found alive days after avalanche buries Kashmir village with 65 feared dead",
+          "snippet": "A young boy has been pulled alive from snow and debris days after an avalanche buried a remote Himalayan village in Kashmir, with at least 65 people feared dead",
+          "url": "https://www.mirror.co.uk/news/world-news/ashmir-avalanche-boy-found-alive-38029442",
+          "published_at": "2027-01-01T11:40:22Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38029470.ece/ALTERNATES/s615/0_INDIA-KASHMIR-AVALANCHE.jpg"
+        },
+        {
+          "id": "417a8d0e7496",
+          "outlet_id": "guardian",
+          "headline": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+          "snippet": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit…",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "published_at": "2027-01-01T11:52:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=460&quality=85&auto=format&fit=max&s=7702a6f96b5508c43ef918296d5708aa"
+        },
+        {
+          "id": "62e395f1a034",
+          "outlet_id": "aljazeera",
+          "headline": "Indian-administered Kashmir mourns avalanche victims",
+          "snippet": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue",
+          "published_at": "2027-01-01T12:01:22Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "91aad93a3ee9",
+          "outlet_id": "independent",
+          "headline": "How deadly Kashmir avalanche left entire village cut off for three days",
+          "snippet": "",
+          "url": "https://www.independent.co.uk/bulletin/news/kashmir-avalanche-himalayas-death-toll-b3111057.html",
+          "published_at": "2027-01-01T12:56:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2026/12/31/10/2026-12-31T095949Z_165608527_RC2XIPAQD297_RTRMADP_3_ASIA-WEATHER-INDIA.JPG?width=1200&auto=webp&trim=0%2C293%2C0%2C293"
+        },
+        {
+          "id": "2062ca8b5319",
+          "outlet_id": "bbc",
+          "headline": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "snippet": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "published_at": "2027-01-01T13:10:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "An avalanche buried a remote village in Kashmir.",
+          "sources": [
+            "15095d655fba",
+            "91ec9bb791b5",
+            "591eeaf205ef",
+            "70df7f1abf0c",
+            "2d6cbef5ea1d",
+            "aa3d614360b9",
+            "e0a4fa8e084d",
+            "b5df69a332ef",
+            "417a8d0e7496"
+          ]
+        },
+        {
+          "text": "At least 65 people were killed or are feared dead.",
+          "sources": [
+            "15095d655fba",
+            "91ec9bb791b5",
+            "591eeaf205ef",
+            "2d6cbef5ea1d",
+            "aa3d614360b9",
+            "e0a4fa8e084d",
+            "b5df69a332ef",
+            "417a8d0e7496"
+          ]
+        },
+        {
+          "text": "Rescue teams are searching the snow for survivors and recovering bodies.",
+          "sources": [
+            "591eeaf205ef",
+            "2d6cbef5ea1d",
+            "aa3d614360b9",
+            "417a8d0e7496",
+            "b0c5fe534a3b",
+            "e0a4fa8e084d"
+          ]
+        },
+        {
+          "text": "Heavy snow and severe winter weather surround the disaster, with snow hampering rescue efforts.",
+          "sources": [
+            "15095d655fba",
+            "9245868a5751",
+            "591eeaf205ef",
+            "417a8d0e7496"
+          ]
+        },
+        {
+          "text": "A seven-year-old boy was found alive days after being buried under snow and debris.",
+          "sources": [
+            "e0a4fa8e084d",
+            "b5df69a332ef"
+          ]
+        },
+        {
+          "text": "The village, named as Gund Gul Sheikh, was cut off, with access routes blocked.",
+          "sources": [
+            "e0a4fa8e084d",
+            "417a8d0e7496",
+            "91aad93a3ee9",
+            "2062ca8b5319",
+            "9245868a5751"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "15095d655fba",
+              "quote": "At least 65 dead after remote village buried under heavy snow",
+              "field": "headline"
+            },
+            {
+              "article_id": "70df7f1abf0c",
+              "quote": "With Scores Feared Dead",
+              "field": "headline"
+            },
+            {
+              "article_id": "417a8d0e7496",
+              "quote": "Deep snow hampers rescue efforts",
+              "field": "headline"
+            },
+            {
+              "article_id": "91aad93a3ee9",
+              "quote": "left entire village cut off for three days",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the death toll and the scale of the burial.",
+              "sources": [
+                "15095d655fba",
+                "591eeaf205ef",
+                "70df7f1abf0c"
+              ]
+            },
+            {
+              "text": "Describes deep snow, freezing temperatures and the worst winter storm in decades hampering rescue.",
+              "sources": [
+                "591eeaf205ef",
+                "417a8d0e7496"
+              ]
+            },
+            {
+              "text": "Reports the village being cut off for three days and a boy found alive.",
+              "sources": [
+                "91aad93a3ee9",
+                "b5df69a332ef"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "2062ca8b5319",
+              "quote": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+              "field": "headline"
+            },
+            {
+              "article_id": "aa3d614360b9",
+              "quote": "Avalache in Indian Kashmir buries Himalaya village",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds villagers' accounts of searching for survivors on their own as mobile networks were down and roads blocked.",
+              "sources": [
+                "2062ca8b5319"
+              ]
+            },
+            {
+              "text": "Reports officials' toll of at least 65 and the search for survivors.",
+              "sources": [
+                "aa3d614360b9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "e0a4fa8e084d",
+              "quote": "Boy, 7, found ALIVE after days buried under snow",
+              "field": "headline"
+            },
+            {
+              "article_id": "e0a4fa8e084d",
+              "quote": "horror avalanche swamps entire village",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the rescue of a seven-year-old boy, named as Suhail, from the debris in Gund Gul.",
+              "sources": [
+                "e0a4fa8e084d"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the seven-year-old boy found alive.",
+          "sources": [
+            "e0a4fa8e084d",
+            "b5df69a332ef"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention the village being cut off or news failing to reach the outside world for days.",
+          "sources": [
+            "91aad93a3ee9",
+            "2062ca8b5319"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention villagers saying they searched for survivors on their own with mobile networks down.",
+          "sources": [
+            "2062ca8b5319"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "b5df69a332ef",
+              "quote": "Boy, 7, found alive days after avalanche buries Kashmir village",
+              "field": "headline"
+            },
+            {
+              "article_id": "2062ca8b5319",
+              "quote": "did not reach outside world for days",
+              "field": "headline"
+            },
+            {
+              "article_id": "417a8d0e7496",
+              "quote": "Deep snow hampers rescue efforts",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the rescue of a boy found alive.",
+              "sources": [
+                "e0a4fa8e084d",
+                "b5df69a332ef"
+              ]
+            },
+            {
+              "text": "Describes the village's isolation and rescue hampered by snow.",
+              "sources": [
+                "91aad93a3ee9",
+                "2062ca8b5319",
+                "417a8d0e7496"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "b0c5fe534a3b",
+              "quote": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+              "field": "headline"
+            },
+            {
+              "article_id": "c128c820ab45",
+              "quote": "Dozens feared trapped in avalanche in Indian-controlled Kashmir",
+              "field": "headline"
+            },
+            {
+              "article_id": "9245868a5751",
+              "quote": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds mourning and funeral prayers for victims.",
+              "sources": [
+                "b0c5fe534a3b",
+                "62e395f1a034"
+              ]
+            },
+            {
+              "text": "Reports residents accusing the government of a slow response and abandoning remote areas.",
+              "sources": [
+                "b0c5fe534a3b"
+              ]
+            },
+            {
+              "text": "Attributes the toll to officials, including minister Jitendra Singh, and notes thousands stranded by snowfall.",
+              "sources": [
+                "91ec9bb791b5",
+                "9245868a5751"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "An avalanche buried a remote Himalayan village in Indian-administered Kashmir, with officials saying at least 65 people were killed or feared dead. Rescuers are searching deep snow for survivors and bodies, and a seven-year-old boy was pulled alive days later.",
+        "sources": [
+          "15095d655fba",
+          "91ec9bb791b5",
+          "591eeaf205ef",
+          "2d6cbef5ea1d",
+          "aa3d614360b9",
+          "e0a4fa8e084d",
+          "b5df69a332ef",
+          "417a8d0e7496"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report an avalanche burying a remote Kashmir village and ongoing rescue work, though tolls range from 34 killed to at least 65. Western outlets lead with a boy found alive and the village's isolation; East-bloc outlets foreground mourning and accusations of a slow government response.",
+        "sources": [
+          "15095d655fba",
+          "91ec9bb791b5",
+          "70df7f1abf0c",
+          "e0a4fa8e084d",
+          "b5df69a332ef",
+          "91aad93a3ee9",
+          "2062ca8b5319",
+          "b0c5fe534a3b",
+          "62e395f1a034"
+        ]
+      },
+      "validation": {
+        "kept": 36,
+        "dropped_by_reason": {
+          "contested_same_outlet": 1
+        }
+      }
+    },
+    {
+      "id": "4779aa4b9ce0",
+      "title": "Cuba on edge and open to talks after US strikes on Havana",
+      "rank": 3,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 3,
+          "right": 2
+        },
+        "bloc": {
+          "west": 6,
+          "east": 4
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e5ce76fa9561",
+          "outlet_id": "nyt",
+          "headline": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+          "snippet": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+          "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+          "published_at": "2026-12-31T05:01:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "240e8c4d6506",
+          "outlet_id": "koreaherald",
+          "headline": "Outgunned and under fire, Cuba banks on popular resistance",
+          "snippet": "HAVANA (AFP) -- Cuba's military is ageing, outgunned and acutely vulnerable to American airstrikes. But a decadesold strategy devised by Fidel Castro could still make a US invasion a costly…",
+          "url": "https://www.koreaherald.com/article/10985502",
+          "published_at": "2026-12-31T06:16:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/31/rcv.YNA.20261230.PAF20261230002401009_T1.jpg"
+        },
+        {
+          "id": "89b156ffdcd0",
+          "outlet_id": "fox",
+          "headline": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+          "snippet": "Cubans weigh in following Trump administration's strikes on Havana, under the pretext of destroying offensive drone capabilities.",
+          "url": "https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes",
+          "published_at": "2026-12-31T10:03:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/havana-cuba-flag.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "049a8da591f4",
+          "outlet_id": "dw",
+          "headline": "After US airstrikes, an uneasy calm in Havana",
+          "snippet": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+          "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
+          "published_at": "2026-12-31T15:46:00Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "bda8df228a76",
+          "outlet_id": "bbc",
+          "headline": "'This is no way to live': Cubans call for change after US strikes",
+          "snippet": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+          "published_at": "2026-12-31T17:51:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "id": "b790aa8eda83",
+          "outlet_id": "france24",
+          "headline": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+          "snippet": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban…",
+          "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+          "published_at": "2026-12-31T19:54:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/edaa7492-0553-11f2-b602-dda51d11c6f2/w:1024/p:16x9/ff23ad582a95e54942716f154dcd923d627b5761.jpg"
+        },
+        {
+          "id": "d418ce4e29e2",
+          "outlet_id": "bbc",
+          "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+          "snippet": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+          "published_at": "2026-12-31T21:09:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "deb4b3e18710",
+          "outlet_id": "bbc",
+          "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "snippet": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "published_at": "2026-12-31T21:12:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "id": "f258d709c257",
+          "outlet_id": "fox",
+          "headline": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+          "snippet": "Cuban President Miguel Díaz-Canel activated Havana's territorial defense system after U.S. strikes hit the Port of Havana, vowing to resist aggression.",
+          "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
+          "published_at": "2026-12-31T21:30:52Z",
+          "published_at_estimated": false,
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1"
+        },
+        {
+          "id": "d6646c1e4736",
+          "outlet_id": "thehindu",
+          "headline": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
+          "snippet": "The next steps for evacuating U.S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U.S. government to send a military plane to…",
+          "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+          "published_at": "2027-01-01T02:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/30cv42/article71878852.ece/alternates/LANDSCAPE_1200/APTOPIX_Cuba_US_35142.jpg"
+        },
+        {
+          "id": "a6b3f78cef0b",
+          "outlet_id": "cgtn",
+          "headline": "Cuban president calls for unity, resilience in face of challenges",
+          "snippet": "Cuban President Miguel Díaz-Canel on Thursday called for greater national unity in 2027. Cuba is entering 2027 amid a severe economic and energy crisis, compounded by Washington's tightening…",
+          "url": "https://news.cgtn.com/news/2027-01-01/Cuban-president-calls-for-unity-resilience-in-face-of-challenges-1TlhHBlHiSc/p.html",
+          "published_at": "2027-01-01T02:06:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2027-01-01/Cuban-president-calls-for-unity-resilience-in-face-of-challenges-1TlhHBlHiSc/img/wu_1kb7dgh0d1nev1v0n1uqj1jvkacl4/wu_1kb7dgh0d1nev1v0n1uqj1jvkacl4-1280.jpg"
+        },
+        {
+          "id": "c6873d6392aa",
+          "outlet_id": "aljazeera",
+          "headline": "From Havana: Cuba on edge amid fears of another US attack",
+          "snippet": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana",
+          "published_at": "2027-01-01T08:12:45Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b6c1a38ee2fe",
+          "outlet_id": "nyt",
+          "headline": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "snippet": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "published_at": "2027-01-01T10:02:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "b9b69af8403b",
+          "outlet_id": "aljazeera",
+          "headline": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+          "snippet": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+          "published_at": "2027-01-01T10:37:01Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "7a00caeaf3c7",
+          "outlet_id": "dailymail",
+          "headline": "Cuba president mocks Trump for destroying 'pots and pans' in strike as Raul Castro breaks cover after vow never to be taken alive",
+          "snippet": "Speaking on Cuba's state-run Radio Rebelde, President Díaz-Canel said that Trump's claims about the drones had been 'ridiculed by experts from the whole world'.",
+          "url": "https://www.dailymail.com/news/article-16405329/Raul-Castro-statement-US-airstrike-Cuba-president-mocks-Trump-radio-US-strike-hit-pots-pans-factory.html",
+          "published_at": "2027-01-01T14:24:41Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2027/01/01/10/113377309-0-image-a-21_1798799910385.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The United States carried out strikes on Havana, Cuba.",
+          "sources": [
+            "e5ce76fa9561",
+            "89b156ffdcd0",
+            "049a8da591f4",
+            "bda8df228a76",
+            "b790aa8eda83",
+            "d418ce4e29e2",
+            "deb4b3e18710",
+            "f258d709c257",
+            "d6646c1e4736",
+            "c6873d6392aa",
+            "b6c1a38ee2fe",
+            "b9b69af8403b",
+            "7a00caeaf3c7"
+          ]
+        },
+        {
+          "text": "Cuba has signalled it is open to dialogue with the US after the strikes.",
+          "sources": [
+            "b790aa8eda83",
+            "d6646c1e4736",
+            "b9b69af8403b"
+          ]
+        },
+        {
+          "text": "Military presence in Havana increased, including anti-aircraft guns and activation of a territorial defence system.",
+          "sources": [
+            "b790aa8eda83",
+            "d6646c1e4736",
+            "f258d709c257"
+          ]
+        },
+        {
+          "text": "Cuban leaders vowed to resist, saying they are ready to fight.",
+          "sources": [
+            "e5ce76fa9561",
+            "f258d709c257",
+            "7a00caeaf3c7"
+          ]
+        },
+        {
+          "text": "Tension and fear of further US strikes persist in Havana.",
+          "sources": [
+            "049a8da591f4",
+            "d418ce4e29e2",
+            "deb4b3e18710",
+            "c6873d6392aa"
+          ]
+        },
+        {
+          "text": "Cubans interviewed in Havana say they want change or improvement in their lives.",
+          "sources": [
+            "bda8df228a76",
+            "deb4b3e18710",
+            "89b156ffdcd0"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "e5ce76fa9561",
+              "quote": "Cuba’s Leaders Say They Are Ready for a Fight",
+              "field": "headline"
+            },
+            {
+              "article_id": "b6c1a38ee2fe",
+              "quote": "Many Cubans Doubt Their Leaders Will Give In to Trump",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the Trump administration's aim for Cuba's leaders to give up power and the leaders' refusal.",
+              "sources": [
+                "e5ce76fa9561"
+              ]
+            },
+            {
+              "text": "Reports that Cubans do not believe their Communist government is about to collapse.",
+              "sources": [
+                "b6c1a38ee2fe"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "049a8da591f4",
+              "quote": "an uneasy calm in Havana",
+              "field": "headline"
+            },
+            {
+              "article_id": "bda8df228a76",
+              "quote": "'This is no way to live': Cubans call for change",
+              "field": "headline"
+            },
+            {
+              "article_id": "b790aa8eda83",
+              "quote": "Cuba calls for 'respectful' dialogue with US",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds residents' voices, their wish for change and doubts over whether the strikes will help.",
+              "sources": [
+                "bda8df228a76",
+                "deb4b3e18710",
+                "d418ce4e29e2"
+              ]
+            },
+            {
+              "text": "Emphasises uneasy calm, fear of further strikes and whether diplomacy can prevent escalation.",
+              "sources": [
+                "049a8da591f4",
+                "b790aa8eda83"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "89b156ffdcd0",
+              "quote": "see hope after Trump’s airstrikes",
+              "field": "headline"
+            },
+            {
+              "article_id": "f258d709c257",
+              "quote": "regime vows to 'die here if necessary'",
+              "field": "headline"
+            },
+            {
+              "article_id": "7a00caeaf3c7",
+              "quote": "Cuba president mocks Trump for destroying 'pots and pans'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with residents describing life under communist rule and seeing hope after the strikes.",
+              "sources": [
+                "89b156ffdcd0"
+              ]
+            },
+            {
+              "text": "Foregrounds the government's vows of resistance and Díaz-Canel's dismissal of Trump's drone claims.",
+              "sources": [
+                "f258d709c257",
+                "7a00caeaf3c7"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention Cuba's call for dialogue with the US.",
+          "sources": [
+            "b790aa8eda83"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right coverage does not mention Cuba's call for dialogue with the US.",
+          "sources": [
+            "b790aa8eda83"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention the increased military deployment in Havana.",
+          "sources": [
+            "b790aa8eda83",
+            "f258d709c257"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The US strikes hit military targets, described as a military shipyard or offensive drone capabilities.",
+          "asserted_by": [
+            "b790aa8eda83"
+          ],
+          "disputed_by": [
+            "7a00caeaf3c7"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "e5ce76fa9561",
+              "quote": "Cuba’s Leaders Say They Are Ready for a Fight",
+              "field": "headline"
+            },
+            {
+              "article_id": "bda8df228a76",
+              "quote": "'This is no way to live': Cubans call for change",
+              "field": "headline"
+            },
+            {
+              "article_id": "89b156ffdcd0",
+              "quote": "see hope after Trump’s airstrikes",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds residents' desire for change and views on the government alongside leaders' vows to resist.",
+              "sources": [
+                "bda8df228a76",
+                "deb4b3e18710",
+                "89b156ffdcd0",
+                "b6c1a38ee2fe",
+                "e5ce76fa9561",
+                "f258d709c257"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "240e8c4d6506",
+              "quote": "Cuba banks on popular resistance",
+              "field": "headline"
+            },
+            {
+              "article_id": "b9b69af8403b",
+              "quote": "Cuba ready for ‘serious’ US talks after attack",
+              "field": "headline"
+            },
+            {
+              "article_id": "a6b3f78cef0b",
+              "quote": "Cuban president calls for unity, resilience",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises Cuba's military vulnerability and its reliance on a popular resistance strategy.",
+              "sources": [
+                "240e8c4d6506"
+              ]
+            },
+            {
+              "text": "Foregrounds Cuba's readiness for talks and its demand that the US respect sovereignty and international law.",
+              "sources": [
+                "b9b69af8403b",
+                "d6646c1e4736"
+              ]
+            },
+            {
+              "text": "Highlights national unity, the economic and energy crisis and Washington's tightening pressure.",
+              "sources": [
+                "a6b3f78cef0b"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US strikes hit Havana, with reports citing a military shipyard and the Port of Havana. Cuba deployed anti-aircraft guns and activated a territorial defence system, and its leaders vowed to resist while signalling readiness for dialogue. Residents describe fear of further attacks.",
+        "sources": [
+          "b790aa8eda83",
+          "f258d709c257",
+          "e5ce76fa9561",
+          "d6646c1e4736",
+          "b9b69af8403b",
+          "049a8da591f4",
+          "c6873d6392aa",
+          "7a00caeaf3c7"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees the US struck Havana, Cuba boosted its military presence and signalled openness to talks. Right outlets lead with regime vows and residents' hope, left with leaders' defiance, centre with residents' unease; East outlets stress resistance, sovereignty and economic crisis. Whether the strike hit military targets is disputed by Cuba's president.",
+        "sources": [
+          "b790aa8eda83",
+          "f258d709c257",
+          "89b156ffdcd0",
+          "e5ce76fa9561",
+          "049a8da591f4",
+          "240e8c4d6506",
+          "b9b69af8403b",
+          "a6b3f78cef0b",
+          "7a00caeaf3c7"
+        ]
+      },
+      "validation": {
+        "kept": 36,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "501d17ebe274",
+      "title": "Russia and Ukraine trade accusations of violating New Year truce amid prisoner swap",
+      "rank": 4,
+      "outlet_count": 10,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 5
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "e44ca7af934b",
+          "outlet_id": "koreaherald",
+          "headline": "New Year truce goes into effect after Kyiv, Moscow swap POWs",
+          "snippet": "KYIV, Ukraine (Reuters) -- The second two-day holiday ceasefire between Russia and Ukraine went into effect early Thursday, a day after ‌the two sides exchanged prisoners and Russia pounded…",
+          "url": "https://www.koreaherald.com/article/10985504",
+          "published_at": "2026-12-31T06:18:06Z",
+          "published_at_estimated": false,
+          "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/31/rcv.YNA.20261231.PEP20261231032101009_T1.jpg"
+        },
+        {
+          "id": "18ed78909b97",
+          "outlet_id": "moscowtimes",
+          "headline": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
+          "snippet": "Ukraine’s military said six people had been killed in Russian attacks across the country since the pause in fighting began on Thursday.",
+          "url": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-a812647",
+          "published_at": "2026-12-31T10:22:14Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.themoscowtimes.com/image/og/a7/photo-2026-12-29-15-21-52.jpg"
+        },
+        {
+          "id": "85bce8eca220",
+          "outlet_id": "bbc",
+          "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "snippet": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "published_at": "2026-12-31T20:15:31Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "id": "450d0d930484",
+          "outlet_id": "france24",
+          "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "snippet": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a…",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "published_at": "2026-12-31T21:51:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg"
+        },
+        {
+          "id": "2725f0fcaf08",
+          "outlet_id": "thehindu",
+          "headline": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+          "snippet": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian…",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+          "published_at": "2026-12-31T23:37:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/q4u1wa/article71878410.ece/alternates/LANDSCAPE_1200/2026-12-31T182518Z_398413329_RC2XIPAFQWIV_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG"
+        },
+        {
+          "id": "7cdbd872fd36",
+          "outlet_id": "japantimes",
+          "headline": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+          "snippet": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes.",
+          "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+          "published_at": "2027-01-01T01:01:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582032.jpg"
+        },
+        {
+          "id": "0a8cb3e51aa6",
+          "outlet_id": "france24",
+          "headline": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+          "snippet": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog…",
+          "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+          "published_at": "2027-01-01T06:10:28Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg"
+        },
+        {
+          "id": "31e62b4431e8",
+          "outlet_id": "france24",
+          "headline": "15 injured since ceasefire began on December 30, Kyiv says",
+          "snippet": "Russians and Ukrainians welcomed the New Year on Friday amid a fragile pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have…",
+          "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says",
+          "published_at": "2027-01-01T09:26:15Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/ec23f0d2-05c4-11f2-a104-59ec80bf33d0/w:1024/p:16x9/EN-20270101-100609-100755-CS.jpg"
+        },
+        {
+          "id": "e7e1fd7b9bed",
+          "outlet_id": "aljazeera",
+          "headline": "Ukraine reports six civilians killed during new year truce with Russia",
+          "snippet": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+          "published_at": "2027-01-01T10:43:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "37eab9f91f61",
+          "outlet_id": "thehindu",
+          "headline": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "snippet": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
+          "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+          "published_at": "2027-01-01T11:14:25Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/fdwoub/article71879975.ece/alternates/LANDSCAPE_1200/2026-12-31T182517Z_723332585_RC2XIPAYO8RY_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE.JPG"
+        },
+        {
+          "id": "0b2963de9f81",
+          "outlet_id": "france24",
+          "headline": "Six civilians killed in Ukraine truce",
+          "snippet": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have…",
+          "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+          "published_at": "2027-01-01T11:44:04Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/76da0596-05d8-11f2-8614-59ec80bf33d0/w:1024/p:16x9/EN-20270101-121028-121218-CS.jpg"
+        },
+        {
+          "id": "07dc54fa92f4",
+          "outlet_id": "aljazeera",
+          "headline": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+          "snippet": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
+          "published_at": "2027-01-01T12:52:59Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "d79a624f14f5",
+          "outlet_id": "dailymail",
+          "headline": "Putin sacrificed 500,000 troops to capture territory one fifth the size of the Isle of Wight in 2026, assessment shows",
+          "snippet": "The staggering human cost of the Kremlin dictator's war machine was laid bare today as he was accused of breaching a New Year ceasefire more than 5,700 times.",
+          "url": "https://www.dailymail.com/news/article-16405351/Putin-sacrificed-half-million-troops-capture-territory-one-fifth-size-Isle-Wight.html",
+          "published_at": "2027-01-01T13:08:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.dailymail.com/1s/2027/01/01/13/113378935-0-image-m-6_1798808847626.jpg"
+        },
+        {
+          "id": "88326d9c676a",
+          "outlet_id": "guardian",
+          "headline": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "snippet": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has…",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "published_at": "2027-01-01T13:26:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=460&quality=85&auto=format&fit=max&s=1c2d11154599a65c0e1fdc9a9f13e235"
+        },
+        {
+          "id": "edaca632cf72",
+          "outlet_id": "mirror",
+          "headline": "Fragile Ukraine-Russia ceasefire continues despite claims of violations",
+          "snippet": "The two-day truce has sparked accusations from both sides of infringements, while 700 POWs were swapped during an operation in Belarus",
+          "url": "https://www.mirror.co.uk/news/world-news/fragile-ukraine-russia-ceasefire-continues-38029745",
+          "published_at": "2027-01-01T14:05:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38015011.ece/ALTERNATES/s615/2_UK-Prime-Minister-Meets-With-President-Zelensky.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Russia and Ukraine accused each other of violating the New Year ceasefire.",
+          "sources": [
+            "18ed78909b97",
+            "85bce8eca220",
+            "450d0d930484",
+            "2725f0fcaf08",
+            "7cdbd872fd36",
+            "0a8cb3e51aa6",
+            "37eab9f91f61",
+            "edaca632cf72"
+          ]
+        },
+        {
+          "text": "The two sides carried out a prisoner-of-war exchange, with 700 prisoners swapped, 350 from each side.",
+          "sources": [
+            "e44ca7af934b",
+            "85bce8eca220",
+            "450d0d930484",
+            "2725f0fcaf08",
+            "7cdbd872fd36",
+            "edaca632cf72"
+          ]
+        },
+        {
+          "text": "Ukraine said six people were killed in Russian attacks during the truce.",
+          "sources": [
+            "18ed78909b97",
+            "e7e1fd7b9bed",
+            "37eab9f91f61",
+            "0b2963de9f81",
+            "88326d9c676a"
+          ]
+        },
+        {
+          "text": "The truce lasts 48 hours, or two days.",
+          "sources": [
+            "e44ca7af934b",
+            "85bce8eca220",
+            "0a8cb3e51aa6",
+            "edaca632cf72"
+          ]
+        },
+        {
+          "text": "It is the second of three planned holiday ceasefires.",
+          "sources": [
+            "e44ca7af934b",
+            "2725f0fcaf08",
+            "31e62b4431e8",
+            "0b2963de9f81"
+          ]
+        },
+        {
+          "text": "The truce was described as largely holding despite the reported violations.",
+          "sources": [
+            "85bce8eca220",
+            "0a8cb3e51aa6",
+            "e7e1fd7b9bed"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "88326d9c676a",
+              "quote": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "field": "headline"
+            },
+            {
+              "article_id": "edaca632cf72",
+              "quote": "Fragile Ukraine-Russia ceasefire continues despite claims of violations",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with Ukraine's claim that Russia violated the ceasefire and killed six people, and Zelenskyy praising Ukrainian resolve despite 'betrayal'.",
+              "sources": [
+                "88326d9c676a"
+              ]
+            },
+            {
+              "text": "Describes the ceasefire as fragile but continuing, noting the 700 POWs were swapped in Belarus.",
+              "sources": [
+                "edaca632cf72"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "85bce8eca220",
+              "quote": "new year ceasefire holds despite claims of violations",
+              "field": "headline"
+            },
+            {
+              "article_id": "450d0d930484",
+              "quote": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+              "field": "headline"
+            },
+            {
+              "article_id": "31e62b4431e8",
+              "quote": "15 injured since ceasefire began on December 30, Kyiv says",
+              "field": "headline"
+            },
+            {
+              "article_id": "0b2963de9f81",
+              "quote": "Six civilians killed in Ukraine truce",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the prisoner swap, described as the latest stage of the largest exchange since the start of the war.",
+              "sources": [
+                "450d0d930484",
+                "85bce8eca220"
+              ]
+            },
+            {
+              "text": "Emphasises that the truce appeared largely to hold as both countries marked the New Year.",
+              "sources": [
+                "85bce8eca220",
+                "0a8cb3e51aa6"
+              ]
+            },
+            {
+              "text": "Reports casualty figures attributed to Kyiv, including 15 injured and six civilians killed.",
+              "sources": [
+                "31e62b4431e8",
+                "0b2963de9f81"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "d79a624f14f5",
+              "quote": "Putin sacrificed 500,000 troops to capture territory one fifth the size of the Isle of Wight in 2026",
+              "field": "headline"
+            },
+            {
+              "article_id": "d79a624f14f5",
+              "quote": "accused of breaching a New Year ceasefire more than 5,700 times",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with an assessment of Russian troop losses in 2026 relative to territory captured.",
+              "sources": [
+                "d79a624f14f5"
+              ]
+            },
+            {
+              "text": "Reports Putin being accused of breaching the ceasefire more than 5,700 times.",
+              "sources": [
+                "d79a624f14f5"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the prisoner-of-war exchange.",
+          "sources": [
+            "edaca632cf72",
+            "450d0d930484",
+            "85bce8eca220"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Does not mention that both sides accused each other of violations, or that the truce was described as largely holding.",
+          "sources": [
+            "edaca632cf72",
+            "85bce8eca220",
+            "0a8cb3e51aa6"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention that this is the second of three planned holiday ceasefires.",
+          "sources": [
+            "31e62b4431e8",
+            "0b2963de9f81"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention Zelenskyy's remarks about 'betrayal' or his praise of Ukrainian resolve.",
+          "sources": [
+            "88326d9c676a"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "Ukraine reported three people killed on the first day of the truce.",
+          "asserted_by": [
+            "85bce8eca220"
+          ],
+          "disputed_by": [
+            "18ed78909b97"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "85bce8eca220",
+              "quote": "new year ceasefire holds despite claims of violations",
+              "field": "headline"
+            },
+            {
+              "article_id": "d79a624f14f5",
+              "quote": "Putin sacrificed 500,000 troops",
+              "field": "headline"
+            },
+            {
+              "article_id": "88326d9c676a",
+              "quote": "Russia violated new year ceasefire killing six people, says Ukraine",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Emphasises the truce largely holding or continuing despite violation claims.",
+              "sources": [
+                "85bce8eca220",
+                "0a8cb3e51aa6",
+                "edaca632cf72"
+              ]
+            },
+            {
+              "text": "Foregrounds the scale of the prisoner exchange, described as the largest since the war began.",
+              "sources": [
+                "450d0d930484"
+              ]
+            },
+            {
+              "text": "Includes an assessment of Russian troop losses and more than 5,700 alleged breaches.",
+              "sources": [
+                "d79a624f14f5"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "18ed78909b97",
+              "quote": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire",
+              "field": "headline"
+            },
+            {
+              "article_id": "07dc54fa92f4",
+              "quote": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+              "field": "headline"
+            },
+            {
+              "article_id": "2725f0fcaf08",
+              "quote": "700 POWs are exchanged",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes Ukrainians celebrating the New Year amid power cuts linked to Russian strikes.",
+              "sources": [
+                "2725f0fcaf08",
+                "7cdbd872fd36"
+              ]
+            },
+            {
+              "text": "Reports Ukrainian authorities saying Russia chooses targets so civilians and soldiers get no relief.",
+              "sources": [
+                "07dc54fa92f4"
+              ]
+            },
+            {
+              "text": "Notes fighting continued on parts of the front line while the truce largely held for civilians in cities.",
+              "sources": [
+                "e7e1fd7b9bed"
+              ]
+            },
+            {
+              "text": "Quotes Zelenskyy's New Year address speaking of “treachery and injustice”.",
+              "sources": [
+                "37eab9f91f61"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A two-day New Year truce between Russia and Ukraine took effect on Thursday, the second of three planned holiday ceasefires, as the two sides swapped 700 prisoners of war. Both accused each other of violations, with Ukraine reporting six people killed, though several outlets said the truce largely held.",
+        "sources": [
+          "e44ca7af934b",
+          "2725f0fcaf08",
+          "450d0d930484",
+          "edaca632cf72",
+          "18ed78909b97",
+          "88326d9c676a",
+          "37eab9f91f61",
+          "85bce8eca220",
+          "0a8cb3e51aa6",
+          "e7e1fd7b9bed",
+          "0b2963de9f81",
+          "31e62b4431e8"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides report the prisoner exchange and mutual accusations of violations. Western centre outlets lead with the truce largely holding, the right-leaning outlet with Russian losses and 5,700 alleged breaches, and Eastern outlets with deaths and power cuts. Reported first-day death tolls differ between three and six.",
+        "sources": [
+          "450d0d930484",
+          "2725f0fcaf08",
+          "18ed78909b97",
+          "85bce8eca220",
+          "0a8cb3e51aa6",
+          "d79a624f14f5",
+          "7cdbd872fd36",
+          "37eab9f91f61"
+        ]
+      },
+      "validation": {
+        "kept": 41,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "d2d0d2faf61f",
+      "title": "US raises tariffs on Canadian cars and auto parts to 35%",
+      "rank": 5,
+      "outlet_count": 8,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 3,
+          "right": 0
+        },
+        "bloc": {
+          "west": 6,
+          "east": 2
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "c9315baccb74",
+          "outlet_id": "nbc",
+          "headline": "Trump to slap 35% tariff on Canadian cars and auto parts",
+          "snippet": "The White House announced a 35% tariff on cars and auto parts imported to the U.S. from Canada in Trump’s latest escalation against America’s northern neighbor.",
+          "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+          "published_at": "2026-12-31T21:48:13Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-07/260720-usa-canada-flag-ew-902p-913bfa.jpg"
+        },
+        {
+          "id": "600ae3b5f92e",
+          "outlet_id": "nbc",
+          "headline": "Trump announces 35% tariff on Canadian cars and auto parts",
+          "snippet": "President Trump announced that Canadian cars and auto parts would be hit with a 35% tariff. The duty was lower than his initial threat of a 50% tariff and did not immediately appear to include large…",
+          "url": "https://www.nbcnews.com/video/trump-announces-35-tariff-on-canadian-cars-and-auto-parts-276155461768",
+          "published_at": "2026-12-31T22:21:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798755691990_now_hallie_canada_tariffs_261231_S3_1920x1080-n0w5vi.jpg"
+        },
+        {
+          "id": "400db29f785c",
+          "outlet_id": "npr",
+          "headline": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+          "snippet": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+          "published_at": "2026-12-31T22:50:49Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "8a728820602e",
+          "outlet_id": "guardian",
+          "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "snippet": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts…",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published_at": "2026-12-31T23:20:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=460&quality=85&auto=format&fit=max&s=39579401a7b1fc2e0741016215ea26c1"
+        },
+        {
+          "id": "e3ead9aec2d0",
+          "outlet_id": "japantimes",
+          "headline": "U.S. raises tariff on Canadian autos, intensifying trade war",
+          "snippet": "U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.",
+          "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+          "published_at": "2026-12-31T23:43:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582029.jpg"
+        },
+        {
+          "id": "7abbe204f2aa",
+          "outlet_id": "nyt",
+          "headline": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "snippet": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+          "published_at": "2027-01-01T00:21:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg"
+        },
+        {
+          "id": "c932cc128e75",
+          "outlet_id": "bbc",
+          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "published_at": "2027-01-01T04:10:27Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+        },
+        {
+          "id": "c0baf5c765b1",
+          "outlet_id": "thehindu",
+          "headline": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+          "snippet": "Duties on passenger cars and car parts from Canada will increase to 35% from 25%, the White House said in a fact sheet",
+          "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+          "published_at": "2027-01-01T05:23:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/ekv15i/article71878828.ece/alternates/LANDSCAPE_1200/2026-12-14T200720Z_846270779_RC2V7PASR8F4_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "id": "53b21d919b7e",
+          "outlet_id": "sky",
+          "headline": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+          "snippet": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
+          "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+          "published_at": "2027-01-01T07:28:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://e3.365dm.com/27/01/1920x1080/skynews-trump-donald-trump_7445511.jpg?20270101074535"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The US has raised tariffs on cars and auto parts imported from Canada to 35%.",
+          "sources": [
+            "c9315baccb74",
+            "600ae3b5f92e",
+            "400db29f785c",
+            "8a728820602e",
+            "e3ead9aec2d0",
+            "c0baf5c765b1"
+          ]
+        },
+        {
+          "text": "President Trump raised tariffs on cars imported from Canada.",
+          "sources": [
+            "c932cc128e75",
+            "53b21d919b7e",
+            "8a728820602e",
+            "600ae3b5f92e"
+          ]
+        },
+        {
+          "text": "The move is described as an escalation or reigniting of a trade war with Canada.",
+          "sources": [
+            "c9315baccb74",
+            "8a728820602e",
+            "e3ead9aec2d0",
+            "c932cc128e75",
+            "53b21d919b7e"
+          ]
+        },
+        {
+          "text": "The White House announced the new tariff.",
+          "sources": [
+            "c9315baccb74",
+            "c0baf5c765b1"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c9315baccb74",
+              "quote": "Trump’s latest escalation against America’s northern neighbor",
+              "field": "snippet"
+            },
+            {
+              "article_id": "600ae3b5f92e",
+              "quote": "The duty was lower than his initial threat of a 50% tariff",
+              "field": "snippet"
+            },
+            {
+              "article_id": "8a728820602e",
+              "quote": "reigniting trade war",
+              "field": "headline"
+            },
+            {
+              "article_id": "7abbe204f2aa",
+              "quote": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes that the 35% rate fell short of Trump's earlier threat of a 50% or doubled tariff.",
+              "sources": [
+                "600ae3b5f92e",
+                "8a728820602e"
+              ]
+            },
+            {
+              "text": "Foregrounds harm to Canadian business and the risk of stalling the auto industry on both sides of the border.",
+              "sources": [
+                "7abbe204f2aa"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "400db29f785c",
+              "quote": "will mean for the American car industry",
+              "field": "snippet"
+            },
+            {
+              "article_id": "c932cc128e75",
+              "quote": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "field": "headline"
+            },
+            {
+              "article_id": "53b21d919b7e",
+              "quote": "Trump reignites trade war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on what the tariffs will mean for the American car industry.",
+              "sources": [
+                "400db29f785c"
+              ]
+            },
+            {
+              "text": "Cites experts saying the levies could disrupt North America's automotive sector, the second-largest in the world behind China.",
+              "sources": [
+                "c932cc128e75"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention that the 35% rate was lower than Trump's earlier threat of a 50% or doubled tariff.",
+          "sources": [
+            "600ae3b5f92e",
+            "8a728820602e"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c9315baccb74",
+              "quote": "Trump to slap 35% tariff on Canadian cars and auto parts",
+              "field": "headline"
+            },
+            {
+              "article_id": "8a728820602e",
+              "quote": "reigniting trade war",
+              "field": "headline"
+            },
+            {
+              "article_id": "c932cc128e75",
+              "quote": "in trade war escalation",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the gap between the announced rate and Trump's earlier threat.",
+              "sources": [
+                "600ae3b5f92e",
+                "8a728820602e"
+              ]
+            },
+            {
+              "text": "Foregrounds effects on the Canadian, American and North American auto industries.",
+              "sources": [
+                "7abbe204f2aa",
+                "400db29f785c",
+                "c932cc128e75"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "c0baf5c765b1",
+              "quote": "latest protectionist move",
+              "field": "headline"
+            },
+            {
+              "article_id": "e3ead9aec2d0",
+              "quote": "intensifying trade war",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "States the rise was from 25% to 35%, citing a White House fact sheet.",
+              "sources": [
+                "e3ead9aec2d0",
+                "c0baf5c765b1"
+              ]
+            },
+            {
+              "text": "Describes the move as protectionist and as reigniting a trade war with Ottawa.",
+              "sources": [
+                "c0baf5c765b1",
+                "e3ead9aec2d0"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "President Trump raised tariffs on Canadian passenger vehicles and auto parts to 35%, up from 25%, in a White House announcement. The rate was lower than his earlier threat of 50%, and several outlets describe the move as reigniting or escalating a trade war with Canada.",
+        "sources": [
+          "c9315baccb74",
+          "600ae3b5f92e",
+          "400db29f785c",
+          "8a728820602e",
+          "e3ead9aec2d0",
+          "c0baf5c765b1",
+          "c932cc128e75",
+          "53b21d919b7e"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report the US raising tariffs on Canadian cars and parts, most citing 35%, and many call it a trade war escalation. Left outlets add the gap from the earlier threat and harm to Canadian industry; centre outlets the effect on US and North American car sectors; East outlets the rise from 25% and a protectionist move. No claims are contested.",
+        "sources": [
+          "600ae3b5f92e",
+          "8a728820602e",
+          "7abbe204f2aa",
+          "400db29f785c",
+          "c932cc128e75",
+          "53b21d919b7e",
+          "e3ead9aec2d0",
+          "c0baf5c765b1",
+          "c9315baccb74"
+        ]
+      },
+      "validation": {
+        "kept": 27,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "bed94efc7e09",
+      "title": "Trump signs law banning Chinese cars from US market; Beijing vows countermeasures",
+      "rank": 6,
+      "outlet_count": 7,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 4,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "da6edaae9620",
+          "outlet_id": "japantimes",
+          "headline": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "snippet": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+          "published_at": "2026-12-31T06:37:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581966.jpg"
+        },
+        {
+          "id": "9025d8dcb537",
+          "outlet_id": "bbc",
+          "headline": "Trump signs legislation to ban Chinese cars from US market",
+          "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "published_at": "2026-12-31T07:20:23Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+        },
+        {
+          "id": "a3223c713171",
+          "outlet_id": "guardian",
+          "headline": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "snippet": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort…",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "published_at": "2026-12-31T10:27:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=460&quality=85&auto=format&fit=max&s=c14f201b5159af1109711aab2fe501bf"
+        },
+        {
+          "id": "72d43d3f833e",
+          "outlet_id": "cgtn",
+          "headline": "China firmly opposes US ban on Chinese cars, says spokesperson",
+          "snippet": "Chinese Foreign Ministry spokesperson Mao Ning said on Thursday that China strongly deplores and firmly opposes the US move to keep Chinese cars out of the US market.",
+          "url": "https://news.cgtn.com/news/2026-12-31/China-firmly-opposes-US-ban-on-Chinese-cars-says-spokesperson-1TkdtPR3apO/p.html",
+          "published_at": "2026-12-31T10:31:09Z",
+          "published_at_estimated": false,
+          "image_url": "https://news.cgtn.com/news/2026-12-31/China-firmly-opposes-US-ban-on-Chinese-cars-says-spokesperson-1TkdtPR3apO/img/wu_1kb5oa77fpod1d9k138k14fs12p64/wu_1kb5oa77fpod1d9k138k14fs12p64-1280.jpg"
+        },
+        {
+          "id": "52d2cd423d96",
+          "outlet_id": "bbc",
+          "headline": "Why has the US banned Chinese cars?",
+          "snippet": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "published_at": "2026-12-31T15:16:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
+        },
+        {
+          "id": "ffc82974cd2e",
+          "outlet_id": "france24",
+          "headline": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+          "snippet": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US…",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+          "published_at": "2027-01-01T05:44:02Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/5876529e-05a6-11f2-accd-59ec80bf33d0/w:1024/p:16x9/3dbb3713428a998efb659a91f14c563b062a7601.jpg"
+        },
+        {
+          "id": "596de3b7489d",
+          "outlet_id": "thehindu",
+          "headline": "China vows countermeasures over U.S. law banning Chinese cars",
+          "snippet": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
+          "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+          "published_at": "2027-01-01T05:45:38Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/news/national/9ylry2/article71879173.ece/alternates/LANDSCAPE_1200/iStock-1124728743.jpg"
+        },
+        {
+          "id": "7b3a3ab8f8ac",
+          "outlet_id": "independent",
+          "headline": "China vows to retaliate for US law banning Chinese cars from roads",
+          "snippet": "Critics of the US law said it will deny American consumers access to affordable electric vehicles as US automakers scale back EV models",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
+          "published_at": "2027-01-01T14:21:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2027/01/01/14/2310443561..?width=1200&auto=webp&trim=0%2C45%2C0%2C45"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Trump signed a US law banning Chinese cars from the US market.",
+          "sources": [
+            "da6edaae9620",
+            "9025d8dcb537",
+            "a3223c713171",
+            "ffc82974cd2e",
+            "596de3b7489d",
+            "7b3a3ab8f8ac"
+          ]
+        },
+        {
+          "text": "The ban runs until at least 2042, described by one outlet as a 15-year ban.",
+          "sources": [
+            "da6edaae9620",
+            "a3223c713171",
+            "ffc82974cd2e"
+          ]
+        },
+        {
+          "text": "The measure follows concerns over national security and jobs.",
+          "sources": [
+            "da6edaae9620",
+            "9025d8dcb537",
+            "a3223c713171",
+            "596de3b7489d"
+          ]
+        },
+        {
+          "text": "China opposes the ban and has vowed countermeasures or retaliation.",
+          "sources": [
+            "72d43d3f833e",
+            "ffc82974cd2e",
+            "596de3b7489d",
+            "7b3a3ab8f8ac"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "a3223c713171",
+              "quote": "banning Chinese car sales in US until at least 2042",
+              "field": "headline"
+            },
+            {
+              "article_id": "7b3a3ab8f8ac",
+              "quote": "China vows to retaliate",
+              "field": "headline"
+            },
+            {
+              "article_id": "7b3a3ab8f8ac",
+              "quote": "deny American consumers access to affordable electric vehicles",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports critics' view that the law will deny American consumers affordable electric vehicles as US automakers scale back EV models.",
+              "sources": [
+                "7b3a3ab8f8ac"
+              ]
+            },
+            {
+              "text": "Notes that automotive firms as well as lawmakers had raised national security and job concerns.",
+              "sources": [
+                "a3223c713171"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "9025d8dcb537",
+              "quote": "one of the biggest motor industry actions by Washington in decades",
+              "field": "snippet"
+            },
+            {
+              "article_id": "52d2cd423d96",
+              "quote": "Why has the US banned Chinese cars?",
+              "field": "headline"
+            },
+            {
+              "article_id": "ffc82974cd2e",
+              "quote": "Beijing vows 'countermeasures'",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the measure as one of Washington's biggest motor industry actions in decades.",
+              "sources": [
+                "9025d8dcb537"
+              ]
+            },
+            {
+              "text": "Asks whether Chinese cars are more advanced or made cheaper by state subsidies.",
+              "sources": [
+                "52d2cd423d96"
+              ]
+            },
+            {
+              "text": "Leads with Beijing's vow of countermeasures against the 15-year ban.",
+              "sources": [
+                "ffc82974cd2e"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention critics' argument that the law denies American consumers affordable electric vehicles.",
+          "sources": [
+            "7b3a3ab8f8ac"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention automotive firms' role in raising concerns about Chinese cars.",
+          "sources": [
+            "a3223c713171"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "9025d8dcb537",
+              "quote": "Trump signs legislation to ban Chinese cars from US market",
+              "field": "headline"
+            },
+            {
+              "article_id": "7b3a3ab8f8ac",
+              "quote": "China vows to retaliate for US law banning Chinese cars from roads",
+              "field": "headline"
+            },
+            {
+              "article_id": "52d2cd423d96",
+              "quote": "do state subsidies make them cheaper?",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the scale of the measure and asks whether state subsidies make Chinese cars cheaper.",
+              "sources": [
+                "9025d8dcb537",
+                "52d2cd423d96"
+              ]
+            },
+            {
+              "text": "Reports critics' concern about consumer access to affordable electric vehicles.",
+              "sources": [
+                "7b3a3ab8f8ac"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "72d43d3f833e",
+              "quote": "strongly deplores and firmly opposes the US move",
+              "field": "snippet"
+            },
+            {
+              "article_id": "596de3b7489d",
+              "quote": "China vows countermeasures over U.S. law banning Chinese cars",
+              "field": "headline"
+            },
+            {
+              "article_id": "da6edaae9620",
+              "quote": "ban Chinese cars through at least 2042",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports Chinese Foreign Ministry spokesperson Mao Ning's statement opposing the ban.",
+              "sources": [
+                "72d43d3f833e"
+              ]
+            },
+            {
+              "text": "Notes US automakers strongly backed the law, citing threats to market share and manufacturing jobs.",
+              "sources": [
+                "596de3b7489d"
+              ]
+            },
+            {
+              "text": "Leads with US lawmakers' national security and job concerns.",
+              "sources": [
+                "da6edaae9620"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "US President Donald Trump has signed legislation banning the sale of Chinese cars in the US until at least 2042, following concerns over national security and jobs. China's Foreign Ministry said it firmly opposes the move, and Beijing vowed countermeasures.",
+        "sources": [
+          "da6edaae9620",
+          "9025d8dcb537",
+          "a3223c713171",
+          "72d43d3f833e",
+          "ffc82974cd2e",
+          "596de3b7489d",
+          "7b3a3ab8f8ac"
+        ]
+      },
+      "conclusion": {
+        "text": "All sides agree Trump signed a law banning Chinese cars until at least 2042 and that China opposes it and vows countermeasures. Left-leaning coverage adds critics' concerns about affordable EVs, centre coverage stresses the measure's scale, and East-bloc coverage foregrounds Beijing's official opposition. No reports contradict each other.",
+        "sources": [
+          "da6edaae9620",
+          "a3223c713171",
+          "7b3a3ab8f8ac",
+          "9025d8dcb537",
+          "ffc82974cd2e",
+          "72d43d3f833e",
+          "596de3b7489d"
+        ]
+      },
+      "validation": {
+        "kept": 30,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "e948f1dfb922",
+      "title": "Powerful storm hits California, postponing Rose Parade",
+      "rank": 7,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 5,
+          "east": 1
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "6b35b7de991c",
+          "outlet_id": "france24",
+          "headline": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+          "snippet": "A barrage of El Nino-charged storms drenched southern California and even spun off a tornado Thursday, as forecasters warned the most severe weather would land overnight in the first hours of 2027.",
+          "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
+          "published_at": "2026-12-31T22:02:03Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/cf28a216-0565-11f2-b767-59ec80bf33d0/w:1024/p:16x9/6932653ee19ad61dd6dc658b92f34a6fbb2aeeb4.jpg"
+        },
+        {
+          "id": "4606f67e0c8c",
+          "outlet_id": "thehindu",
+          "headline": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+          "snippet": "Some 30 feet of a historic pier in San Luis Obispo County collapsed into the sea, and footage showed floodwater rushing down a staircase at the landmark Madonna Inn",
+          "url": "https://www.thehindu.com/news/international/floods-mudslides-and-tornado-in-california/article71878867.ece",
+          "published_at": "2027-01-01T02:41:21Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/4fvmuc/article71878871.ece/alternates/LANDSCAPE_1200/2027-01-01T004657Z_347597759_RC29JPAQB6T2_RTRMADP_3_USA-WEATHER-CALIFORNIA.JPG"
+        },
+        {
+          "id": "5e8ccb74d7e9",
+          "outlet_id": "bbc",
+          "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+          "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "published_at": "2027-01-01T02:43:08Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "id": "f2731d8d81ff",
+          "outlet_id": "bbc",
+          "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "snippet": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "published_at": "2027-01-01T02:52:11Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+        },
+        {
+          "id": "bc4558aa9598",
+          "outlet_id": "nypost",
+          "headline": "Storm chaos sparks dramatic California rescues as crews evacuate families and airlift stranded man",
+          "snippet": "Crews were also seen carrying dogs across the precarious crossing.",
+          "url": "https://nypost.com/2026/12/31/us-news/southern-california-storm-triggers-topanga-rescues-river-airlift-and-rose-parade-delay/",
+          "published_at": "2027-01-01T04:01:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fla-county-fire-department-rescues-153419980.jpg?w%3D1024"
+        },
+        {
+          "id": "f3ae5c2b3666",
+          "outlet_id": "france24",
+          "headline": "Powerful storm batters California",
+          "snippet": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and…",
+          "url": "https://www.france24.com/en/powerful-storm-batters-california",
+          "published_at": "2027-01-01T13:06:55Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/b08c87cc-05e3-11f2-801a-59ec80bf33d0/w:1024/p:16x9/EN-20270101-132456-132613-CS.jpg"
+        },
+        {
+          "id": "05a564568893",
+          "outlet_id": "guardian",
+          "headline": "California starts new year drenched by powerful winter storm",
+          "snippet": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded…",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+          "published_at": "2027-01-01T13:40:16Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=460&quality=85&auto=format&fit=max&s=1d8020676dd2ae2a8666d80965860968"
+        },
+        {
+          "id": "126e14089077",
+          "outlet_id": "nbc",
+          "headline": "Rose Parade Set for Saturday After Storms Force Postponement",
+          "snippet": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone…",
+          "url": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659",
+          "published_at": "2027-01-01T14:18:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Rose_Parade_Set_for_Saturday_After_Storms_Force_Postponement-2oqr4k.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A powerful storm struck California at the turn of the year.",
+          "sources": [
+            "6b35b7de991c",
+            "4606f67e0c8c",
+            "f2731d8d81ff",
+            "f3ae5c2b3666",
+            "05a564568893",
+            "126e14089077",
+            "bc4558aa9598"
+          ]
+        },
+        {
+          "text": "The storms caused flooding.",
+          "sources": [
+            "6b35b7de991c",
+            "4606f67e0c8c",
+            "f3ae5c2b3666",
+            "05a564568893",
+            "126e14089077"
+          ]
+        },
+        {
+          "text": "The storms produced a tornado.",
+          "sources": [
+            "6b35b7de991c",
+            "4606f67e0c8c",
+            "f2731d8d81ff"
+          ]
+        },
+        {
+          "text": "The Rose Parade was postponed because of the storm.",
+          "sources": [
+            "5e8ccb74d7e9",
+            "126e14089077"
+          ]
+        },
+        {
+          "text": "Blizzard conditions hit mountain areas.",
+          "sources": [
+            "f3ae5c2b3666",
+            "126e14089077"
+          ]
+        },
+        {
+          "text": "Mudslides occurred.",
+          "sources": [
+            "6b35b7de991c",
+            "4606f67e0c8c"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "05a564568893",
+              "quote": "California starts new year drenched by powerful winter storm",
+              "field": "headline"
+            },
+            {
+              "article_id": "126e14089077",
+              "quote": "Rose Parade Set for Saturday After Storms Force Postponement",
+              "field": "headline"
+            },
+            {
+              "article_id": "126e14089077",
+              "quote": "life-threatening floods",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Notes rain expected through Friday after a brief respite following three days of thunderstorms.",
+              "sources": [
+                "05a564568893"
+              ]
+            },
+            {
+              "text": "Reports the rescheduled parade date of Saturday.",
+              "sources": [
+                "126e14089077"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "6b35b7de991c",
+              "quote": "New Year's storms cause chaos across California",
+              "field": "headline"
+            },
+            {
+              "article_id": "5e8ccb74d7e9",
+              "quote": "Rose Parade postponed for first time ever over relentless storm",
+              "field": "headline"
+            },
+            {
+              "article_id": "f2731d8d81ff",
+              "quote": "Tornado hits LA",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reports more than 35,000 customers without electricity and dozens of flights delayed.",
+              "sources": [
+                "5e8ccb74d7e9"
+              ]
+            },
+            {
+              "text": "Describes the storms as El Nino-charged, with forecasters warning the most severe weather would come overnight.",
+              "sources": [
+                "6b35b7de991c"
+              ]
+            },
+            {
+              "text": "Notes the parade postponement is the first ever.",
+              "sources": [
+                "5e8ccb74d7e9"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "bc4558aa9598",
+              "quote": "Storm chaos sparks dramatic California rescues",
+              "field": "headline"
+            },
+            {
+              "article_id": "bc4558aa9598",
+              "quote": "airlift stranded man",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with rescues, including evacuated families, an airlifted man and crews carrying dogs.",
+              "sources": [
+                "bc4558aa9598"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the Rose Parade postponement.",
+          "sources": [
+            "5e8ccb74d7e9",
+            "126e14089077"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left-leaning coverage does not mention the tornado.",
+          "sources": [
+            "6b35b7de991c",
+            "f2731d8d81ff"
+          ]
+        },
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the tornado.",
+          "sources": [
+            "6b35b7de991c",
+            "f2731d8d81ff"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "5e8ccb74d7e9",
+              "quote": "California's Rose Parade postponed for first time ever over relentless storm",
+              "field": "headline"
+            },
+            {
+              "article_id": "f3ae5c2b3666",
+              "quote": "Powerful storm batters California",
+              "field": "headline"
+            },
+            {
+              "article_id": "bc4558aa9598",
+              "quote": "crews evacuate families and airlift stranded man",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the Rose Parade postponement, power outages, flight delays and rescues.",
+              "sources": [
+                "5e8ccb74d7e9",
+                "126e14089077",
+                "bc4558aa9598"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "4606f67e0c8c",
+              "quote": "Some 30 feet of a historic pier in San Luis Obispo County collapsed into the sea",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Highlights damage to landmarks: a collapsed historic pier and floodwater at the Madonna Inn.",
+              "sources": [
+                "4606f67e0c8c"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A powerful winter storm battered California around New Year, bringing heavy rain, flooding, mudslides, mountain blizzards and a tornado that hit Los Angeles. The Rose Parade was postponed for the first time ever and is now set for Saturday.",
+        "sources": [
+          "6b35b7de991c",
+          "4606f67e0c8c",
+          "f2731d8d81ff",
+          "f3ae5c2b3666",
+          "05a564568893",
+          "126e14089077",
+          "5e8ccb74d7e9"
+        ]
+      },
+      "conclusion": {
+        "text": "Coverage agrees that a powerful storm brought flooding, a tornado and disruption to California at New Year. Centre and left outlets lead with the Rose Parade postponement, the right-leaning outlet with rescues, and the East-bloc outlet with landmark damage. No claims are contested.",
+        "sources": [
+          "6b35b7de991c",
+          "f2731d8d81ff",
+          "5e8ccb74d7e9",
+          "126e14089077",
+          "bc4558aa9598",
+          "4606f67e0c8c"
+        ]
+      },
+      "validation": {
+        "kept": 31,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "447f0ef3d5ee",
+      "title": "Crans-Montana marks one year since deadly bar fire",
+      "rank": 8,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 3,
+          "centre": 2,
+          "right": 1
+        },
+        "bloc": {
+          "west": 6,
+          "east": 0
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": "west"
+      },
+      "articles": [
+        {
+          "id": "fb5c5f6c5e07",
+          "outlet_id": "france24",
+          "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+          "snippet": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year…",
+          "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+          "published_at": "2027-01-01T03:16:07Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg"
+        },
+        {
+          "id": "15327e18cfd3",
+          "outlet_id": "thesun",
+          "headline": "Locked doors, flammable foam & chilling texts… How New Year’s Eve party in luxury resort erupted into inferno killing 41",
+          "snippet": "EXACTLY one year ago, as fireworks splintered into showers of colour across the world’s skies, a New Year’s celebration 5,000ft above sea level was about to end in the deaths of 41 people. Flames…",
+          "url": "https://www.thesun.co.uk/news/41534929/swiss-bar-fire-locked-doors-warning/",
+          "published_at": "2027-01-01T08:41:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2027%2F01%2Fnewspress-collage-wqiu4sriv-1798789956938.jpg?quality%3D90%26"
+        },
+        {
+          "id": "9fec116f31d2",
+          "outlet_id": "france24",
+          "headline": "Crans Montana: Swiss bar fire remembered one year on",
+          "snippet": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were…",
+          "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+          "published_at": "2027-01-01T09:30:32Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/7182a562-05c4-11f2-b4c6-dda51d11c6f2/w:1024/p:16x9/EN-20270101-100134-100322-CS.jpg"
+        },
+        {
+          "id": "16dd3463f2d3",
+          "outlet_id": "bbc",
+          "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "snippet": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+          "published_at": "2027-01-01T12:16:53Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
+        },
+        {
+          "id": "f2c79b44dd30",
+          "outlet_id": "mirror",
+          "headline": "Hunt for ‘truth’ behind Swiss Alpine ski resort blaze as mourners return to nightclub",
+          "snippet": "Families, friends, strangers and authorities stood together on Friday to remember those killed and injured in the Le Constellation blaze that broke out as young revellers rang in 2026",
+          "url": "https://www.mirror.co.uk/news/world-news/hunt-truth-behind-swiss-alpine-38029615",
+          "published_at": "2027-01-01T12:37:20Z",
+          "published_at_estimated": false,
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article38029586.ece/ALTERNATES/s615/0_Victims-Remembered-On-First-Anniversary-Of-New-Years-Bar-Fire-In-Crans-Montana.jpg"
+        },
+        {
+          "id": "f864dc01e555",
+          "outlet_id": "independent",
+          "headline": "Survivors and families mark first anniversary of deadly Crans-Montana bar fire",
+          "snippet": "",
+          "url": "https://www.independent.co.uk/bulletin/news/crans-montana-bar-fire-switzerland-b3111062.html",
+          "published_at": "2027-01-01T13:10:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://static.independent.co.uk/2027/01/01/10/2027-01-01T103358Z_759541639_RC2MJPAOSWA3_RTRMADP_3_SWISS-FIRE.JPG?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+        },
+        {
+          "id": "427cb6581bca",
+          "outlet_id": "guardian",
+          "headline": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+          "snippet": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to…",
+          "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+          "published_at": "2027-01-01T13:49:01Z",
+          "published_at_estimated": false,
+          "image_url": "https://i.guim.co.uk/img/media/ec6c7915e4307094084c176f0c0d510321434f55/986_0_4931_3945/master/4931.jpg?width=460&quality=85&auto=format&fit=max&s=d822aedf3a2d278261b2d0a76df226f0"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "The fire killed 41 people.",
+          "sources": [
+            "fb5c5f6c5e07",
+            "15327e18cfd3",
+            "9fec116f31d2",
+            "16dd3463f2d3",
+            "427cb6581bca"
+          ]
+        },
+        {
+          "text": "Survivors, families and mourners gathered to mark the first anniversary of the fire.",
+          "sources": [
+            "fb5c5f6c5e07",
+            "9fec116f31d2",
+            "16dd3463f2d3",
+            "f2c79b44dd30",
+            "f864dc01e555",
+            "427cb6581bca"
+          ]
+        },
+        {
+          "text": "The fire broke out during New Year celebrations.",
+          "sources": [
+            "fb5c5f6c5e07",
+            "15327e18cfd3",
+            "16dd3463f2d3",
+            "f2c79b44dd30"
+          ]
+        },
+        {
+          "text": "The fire happened in a bar at a Swiss ski resort, Crans-Montana.",
+          "sources": [
+            "fb5c5f6c5e07",
+            "9fec116f31d2",
+            "16dd3463f2d3",
+            "f864dc01e555",
+            "427cb6581bca"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "f2c79b44dd30",
+              "quote": "Hunt for ‘truth’ behind Swiss Alpine ski resort blaze",
+              "field": "headline"
+            },
+            {
+              "article_id": "427cb6581bca",
+              "quote": "Crans-Montana bereaved have ‘right to justice’, says Swiss president",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with the search for the truth behind the fire and a call for justice.",
+              "sources": [
+                "f2c79b44dd30",
+                "427cb6581bca"
+              ]
+            },
+            {
+              "text": "Reports the Swiss president's statement to survivors and bereaved families.",
+              "sources": [
+                "427cb6581bca"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "16dd3463f2d3",
+              "quote": "'A flood of emotions'",
+              "field": "headline"
+            },
+            {
+              "article_id": "9fec116f31d2",
+              "quote": "Swiss bar fire remembered one year on",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the remembrance ceremony and the emotions of survivors and families.",
+              "sources": [
+                "fb5c5f6c5e07",
+                "9fec116f31d2",
+                "16dd3463f2d3"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "15327e18cfd3",
+              "quote": "Locked doors, flammable foam & chilling texts",
+              "field": "headline"
+            },
+            {
+              "article_id": "15327e18cfd3",
+              "quote": "erupted into inferno killing 41",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Reconstructs how the New Year's Eve party turned into a fire, citing locked doors, flammable foam and texts.",
+              "sources": [
+                "15327e18cfd3"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Does not mention the anniversary gathering of survivors and families.",
+          "sources": [
+            "fb5c5f6c5e07",
+            "9fec116f31d2",
+            "16dd3463f2d3",
+            "f2c79b44dd30",
+            "f864dc01e555",
+            "427cb6581bca"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention the Swiss president's statement that the bereaved have a right to justice.",
+          "sources": [
+            "427cb6581bca"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Does not mention locked doors or flammable foam.",
+          "sources": [
+            "15327e18cfd3"
+          ]
+        },
+        {
+          "lean": "centre",
+          "text": "Does not mention locked doors or flammable foam.",
+          "sources": [
+            "15327e18cfd3"
+          ]
+        }
+      ],
+      "contested_claims": [],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "fb5c5f6c5e07",
+              "quote": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+              "field": "headline"
+            },
+            {
+              "article_id": "427cb6581bca",
+              "quote": "‘right to justice’",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Covers the anniversary ceremony, the death toll of 41 and, in some articles, the cause of the fire and calls for justice.",
+              "sources": [
+                "fb5c5f6c5e07",
+                "9fec116f31d2",
+                "16dd3463f2d3",
+                "f864dc01e555",
+                "f2c79b44dd30",
+                "427cb6581bca",
+                "15327e18cfd3"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Survivors and bereaved families gathered at the Swiss ski resort of Crans-Montana to mark one year since a fire in a bar killed 41 people during New Year celebrations. Switzerland's president told them they have a \"right to justice\".",
+        "sources": [
+          "fb5c5f6c5e07",
+          "9fec116f31d2",
+          "16dd3463f2d3",
+          "f864dc01e555",
+          "427cb6581bca",
+          "f2c79b44dd30",
+          "15327e18cfd3"
+        ]
+      },
+      "conclusion": null,
+      "validation": {
+        "kept": 22,
+        "dropped_by_reason": {
+          "untrusted_text": 1
+        }
+      }
+    },
+    {
+      "id": "7bf6c98b2aa9",
+      "title": "UK generational tobacco sales ban takes effect",
+      "rank": 9,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 2,
+          "centre": 0,
+          "right": 1
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "cdc215294198",
+          "outlet_id": "scmp",
+          "headline": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
+          "snippet": "A new law enters into force Friday across the UK aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes. In what health minister Yvette Cooper called a…",
+          "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
+          "published_at": "2027-01-01T04:03:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/20c9111c-0469-4732-a7fb-672b9747dee0_5e108c41.jpg?itok=k5GUjy4m&v=1798776219"
+        },
+        {
+          "id": "d4f0eb56fb41",
+          "outlet_id": "thehindu",
+          "headline": "Britain enacts groundbreaking law to create a smoke-free generation",
+          "snippet": "Britain has enacted a groundbreaking law to eliminate smoking for future generations",
+          "url": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
+          "published_at": "2027-01-01T04:35:54Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/1d8tqp/article71878936.ece/alternates/LANDSCAPE_1200/iStock-1340467031.jpg"
+        },
+        {
+          "id": "c5ab5d932639",
+          "outlet_id": "nyt",
+          "headline": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+          "snippet": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+          "published_at": "2027-01-01T05:01:05Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg"
+        },
+        {
+          "id": "0db76c25e8e9",
+          "outlet_id": "thesun",
+          "headline": "Seven new UK laws coming in force this January – from smoking ban to bus fare crackdown",
+          "snippet": "2027 is set to be a year of change for millions of Brits - as a number of new law changes are coming into force today. The new legislation includes a bus fare crackdown, changes to tipping and…",
+          "url": "https://www.thesun.co.uk/news/41560425/uk-smoking-ban-bus-fare-crackdown/",
+          "published_at": "2027-01-01T09:00:00Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fsmoking-cigarette-smoke-around-blurred-1129916509.jpg?quality%3D90%26"
+        },
+        {
+          "id": "fc3eeac03223",
+          "outlet_id": "aljazeera",
+          "headline": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+          "snippet": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
+          "published_at": "2027-01-01T09:41:06Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "6593f3489eda",
+          "outlet_id": "nbc",
+          "headline": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+          "snippet": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
+          "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+          "published_at": "2027-01-01T12:52:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-smoking-rs-f2ddbb.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "A new UK law restricting tobacco or cigarette sales has taken effect.",
+          "sources": [
+            "cdc215294198",
+            "d4f0eb56fb41",
+            "c5ab5d932639",
+            "0db76c25e8e9",
+            "fc3eeac03223",
+            "6593f3489eda"
+          ]
+        },
+        {
+          "text": "The ban applies by year of birth, so people in the affected generation will never be able to buy tobacco legally.",
+          "sources": [
+            "cdc215294198",
+            "c5ab5d932639",
+            "fc3eeac03223",
+            "6593f3489eda"
+          ]
+        },
+        {
+          "text": "The law is described as aiming to create a smoke-free generation or to phase out smoking.",
+          "sources": [
+            "d4f0eb56fb41",
+            "fc3eeac03223",
+            "6593f3489eda",
+            "cdc215294198"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "c5ab5d932639",
+              "quote": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+              "field": "headline"
+            },
+            {
+              "article_id": "6593f3489eda",
+              "quote": "Turning 18 today?",
+              "field": "headline"
+            },
+            {
+              "article_id": "6593f3489eda",
+              "quote": "effectively raising the legal smoking age every year",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Leads with an explanation of how the ban works and whom it affects, including the birth-date cut-off.",
+              "sources": [
+                "c5ab5d932639",
+                "6593f3489eda"
+              ]
+            },
+            {
+              "text": "Describes the law as raising the legal smoking age every year to phase out smoking.",
+              "sources": [
+                "6593f3489eda"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "right",
+          "headline_quotes": [
+            {
+              "article_id": "0db76c25e8e9",
+              "quote": "Seven new UK laws coming in force this January",
+              "field": "headline"
+            },
+            {
+              "article_id": "0db76c25e8e9",
+              "quote": "from smoking ban to bus fare crackdown",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Presents the smoking ban as one of several new laws taking effect in January, alongside a bus fare crackdown and tipping changes.",
+              "sources": [
+                "0db76c25e8e9"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "right",
+          "text": "Right-leaning coverage does not mention the birth-date cut-off that determines who is covered by the ban.",
+          "sources": [
+            "c5ab5d932639",
+            "6593f3489eda"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The ban covers people born after 1 January 2009, rather than those born on or after that date.",
+          "asserted_by": [
+            "c5ab5d932639"
+          ],
+          "disputed_by": [
+            "fc3eeac03223",
+            "6593f3489eda"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "c5ab5d932639",
+              "quote": "Here’s how that works.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "6593f3489eda",
+              "quote": "Britain bans cigarette sales for anyone born after 2008",
+              "field": "headline"
+            },
+            {
+              "article_id": "0db76c25e8e9",
+              "quote": "Seven new UK laws coming in force this January",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Focuses on practical explanation of who is affected and on the ban as one of several new UK laws.",
+              "sources": [
+                "c5ab5d932639",
+                "6593f3489eda",
+                "0db76c25e8e9"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "cdc215294198",
+              "quote": "‘Beginning of the end for smoking’",
+              "field": "headline"
+            },
+            {
+              "article_id": "d4f0eb56fb41",
+              "quote": "Britain enacts groundbreaking law to create a smoke-free generation",
+              "field": "headline"
+            },
+            {
+              "article_id": "fc3eeac03223",
+              "quote": "Groundbreaking law to create ‘smoke-free’ generation",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Describes the law as groundbreaking and aimed at a smoke-free generation.",
+              "sources": [
+                "d4f0eb56fb41",
+                "fc3eeac03223"
+              ]
+            },
+            {
+              "text": "Leads with a characterisation of the law as the beginning of the end for smoking, citing health minister Yvette Cooper.",
+              "sources": [
+                "cdc215294198"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "A new UK law barring tobacco sales to people born after 2008 has come into force, meaning that generation will never be able to buy cigarettes legally. Outlets describe it as aiming to create a smoke-free generation and to phase out smoking.",
+        "sources": [
+          "cdc215294198",
+          "d4f0eb56fb41",
+          "c5ab5d932639",
+          "0db76c25e8e9",
+          "fc3eeac03223",
+          "6593f3489eda"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report that a UK generational tobacco sales ban has taken effect. Left-leaning and West outlets lead with explainers or list it among new laws, while East outlets call it groundbreaking and a path to a smoke-free generation. Outlets word the birth-date cut-off differently, as after or on or after 1 January 2009.",
+        "sources": [
+          "cdc215294198",
+          "d4f0eb56fb41",
+          "c5ab5d932639",
+          "0db76c25e8e9",
+          "fc3eeac03223",
+          "6593f3489eda"
+        ]
+      },
+      "validation": {
+        "kept": 24,
+        "dropped_by_reason": {}
+      }
+    },
+    {
+      "id": "a33091ac3f06",
+      "title": "Israeli strikes kill over a dozen Palestinians in Gaza on New Year's Day",
+      "rank": 10,
+      "outlet_count": 6,
+      "coverage": {
+        "lean": {
+          "left": 1,
+          "centre": 2,
+          "right": 0
+        },
+        "bloc": {
+          "west": 3,
+          "east": 3
+        }
+      },
+      "blindspot": {
+        "lean": null,
+        "bloc": null
+      },
+      "articles": [
+        {
+          "id": "2fe30cb91886",
+          "outlet_id": "aljazeera",
+          "headline": "Israeli attacks kill 17 Palestinians in deadly start to new year in Gaza",
+          "snippet": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
+          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+          "published_at": "2027-01-01T08:36:29Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "2905207bde81",
+          "outlet_id": "thenational",
+          "headline": "Israeli strikes kill at least 15 people in Gaza on New Year's Day",
+          "snippet": "At least 15 people have been killed in Israeli strikes on Gaza on the first day of 2027, local health authorities said. Eight of those killed were members of the same family and included two…",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/israeli-strikes-kill-at-least-15-people-in-gaza-on-new-years-day/",
+          "published_at": "2027-01-01T10:45:36Z",
+          "published_at_estimated": false,
+          "image_url": "https://www.thenationalnews.com/resizer/v2/4YKGLLDXUFDD3J52EJIHX4QPDE.jpg?auth=1394d90babfed1c708bf2edeb2e9634158a2e33d120f46029379e3d936098030&smart=true&width=3423&height=1925"
+        },
+        {
+          "id": "ae2b45af92ff",
+          "outlet_id": "bbc",
+          "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "published_at": "2027-01-01T11:03:29Z",
+          "published_at_estimated": false,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "id": "fc9718c1cec1",
+          "outlet_id": "france24",
+          "headline": "14 killed in Israeli strikes on Gaza",
+          "snippet": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the…",
+          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+          "published_at": "2027-01-01T11:43:12Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/47724b88-05d8-11f2-bfb6-595a5dbdf734/w:1024/p:16x9/EN-20270101-120423-120743-CS.jpg"
+        },
+        {
+          "id": "a49220bb4a1a",
+          "outlet_id": "aljazeera",
+          "headline": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+          "snippet": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza",
+          "published_at": "2027-01-01T12:54:02Z",
+          "published_at_estimated": false,
+          "image_url": null
+        },
+        {
+          "id": "b00753eea369",
+          "outlet_id": "france24",
+          "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+          "snippet": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since…",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "published_at": "2027-01-01T13:34:34Z",
+          "published_at_estimated": false,
+          "image_url": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg"
+        },
+        {
+          "id": "5fe312779a51",
+          "outlet_id": "thehindu",
+          "headline": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+          "snippet": "Near-daily Israeli attacks in Gaza have continued since Mr. Eisenkot took office three weeks ago, as Washington and U.S. President Donald Trump’s Board of Peace push for Hamas to disarm",
+          "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+          "published_at": "2027-01-01T14:10:42Z",
+          "published_at_estimated": false,
+          "image_url": "https://th-i.thgim.com/public/incoming/dhxz24/article71879630.ece/alternates/LANDSCAPE_1200/2027-01-01T084333Z_617856854_RC2JJPAFH1UP_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA.JPG"
+        },
+        {
+          "id": "930ba56e8478",
+          "outlet_id": "nyt",
+          "headline": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+          "snippet": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+          "published_at": "2027-01-01T14:23:49Z",
+          "published_at_estimated": false,
+          "image_url": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg"
+        }
+      ],
+      "agreed_facts": [
+        {
+          "text": "Israeli strikes killed more than a dozen people in Gaza on the first day of 2027.",
+          "sources": [
+            "2fe30cb91886",
+            "2905207bde81",
+            "ae2b45af92ff",
+            "fc9718c1cec1",
+            "a49220bb4a1a",
+            "b00753eea369",
+            "5fe312779a51",
+            "930ba56e8478"
+          ]
+        },
+        {
+          "text": "Several members of the same family were among those killed.",
+          "sources": [
+            "2fe30cb91886",
+            "2905207bde81",
+            "a49220bb4a1a",
+            "b00753eea369"
+          ]
+        },
+        {
+          "text": "Children were among the dead.",
+          "sources": [
+            "fc9718c1cec1",
+            "b00753eea369"
+          ]
+        },
+        {
+          "text": "Israeli attacks have been near daily since Gadi Eisenkot took office as prime minister.",
+          "sources": [
+            "ae2b45af92ff",
+            "5fe312779a51"
+          ]
+        },
+        {
+          "text": "The toll was among the highest since Eisenkot took office.",
+          "sources": [
+            "5fe312779a51",
+            "930ba56e8478"
+          ]
+        }
+      ],
+      "framing": [
+        {
+          "lean": "left",
+          "headline_quotes": [
+            {
+              "article_id": "930ba56e8478",
+              "quote": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+              "field": "headline"
+            },
+            {
+              "article_id": "930ba56e8478",
+              "quote": "one of the highest since Prime Minister Gadi Eisenkot assumed office last month",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes the toll to health officials and places it in the context of Eisenkot's time in office.",
+              "sources": [
+                "930ba56e8478"
+              ]
+            },
+            {
+              "text": "Includes the Israeli military's statement that it targeted militants.",
+              "sources": [
+                "930ba56e8478"
+              ]
+            }
+          ]
+        },
+        {
+          "lean": "centre",
+          "headline_quotes": [
+            {
+              "article_id": "ae2b45af92ff",
+              "quote": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+              "field": "headline"
+            },
+            {
+              "article_id": "b00753eea369",
+              "quote": "grisly start to 2027",
+              "field": "headline"
+            },
+            {
+              "article_id": "fc9718c1cec1",
+              "quote": "including children and the son of a local mayor",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Foregrounds the victims, including children, a mayor's son and seven members of one family.",
+              "sources": [
+                "fc9718c1cec1",
+                "b00753eea369"
+              ]
+            },
+            {
+              "text": "Notes near-daily attacks since Eisenkot took office vowing to end Hamas rule.",
+              "sources": [
+                "ae2b45af92ff"
+              ]
+            },
+            {
+              "text": "Attributes the figures to rescuers and rescue workers.",
+              "sources": [
+                "ae2b45af92ff",
+                "b00753eea369"
+              ]
+            }
+          ]
+        }
+      ],
+      "omissions": [
+        {
+          "lean": "centre",
+          "text": "Centre coverage does not mention the Israeli military's statement that it carried out attacks targeting militants.",
+          "sources": [
+            "930ba56e8478"
+          ]
+        },
+        {
+          "lean": "left",
+          "text": "Left coverage does not mention that children or members of the same family were among the dead.",
+          "sources": [
+            "fc9718c1cec1",
+            "b00753eea369"
+          ]
+        }
+      ],
+      "contested_claims": [
+        {
+          "claim": "The number killed was 17 or more.",
+          "asserted_by": [
+            "2fe30cb91886",
+            "a49220bb4a1a",
+            "5fe312779a51"
+          ],
+          "disputed_by": [
+            "ae2b45af92ff",
+            "fc9718c1cec1",
+            "930ba56e8478",
+            "b00753eea369",
+            "2905207bde81"
+          ]
+        },
+        {
+          "claim": "Seven members of the same family were among the dead.",
+          "asserted_by": [
+            "2fe30cb91886",
+            "a49220bb4a1a",
+            "b00753eea369"
+          ],
+          "disputed_by": [
+            "2905207bde81"
+          ]
+        }
+      ],
+      "opinion": [],
+      "framing_by_bloc": [
+        {
+          "bloc": "west",
+          "headline_quotes": [
+            {
+              "article_id": "ae2b45af92ff",
+              "quote": "rescuers say",
+              "field": "headline"
+            },
+            {
+              "article_id": "930ba56e8478",
+              "quote": "The Israeli military said it had carried out attacks targeting militants.",
+              "field": "snippet"
+            },
+            {
+              "article_id": "b00753eea369",
+              "quote": "in the deadliest day of strikes since",
+              "field": "snippet"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Attributes tolls to rescuers and health officials and links the strikes to Eisenkot's premiership.",
+              "sources": [
+                "ae2b45af92ff",
+                "b00753eea369",
+                "930ba56e8478"
+              ]
+            },
+            {
+              "text": "Reports the Israeli military's account that militants were targeted.",
+              "sources": [
+                "930ba56e8478"
+              ]
+            }
+          ]
+        },
+        {
+          "bloc": "east",
+          "headline_quotes": [
+            {
+              "article_id": "a49220bb4a1a",
+              "quote": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+              "field": "headline"
+            },
+            {
+              "article_id": "5fe312779a51",
+              "quote": "highest daily toll under Eisenkot",
+              "field": "headline"
+            },
+            {
+              "article_id": "2fe30cb91886",
+              "quote": "deadly start to new year in Gaza",
+              "field": "headline"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Al Jazeera leads with the killing of relatives of its Gaza-based correspondent.",
+              "sources": [
+                "2fe30cb91886",
+                "a49220bb4a1a"
+              ]
+            },
+            {
+              "text": "Notes US and Board of Peace pressure for Hamas to disarm alongside continued near-daily attacks.",
+              "sources": [
+                "5fe312779a51"
+              ]
+            },
+            {
+              "text": "Attributes the toll to local health authorities.",
+              "sources": [
+                "2905207bde81"
+              ]
+            }
+          ]
+        }
+      ],
+      "east_west_contradictions": [],
+      "summary": {
+        "text": "Israeli strikes killed more than a dozen Palestinians in Gaza on New Year's Day 2027, with reported tolls ranging from 13 to 18. Members of one family were among the dead. Some outlets called it one of the highest daily tolls since Prime Minister Gadi Eisenkot took office.",
+        "sources": [
+          "2fe30cb91886",
+          "2905207bde81",
+          "ae2b45af92ff",
+          "fc9718c1cec1",
+          "a49220bb4a1a",
+          "b00753eea369",
+          "5fe312779a51",
+          "930ba56e8478"
+        ]
+      },
+      "conclusion": {
+        "text": "All outlets report Israeli strikes killing over a dozen Palestinians in Gaza on New Year's Day. West-bloc outlets cite rescuers and health officials, with the NYT adding the Israeli military's militant-targeting account; Al Jazeera leads with its reporter's relatives. Reported tolls (13 to 18) and family dead (seven or eight) differ.",
+        "sources": [
+          "2fe30cb91886",
+          "2905207bde81",
+          "ae2b45af92ff",
+          "fc9718c1cec1",
+          "a49220bb4a1a",
+          "b00753eea369",
+          "5fe312779a51",
+          "930ba56e8478"
+        ]
+      },
+      "validation": {
+        "kept": 32,
+        "dropped_by_reason": {}
+      }
+    }
+  ]
+}
